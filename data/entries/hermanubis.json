@@ -1,0 +1,81 @@
+{
+  "slug": "hermanubis",
+  "display_name": "Hermanubis",
+  "headword": "Ἑρμάνουβις",
+  "epithet": "the name that does not mean what it looks like",
+  "grade": "audit",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Graeco-Roman",
+  "also_known_as": [
+    "Budge equates the Egyptian as **Heru-em-Anpu**, \"Horus in Anubis\" — **not** Hermes-plus-Anubis, which is what the Greek appears to say"
+  ],
+  "domains": [
+    "the lower world",
+    "as against Anubis for the upper; the \"common Reason\" pervading both",
+    "in Plutarch's reading"
+  ],
+  "cult_centres": [
+    "none identified in the archived sources"
+  ],
+  "iconography": "not described here",
+  "related": [
+    "anubis",
+    "horus",
+    "osiris",
+    "hermes-trismegistus"
+  ],
+  "sections": {
+    "Overview": "A Graeco-Egyptian compound god whose name contains a small puzzle.\n\nRead as Greek, *Hermanubis* is transparently **Hermes + Anubis** — the two\npsychopomps, the Greek guide of souls and the Egyptian one, fused. That is the\nusual explanation and it is a good one.\n\nBut Budge, giving the Egyptian behind it, writes **Heru-em-Anpu** — *Horus in\nAnubis* [budge-1904]. Not Hermes at all.\n\nBoth cannot be the derivation. The entry records the divergence rather than\nchoosing, and it is graded ◐ because the material is one passage of Plutarch\narriving through Budge.",
+    "The attribution problem": "> **Checked 2026-07-29, and this is now the entry's main finding.** Plutarch's\n> *De Iside et Osiride* has been fetched and archived in the Loeb (Babbitt)\n> translation. **It contains the word \"Hermanubis\" zero times, and contains no\n> sacrifice of two cocks.**\n>\n> Everything quoted below is Budge attributing to Plutarch a passage that is not\n> in *De Iside* as we have it. It may come from another work, from a section\n> Budge does not name, or from an eighteenth-century translation with different\n> content — Budge gives no citation. **Until that is resolved, the material\n> below should not be cited as Plutarch.**\n>\n> What *De Iside* **does** say about Anubis is given further down, and it is\n> close enough to Budge's paraphrase to explain how the two could be conflated —\n> but it is not the same passage and it names no Hermanubis.",
+    "What Budge attributes to Plutarch": "Discussing Osiris as the \"common Reason\" which pervades both the higher and\nlower regions of the universe:\n\n> it is, moreover, called \"**Anubis**, and sometimes likewise **Hermanubis**\n> (i.e., Heru-em-Anpu); the first of these names expressing the relation it has\n> to the **superior**, as the latter, to the **inferior** world.\" [budge-1904]\n\nSo the pair is a **division of territory**. One principle, two names, sorted by\nwhich half of the cosmos is in view. Anubis faces up; Hermanubis faces down.\n\n**The two cocks.** Plutarch continues, and the detail is the best thing in the\nentry:\n\n> And for this reason it is, they sacrifice to him **two Cocks, the one white**,\n> as a proper emblem of the purity and brightness of things above, **the other\n> of a saffron colour**, expressive of that mixture and variety which is to be\n> found in those lower regions. [budge-1904]\n\nRead what the colours are actually doing. White is the obvious one — clarity,\nthe world above. But the lower world does not get black. It gets **saffron**,\nand the reason given is not darkness or evil but **\"mixture and variety.\"**\n\nThe world below is not the opposite of the world above. It is the *complicated*\none. That is a considerably more interesting cosmology than a light/dark pairing\nwould be, and it is the sort of thing that survives only because a Greek writer\nfound the ritual odd enough to record the explanation he was given.\n\n**Where he sits.** Budge adds, immediately after: \"Strictly speaking, Anubis\nshould be reckoned as the last member of the Great Company of the gods of\nHeliopolis\" [budge-1904] — a placement for Anubis, not for Hermanubis, and worth\nkeeping distinct.",
+    "What Plutarch actually says about Anubis": "The archived text gives this, at § 44 [plutarch-de-iside]:\n\n> When Nephthys gave birth to Anubis, Isis treated the child as if it were her\n> own; for **Nephthys is that which is beneath the earth and invisible, Isis\n> that which is above the earth and visible; and the circle which touches these,\n> called the horizon, being common to both, has received the name Anubis**, and\n> is represented in form like a dog; for the dog can see with his eyes both by\n> night and by day alike.\n\nAnd: \"**Anubis is a deity of the lower world as well as a god of Olympus**\"\n[plutarch-de-iside].\n\nCompare that with Budge's version. The **structure** is the same — one principle\ntouching an upper world and a lower one — and the phrase \"lower world as well as\na god of Olympus\" is recognisably behind Budge's \"superior… inferior.\"\n\nBut the actual claim is different and better. Plutarch's Anubis is not one of a\npair of names. He is **the horizon itself** — the circle where the visible earth\n(Isis) meets the invisible one (Nephthys), belonging to both because it is the\nboundary between them.\n\nThat is a genuinely elegant piece of allegory, and the dog explains it: the\nhorizon is named for the animal that **sees by night and by day alike**. A\ncreature at home in both conditions, standing for the line where the two meet.\n\n**No Hermanubis. No cocks.** The Anubis-as-horizon reading is Plutarch's; the\nAnubis/Hermanubis division of labour and the white-and-saffron birds are not, on\nthe evidence of the archived text.",
+    "The name problem": "Two accounts, one entry:\n\n1. **Hermes + Anubis.** Fits the Greek form, fits the function (both gods conduct\n   the dead), and fits the period — Graeco-Roman Egypt produced exactly this kind\n   of fusion, [serapis](serapis.md) being the designed example.\n2. **Heru-em-Anpu**, \"Horus in Anubis\" — Budge's equation [budge-1904]. An\n   Egyptian compound of a familiar type, which Greek ears could plausibly have\n   assimilated to *Hermes*.\n\nReading 2 has the attraction that it explains the Greek as a **mishearing of an\nexisting Egyptian name** rather than a deliberate coinage — which would make\nHermanubis less like Serapis (built on purpose) and more like *Socharis*, the\ntitle the Greeks turned into a name in [sokar](sokar.md).\n\nBudge asserts the equation without arguing it. It is not adopted here.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "**A warning before you read this, added after it was written.** The ritual below is quoted from Budge, who attributes it to Plutarch. This project has since fetched Plutarch's *On Isis and Osiris* and **the passage is not in it** — no Hermanubis, no cocks. Where Budge got it is now an open question. I have left the page standing rather than quietly deleting it, because the idea in it is still worth meeting and because a corpus that hides its retractions is worse than one that shows them. Treat the sacrifice as **unattributed**.",
+    "body": "Two roosters are sacrificed. One is white. The other is saffron.\n\nThe white one, we are told, stands for \"the purity and brightness of things\nabove.\"\n\nYou can guess what colour the other should be, and you would be wrong.\n\n### Not darkness — *complication*\n\nThe saffron cock, Plutarch says, is \"expressive of that **mixture and variety**\nwhich is to be found in those lower regions.\"\n\nSit with that for a second, because it quietly refuses the arrangement we\nusually assume.\n\nThe obvious pairing is white and black: light and dark, good and evil, above and\nbelow. Almost every tradition that has come down to us reaches for it, and it is\nso familiar that we barely notice it is a choice.\n\nEgypt — or at least the Egyptian priest who explained this ritual to a Greek\nvisitor — chose differently. The world above is clear and simple. The world\nbelow is **not its opposite**. It is the *mixed* one, the varied one, the place\nwhere things are complicated.\n\nThat is not a moral distinction at all. It is closer to a distinction between a\ndiagram and the thing the diagram simplifies.\n\n### What Plutarch does say\n\nSince the cocks turned out not to be his, here is what the real text has, and it\nis better.\n\nAnubis, Plutarch says, is **the horizon**.\n\nNephthys is everything beneath the earth and invisible. Isis is everything above\nit and visible. And the circle where those two touch — belonging to both, owned\nby neither — \"has received the name Anubis.\"\n\nWhy a dog? Because a dog \"can see with his eyes both by night and by day alike.\"\nThe boundary between the seen and the unseen world is named for the animal that\nis at home in both.\n\nI think that is lovelier than the thing I originally came here to tell you about.\n\n### The god with two names for two directions\n\nThe version below is Budge's, and carries the warning at the top of this page.\n\nHe is discussing Osiris as a kind of universal reason that runs through\neverything, top to bottom. When you are talking about how that principle relates\nto the world **above**, you call it **Anubis**. When you mean the world\n**below**, you call it **Hermanubis**.\n\nSame thing. Two names, because the direction of attention has changed.\n\nI find this a useful corrective. We tend to read polytheism as a crowd of\nseparate beings with separate personalities, and a lot of Egyptian religion is\nnot doing that at all. It is closer to a vocabulary for talking about one\ncontinuous thing from different positions — the way you might call the same\nperson \"my sister\" or \"the doctor\" depending on what is relevant.\n\n### The name that lies about itself\n\nHere is the puzzle, and it is unresolved.\n\n*Hermanubis* looks completely transparent. It is Hermes plus Anubis. Both gods\nguide the dead to the underworld; Greek and Egyptian Egypt fused them; done.\nThat is the standard explanation and it is a perfectly good one.\n\nExcept that Budge, giving the Egyptian behind the Greek, writes **Heru-em-Anpu**\n— which means *Horus in Anubis*.\n\nNot Hermes. **Horus.**\n\nIf Budge is right, then the name is not a Greek invention at all. It is an\nEgyptian compound of an ordinary kind that Greek ears heard, misparsed, and\ntidied into something that made sense to them — *Herm-anubis*, obviously, look,\nit has Hermes in it.\n\nI cannot tell you which is correct. Budge asserts the equation and does not\nargue for it, and Budge asserting something without arguing for it is exactly\nthe situation where you check.\n\n### Why it would matter\n\nBecause it changes what kind of thing this god is.\n\nIf it is Hermes + Anubis, then Hermanubis was **built** — a deliberate fusion,\nlike Serapis, who was designed more or less on purpose to give Greeks and\nEgyptians a god they could share.\n\nIf it is Heru-em-Anpu misheard, then nobody built anything. An existing Egyptian\ngod just got a Greek-sounding name by accident, the way *Sokar* became\n*Socharis* — a title the Greeks mistook for a person.\n\nOne is an act of religious engineering. The other is a clerical error that lasted\ntwo thousand years.\n\nThey are very different stories, and they hang on a single etymology that has\nnot been checked.",
+    "words": 724
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, quoting Plutarch",
+      "attests": "Anubis for the superior world, Hermanubis for the inferior; both as names of the \"common Reason\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, quoting Plutarch",
+      "attests": "the two cocks — white for purity above, saffron for \"mixture and variety\" below"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, gloss",
+      "attests": "the Egyptian equated as **Heru-em-Anpu**"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, index",
+      "attests": "Hermanubis at i. 493 and ii. 265"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. The Plutarch is quoted at second hand and in an old English translation.",
+    "`[plutarch-de-iside]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb) translation. Public domain, **archived 2026-07-29**. Searched: **no occurrence of \"Hermanubis\"; no two-cocks sacrifice.** The Anubis-as-horizon passage is at § 44."
+  ],
+  "open_threads": [
+    "~~Fetch Plutarch~~ — **closed 2026-07-29**, and it broke the entry's central attribution rather than confirming it.",
+    "**Find where Budge's passage actually comes from.** The two-cocks sacrifice and the Anubis/Hermanubis pairing are specific enough to be traceable. Candidates: a different Plutarch work, the *Moralia* elsewhere, Porphyry, or **Squire's 1744 translation of *De Iside***, which Budge's generation used and whose content differs. Budge supplies no citation.",
+    "Until then, **the two-cocks detail should not be repeated as Plutarch** anywhere in this corpus. It is currently quoted in the retelling for this entry, which carries the same warning.",
+    "**Settle the etymology.** Is Budge's *Heru-em-Anpu* his own conjecture, or does he have a source? Check against a lexicon and against the Greek magical papyri, where the name is common.",
+    "Find whether Hermanubis has any attestation **as a cult** — statues, dedications, a temple — as opposed to appearing in a Greek author's theological exposition.",
+    "Get the two-cocks sacrifice from another witness. A single ritual detail in Plutarch may be local, misunderstood, or invented.",
+    "Compare with [serapis](serapis.md) and [hermes-trismegistus](hermes-trismegistus.md): three Graeco-Egyptian constructions, and it is worth asking on the [rival creations](../pages/the-rival-creations.md) page whether Hermanubis was designed or merely misheard."
+  ],
+  "art_notes": [
+    "Historical plate: none identified in the archived sources; Graeco-Roman statuary of a jackal-headed figure in Hellenistic dress exists in museum collections and should be sourced.",
+    "New art: hold pending the etymology. The image depends on which reading is right — a fused Hermes-Anubis and a \"Horus in Anubis\" are different pictures."
+  ]
+}

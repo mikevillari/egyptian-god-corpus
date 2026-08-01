@@ -1,0 +1,36 @@
+{
+  "roster": "The Seven Hathors — local forms of one goddess",
+  "source": "budge-1904",
+  "edition": "Budge, The Gods of the Egyptians, Vol. I (1904)",
+  "licence": "public domain",
+  "requires_verification": true,
+  "verification_note": "Transcribed from OCR of the 1904 text. Place-name readings are Budge-era and should be checked against the page image.",
+  "note": "Budge gives TWO different lists of seven, from different sources, and observes that 'the company of the Seven Hathors did not always include the same forms of the goddess.' This is direct primary evidence that a single goddess was enumerated as multiple named local forms — and that even the enumeration was unstable.",
+  "list_a_places": [
+    "Keset (Cusae)",
+    "Nehet",
+    "the Two Mountains (Gebelen)",
+    "Eileithyiaspolis",
+    "Mafek (Sinai)",
+    "Kepenut (Byblos)",
+    "Het-seshesh (Diospolis Parva)"
+  ],
+  "list_b_places": [
+    "Tep-ahet",
+    "Mafek and Thebes",
+    "Thebes",
+    "Nebt-hetep",
+    "Suten-henen",
+    "Memphis",
+    "She-Tesher"
+  ],
+  "list_b_source": "the Litanies of Seker, 'Litany of the Hathors'",
+  "hathor_identified_with": [
+    "Bast",
+    "Sati",
+    "Uatchet",
+    "Sekhet",
+    "Lady of Ammu",
+    "Nit (Neith)"
+  ]
+}

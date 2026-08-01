@@ -1,0 +1,79 @@
+{
+  "slug": "khemi",
+  "display_name": "Khemi",
+  "epithet": "the 22nd assessor, and two Budges who disagree",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-name-only"
+  ],
+  "domains": [
+    "judgment of the dead"
+  ],
+  "cult_centres": [
+    "**Kesui / Kesiu**, or **the Lake of Kaui** — the witnesses differ (below)"
+  ],
+  "related": [
+    "the-assessors-of-maat",
+    "maat",
+    "osiris",
+    "hra-f-ha-f",
+    "nefertem"
+  ],
+  "sections": {
+    "Overview": "One of the forty-two assessors who hear the Negative Confession in the hall of the Two\nTruths. He is **twenty-second in the roster**, and Budge once glosses his name:\n\n> \"Hail, **Khemiu** (*i.e.*, **Destroyer**), who comest forth from the **Lake of Kaui**, I\n> have not **encroached upon [sacred times and seasons]**.\" [budge-1901]\n\n**\"Destroyer\"** is worth having — most assessors' names are transcribed and left\nuntranslated. That is the whole of the attested record: a name, a translation of it, a\nposition, a town, and one sin. There is no myth, no cult, no independent iconography.",
+    "The witnesses do not agree": "The same declaration in the **Papyrus of Ani** reads differently in both of the two places\nit matters:\n\n> \"(22) Hail, **Khemi**, who comest forth from **Kesui**, I have not done **that which is\n> abominable**.\" [budge-1895]\n\nAnd the interlinear transliteration on the same sheet gives the sin a third time, differently\nagain — *\"Khemiu, coming forth from **Kesiu**, not have I committed **offence**\"*\n[budge-1895].\n\n| | Town | Sin denied |\n|---|---|---|\n| `[budge-1895]`, Ani, English | **Kesui** | \"that which is abominable\" |\n| `[budge-1895]`, Ani, transliteration | **Kesiu** | \"committed offence\" |\n| `[budge-1901]`, BD 125 | **the Lake of Kaui** | \"encroached upon [sacred times and seasons]\" |\n\n**Kesui / Kesiu / Kaui** is a plausible spread for one place through OCR and Budge's shifting\nconventions. **\"That which is abominable\" and \"encroached upon sacred times and seasons\" are\nnot the same offence at all** — one is a moral category, the other a calendrical trespass.\n\nThe entry names the disagreement rather than picking a reading. This is the same\ntranslator, working on the negative confession twice, six years apart. **The variation is a\nfact about the sources, not about the god** — and it is exactly why the corpus quotes\nwitnesses separately instead of merging them.",
+    "Why this stays ○ name-only": "The stub audit flagged this entry as **under-graded against six hits**. The six are:\n\n1. Ani, the English translation of declaration 22.\n2. Ani, the interlinear transliteration of the same line.\n3. BD 125 (1901), the same declaration again.\n4. *Gods of the Egyptians* I, the assessor list — position 22.\n5. *Gods of the Egyptians* II, the hieroglyphic list \"Gods of the Book of the Dead.\"\n6. The *Book of the Dead* III index.\n\n**Six hits, one fact.** Every one is the same declaration or a list derived from it. A hit\ncount measures how often a name was printed, not how much is known about the being — and\nthe grading rule is that a grade rises on **a new attestation**, not on more copies of the\nold one, and never on better prose. **The grade is correct and the audit's heuristic is\nwhat needs the caveat** (C384).",
+    "A name that is not his": "**Khemit** — *Gods of the Egyptians* I, p. 222, in the Book of the Underworld — is a\n**goddess**, and a threatening one: whoever knows the right things, *\"**Khemit** shall not\nhack his body in pieces, and he shall go to her in peace\"* [budge-1904]. Adjacent spelling,\ndifferent being, different text, different sex. **Not merged.**\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, assessor list, no. 22, p. 419",
+      "attests": "the Egyptian name **Khemi** and the position"
+    },
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125, declaration 22",
+      "attests": "**Khemiu**, glossed \"**Destroyer**\"; **the Lake of Kaui**; encroaching on sacred times and seasons"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, ch. CXXV, declaration 22",
+      "attests": "**Khemi**, from **Kesui**; \"that which is abominable\""
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*ibid.*, interlinear transliteration",
+      "attests": "**Khemiu**, from **Kesiu**; \"committed offence\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, p. 338",
+      "attests": "**Khemi** in the hieroglyphic list of the Gods of the Book of the Dead"
+    },
+    {
+      "source": "[budge-1901v3]",
+      "locus": "*Book of the Dead* III, index",
+      "attests": "\"**Khemi**, 369\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians*, vols I–II (1904). Public domain, archived. A transcribed name list, which is where Budge is most dependable.",
+    "`[budge-1901]` — Budge, BD 125, the Negative Confession. Public domain, archived.",
+    "`[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani*. Public domain, archived. Carries both an English translation and an interlinear transliteration of the same line, **and they differ**.",
+    "`[budge-1901v3]` — Budge, *The Book of the Dead: An English Translation*, vol. III (1901). Public domain, archived. Index only."
+  ],
+  "open_threads": [
+    "**Which sin?** Two of Budge's own translations give different offences for declaration 22. **Get a third witness** — the Papyrus of Nu or the Turin recension — and see which reading it supports.",
+    "**Kesui / Kesiu / Kaui** — one place or two? \"Lake of Kaui\" has the definite article and the others do not, which may mean the 1901 version is glossing rather than transliterating.",
+    "**Is \"Destroyer\" defensible?** Budge glosses the name once and nowhere else. Test *ḫm* against a lexicon before repeating it.",
+    "**Recover BD III, p. 369.** The index names him; the body's OCR does not yield the page.",
+    "Confirm whether this is an independent being or an epithet. Several assessors in this roster turn out to be epithets in disguise — the trap has six known forms and this name has not been tested against them."
+  ],
+  "art_notes": [
+    "No individual iconography attested. **No character art.** The roster diagram and the historical judgment vignette are the correct treatment."
+  ]
+}

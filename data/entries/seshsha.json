@@ -1,0 +1,65 @@
+{
+  "slug": "seshsha",
+  "display_name": "Seshsha",
+  "epithet": "the one who calls out to the stars",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Seshsha, Seshshaa (Budge)"
+  ],
+  "domains": [
+    "announcing the birth of Ra to the stars",
+    "in the tenth division of the Tuat"
+  ],
+  "cult_centres": [
+    "none — a being of the Tuat"
+  ],
+  "iconography": "**man-headed**, with a **star above him**, holding a sceptre",
+  "related": [
+    "banti",
+    "ka-amenti",
+    "renen-sbau",
+    "ra",
+    "nut"
+  ],
+  "group": "the Akhemu-seku",
+  "sections": {
+    "Overview": "Seshsha is a herald, and his audience is the stars.\n\nBudge's translation of his caption: \"The god who is in this picture **crieth out to\nthe stars concerning the births of this great god**, and he goeth on his way with\nthem\" [budge-1905-gates].\n\nHe is drawn man-headed with a star of his own above him — one of the star-marked\ngods of the tenth-division register — and what he does is tell the other stars that\nthe sun is being born.",
+    "Attestation history": "**The register.** In the lower register of the tenth division, Budge lists\n[budge-1905-gates]:\n\n1. Twelve male beings, each carrying a **paddle** — \"gods who never diminish\"\n2. Twelve female beings, each grasping a rope, a **star above each head** — \"the\n   hours who tow along the boat of Ra\"\n3. **[Banti](banti.md)**, cynocephalus-ape-headed, holding a sceptre\n4. **[Seshsha](seshsha.md)**, man-headed, a star above him, holding a sceptre\n5. **[Ka-Amenti](ka-amenti.md)**, bull-headed, holding a sceptre\n6. **[Renen-sbau](renen-sbau.md)**, man-headed, a star above him, holding a sceptre\n7. A monkey with a star over his head, called \"the god of Rethenu\"\n8. A bracket, on which rests the Utchat\n9. **[Her-nest-f](her-nest-f.md)**, holding a sceptre\n\nBudge assigns the four descriptions to Banti, Seshsha, Ka-Amenti and Renen-sbau by\nposition, noting that the remaining figures \"remain without descriptions\"\n[budge-1905-gates]. **The attribution is his inference**, and this entry keeps the\ncaveat.",
+    "What the texts say": "**\"The births of this great god\" — plural.** The tenth hour is close to dawn, and\nthe sun is not born once. It is born every morning, and the register's language is\nconsistently plural about it: the Akhemu-seku \"come into being at the seasons when\nRa is born in Nut,\" and Ra tells them \"your births take place when my births take\nplace\" [budge-1905-gates].\n\nSeshsha announces a repeating event to an audience that also repeats. Nothing here\nhappens once.\n\n**The star above the head is a classification, not decoration.** Two of the four\nnamed gods carry it — Seshsha and [Renen-sbau](renen-sbau.md) — as do the twelve\ntowing goddesses and the monkey called the god of Rethenu. It marks the bearer as a\ncelestial body, which is the whole subject of this register.",
+    "Iconography": "**Man-headed**, with a **star above him**, holding a sceptre [budge-1905-gates].",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, tenth division, lower register",
+      "attests": "Seshsha, man-headed, star above him, holding a sceptre"
+    },
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, tenth division, second of four descriptions",
+      "attests": "\"crieth out to the stars concerning the births of this great god\" — attribution is Budge's inference"
+    }
+  ],
+  "sources": [
+    "`[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* / *The Book of Gates* (1905), vol. II, tenth division of the Tuat, pp. 273–278. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is scene description and translated caption, his most reliable register.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the beings of Sekhet-Aaru. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "Confirm Budge's positional attribution of the four descriptions against the hieroglyphic text.",
+    "Establish the meaning of the name; Budge transliterates without translating.",
+    "**Determine what the star determinative signifies precisely** — celestial body, imperishable star, or something narrower. It recurs across this register and is currently read by inference.",
+    "Get the Ramesses VI version of the scene."
+  ],
+  "art_notes": [
+    "Historical plate: the tenth-division lower register.",
+    "New art: a man-headed figure with his head thrown back, calling upward, one star above him and a sky full of them answering. The subject is an announcement, not a figure."
+  ]
+}

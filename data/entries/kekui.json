@@ -1,0 +1,88 @@
+{
+  "slug": "kekui",
+  "display_name": "Kekui",
+  "headword": "kkwj",
+  "epithet": "the raiser up of the light",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Ogdoad",
+  "chips": [
+    "attested-in-pair"
+  ],
+  "also_known_as": [
+    "Kek, Kuk (modern)",
+    "Kekui (Budge). Identified in one scene with **Ka**, \"grandfather of all the gods\""
+  ],
+  "domains": [
+    "the male power of the darkness lying on the primeval water; the last part of the night",
+    "before dawn"
+  ],
+  "cult_centres": [
+    "Khemennu / Hermopolis, as fifth of the Ogdoad. At one period associated with Elephantine"
+  ],
+  "iconography": "usually **serpent-headed**; as Ka, frog-headed with a beetle above",
+  "related": [
+    "kekuit",
+    "nu",
+    "sobek",
+    "khnum"
+  ],
+  "group": "the Ogdoad of Hermopolis",
+  "sections": {
+    "Overview": "Kekui is darkness — but a specific and rather beautiful part of it.\n\nBudge is more confident about this pair than about the others: \"The\ncharacteristics of the third pair of gods, Kekui and Kekuit, are **easier to\ndetermine**, and it is tolerably certain that these deities represent the male\nand female powers of the darkness which was supposed to cover over the primeval\nabyss of water\" [budge-1904]. Brugsch compared them to the Greek Erebos.\n\nThen the detail that makes them worth reading. Kekui is called \"**the raiser up\nof the light**\" and Kekuit \"**the raiser up of the night**\" — and Budge explains\nwhy: \"Kekui represents that period of the night which immediately precedes the\nday, and Kekuit is that period of the night which immediately follows the day\"\n[budge-1904].\n\nThe pair are not darkness in general. They are the two ends of it: the hour\nbefore dawn and the hour after dusk. Egypt divided the dark in half and gave each\nhalf a god.",
+    "Attestation history": "Named fifth among the eight gods of Khemennu [budge-1904].\n\n**Elephantine.** \"At one period Kekui and Kekuit were considered to be gods of\nElephantine, and their attributes were identified with those of the Nubian god\n[Khnemu](khnum.md) and his female counterpart Sati\" [budge-1904]. Budge\nattributes this to their being regarded as personifications of the Nile-god Hapi,\n\"whose hidden fountains lay beneath the rocks at some part of the Island of\nElephantine.\"\n\n**Sobek.** \"According to another view the crocodile-god [Sebek](sobek.md), one of\nwhose chief seats of worship was at Kom Ombo, was a personification of the old\nprimeval god Kekui, and in any case Sebek was certainly considered to be one of\nthe principal forms in which **the soul of the primeval darkness loved to array\nitself**\" [budge-1904].\n\n**Ka and Kait.** \"In one scene Kekui and Kekuit are identified with Ka and Kait,\nthe former being called the '**grandfather of all the gods**' and the latter the\n'**grandmother of the divine company**'. In this scene Ka or Kekui has the head\nof a frog surmounted by a beetle, and Kait or Kekuit the head of a serpent\nsurmounted by a disk\" [budge-1904].\n\nNote that the heads are **swapped** relative to the usual arrangement — the male\ntakes the frog, the female the serpent.",
+    "What the texts say": "**Darkness has a direction.** \"The raiser up of the light\" is not a name you\ngive to an enemy of the sun. Kekui is the dark *doing the lifting* — the last of\nthe night handing the day up. Compare the arms of [nu](nu.md) raising the solar\nbarque out of the water: in this system the things that precede the sun are the\nthings that deliver it.\n\n**The crocodile as a form of the dark.** The Sobek link is the most evocative\nline in the section — \"the soul of the primeval darkness loved to array itself\"\nin that shape. It also connects a well-attested regional cult god back to an\nabstraction, which is the direction Egyptian theology usually runs.\n\n**Grandfather of all the gods.** The Ka identification claims priority over the\nwhole pantheon, which is a substantial theological assertion resting here on a\nsingle scene Budge does not fully cite.",
+    "Iconography": "**Serpent-headed** in the standard Ogdoad scenes [budge-1904]. As Ka:\nfrog-headed with a beetle above.",
+    "Cult and practice": "No cult of Kekui as such is recorded here. His institutional traces are\nborrowed — a period of association with Elephantine, and an identification with\nSobek at Kom Ombo.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, paut of Hermopolis",
+      "attests": "Kekui fifth of the eight gods of Khemennu"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "male power of the darkness over the abyss; compared with Erebos"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "\"the raiser up of the light\"; the part of night immediately preceding day"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "association with Elephantine; identification with Khnemu and Sati"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "Sebek as a personification of Kekui; \"the soul of the primeval darkness\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Lanzone pll. 168 ff.",
+      "attests": "the Ka / Kait scene: \"grandfather of all the gods\"; frog head with beetle"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.",
+    "`[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.",
+    "`[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here."
+  ],
+  "open_threads": [
+    "**Find the Ka / Kait scene.** The claim that Kekui is \"grandfather of all the gods\" rests on one uncited scene and would be a major statement if confirmed. Budge gives Lanzone plates but not the specific one.",
+    "Verify the \"raiser up of the light\" / \"raiser up of the night\" epithets against a text. They are the best material in this entry and Budge gives no locus.",
+    "Establish the date of the Elephantine association; \"at one period\" is doing a great deal of work.",
+    "Check whether the Sobek–Kekui identification appears in the Kom Ombo inscriptions themselves. If so it belongs in [sobek](sobek.md) as well.",
+    "Confirm the swapped frog/serpent heads in the Ka scene are not an error in Budge or in Lanzone."
+  ],
+  "art_notes": [
+    "Historical plate: the Ogdoad register with serpent-headed male figures.",
+    "New art: **the last of the night** — the sky at the moment before any colour arrives, a serpent-headed figure low in frame with both arms lifting something not yet visible. He is called the raiser up of the light; the art should show the lift, not the darkness."
+  ]
+}

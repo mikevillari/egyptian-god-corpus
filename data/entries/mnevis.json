@@ -1,0 +1,67 @@
+{
+  "slug": "mnevis",
+  "display_name": "Mnevis",
+  "headword": "mr-wr",
+  "epithet": "the bull of Heliopolis, and Akhenaten's exception",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "Graeco-Roman attestation of an older cult",
+  "also_known_as": [
+    "**Mnevis** is the Greek form (Μνέυις)",
+    "Egyptian **Mer-wer**"
+  ],
+  "domains": [
+    "a living bull worshipped at Heliopolis as the physical form of a god"
+  ],
+  "cult_centres": [
+    "**Heliopolis**"
+  ],
+  "iconography": "a live bull; the archived sources do not describe its markings",
+  "related": [
+    "apis",
+    "ra",
+    "atum",
+    "akhenaten"
+  ],
+  "sections": {
+    "Overview": "Mnevis is the Heliopolitan counterpart to the Apis bull of Memphis: an actual\nanimal, alive, identified as a god and maintained at public expense.\n\nHe appears twice in the archive, and the second appearance is the interesting\none — because **Akhenaten, in the middle of abolishing the other gods, made\narrangements for Mnevis.**",
+    "What the texts say": "**One of the great animal cults, per Diodorus.** Budge relays: \"Diodorus tells us\n(i. 85) that **Apis, Mnevis, the Ram of Mendes, the crocodile of Lake Moeris, and\nthe lion of Leontopolis** were kept at very considerable cost, for their food\nconsisted of cakes made of the finest wheat\" [budge-1904].\n\nThat is a list of the five great living-animal cults of Egypt, and Mnevis is\nsecond on it, behind only Apis.\n\n**Akhenaten made an exception for him.** Breasted, on the campaign against Amun:\n\n> The decree for the **burial of the sacred bull of Heliopolis, Mnevis, at\n> Amarna** is clearly **a compromise with the Heliopolitan priests**, but of\n> course does not mean \"animal worship.\" [breasted-1912]\n\nRead what that involves. Akhenaten moved his capital, abolished the old cults,\nand had Amun's name chiselled off monuments — and then arranged for the sacred\nbull of Heliopolis to be **buried at his own new city**.\n\nBreasted calls it a compromise, and the political reading is obvious: Heliopolis\nwas the home of the solar theology Akhenaten's own religion grew out of, and its\npriesthood was worth keeping. But it is a striking exception, and it makes Mnevis\nthe one animal cult that survived the most aggressive religious reform in\nEgyptian history.\n\nBreasted's hasty qualifier — \"of course does not mean 'animal worship'\" — is\nitself a period tell, and is discussed below.",
+    "The Apis comparison, and what is missing": "The corpus has a full entry for [apis](apis.md), including the Serapeum burials\nand the lifespan question. **Mnevis has nothing equivalent archived**: no\ndescription of his markings, no account of how he was selected, no burial\ncatalogue, no epitaphs.\n\nThat asymmetry is a fact about the sources rather than about Egypt. Mariette\nexcavated the Apis Serapeum and published it [mariette-1882]; the Mnevis burials\nat Heliopolis were not comparably worked, and nothing about them is here.\n\n**On Breasted's \"of course does not mean 'animal worship'.\"** He is anxious to\ndeny that Egyptians worshipped animals as such — a standard defensive move in\n1912, when \"animal worship\" was a term of contempt used against Egyptian\nreligion. The anxiety is his, not the evidence's, and it should not be read as a\nfinding. What the sources actually record is that a specific living bull was\nmaintained at state expense and buried by royal decree.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "Akhenaten shut down the gods of Egypt. He moved the capital, defunded the\ntemples, and had Amun's name chiselled off the monuments.\n\nThen he arranged a state funeral for a bull.\n\n### The bull\n\nEvery Egyptian has heard of the Apis bull at Memphis — a living animal, selected\nby its markings, kept in a stall, worshipped as a god, and buried in an enormous\nunderground gallery when it died.\n\nHeliopolis had its own. His name was **Mnevis**.\n\nDiodorus lists the great animal cults and Mnevis comes second, right after Apis:\n*\"Apis, Mnevis, the Ram of Mendes, the crocodile of Lake Moeris, and the lion of\nLeontopolis were kept at very considerable cost, for their food consisted of\ncakes made of the finest wheat.\"*\n\nCakes made of the finest wheat. For a bull. Paid for by the state.\n\n### The exception\n\nNow put that next to Akhenaten.\n\nHis reform is the most aggressive religious act in Egyptian history. One god, the\nsun-disk, and nothing else. Temples closed. The name of Amun physically removed\nfrom stone wherever it appeared, including inside his own father's name.\n\nAnd in the middle of it, there is a decree providing for **the burial of Mnevis\nat Amarna** — at Akhenaten's own new city, the purpose-built capital of the new\nreligion.\n\nBreasted calls it \"clearly a compromise with the Heliopolitan priests,\" and I\nthink that is right. Heliopolis was the home of the old solar theology, which is\nthe soil Akhenaten's own religion grew out of. Those were the priests he could\nleast afford to lose.\n\nBut whatever the politics, the fact stands: **of all the cults he swept away, the\nsacred bull of Heliopolis got an exemption and a plot in the new capital.**\n\n### A word about Breasted's nerves\n\nImmediately after mentioning the decree, Breasted adds: \"but of course does not\nmean 'animal worship.'\"\n\nNobody asked.\n\nThat \"of course\" is doing defensive work, and it belongs to 1912 rather than to\nEgypt. \"Animal worship\" was then a standard insult aimed at Egyptian religion —\nthe charge that it was primitive, a matter of bowing to livestock — and\nEgyptologists of that generation were quick to deny it whenever the subject came\nnear.\n\nThe evidence itself is calmer. A particular living bull was identified as divine,\nhoused, fed on wheat cakes at public expense, and buried by royal decree.\nWhatever you want to call that, it happened, and the anxiety about naming it is\nBreasted's rather than the Egyptians'.\n\n### What we don't have\n\nNearly everything else.\n\nApis has a whole excavated cemetery — Mariette dug the Serapeum and published the\nburials, which is why this reference can tell you how long individual Apis bulls\nlived, down to the month.\n\nFor Mnevis there is nothing comparable here. No markings, no selection procedure,\nno burial catalogue, no epitaphs.\n\nThat gap is about nineteenth-century archaeology, not about Egypt. Someone dug\none site thoroughly and published it. The other is a name in Diodorus and a line\nin a decree.",
+    "words": 502
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, relaying **Diodorus i. 85**",
+      "attests": "Mnevis among the five great animal cults, \"kept at very considerable cost\""
+    },
+    {
+      "source": "[breasted-1912]",
+      "locus": "on Akhenaten's reforms, citing Davies, *Amarna* V p. 30",
+      "attests": "the decree for the **burial of Mnevis at Amarna** — \"clearly a compromise with the Heliopolitan priests\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* vol. II. Public domain, archived. Quotes Diodorus at second hand.",
+    "`[breasted-1912]` — Breasted, *Development of Religion and Thought*. Public domain, archived. Cites **Davies, *The Rock Tombs of El Amarna* V, p. 30**, which is **not fetched**.",
+    "`[diodorus]` — Diodorus Siculus i. 85. **Not fetched**; quoted here only as Budge relays it."
+  ],
+  "open_threads": [
+    "**Get the Amarna decree** from Davies, *Rock Tombs of El Amarna* V. Breasted gives the citation. It is the single most interesting document for this entry and would show exactly what Akhenaten conceded.",
+    "Read **Diodorus i. 85** directly rather than through Budge — public domain, and Budge's classical quotations have already been shown unreliable twice (C154, C158).",
+    "**Establish the Egyptian name and the markings.** *Mer-wer* is standard and is not archived here, and nothing describes how a Mnevis bull was identified.",
+    "Find whether Mnevis burials were excavated and published, to set beside Mariette's Serapeum for [apis](apis.md).",
+    "Determine the theological relationship to **Ra** and **Atum** — Mnevis is usually called the living form of Ra, and that is not sourced here."
+  ],
+  "art_notes": [
+    "Historical plate: none identified.",
+    "New art: **a live bull, plainly** — not stylised, not divine-looking. The point of these cults is that the god was an actual animal in a stall being fed wheat cakes, and an idealised image would lose that."
+  ]
+}

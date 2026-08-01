@@ -1,0 +1,60 @@
+{
+  "slug": "maa-ab-khenti-ah-t-f",
+  "display_name": "Maa-ab-khenti-aht-f",
+  "epithet": "one of the double company of the gods of Osiris",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "osiris",
+    "isis",
+    "horus",
+    "apophis",
+    "ra",
+    "the Twelve Hours",
+    "master index"
+  ],
+  "sections": {
+    "Identified": "> **Group:** **the first of the double company of the gods of Osiris** [budge-1904],\n> \"depicted in human form **sitting on invisible thrones**.\" The company as Budge gives it:\n> **Hetep-Henti-Tuat · Ast-amhit · Asar-am-ab-neteru · Heru-khenti-Ahet-f · [one name lost\n> to the scan] · Maa-ab-khenti-aht-f**, \"and **three gods whose names are not given**.\"\n\n**Sitting on invisible thrones** is the detail worth keeping. They are drawn seated with\nnothing under them.\n\n**The second company of nine is not drawn as gods at all.** It \"is represented by **nine\nsceptres, each of which has a knife fixed at its base**; the first three are surmounted by\n**the white crowns**, the second three by **the red crowns**, and the third three by\n**uraei**\" [budge-1904].\n\nNine gods shown as nine objects, sorted three and three and three by what sits on top —\nUpper Egypt, Lower Egypt, and the cobra. **A company rendered as a diagram**, and one of\nthe clearest cases in this corpus of Egyptian art declining to draw a body at all.\n\nNote also **Heru-khenti-Ahet-f** standing two places before him in the same list. **The\ntwo names share the element *khenti-Ah(e)t-f*** and are not assumed to be related here;\nthat is exactly the reasoning that produced three bad mappings (C368, C382).\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, the double company of the gods of Osiris",
+      "attests": "**Maa-ab-khenti-aht-f**, sixth named of the first company, \"in human form **sitting on invisible thrones**\"; three further gods unnamed"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*",
+      "attests": "the **second company of nine**, drawn as **nine sceptres with knives at the base**, surmounted three-and-three-and-three by **white crowns, red crowns and uraei**"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat* I",
+      "attests": "the name recurs; the locus is unread"
+    },
+    {
+      "source": "[budge-1906]",
+      "locus": "*Egyptian Heaven and Hell* I",
+      "attests": "and again; unread"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived.",
+    "`[budge-1905]`, `[budge-1906]` — Budge, *The Book of Am-Tuat* (1905) and *Egyptian Heaven and Hell* (1906). Public domain, archived. **Both carry the name and neither has been read for this entry.**"
+  ],
+  "open_threads": [
+    "**Read the Am-Tuat and *Heaven and Hell* occurrences.** Two archived volumes name him and this entry uses neither. **They may not be the same figure** — check before merging (C379).",
+    "**Recover the fifth name**, lost to the OCR between Heru-khenti-Ahet-f and this one.",
+    "**Three gods whose names are not given.** Budge says so plainly. Is the omission the manuscript's or his?",
+    "**Is *khenti-aht-f* an epithet rather than a name?** It attaches to two members of the same nine. If it means something like \"foremost of his field,\" the whole company may be titles (the epithet trap, C290, C300).",
+    "**The nine sceptres.** A company drawn as objects, sorted by crown. Worth its own note beside the other cases where Egyptian art substitutes an emblem for a figure."
+  ],
+  "art_notes": [
+    "Historical plate: **the nine sceptres with knives at their bases**, three white crowns, three red, three uraei. It is the most diagrammatic image in the underworld books and would reproduce beautifully.",
+    "New art: **the invisible thrones.** Figures seated on nothing is a describable, strange and entirely attested image. **Do not draw him individually** — he is one of nine, three of whom have no names."
+  ]
+}

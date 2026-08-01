@@ -1,0 +1,77 @@
+{
+  "slug": "kerhet",
+  "display_name": "Kerhet",
+  "headword": "krḥt",
+  "epithet": "the last of the eight",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Ogdoad",
+  "chips": [
+    "attested-in-pair",
+    "name-unstable"
+  ],
+  "also_known_as": [
+    "Gerhet (modern)",
+    "Kerhet (Budge). **Substituted in the texts** by Ennit, Nenuit, Nut, or Nit"
+  ],
+  "domains": [
+    "the female counterpart of night",
+    "or of nature in repose"
+  ],
+  "cult_centres": [
+    "Khemennu / Hermopolis, as eighth and last of the Ogdoad"
+  ],
+  "iconography": "**frog-headed or cat-headed**",
+  "related": [
+    "kerh",
+    "nu",
+    "neith"
+  ],
+  "group": "the Ogdoad of Hermopolis",
+  "sections": {
+    "Overview": "Kerhet closes the Ogdoad, and like her partner she is a slot rather than a\nsettled figure.\n\nBudge records that the texts substitute \"Ennit, or Nenuit, or Nut, or Nit,\ninstead of Kerhet\" [budge-1904]. One of those substitutions is **Nit** — that is,\n[Neith](neith.md), a major goddess with a great cult at Saïs. The eighth\nposition of the oldest divine company was, at some point and by someone, filled\nby her.",
+    "Attestation history": "Named eighth and last among the eight gods of Khemennu [budge-1904].\n\nBudge concedes the pair's characteristics \"are not easy to define\" [budge-1904].\nHer two available readings are those of [kerh](kerh.md): *kerh* means \"night,\" so\nshe is the female power of night; but the determinative in the name points instead\nto \"personifications of some apparently inactive powers of the primeval watery\nabyss… types of powers of nature in a state of repose either before or after a\nstate of activity\" [budge-1904].\n\n**Iconography.** \"Ennit, that is to say, Kerhet, has either the head of a frog or\nthat of a cat\" [budge-1904].",
+    "What the texts say": "**A position, not a person.** Between them, Kerh and Kerhet accept at least eight\nsubstitute names. That is not how a deity with a cult behaves; it is how a\nstructural slot behaves. The Ogdoad needed a fourth pair to be an Ogdoad, and\nvarious traditions supplied one.\n\nThis is the strongest evidence in the corpus for Maspero's side of the argument —\nthat the eight were \"gods formed according to the laws of grammar, four being\nmasculine, and four feminine\" [budge-1904] — even though Budge himself rejected\nthat reading. The honest position, set out on the\n[group page](../pages/the-ogdoad-of-hermopolis.md), is that the eight are not\nuniform: [kekuit](kekuit.md) has a defined independent function, and Kerhet has\na name that will not stay attached.\n\n**The Neith substitution deserves following.** Neith is one of the oldest\nattested goddesses in Egypt and is elsewhere identified with\n[naunet](naunet.md), the *first* female of the Ogdoad. If she can stand at both\npositions two and eight, either the positions are less distinct than the list\nimplies, or Neith was absorbing primeval-goddess material generally. Both are\ninteresting; neither is settled here.",
+    "Iconography": "**Frog-headed or cat-headed** [budge-1904].",
+    "Cult and practice": "None recorded in the sources here.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, paut of Hermopolis",
+      "attests": "Kerhet eighth of the eight gods of Khemennu"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the fourth pair",
+      "attests": "the substitute names Ennit, Nenuit, Nut and Nit"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the fourth pair",
+      "attests": "*kerh* = \"night\"; the determinative indicating inactive powers of the abyss"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Lanzone pll. 168 ff.",
+      "attests": "frog head or cat head"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff., cited by Budge at second hand. Public domain; not archived here.",
+    "`[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, p. 142, cited by Budge. Public domain; not archived here.",
+    "`[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here."
+  ],
+  "open_threads": [
+    "**Trace the Nit / Neith substitution.** Neith appearing at both the second and eighth positions of the Ogdoad is the most promising loose thread in this pair. Check [neith](neith.md) for the reciprocal claim and find a text for either.",
+    "Establish whether Ennit and Nenuit are spellings or separate absorbed deities.",
+    "Check the Ptolemaic Ogdoad inscriptions for a stable name in the eighth position.",
+    "**Count the substitutions properly and write them up.** Kerh and Kerhet between them take at least eight alternative names in Budge's account; a short note on what that instability means for the Ogdoad's antiquity would be worth more than either entry alone."
+  ],
+  "art_notes": [
+    "Historical plate: the Ogdoad register, eighth figure.",
+    "New art: **hold this slot.** She is the least defined figure in the corpus and the entry says so; a portrait would contradict the text. If made: a cat-headed figure at the far edge of an Ogdoad line-up, deliberately the least finished of the eight."
+  ]
+}

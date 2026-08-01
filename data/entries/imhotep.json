@@ -1,0 +1,102 @@
+{
+  "slug": "imhotep",
+  "display_name": "Imhotep",
+  "headword": "jj-m-ḥtp",
+  "epithet": "the man who finished the climb",
+  "grade": "full",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "Old Kingdom man; Late Period god",
+  "also_known_as": [
+    "**Iemhetep** (Budge's form)",
+    "**Imouthes** (Ἰμούθης, Greek)",
+    "the name reads \"he who comes in peace\""
+  ],
+  "domains": [
+    "as a god — medicine",
+    "wisdom",
+    "scribes; third member of the Memphite triad"
+  ],
+  "cult_centres": [
+    "**Memphis**, with Ptah and Sekhet; later Saqqara and Philae"
+  ],
+  "iconography": "a seated man in a scribe's pose with an open papyrus roll across his knees, wearing a plain skullcap — a scribe, not a king",
+  "related": [
+    "ptah",
+    "sekhmet",
+    "nefertem",
+    "thoth",
+    "djedefhor",
+    "ptahhotep",
+    "the Song of the Harper"
+  ],
+  "sections": {
+    "Overview": "Imhotep is the one Egyptian who is documented at every stage of becoming a god.\n\nHe starts as a man with a job — vizier and architect to King Djoser, Third\nDynasty. A thousand years later he is a **proverbial sage**, quoted in a song\nabout death. A thousand years after that he is a **god in a temple triad**, son\nof Ptah, invoked by kings in emergencies.\n\nThe corpus has three other names parked in an audit tier because they are\nmortals rather than deities — [ptahhotep](ptahhotep.md),\n[djedefhor](djedefhor.md), [kagemni-i](kagemni-i.md). Imhotep is the same kind\nof figure who **went all the way**, and having him written settles what to do\nwith the others. See the policy note below.",
+    "Attestation history": "**Third Dynasty — the man.** Breasted is precise: \"Imhotep was grand vizier,\nchief architect, and famous wise man under king Zoser of the Third Dynasty\n(thirtieth century B.C.). He was **the first great architect in stonemasonry\nconstruction, the father of stone architecture**\" [breasted-1912].\n\nAnd what he built survives. Breasted calls it \"the oldest superstructure of stone\nmasonry still surviving from the ancient world, the so-called 'terraced pyramid'\nof Sakkara\" [breasted-1912] — the Step Pyramid.\n\n**Middle Kingdom — the sage.** In the **Song of the Harper**, a poem about the\nfutility of tombs, the singer reaches for two names:\n\n> I have heard the words of **Imhotep and Hardedef**… (Words) greatly celebrated\n> as their utterances. Behold the places thereof; their walls are dismantled,\n> their places are no more, as if they had never been. [breasted-1912]\n\nBudge gives the same pairing from **Papyrus Harris 500**: \"I have heard the words\nof Iemhetep and of Herutataf, whose many and varied writings are said and sung;\nbut now where are their places?\" [budge-1895].\n\nBreasted's comment is the load-bearing one: \"Both of them had thus become\n**proverbial wise men a thousand years after they had passed away**\"\n[breasted-1912].\n\n**Later — the god.** Budge devotes a chapter to him: **\"The Great Triad of\nMemphis: Ptah, Sekhet, and Iemhetep\"** [budge-1904]. He is the son of Ptah and\nSekhet, and brother — or alternative — to Nefertem [budge-1895].\n\nThe Greeks called him **Imouthes** and identified him with Asklepios\n[budge-1904].\n\n**Invoked as a god, by a king, in an emergency.** In the famine narrative Budge\nrelates, king Tcheser (Djoser) faces seven years of low Nile: \"In this terrible\ntrouble king Tcheser remembered **the god Iemhetep, the son of Ptah of the South\nWall**, who, it would seem, had once delivered Egypt from a similar calamity, but\nas his help was no longer forthcoming Tcheser asked his governor Mater to tell\nhim where the Nile rose\" [budge-1904].\n\nNote what that text is doing. It is a **late composition** put in the mouth of\nDjoser — the very king Imhotep actually served — and in it Djoser prays to his own\nvizier as a god who has saved Egypt before. The historical relationship has been\ninverted: the servant is now the deity the master petitions.",
+    "What the texts say": "**The climb is documented in three stages, and that is what makes him unique.**\n\n1. **A man**, with a title and a surviving building.\n2. **A sage** — quoted, anthologised, remembered by name for a millennium.\n3. **A god** — with a temple, a divine parentage, and a Greek equivalent.\n\nMost claims that \"an Egyptian became a god\" collapse under inspection into one\nof the earlier stages. Imhotep's does not.\n\n**And the singer chose him for the irony.** Breasted catches something easy to\nmiss. The Song of the Harper is about the pointlessness of monuments — walls\ndismantled, places gone. Of all the names available, the singer picks **the man\nwho invented stone architecture**.\n\n\"It can hardly be a matter of chance,\" Breasted writes, \"that Imhotep… was the\nearliest architect in stone masonry on a large scale… **It was a peculiarly\neffective stroke** to revert to the tomb of this first great architect\"\n[breasted-1912].\n\nThe man who built the first thing meant to last forever, used as the example of\nhow nothing lasts. That is a deliberate literary choice by a poet who expected it\nto land.",
+    "Policy note — venerated mortals in a deity corpus": "> **Decided 2026-07-30, and applied to the whole audit tier.** The question was\n> whether names like Ptahhotep, Djedefhor and Kagemni belong in a list of gods,\n> and how to mark them.\n>\n> **Imhotep answers it: the boundary was a gradient, and Egypt itself moved\n> people along it.** The same Song of the Harper names Imhotep and Hardedef in\n> one breath, as a matched pair of remembered sages. One of them ended up with a\n> temple and a Greek name; the other did not. Nothing about their status was\n> fixed.\n>\n> So excluding venerated mortals would impose a boundary the source culture did\n> not keep — and including them silently would be worse. **The corpus carries\n> them, marked for where on the gradient they stopped:**\n>\n> | Stage | Marker | Examples |\n> |---|---|---|\n> | man → sage → **god** | normal entry, graded on attestation | **Imhotep** |\n> | man → **sage**, no cult found | ⚠ audit, `venerated-mortal` | [djedefhor](djedefhor.md), [ptahhotep](ptahhotep.md), [kagemni-i](kagemni-i.md) |\n> | not Egyptian at all | ⚠ audit, `census-mislink` | [amn](amn.md), [meni](meni.md), [menu](menu.md) |\n>\n> The middle row is a **finding, not a holding position**: those three are\n> attested as remembered authors and *not* attested as receiving cult in anything\n> archived here. If cult evidence turns up, they move up a row.",
+    "Iconography": "A **seated scribe**, papyrus roll open across the knees, in a plain close-fitting\ncap. No crown, no animal head, no sceptre.\n\nAmong the most human-looking figures in the Egyptian pantheon, and appropriately\nso: the iconography preserves the job he actually held.",
+    "Cult and practice": "**Memphis**, in the triad with Ptah and Sekhet [budge-1904]. Later a healing cult\n— petitioners sleeping in his sanctuaries hoping for a curative dream — and an\nidentification with **Asklepios** that made him legible to Greeks.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "We know of exactly one person who started as a man and finished as a god, with\nthe whole climb on record.\n\n### Stage one: a job\n\nAround 2650 BC a man called Imhotep worked for King Djoser as vizier and chief\narchitect. Breasted's summary: \"grand vizier, chief architect, and famous wise\nman… **the first great architect in stonemasonry construction, the father of\nstone architecture**.\"\n\nThat is not flattery. Before him, monumental Egyptian building was mudbrick.\nImhotep worked out how to do it in cut stone, at scale, and the thing he built —\nthe **Step Pyramid at Saqqara** — is still standing. Breasted calls it \"the\noldest superstructure of stone masonry still surviving from the ancient world.\"\n\nEverything after this is what happened to his reputation.\n\n### Stage two: a name people quote\n\nSkip forward about a thousand years — roughly the distance between us and the\nNorman Conquest.\n\nThere is a poem Egyptologists call the **Song of the Harper**, performed at\nbanquets, and it is startlingly bleak. Its argument is that tombs do not work.\nThe great are gone, their monuments are wrecked, nobody comes back to tell you\nhow it went, so eat and drink while you can.\n\nAnd in the middle of it, the singer reaches for two names everyone in the room\nwould know:\n\n> I have heard the words of **Imhotep and Hardedef**… (Words) greatly celebrated\n> as their utterances. Behold the places thereof; their walls are dismantled,\n> their places are no more, as if they had never been.\n\nA thousand years dead and still quotable. His writings were \"said and sung,\"\nanother text says.\n\n**And look at who the poet chose.** He is arguing that building things is\nfutile — and he picks *the man who invented stone architecture*. The person who\nmade the first structure meant to outlast everything, produced as the example of\nhow nothing outlasts anything.\n\nBreasted spotted it: \"It can hardly be a matter of chance… It was a peculiarly\neffective stroke.\"\n\nThat is a poet who expected his audience to catch it. Which means the audience\nknew who Imhotep was, and knew what he had built, three thousand years ago, in a\nsong about forgetting.\n\n### Stage three: a temple\n\nAnother thousand years.\n\nBy now Imhotep is not a remembered man. He is **a god** — and not a minor one.\nBudge gives him a whole chapter as the third member of the great triad of\nMemphis: **Ptah, Sekhet, and Imhotep.** Son of the creator god and the lioness.\n\nThe Greeks met him and equated him with **Asklepios**, their god of medicine.\nPeople slept in his sanctuaries hoping he would appear in a dream and cure them.\n\n### The moment it goes strange\n\nThere is a text about a seven-year famine, written long after both men were\ndead, in which **King Djoser prays to Imhotep**.\n\nBudge: \"In this terrible trouble king Tcheser remembered **the god Iemhetep, the\nson of Ptah of the South Wall**, who, it would seem, had once delivered Egypt\nfrom a similar calamity.\"\n\nRead the relationship in that sentence. Djoser was Imhotep's *employer*. Imhotep\nwas the man who worked for him.\n\nAnd here is a text imagining the king on his knees to his own vizier, now a god,\nwho has apparently saved the country before. The later Egyptians who wrote it\nseem to have felt no strain at all.\n\n### Why he settles an argument\n\nThese pages work from a census of Egyptian deities, and three names in it turned\nout to be men: **Ptahhotep**, **Djedefhor**, **Kagemni**. Officials, not gods. The\nquestion was whether to throw them out.\n\nImhotep says don't.\n\nBecause **Hardedef** — the second name in the Harper's song, the one standing\nright next to Imhotep as his equal in fame — *is* Djedefhor. Same person. Two\nremembered sages, named in one breath, in the same poem.\n\nOne of them ended up with a temple, a divine father and a Greek name. The other\ndidn't.\n\nThere was no line. There was a **slope**, and Egypt moved people up it — slowly,\nunevenly, and evidently without deciding in advance who would arrive.\n\nSo they stay on the roster, each marked with where it stopped. Imhotep made it to\nthe top. The others are still on the way up, thirty centuries later, and as far\nas the evidence goes they are not moving.",
+    "words": 730
+  },
+  "attestations": [
+    {
+      "source": "[breasted-1912]",
+      "locus": "on the Song of the Harper",
+      "attests": "vizier, chief architect and wise man under Zoser, IIIrd Dynasty; \"the father of stone architecture\"; builder of the Sakkara terraced pyramid"
+    },
+    {
+      "source": "[breasted-1912]",
+      "locus": "Song of the Harper",
+      "attests": "\"I have heard the words of **Imhotep and Hardedef**\"; both \"proverbial wise men a thousand years after they had passed away\""
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Papyrus Harris 500 (BM 10,060)",
+      "attests": "\"the words of Iemhetep and of Herutataf, whose many and varied writings are said and sung\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I ch. XVI",
+      "attests": "**\"The Great Triad of Memphis: Ptah, Sekhet, and Iemhetep\"** — an entire chapter; full divine status"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "on Sekhet",
+      "attests": "Sekhet as wife of Ptah and \"the mother of Nefer-Tmu and of Iemhetep\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, famine narrative",
+      "attests": "king Tcheser prays to \"**the god Iemhetep**, the son of Ptah of the South Wall,\" who had once delivered Egypt from famine"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "index",
+      "attests": "**Imouthes**, the Greek form"
+    }
+  ],
+  "sources": [
+    "`[breasted-1912]` — Breasted, *Development of Religion and Thought in Ancient Egypt*. Public domain, archived. The historical man and the Song of the Harper.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians*, vols I–II. Public domain, archived. The Memphite triad chapter and the famine narrative.",
+    "`[budge-1895]` — Budge, *Papyrus of Ani*. Public domain, archived. Harris 500 and the Sekhet filiation."
+  ],
+  "open_threads": [
+    "**Date the promotion.** He is a sage in the Middle Kingdom and a god by the Late Period; narrowing that window would make him a measurable case rather than an anecdotal one.",
+    "Get the **famine text** (the Famine Stela at Sehel) directly. Budge paraphrases it; it is the single most important document for his divinity and it is not archived.",
+    "Establish the **healing cult** — incubation, votive offerings, the Asklepios identification — from something other than general statement.",
+    "Find whether any text calls him *son of Ptah* **before** the Late Period. Divine parentage is the strongest single claim and its date is unknown here.",
+    "Recover his actual writings, if any survive. The Song of the Harper says his words were \"said and sung\"; nothing archived here quotes one.",
+    "Apply the same test to [djedefhor](djedefhor.md) — Hardedef is Imhotep's twin in the Harper's song and the obvious next candidate."
+  ],
+  "art_notes": [
+    "Historical plate: a bronze seated Imhotep with open papyrus — the type is common in museum collections.",
+    "New art: **the scribe, seated, roll open, looking up from it.** Resist adding divine attributes. The whole interest of the figure is that he looks like what he was, and the viewer should have to be told he is a god."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "corpus": "The Book of Gates — the twelve gates of the Tuat",
+  "source": "budge-1905b",
+  "edition": "Budge, The Egyptian Heaven and Hell, Vol. II: The Short Form of the Book Am-Tuat and the Book of Gates (1905)",
+  "archive_id": "egyptianheavenhe0002budg",
+  "licence": "public domain",
+  "extraction": "OCR full text; chapter headings only",
+  "requires_verification": true,
+  "verification_note": "Structural data only. This scan is poor: hieroglyph runs are interleaved as noise through the body text. Gate names are taken from chapter headings set in capitals, which survive legibly; the per-gate guardian rosters were NOT extracted, because at this scan quality the result would be unreliable. Recover those from the page images or a better scan.",
+  "gates_identified": 7,
+  "gates": [
+    {
+      "division": 2,
+      "gate_name": "Saa-Set"
+    },
+    {
+      "division": 6,
+      "gate_name": "Set-Em-Maat-F"
+    },
+    {
+      "division": 7,
+      "gate_name": "Akha-En-Maat"
+    },
+    {
+      "division": 8,
+      "gate_name": "Set-Hra"
+    },
+    {
+      "division": 9,
+      "gate_name": "Ab-Ta"
+    },
+    {
+      "division": 10,
+      "gate_name": "Sethu"
+    },
+    {
+      "division": 12,
+      "gate_name": "Sebi And Reri"
+    }
+  ],
+  "unplaced_gate_names": [
+    "Aqebi",
+    "Tchetbi",
+    "Teka-Hra",
+    "Am-Netu-F"
+  ]
+}

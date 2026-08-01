@@ -1,0 +1,123 @@
+{
+  "slug": "djedefhor",
+  "display_name": "Djedefhor",
+  "headword": "ḏd.f-ḥr",
+  "epithet": "the prince who found the book",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "Old Kingdom man; sage thereafter",
+  "chips": [
+    "venerated-mortal"
+  ],
+  "also_known_as": [
+    "**Herutataf** (Budge's form)",
+    "**Hardedef** (Breasted's)",
+    "Hordjedef"
+  ],
+  "domains": [
+    "as a figure — learning",
+    "difficult speech",
+    "the discovery of sacred texts. **No cult attested here**"
+  ],
+  "cult_centres": [
+    "none identified"
+  ],
+  "iconography": "none — a historical prince, not a depicted deity",
+  "related": [
+    "imhotep",
+    "thoth",
+    "khepri",
+    "ptahhotep",
+    "the Song of the Harper"
+  ],
+  "sections": {
+    "Overview": "Djedefhor is the other name in the sentence. When the Song of the Harper reaches\nfor two men whose reputations outlived their tombs, it names **Imhotep and\nHardedef** — and Budge, independently, gives them a joint chapter heading:\n**\"Iemhetep and Herutataf\"** [budge-1904].\n\nThey are the matched pair of Egyptian wisdom. One of them became a god of the\nMemphite triad. This one did not, and the corpus carries him as a\n**venerated-mortal** for exactly that reason — see the policy note on\n[imhotep](imhotep.md).\n\nWhat he has instead of a cult is stranger and in some ways better: he is the man\ncredited with **finding the Book of the Dead**.",
+    "Attestation history": "**Fourth Dynasty — the man.** Breasted: \"Hardedef was **a royal prince, son of\nKhufu of Gizeh**, and hence connected with the greatest pyramid. He lived about a\ncentury after Imhotep\" [breasted-1912].\n\n**Middle Kingdom — the sage.** The Song of the Harper, and Papyrus Harris 500:\n\"I have heard the words of Iemhetep and of Herutataf, **whose many and varied\nwritings are said and sung**; but now where are their places?\" [budge-1895].\n\nBreasted's gloss: \"Both of them had thus become **proverbial wise men a thousand\nyears after they had passed away**\" [breasted-1912].\n\n**The finder of chapters.** This is his distinctive role, and it recurs across\nrubrics.\n\nThe Turin papyrus records that the finder of a Book of the Dead chapter \"was\n**Herutataf, the son of Khufu or Cheops**… who was at the time making a tour of\ninspection of the temples\" [budge-1895]. The Nebseni papyrus locates the find:\nthe chapter \"was found in the city of Khemennu (Hermopolis) on a block of\nironstone written in letters of **lapis-lazuli**, under the feet of the god\"\n[budge-1895].\n\nThe Papyrus of Nu gives the same story for **chapter lxiv**: found \"inscribed in\nletters of real lapis-lazuli inlaid in a block of iron of the south, under the\nfeet of the god (i.e., Thoth)… **by the prince Herutataf** in the city of\nKhemennu\" [budge-1904].\n\nAnd **chapter cxxxvii** carries a third: it \"was found in the handwriting of the\ngod Thoth in the temple of 'Unnut, lady of Unnu,' by Herutataf, the son of Khufu\"\n[budge-1904].",
+    "What the texts say": "**He is a discoverer, not an author.** That distinction is the interesting part.\n\nEgypt did not want its funerary texts to be *composed*. It wanted them **found** —\nalready ancient, already written, in the god's own hand, under the god's own\nfeet, in lapis-lazuli on a block of iron. The rubrics are careful about the\nphysical circumstances precisely because the circumstances are the argument for\nauthority.\n\nDjedefhor is the person that job is assigned to. A real prince, four dynasties\nback, out inspecting temples — respectable, royal, safely dead, and famous for\nlearning. Exactly the figure you need to have found a book that must not have\nbeen written by anyone recent.\n\n**A discrepancy worth flagging.** The rubrics do not agree on when. Budge's 1895\naccount has the find under **Khufu**, Djedefhor's own father [budge-1895]. His\n1904 account, from the Papyrus of Nu, dates the same kind of find to the reign of\n**Men-kau-Ra (Mycerinus)** [budge-1904] — two reigns later.\n\nBoth cannot be right, and the disagreement is itself evidence: **the tradition\nhad a name it wanted attached and was vague about the date.** That is what a\nlegend looks like from underneath.\n\n**His speech was hard to follow.** A small, oddly humanising detail. Budge: \"we\nknow from later texts that he was considered to be a learned man, and that **his\nspeech was only with difficulty to be understood**\" [budge-1895].\n\nSomeone remembered him as the clever one nobody could quite follow, and it stuck\nfor two thousand years.\n\n**He brings the magician to court — and the primary text says why.** Budge\nsummarises this [budge-1895], but the tale itself is archived and reading it\ndirectly (2026-07-30) changes the emphasis.\n\nIn **Hordedef's Tale** from the Westcar Papyrus, Djedefhor tells his father about\na man of a hundred and ten who \"eats five hundred loaves of bread, and a side of\nbeef, and drinks one hundred draughts of beer, unto this day,\" who \"knows how to\nrestore the head that is smitten off,\" and — the part that matters — who \"knows\n**the designs of the dwelling of Tahuti**\" [petrie-1895].\n\nKhufu's interest is immediate and specific: he \"has long sought for the designs\nof the dwelling of Tahuti, **that he may make the like of them in his pyramid**\"\n[petrie-1895].\n\n**So the king is not after a conjuror. He is after Thoth's architectural plans.**\nAnd his instruction is personal: \"**Thou, thyself, Hordedef, my son, bring him to\nme**\" [petrie-1895].\n\n**Which is the same errand as the book rubrics.** In those, Djedefhor finds a\nchapter written \"in the handwriting of the god Thoth.\" Here he is dispatched to\nrecover the designs of the dwelling of Thoth. Two unrelated genres — a funerary\nrubric and a court entertainment — and in both, Djedefhor is sent to retrieve\nThoth's writings.\n\n> **Qualified 2026-07-30.** An earlier version of this entry called that \"a\n> defined role\" for Djedefhor. Reading further in `[petrie-1895b]` shows it is\n> **broader than he is**.\n>\n> The same volume contains **Setna and the Magic Book**, in which a different\n> prince — **Setna Khaemwaset**, son of Ramesses II — hunts \"**the magic book of\n> Thoth, by which a man may enchant heaven and earth, and know the language of\n> all birds and beasts**,\" buried in the cemetery of Memphis [petrie-1895b].\n>\n> So the quest for a writing of Thoth is a **recurring Egyptian narrative type**,\n> not this man's personal characterisation. What remains specific to Djedefhor is\n> that he is the **earliest** figure it attaches to, and that in his case the\n> retrieval always **succeeds and benefits the king** — where Setna's theft goes\n> badly and has to be undone.\n>\n> The pattern is real; the inference that it individuated him was too strong. See\n> finding C197.\n\n**He is also, unexpectedly, courteous.** The tale gives him a speech to the old\nman that has no plot function at all:\n\n> Thy state is that of one who lives to good old age; for old age is the end of\n> our voyage, the time of embalming, the time of burial. Lie, then, in the sun,\n> free of infirmities, without the babble of dotage: **this is the salutation to\n> worthy age.** [petrie-1895]\n\nHe then \"stretched forth his hands to him, and raised him up, and went with him\nto the haven, **giving unto him his arm**\" [petrie-1895]. A prince walking an old\nman to the boat on his arm.\n\n**And Dedi refuses the king.** Worth recording though it belongs to Dedi rather\nthan Djedefhor: Khufu proposes testing the head-restoring trick on a prisoner,\nand the magician declines — \"**Let it not be a man, O king, my lord; behold we do\nnot even thus to our cattle**\" [petrie-1895]. They use a duck instead. An\nEgyptian tale in which the magician overrules the builder of the Great Pyramid on\na point of decency.\n\nSo the pattern across every appearance is the same: **he is the one who goes and\ngets the wisdom.** Not the sage, but the man who brings the sage in; not the\nauthor, but the finder of the book.",
+    "Cult and practice": "**None attested in anything archived here**, and the absence is the point of the\n`venerated-mortal` marking. He is quoted, anthologised, credited and remembered —\nand there is no temple, no offering formula, no priesthood.\n\nCompare [imhotep](imhotep.md), who has all four.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "Egypt did not want its holy books to have been written by anyone.\n\nIt wanted them **found**.\n\n### The rubric\n\nTucked into several chapters of the Book of the Dead is a note explaining where\nthe chapter came from. They read like provenance labels, and they are oddly\nspecific about the physical circumstances.\n\nOne says the chapter was discovered in the city of Hermopolis, \"on a block of\nironstone, written in letters of **lapis-lazuli**, **under the feet of the god**.\"\nAnother says it was found \"in the handwriting of the god **Thoth**\" in a temple.\n\nNote what is being insisted on. Not a good text. Not an inspired text. A text\nthat was **already there** — inscribed in a precious stone, on iron, in the\nhandwriting of the god of writing himself, lying beneath a statue's feet where\nnobody put it.\n\nAn authored book can be argued with. A found one cannot.\n\n### The man they gave the job to\n\nEvery one of those rubrics names the same finder: **Herutataf, the son of\nKhufu** — a real prince of the Fourth Dynasty, son of the man who built the Great\nPyramid. Out inspecting temples when he happened upon it.\n\nYou can see why the tradition picked him.\n\nHe is **royal**, so he had business in temples. He is **ancient** — by the time\nthese rubrics were written he had been dead for well over a thousand years. And\nhe was already famous for being clever, which is the part that matters.\n\nIf you need someone to have found a book that must not appear recent, you want a\nlong-dead learned prince. Djedefhor was available.\n\n### The dates don't match\n\nHere is the tell, and I like it.\n\nOne account has him making the discovery under **Khufu** — his own father.\nAnother has it under **Menkaure**, two reigns later.\n\nBoth cannot be true. And the disagreement is more informative than either version\nwould be on its own: it shows a tradition that was **firm about the name and\nvague about everything else**. The name was the point. The name was doing the\nwork.\n\nThat is what a legend looks like when you catch it from underneath.\n\n### The other thing about him\n\nTwo details survive that feel like they came from a real person rather than a\nliterary function.\n\nThe first: he was remembered as learned, and as someone whose **speech was hard\nto understand**. Budge notes it in passing — later texts say his words \"were only\nwith difficulty to be understood.\"\n\nSomebody thought that was worth writing down. Two thousand years later it is\nstill attached to him. The brilliant one nobody could quite follow.\n\nThe second comes from a story called the Westcar Papyrus, and I had it slightly\nwrong until I read the actual text instead of a summary of it.\n\nThe version I'd absorbed: Khufu is bored, wants to see a magician, and Djedefhor\nfetches one — an old man called Dedi who can put a severed head back on.\n\nThat is not quite what happens. Dedi can indeed restore heads, and he does, to a\nduck. But when Djedefhor describes him to the king, he lists three things, and\nit is the **third** that makes Khufu sit up: Dedi \"knows the designs of **the\ndwelling of Tahuti**\" — Thoth.\n\nAnd the text tells you exactly why the king cares. Khufu \"has long sought for the\ndesigns of the dwelling of Tahuti, **that he may make the like of them in his\npyramid**.\"\n\nSo this is not a request for entertainment. **The builder of the Great Pyramid\nwants Thoth's architectural plans**, and he sends his own son to go and get\nthem: *\"Thou, thyself, Hordedef, my son, bring him to me.\"*\n\nNow hold that next to the book rubrics — where Djedefhor finds a chapter written\n\"in the handwriting of the god Thoth.\"\n\n**Same errand, twice, in completely unrelated kinds of text.** A funerary\nrubric and a court entertainment, and in both of them Djedefhor is the man sent\nto retrieve something of Thoth's.\n\nHe does not perform the magic. He does not write the book. **He is the one who\ngoes and gets it** — and specifically, he gets it from Thoth.\n\n### Two things I did not expect\n\nThe tale gives him a speech that serves no purpose in the plot. He arrives to\nfind Dedi lying on a couch being rubbed by servants, and says:\n\n> Thy state is that of one who lives to good old age… Lie, then, in the sun, free\n> of infirmities, without the babble of dotage: **this is the salutation to\n> worthy age.**\n\nThen he \"stretched forth his hands to him, and raised him up, and went with him\nto the haven, **giving unto him his arm**.\" A prince walking a hundred-and-ten\nyear old man down to the boat, holding him up.\n\nAnd there is a moment that belongs to Dedi rather than to him, but which I cannot\nleave out. Khufu wants the head trick demonstrated, and proposes fetching a\nprisoner.\n\nDedi says no.\n\n> Let it not be a man, O king, my lord; **behold we do not even thus to our\n> cattle.**\n\nThey use a duck. It works; the duck gets up and quacks.\n\nAn Egyptian story in which the magician overrules the builder of the Great\nPyramid on a point of ordinary decency — and the story is on his side.\n\n### And the sentence he lives in\n\nThere is a bleak Egyptian poem, the Song of the Harper, about how tombs do not\nwork. Everything decays, nobody comes back, so enjoy the banquet.\n\nPartway through, the singer reaches for two names — the two men whose reputations\nlasted when their monuments didn't:\n\n> I have heard the words of **Imhotep and Hardedef**.\n\nHardedef is this man. And Imhotep, standing right beside him as his equal, is the\none who eventually got a temple, a divine father, and a Greek name.\n\nSame poem. Same line. Same standing, at the moment the poem was written.\n\nOne of them kept climbing. The other stopped. As far as anything here can show,\nDjedefhor is still exactly where the Harper left him — remembered, quoted, and not\nworshipped.",
+    "words": 1043
+  },
+  "attestations": [
+    {
+      "source": "[breasted-1912]",
+      "locus": "Song of the Harper",
+      "attests": "\"a royal prince, son of Khufu of Gizeh\"; a century after Imhotep; \"proverbial wise men a thousand years after they had passed away\""
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Papyrus Harris 500",
+      "attests": "\"the words of Iemhetep and of Herutataf, whose many and varied writings are said and sung\""
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Turin and Nebseni rubrics",
+      "attests": "Herutataf son of Khufu as **finder** of the chapter, at Khemennu, in lapis-lazuli letters under the god's feet"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "Papyrus of Nu, BD ch. lxiv rubric",
+      "attests": "the same find, dated instead to the reign of **Men-kau-Ra** — the discrepancy"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "BD ch. cxxxvii rubric",
+      "attests": "found \"in the handwriting of the god Thoth\" in the temple of Unnut at Unnu"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "later tradition",
+      "attests": "\"his speech was only with difficulty to be understood\""
+    },
+    {
+      "source": "[petrie-1895]",
+      "locus": "Westcar Papyrus, \"Hordedef's Tale\"",
+      "attests": "Khufu sends him personally — \"Thou, thyself, Hordedef, my son, bring him to me\" — to fetch Dedi, who \"knows **the designs of the dwelling of Tahuti**\""
+    },
+    {
+      "source": "[petrie-1895]",
+      "locus": "same",
+      "attests": "Khufu wants those designs \"that he may make the like of them **in his pyramid**\""
+    },
+    {
+      "source": "[petrie-1895]",
+      "locus": "same",
+      "attests": "the salutation to worthy age; Djedefhor raises the old man up and walks him to the boat on his arm"
+    },
+    {
+      "source": "[petrie-1895]",
+      "locus": "same",
+      "attests": "**Dedi refuses to behead a prisoner** — \"Let it not be a man… behold we do not even thus to our cattle\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, ch. heading p. 524",
+      "attests": "**\"Iemhetep and Herutataf\"** — Budge pairs them as this corpus does"
+    }
+  ],
+  "sources": [
+    "`[breasted-1912]` — Breasted, *Development of Religion and Thought*. Public domain, archived.",
+    "`[budge-1895]` — Budge, *Papyrus of Ani*, introduction. Public domain, archived.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians*, vol. I. Public domain, archived.",
+    "`[petrie-1895]` — Petrie, *Egyptian Tales* (Westcar Papyrus), \"Hordedef's Tale,\" pp. 22–31. Public domain, archived, **and now read directly** rather than through Budge."
+  ],
+  "open_threads": [
+    "~~Read the Westcar tale~~ — **closed 2026-07-30.** It supplied the Thoth-retrieval pattern above, which Budge's one-line summary had hidden entirely.",
+    "~~Pursue the Thoth-retrieval motif~~ — **resolved 2026-07-30 against the entry's own hypothesis.** A third instance exists (Setna) but with a different protagonist, so the motif is a narrative type rather than a role. See the box above.",
+    "**Test the success/failure asymmetry.** Djedefhor's retrievals work and serve the king; Setna's theft is punished and reversed. If that holds across more instances it is a real structural rule about who may take Thoth's writings.",
+    "**Resolve the Khufu / Men-kau-Ra discrepancy.** Do different papyri genuinely disagree, or is one of Budge's two accounts an error? Naville's collation would answer it, if the plate volumes can be read (C164).",
+    "Recover an actual **saying** of Djedefhor. The *Instruction of Hardedef* survives in fragments and is not archived; the Harper's song says his words were \"said and sung\" and this entry cannot quote one.",
+    "**Test for cult.** The `venerated-mortal` grade rests on absence of evidence in thirteen sources. A single offering formula would promote him.",
+    "Establish where he was buried — a mastaba at Giza is expected, given the filiation."
+  ],
+  "art_notes": [
+    "Historical plate: none — no ancient depiction is identified here.",
+    "New art: **hold**, or if anything, the object rather than the man: a block of iron with lapis-lazuli letters, lying under a statue's feet. The story is about a found book, and the book is more depictable than the finder."
+  ]
+}

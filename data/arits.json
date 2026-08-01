@@ -1,0 +1,206 @@
+{
+  "source": "budge-1895",
+  "locus": "Book of the Dead ch. CXLVII, Papyrus of Ani",
+  "note": "Seven gateways, each with a doorkeeper, a watcher and a herald. Names as Budge transliterates them; his footnote glosses are not captured here and must be read from the source. Fields listed under requires_verification carry unresolved OCR and must be checked against the scan before use.",
+  "arits": [
+    {
+      "arit": 1,
+      "ordinal": "First",
+      "doorkeeper": "Sekhet-hra-asht-aru",
+      "watcher": "Meti-heh",
+      "herald": "Ha-kheru",
+      "heads": [
+        "hare",
+        "serpent",
+        "crocodile"
+      ],
+      "holds": [
+        "ear of corn"
+      ]
+    },
+    {
+      "arit": 2,
+      "ordinal": "Second",
+      "doorkeeper": "Un-hat",
+      "watcher": "Seqe^-hra",
+      "herald": "Uset",
+      "heads": [
+        "lion",
+        "man",
+        "dog"
+      ],
+      "holds": [
+        "knife"
+      ],
+      "requires_verification": [
+        "watcher"
+      ]
+    },
+    {
+      "arit": 3,
+      "ordinal": "Third",
+      "doorkeeper": "Qeq-hauau-ent-pehui",
+      "watcher": "Se-res-hrd",
+      "herald": "Aaa",
+      "heads": [
+        "jackal",
+        "dog",
+        "serpent"
+      ],
+      "holds": [
+        "ear of corn"
+      ]
+    },
+    {
+      "arit": 4,
+      "ordinal": "Fourth",
+      "doorkeeper": "Khesef-hra-asht-kheru",
+      "watcher": "Seres-tepu",
+      "herald": "Khesef-A^",
+      "heads": [
+        "man",
+        "hawk",
+        "lion"
+      ],
+      "holds": [
+        "ear of corn"
+      ],
+      "requires_verification": [
+        "herald"
+      ]
+    },
+    {
+      "arit": 5,
+      "ordinal": "Fifth",
+      "doorkeeper": "Ankh-f-em-fent",
+      "watcher": "Shabu",
+      "herald": "Teb-hra-keha-kheft",
+      "heads": [
+        "hawk",
+        "man",
+        "snake"
+      ],
+      "holds": [
+        "knife"
+      ]
+    },
+    {
+      "arit": 6,
+      "ordinal": "Sixth",
+      "doorkeeper": "Atek-au-kehaq-kheru",
+      "watcher": "An-hra",
+      "herald": "Ates-hra",
+      "heads": [
+        "jackal",
+        "dog",
+        "dog"
+      ],
+      "holds": [
+        "ear of corn"
+      ]
+    },
+    {
+      "arit": 7,
+      "ordinal": "Seventh",
+      "doorkeeper": "Sekhem-Mafenu-sen",
+      "watcher": "Aa-maa-kheru",
+      "herald": "Khesef-khemi",
+      "heads": [
+        "hare",
+        "lion",
+        "man"
+      ],
+      "holds": [
+        "knife"
+      ]
+    }
+  ],
+  "pylons": [
+    {
+      "pylon": 1,
+      "ordinal": "First",
+      "doorkeeper": "Neruit",
+      "gate": "the lady of terrors, with lofty walls, the sovereign lady, the mistress of destruction, who uttereth the words which drive back the destroyers, who delivereth from destruction him that travelleth along the way",
+      "guardian_form": null,
+      "requires_verification": [
+        "guardian_form"
+      ]
+    },
+    {
+      "pylon": 2,
+      "ordinal": "Second",
+      "doorkeeper": "Mes-Ptah",
+      "gate": "the lady of heaven, the mistress of the world, who devoureth with fire, the lady of mortals ; how much greater is she than all men",
+      "guardian_form": "lion-headed"
+    },
+    {
+      "pylon": 3,
+      "ordinal": "Third",
+      "doorkeeper": "Sebaq",
+      "gate": "the lady of the",
+      "guardian_form": "man-headed",
+      "requires_verification": [
+        "gate"
+      ]
+    },
+    {
+      "pylon": 4,
+      "ordinal": "Fourth",
+      "doorkeeper": "Nekau",
+      "gate": "she who prevaileth with knives, mistress of the world, destroyer of the foes of the Still-Heart, she who decreeth the escape of the needy from evil hap",
+      "guardian_form": "cow-headed"
+    },
+    {
+      "pylon": 5,
+      "ordinal": "Fifth",
+      "doorkeeper": "Hentet-Arqiu",
+      "gate": "the flame, the lady of breath (?) for the nostrils ; one may not advance to entreat her shall not come into her presence",
+      "guardian_form": "hippopotamus"
+    },
+    {
+      "pylon": 6,
+      "ordinal": "Sixth",
+      "doorkeeper": "Semati",
+      "gate": null,
+      "guardian_form": null,
+      "requires_verification": [
+        "gate",
+        "guardian_form"
+      ]
+    },
+    {
+      "pylon": 7,
+      "ordinal": "Seventh",
+      "doorkeeper": "Sakti-f",
+      "gate": "the robe which doth clothe the feeble one (i.e., the deceased), weeping for what it loveth and shroudeth",
+      "guardian_form": "ram-headed"
+    },
+    {
+      "pylon": 8,
+      "ordinal": "Eighth",
+      "doorkeeper": "Khu-tchet-f",
+      "gate": "the blazing fire, the flame whereof cannot be quenched, with tongues of flame which reach afar, the slaughtering one, the irresistible, through which one may not pass by reason of the hurt which 14 it doeth",
+      "guardian_form": null,
+      "requires_verification": [
+        "guardian_form"
+      ]
+    },
+    {
+      "pylon": 9,
+      "ordinal": "Ninth",
+      "doorkeeper": "Ari-su-tchesef",
+      "gate": null,
+      "guardian_form": "lion-headed",
+      "requires_verification": [
+        "gate"
+      ]
+    },
+    {
+      "pylon": 10,
+      "ordinal": "Tenth",
+      "doorkeeper": "Sekhen-ur",
+      "gate": "she who is loud of voice, she who causeth those to cry who entreat her, the fearful one who terrifieth, who feareth none that are therein",
+      "guardian_form": "ram-headed"
+    }
+  ]
+}

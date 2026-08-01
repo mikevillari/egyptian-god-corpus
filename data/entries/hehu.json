@@ -1,0 +1,85 @@
+{
+  "slug": "hehu",
+  "display_name": "Hehu",
+  "headword": "ḥḥw",
+  "epithet": "millions of years",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Ogdoad",
+  "chips": [
+    "attested-in-pair"
+  ],
+  "also_known_as": [
+    "Heh, Huh (modern)",
+    "Hehu (Budge). The word *heh* also functions as an ordinary numeral term"
+  ],
+  "domains": [
+    "unlimited number",
+    "boundless time — \"millions of years\"; in some readings",
+    "fire",
+    "or the air between heaven and earth"
+  ],
+  "cult_centres": [
+    "Khemennu / Hermopolis, as third of the Ogdoad"
+  ],
+  "iconography": "frog-headed, in one of the forms of Nu; or **serpent-headed**. Kneeling, supporting",
+  "related": [
+    "hehut",
+    "nu",
+    "shu",
+    "horus"
+  ],
+  "group": "the Ogdoad of Hermopolis",
+  "sections": {
+    "Overview": "Hehu is the god of an uncountable quantity.\n\nBrugsch connected the name to *heh*, \"the word which indicates an undefined and\nunlimited number,\" and noted that \"when applied to time the idea suggested is\n**'millions of years'**, and Heh is equivalent to the Greek αἰών\" [budge-1904].\n\nSo the third god of the Ogdoad is a number too large to state. Not eternity as a\nphilosophical condition — eternity as an arithmetic failure, the point at which\ncounting stops being possible.",
+    "Attestation history": "Named third among the eight gods of Khemennu [budge-1904].\n\nBudge opens honestly: \"The characteristics of the second pair of gods, Hehu and\nHehut, are **not easy to determine**\" [budge-1904].\n\nThree readings are on the table in the sources here, and they do not agree:\n\n1. **Fire.** Lanzone takes Hehu and Hehut as \"personifications of male and\n   female elements of fire\" [budge-1904].\n2. **Boundless number and time.** Brugsch's *heh* / αἰών reading, above.\n3. **Air.** Brugsch also records passages naming a god Heh \"who seems to be a\n   personification of the atmosphere which exists between heaven and earth, and\n   to be identical with [Shu](shu.md)\" [budge-1904] — and went as far as\n   comparing his function to Aion, Eros and Pneuma in Greek philosophy.\n\nBudge reports all three without choosing. This entry does the same.\n\n**A scene.** Lanzone gives a composition in which Harpocrates sits above a small\ntree; **Hehut kneels on the right supporting the young god's left hand on her\noutstretched arm, and Hehu kneels on the other side raising or supporting his\nfeet**, with the beetle and disk above his head [budge-1904].",
+    "What the texts say": "**A number became a god, and then a posture.** If the *heh* reading is right,\nHehu begins as a quantity word. What survives most visibly is the **kneeling\nsupport pose** — the same gesture as [shu](shu.md) holding up the sky, and in\nthe Harpocrates scene, two of them holding up a child.\n\nThat is the recurring Egyptian idea in yet another form: the thing above is held\nthere, deliberately, by someone kneeling. Here what does the holding is\n*duration*.\n\n**The Shu overlap is unresolved.** If Heh is \"the atmosphere between heaven and\nearth\" and \"identical with Shu,\" then either the Ogdoad duplicates a\nHeliopolitan god or the two systems are describing one figure from different\ncities. Budge does not address it. See open threads.",
+    "Iconography": "In one group of the eight primeval gods, Hehu is **frog-headed**, in one of the\nforms of Nu; in another group he is **serpent-headed** [budge-1904].\n\nThe familiar Heh of Egyptian art — a kneeling man holding a notched palm rib in\neach hand, the sign for \"years,\" often with a tadpole and *shen* ring — is the\nimage most people have seen, and it is not described in the archived source. See\nopen threads before relying on it.",
+    "Cult and practice": "None recorded in the sources here.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, paut of Hermopolis",
+      "attests": "Hehu third of the eight gods of Khemennu"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Brugsch, *Religion* p. 132",
+      "attests": "*heh* as undefined unlimited number; \"millions of years\"; equivalent to αἰών"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Brugsch",
+      "attests": "a god Heh as the atmosphere between heaven and earth, identical with Shu"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Lanzone p. 685",
+      "attests": "Hehu and Hehut as male and female elements of fire"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Lanzone",
+      "attests": "the Harpocrates scene: Hehu supporting the god's feet, Hehut his hand"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.",
+    "`[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.",
+    "`[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here."
+  ],
+  "open_threads": [
+    "**The palm-rib \"millions of years\" iconography is the single most recognisable image of this god and is not in the archived source.** Find it in a published relief or object before it is described anywhere on the site.",
+    "Resolve the Heh / Shu identity question. If Brugsch is right that they are the same, that is a substantial claim about the relationship between the Hermopolitan and Heliopolitan systems.",
+    "Decide between the fire, number and air readings, or establish that Egyptian usage genuinely carried more than one.",
+    "Verify *ḥḥw* and the numeral *heh* in a modern lexicon; the whole entry turns on their being the same word.",
+    "Locate the Lanzone Harpocrates plate."
+  ],
+  "art_notes": [
+    "Historical plate: a kneeling Heh figure with notched palm ribs — the standard type, once one is properly sourced.",
+    "New art: the kneeling support pose, but with the figure **repeating into the distance**, the same god again and again to the edge of the frame. The subject is an uncountable number; one body cannot carry it."
+  ]
+}

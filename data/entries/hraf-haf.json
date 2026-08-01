@@ -1,0 +1,16 @@
+{
+  "slug": "hraf-haf",
+  "display_name": "Hraf-haf",
+  "epithet": "see Hra-f-ha-f",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "related": [
+    "hra-f-ha-f",
+    "maat",
+    "the Assessors of Maat"
+  ],
+  "sections": {
+    "The same name with the hyphens dropped": "**Hraf-haf** and **Hra-f-ha-f** are one being — \"**he whose face is behind him**,\" the ferryman\nof the underworld and the **twenty-seventh** assessor of Maat.\n\n**Budge writes `Hra-f-ha-f` throughout (5 occurrences); the unhyphenated form appears 0 times**\nin the archive, so the hyphenated slug is canonical.\n\n**These two files pointed at each other** until 2026-07-30 — a redirect loop with no content at\neither end, created when batch 77 reversed a pointer batch 59 had already set (C379).\n\n**Everything is on [hra-f-ha-f](hra-f-ha-f.md)**, including the Pyramid Text of **Pepi I** that\naddresses him by name."
+  }
+}

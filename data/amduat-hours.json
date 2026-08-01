@@ -1,0 +1,447 @@
+{
+  "corpus": "Amduat (the Book of Am-Tuat) — the twelve divisions of the Tuat",
+  "source": "budge-1905",
+  "edition": "Budge, The Egyptian Heaven and Hell, Vol. I (1905)",
+  "archive_id": "theegyptianheave01budgiala",
+  "licence": "public domain",
+  "extraction": "OCR full text, pattern-matched",
+  "requires_verification": true,
+  "verification_note": "OCR-derived leads, not attestations. Budge's diacritics are frequently lost or mangled by the scan, and hieroglyph runs are interleaved as noise. Confirm each name against the page images before promoting it into any entry's Primary attestations table.",
+  "hours_missing_heading": [],
+  "divisions": [
+    {
+      "hour": 1,
+      "ordinal": "First",
+      "division_name": "NET-RA",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Nekent-f",
+          "sex": "god"
+        },
+        {
+          "name": "Khenti",
+          "sex": "god"
+        },
+        {
+          "name": "Sekhet",
+          "sex": "god"
+        },
+        {
+          "name": "Sehetch-ue",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 4
+    },
+    {
+      "hour": 2,
+      "ordinal": "Second",
+      "division_name": "UENES",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Khui",
+          "sex": "god"
+        },
+        {
+          "name": "Heru-hen",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 2
+    },
+    {
+      "hour": 3,
+      "ordinal": "Third",
+      "division_name": "NET-NEB-UA-KHEPER-AUT",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Heru-kheti",
+          "sex": "god"
+        },
+        {
+          "name": "Khnemu",
+          "sex": "god"
+        },
+        {
+          "name": "Ba-khati",
+          "sex": "goddess"
+        },
+        {
+          "name": "Khetra",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 4
+    },
+    {
+      "hour": 4,
+      "ordinal": "Fourth",
+      "division_name": "ANKHET-KHEPERU",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Sethen-hat",
+          "sex": "god"
+        },
+        {
+          "name": "Her-tebat-f",
+          "sex": "god"
+        },
+        {
+          "name": "Uatch-hra",
+          "sex": "god"
+        },
+        {
+          "name": "Hetep",
+          "sex": "god"
+        },
+        {
+          "name": "Nebt-ankh",
+          "sex": "goddess"
+        },
+        {
+          "name": "Ap-Tuat",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 6
+    },
+    {
+      "hour": 5,
+      "ordinal": "Fifth",
+      "division_name": "AMENT",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Amentit",
+          "sex": "goddess"
+        },
+        {
+          "name": "Satiu",
+          "sex": "god"
+        },
+        {
+          "name": "Ankh-ab",
+          "sex": "god"
+        },
+        {
+          "name": "Bath-resth",
+          "sex": "god"
+        },
+        {
+          "name": "Axp-heni",
+          "sex": "god"
+        },
+        {
+          "name": "Baferkheftiu",
+          "sex": "god"
+        },
+        {
+          "name": "Abui",
+          "sex": "god"
+        },
+        {
+          "name": "Amu",
+          "sex": "god"
+        },
+        {
+          "name": "Set",
+          "sex": "god"
+        },
+        {
+          "name": "Sent-nef-Amentiu",
+          "sex": "god"
+        },
+        {
+          "name": "Hetep-neteru",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 11
+    },
+    {
+      "hour": 6,
+      "ordinal": "Sixth",
+      "division_name": "METCHET-MU-NEBT-TUAT",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Thoth",
+          "sex": "god"
+        },
+        {
+          "name": "Hetep-kiiexti-Tuat",
+          "sex": "god"
+        },
+        {
+          "name": "Asth-mehit",
+          "sex": "goddess"
+        },
+        {
+          "name": "Asar-am-ab-neteru",
+          "sex": "god"
+        },
+        {
+          "name": "Heru-khenti-ahet-f",
+          "sex": "god"
+        },
+        {
+          "name": "Benti-ar-ahet-f",
+          "sex": "god"
+        },
+        {
+          "name": "Maa-ab-khenti-ahet-f",
+          "sex": "god"
+        },
+        {
+          "name": "Hetchefu",
+          "sex": "god"
+        },
+        {
+          "name": "Thath-neteru",
+          "sex": "god"
+        },
+        {
+          "name": "Henti",
+          "sex": "god"
+        },
+        {
+          "name": "Em-nu-uij",
+          "sex": "god"
+        },
+        {
+          "name": "Hem",
+          "sex": "god"
+        },
+        {
+          "name": "Netcii-atef",
+          "sex": "god"
+        },
+        {
+          "name": "AxKii-nitA",
+          "sex": "god"
+        },
+        {
+          "name": "Met-hra",
+          "sex": "god"
+        },
+        {
+          "name": "Netchti",
+          "sex": "god"
+        },
+        {
+          "name": "Kai",
+          "sex": "god"
+        },
+        {
+          "name": "Meni",
+          "sex": "god"
+        },
+        {
+          "name": "Ann-ket",
+          "sex": "god"
+        },
+        {
+          "name": "Ukt",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 20
+    },
+    {
+      "hour": 7,
+      "ordinal": "Seventh",
+      "division_name": "THEPHET-ASAE",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Serqet",
+          "sex": "goddess"
+        },
+        {
+          "name": "Hetemtit",
+          "sex": "goddess"
+        },
+        {
+          "name": "Nakitii",
+          "sex": "goddess"
+        },
+        {
+          "name": "Tenit",
+          "sex": "goddess"
+        },
+        {
+          "name": "Neb-Uast",
+          "sex": "god"
+        },
+        {
+          "name": "Seth-ab",
+          "sex": "goddess"
+        },
+        {
+          "name": "Shepes",
+          "sex": "god"
+        },
+        {
+          "name": "Atii",
+          "sex": "goddess"
+        },
+        {
+          "name": "Heru-her-khent-f",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 9
+    },
+    {
+      "hour": 8,
+      "ordinal": "Eighth",
+      "division_name": "TEBAT-NETERU-S",
+      "division_name_ocr_suspect": false,
+      "named_deities": [],
+      "deity_count": 0
+    },
+    {
+      "hour": 9,
+      "ordinal": "Ninth",
+      "division_name": "BEST-ARIJ-ANKHET-KHEPERIT",
+      "division_name_ocr_suspect": true,
+      "named_deities": [],
+      "deity_count": 0
+    },
+    {
+      "hour": 10,
+      "ordinal": "Tenth",
+      "division_name": "METET-QA-UTCHEBU",
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Paxkhi",
+          "sex": "god"
+        },
+        {
+          "name": "Horus",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 2
+    },
+    {
+      "hour": 11,
+      "ordinal": "Eleventh",
+      "division_name": null,
+      "division_name_ocr_suspect": false,
+      "named_deities": [
+        {
+          "name": "Aper-hi",
+          "sex": "god"
+        },
+        {
+          "name": "Aper-hni-neb",
+          "sex": "god"
+        },
+        {
+          "name": "Tepui",
+          "sex": "god"
+        },
+        {
+          "name": "Khnem-renit",
+          "sex": "god"
+        },
+        {
+          "name": "Nerta",
+          "sex": "god"
+        },
+        {
+          "name": "Apt-taui",
+          "sex": "god"
+        },
+        {
+          "name": "Mer-en-aaui-f",
+          "sex": "god"
+        },
+        {
+          "name": "Au-en-aaui-f",
+          "sex": "god"
+        },
+        {
+          "name": "Keset-afu",
+          "sex": "god"
+        },
+        {
+          "name": "Tua-Heru",
+          "sex": "god"
+        },
+        {
+          "name": "Maa",
+          "sex": "god"
+        },
+        {
+          "name": "Mesekhti",
+          "sex": "god"
+        },
+        {
+          "name": "Hepa",
+          "sex": "god"
+        },
+        {
+          "name": "Her-utu-f",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 14
+    },
+    {
+      "hour": 12,
+      "ordinal": "Twelfth",
+      "division_name": "THEN-NETEEU",
+      "division_name_ocr_suspect": true,
+      "named_deities": [
+        {
+          "name": "Nut",
+          "sex": "goddess"
+        },
+        {
+          "name": "Hehu",
+          "sex": "god"
+        },
+        {
+          "name": "Heijut",
+          "sex": "goddess"
+        },
+        {
+          "name": "Tebai",
+          "sex": "god"
+        },
+        {
+          "name": "Qashefsiief",
+          "sex": "god"
+        },
+        {
+          "name": "Neiiui",
+          "sex": "god"
+        },
+        {
+          "name": "Neba-khu",
+          "sex": "god"
+        },
+        {
+          "name": "Khenti-tiietii-f",
+          "sex": "god"
+        },
+        {
+          "name": "Aha-ab",
+          "sex": "god"
+        },
+        {
+          "name": "Tuati",
+          "sex": "god"
+        }
+      ],
+      "deity_count": 10
+    }
+  ]
+}

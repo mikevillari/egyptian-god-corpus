@@ -1,0 +1,3112 @@
+{
+  "tier": "all",
+  "searched": [
+    "breasted-1912-development-of-religion-and-thought.txt",
+    "budge-1895-book-of-the-dead-ani-ocr.txt",
+    "budge-1901-bd125-negative-confession.txt",
+    "budge-1901-book-of-the-dead-vol3-english.txt",
+    "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+    "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+    "budge-1905-am-tuat-vol1-ocr.txt",
+    "budge-1905-book-of-gates-vol2-ocr.txt",
+    "budge-1906-egyptian-heaven-and-hell-vol1-alt-scan.txt",
+    "budge-1914-literature-of-the-ancient-egyptians.txt",
+    "herodotus-book2-account-of-egypt-macaulay.txt",
+    "mariette-1882-serapeum-de-memphis-fr-ocr.txt",
+    "maspero-1894-inscriptions-pyramides-saqqarah-fr.txt",
+    "maspero-1912-hymne-au-nil-fr.txt",
+    "naville-1886-todtenbuch-einleitung-de.txt",
+    "petrie-1895-egyptian-tales-second-series-griffith.txt",
+    "petrie-1895-egyptian-tales-westcar-ocr.txt",
+    "plutarch-de-iside-et-osiride-babbitt-loeb.txt"
+  ],
+  "note": "Hit counts are the best single variant spelling per name, matched on word boundaries, case-insensitive. 'absent' means no archived source contains the name under any generated variant \\u2014 it does NOT mean the deity is unattested, only that a new source is needed. Always eyeball a 'findable' result before trusting it: a common word will score high for the wrong reason.",
+  "counts": {
+    "findable": 13,
+    "marginal": 4,
+    "common-word": 16,
+    "absent": 223
+  },
+  "entries": [
+    {
+      "slug": "neter",
+      "name": "Neter",
+      "tier": "no article",
+      "hits": 235,
+      "best_term": "Neter",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Natar": 5,
+        "Neter": 451
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "imentet",
+      "name": "Imentet",
+      "tier": "thin",
+      "hits": 78,
+      "best_term": "amentet",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "amentet": 277
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "nebti",
+      "name": "Nebti",
+      "tier": "no article",
+      "hits": 57,
+      "best_term": "Nebt",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Nabti": 2,
+        "Nebt": 221,
+        "Nebti": 6
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "heb",
+      "name": "Heb",
+      "tier": "thin",
+      "hits": 50,
+      "best_term": "Heb",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Heb": 105
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "sebeg",
+      "name": "Sebeg",
+      "tier": "no article",
+      "hits": 41,
+      "best_term": "Sebek",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Sebek": 89
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "ariti",
+      "name": "Ariti",
+      "tier": "no article",
+      "hits": 30,
+      "best_term": "Arit",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Arit": 44,
+        "Ariti": 3,
+        "ariti": 3
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "neterti",
+      "name": "Neterti",
+      "tier": "no article",
+      "hits": 14,
+      "best_term": "Netert",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Netert": 34,
+        "Neterta": 2,
+        "Neterti": 2
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "meret",
+      "name": "Meret",
+      "tier": "thin",
+      "hits": 13,
+      "best_term": "Mert",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Meret": 1,
+        "Mert": 31
+      },
+      "snippet_alts": [
+        "Mert"
+      ],
+      "verdict": "collision"
+    },
+    {
+      "slug": "shepsy",
+      "name": "Shepsy",
+      "tier": "thin",
+      "hits": 10,
+      "best_term": "Sheps",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Shapsi": 1,
+        "Sheps": 15,
+        "Shepsi": 4,
+        "Shepsu": 1
+      },
+      "snippet_alts": [
+        "Shepsi"
+      ],
+      "verdict": "collision"
+    },
+    {
+      "slug": "qerhet",
+      "name": "Qerhet",
+      "tier": "no article",
+      "hits": 10,
+      "best_term": "kerhet",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Qerhet": 4,
+        "kerhet": 11
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "rem",
+      "name": "Rem",
+      "tier": "thin",
+      "hits": 9,
+      "best_term": "Rem",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Rem": 25
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "mehit",
+      "name": "Mehit",
+      "tier": "thin",
+      "hits": 8,
+      "best_term": "Mehit",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Mehit": 16
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "shed",
+      "name": "Shed",
+      "tier": "moderate",
+      "hits": 6,
+      "best_term": "Shed",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Shed": 22
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "tutu",
+      "name": "Tutu",
+      "tier": "thin",
+      "hits": 6,
+      "best_term": "Tutu",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Tutu": 13
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "sopdu",
+      "name": "Sopdu",
+      "tier": "thin",
+      "hits": 5,
+      "best_term": "Septu",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Septu": 10,
+        "Sopd": 2,
+        "Sopdu": 1,
+        "Soped": 1
+      },
+      "snippet_alts": [
+        "Septu",
+        "Sopedu"
+      ],
+      "verdict": "findable"
+    },
+    {
+      "slug": "iat",
+      "name": "Iat",
+      "tier": "thin",
+      "hits": 5,
+      "best_term": "Iat",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Iat": 10
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "sak",
+      "name": "Sak",
+      "tier": "thin",
+      "hits": 5,
+      "best_term": "Sak",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Sak": 16
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "an-mut-f",
+      "name": "An-mut-f",
+      "tier": "no article",
+      "hits": 5,
+      "best_term": "An-mut-f",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "An-mut-f": 9,
+        "Anmutf": 9
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "rekhit",
+      "name": "Rekhit",
+      "tier": "no article",
+      "hits": 5,
+      "best_term": "Rekhit",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Rekhit": 16
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "septu",
+      "name": "Septu",
+      "tier": "no article",
+      "hits": 5,
+      "best_term": "Septu",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Septu": 10
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "urrta",
+      "name": "Urrta",
+      "tier": "no article",
+      "hits": 5,
+      "best_term": "Urrt",
+      "best_source": "budge-1914-literature-of-the-ancient-egyptians.txt",
+      "terms_with_hits": {
+        "Urrt": 5
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "bat",
+      "name": "Bat",
+      "tier": "moderate",
+      "hits": 4,
+      "best_term": "Bat",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Bat": 13
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "unnit",
+      "name": "Unnit",
+      "tier": "no article",
+      "hits": 4,
+      "best_term": "ennit",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "ennit": 5
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "ur-a",
+      "name": "Ur-a",
+      "tier": "no article",
+      "hits": 4,
+      "best_term": "Ura",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Ur-a": 2,
+        "Ura": 7
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "sepa",
+      "name": "Sepa",
+      "tier": "thin",
+      "hits": 3,
+      "best_term": "Sepa",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "Sepa": 14
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "seret",
+      "name": "Seret",
+      "tier": "thin",
+      "hits": 3,
+      "best_term": "sheret",
+      "best_source": "budge-1901-book-of-the-dead-vol3-english.txt",
+      "terms_with_hits": {
+        "sheret": 3
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "beset",
+      "name": "Beset",
+      "tier": "no article",
+      "hits": 3,
+      "best_term": "Beset",
+      "best_source": "breasted-1912-development-of-religion-and-thought.txt",
+      "terms_with_hits": {
+        "Beset": 7,
+        "Beseth": 1
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "izi",
+      "name": "Izi",
+      "tier": "thin",
+      "hits": 2,
+      "best_term": "Izi",
+      "best_source": "maspero-1912-hymne-au-nil-fr.txt",
+      "terms_with_hits": {
+        "Izi": 5
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "temet",
+      "name": "Temet",
+      "tier": "thin",
+      "hits": 2,
+      "best_term": "Tamat",
+      "best_source": "budge-1914-literature-of-the-ancient-egyptians.txt",
+      "terms_with_hits": {
+        "Tamat": 2
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "am-heh",
+      "name": "Am-heh",
+      "tier": "thin",
+      "hits": 2,
+      "best_term": "Am-heh",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Am-heh": 2,
+        "Amheh": 2
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "ba-ra",
+      "name": "Ba-Ra",
+      "tier": "no article",
+      "hits": 2,
+      "best_term": "Ba-Ra",
+      "best_source": "budge-1905-book-of-gates-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Ba-Ra": 3,
+        "BaRa": 3
+      },
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "djefa",
+      "name": "Djefa",
+      "tier": "no article",
+      "hits": 2,
+      "best_term": "tchefa",
+      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
+      "terms_with_hits": {
+        "tchefa": 5
+      },
+      "snippet_alts": null,
+      "verdict": "collision"
+    },
+    {
+      "slug": "maa-ha-f",
+      "name": "Maa-ha-f",
+      "tier": "no article",
+      "hits": 2,
+      "best_term": "Maa-ha-f",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Maa-ha-f": 2,
+        "Maahaf": 2
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "metu-ta-f",
+      "name": "Metu-ta-f",
+      "tier": "no article",
+      "hits": 2,
+      "best_term": "Metu-ta-f",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Metu-ta-f": 2,
+        "Metutaf": 2
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "ur-at",
+      "name": "Ur-at",
+      "tier": "no article",
+      "hits": 2,
+      "best_term": "Ur-at",
+      "best_source": "budge-1901-book-of-the-dead-vol3-english.txt",
+      "terms_with_hits": {
+        "Ur-at": 4,
+        "Urat": 4
+      },
+      "snippet_alts": null,
+      "verdict": "findable"
+    },
+    {
+      "slug": "duau",
+      "name": "Duau",
+      "tier": "thin",
+      "hits": 1,
+      "best_term": "Daua",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "terms_with_hits": {
+        "Daua": 1,
+        "Duau": 1
+      },
+      "snippet_alts": [
+        "Dauau"
+      ],
+      "verdict": "marginal"
+    },
+    {
+      "slug": "khenti-qerer",
+      "name": "Khenti-qerer",
+      "tier": "no article",
+      "hits": 1,
+      "best_term": "Khenti-qerer",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Khenti-qerer": 1,
+        "Khentiqerer": 1
+      },
+      "snippet_alts": null,
+      "verdict": "marginal"
+    },
+    {
+      "slug": "metni",
+      "name": "Metni",
+      "tier": "no article",
+      "hits": 1,
+      "best_term": "Metn",
+      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
+      "terms_with_hits": {
+        "Metn": 1
+      },
+      "snippet_alts": null,
+      "verdict": "marginal"
+    },
+    {
+      "slug": "unnuit",
+      "name": "Unnuit",
+      "tier": "no article",
+      "hits": 1,
+      "best_term": "annuit",
+      "best_source": "budge-1901-book-of-the-dead-vol3-english.txt",
+      "terms_with_hits": {
+        "annuit": 2
+      },
+      "snippet_alts": null,
+      "verdict": "marginal"
+    },
+    {
+      "slug": "teka-her",
+      "name": "Teka-her",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "heh-and-hauhet",
+      "name": "Heh and Hauhet",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nun-and-naunet",
+      "name": "Nun and Naunet",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "sopdet",
+      "name": "Sopdet",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "iunmutef",
+      "name": "Iunmutef",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Her-iunmutef",
+        "Horus-Iunmutef"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "mehet-weret",
+      "name": "Mehet-Weret",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "pataikos",
+      "name": "Pataikos",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "tjenenyet",
+      "name": "Tjenenyet",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "kek-and-kauket",
+      "name": "Kek and Kauket",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hedjhotep",
+      "name": "Hedjhotep",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "renpetneferet",
+      "name": "Renpetneferet",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "shezmu",
+      "name": "Shezmu",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "maahes",
+      "name": "Maahes",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Maeches",
+        "Michos",
+        "Mios",
+        "Miysis"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "kolanthes",
+      "name": "Kolanthes",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nehmetawy",
+      "name": "Nehmetawy",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "harsomtus",
+      "name": "Harsomtus",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Harsomptus",
+        "Somtus"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "andjety",
+      "name": "Andjety",
+      "tier": "moderate",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nemty",
+      "name": "Nemty",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "aani",
+      "name": "Aani",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "dedun",
+      "name": "Dedun",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "igai",
+      "name": "Igai",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "anput",
+      "name": "Anput",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "anet",
+      "name": "Anet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "dionysus-osiris",
+      "name": "Dionysus-Osiris",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "weneg",
+      "name": "Weneg",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "unut",
+      "name": "Unut",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Wenet",
+        "Wenut"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "khenti-kheti",
+      "name": "Khenti-kheti",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Chenti-cheti"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "kebechet",
+      "name": "Kebechet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Kabehchet",
+        "Kebehut",
+        "Kebehwet",
+        "Qébéhout"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "fa",
+      "name": "Fa",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "wadj-wer",
+      "name": "Wadj-wer",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "raet-tawy",
+      "name": "Raet-Tawy",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ipy",
+      "name": "Ipy",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Opet"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "neper-and-nepit",
+      "name": "Neper and Nepit",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ha",
+      "name": "Ha",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "wosret",
+      "name": "Wosret",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nebnerou",
+      "name": "Nebnerou",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Neb-nerou",
+        "Nĕb"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "werethekau",
+      "name": "Werethekau",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Wusa"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "arensnuphis",
+      "name": "Arensnuphis",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "abaset",
+      "name": "Abaset",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "henet",
+      "name": "Henet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ay",
+      "name": "Ay",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "shemanefer",
+      "name": "Shemanefer",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "khensit",
+      "name": "Khensit",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": [
+        "Chensit",
+        "Khenset"
+      ],
+      "verdict": "absent"
+    },
+    {
+      "slug": "nebtuwi",
+      "name": "Nebtuwi",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ta-bitjet",
+      "name": "Ta-Bitjet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ba-pef",
+      "name": "Ba-Pef",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "iunit",
+      "name": "Iunit",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "gengen-wer",
+      "name": "Gengen-Wer",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hedetet",
+      "name": "Hedetet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "shesmetet",
+      "name": "Shesmetet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hery-maat",
+      "name": "Hery-Maat",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "wepset",
+      "name": "Wepset",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "petbe",
+      "name": "Petbe",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "wai",
+      "name": "Wai",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nebethetepet",
+      "name": "Nebethetepet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ruty",
+      "name": "Ruty",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "qed-her",
+      "name": "Qed-her",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "panebtawy",
+      "name": "Panebtawy",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "iabet",
+      "name": "Iabet",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "iw",
+      "name": "Iw",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "baty",
+      "name": "Baty",
+      "tier": "thin",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "aakhu-hetch-t",
+      "name": "Aakhu-hetch-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "aakhu-ra",
+      "name": "Aakhu-ra",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "aakhu-sa-ta-f",
+      "name": "Aakhu-sa-ta-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "aakhui",
+      "name": "Aakhui",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ahmose-nefertari",
+      "name": "Ahmose-Nefertari",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "amathaunta",
+      "name": "Amathaunta",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "amenhotep-son-of-hapu",
+      "name": "Amenhotep, son of Hapu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-beq",
+      "name": "Ami-beq",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-he-t-serqet-ka-hetep-t",
+      "name": "Ami-He-t-Serqet-Ka-hetep-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-kar",
+      "name": "Ami-kar",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-kehau",
+      "name": "Ami-kehau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-khent-aat",
+      "name": "Ami-khent-aat",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-naut-f",
+      "name": "Ami-naut-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-neht-f",
+      "name": "Ami-neht-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-neter",
+      "name": "Ami-neter",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-nu",
+      "name": "Ami-Nu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-pe",
+      "name": "Ami-Pe",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-pet-seshem-neterit",
+      "name": "Ami-pet-seshem-neterit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-ret",
+      "name": "Ami-ret",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-sehseh",
+      "name": "Ami-sehseh",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-sekhet-f",
+      "name": "Ami-sekhet-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-sepa-f",
+      "name": "Ami-sepa-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-suht-f",
+      "name": "Ami-suht-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-ta",
+      "name": "Ami-ta",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "ami-urt",
+      "name": "Ami-urt",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-ut",
+      "name": "Ami-ut",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ami-utchat-saakhu-atemt",
+      "name": "Ami-utchat-saakhu-Atemt",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "amit-qetem",
+      "name": "Amit-Qetem",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "amit-she-t-urt",
+      "name": "Amit-she-t-urt",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "anmut-fabesh",
+      "name": "Anmut-fabesh",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "antywy",
+      "name": "Antywy",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "anuke",
+      "name": "Anuke",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ari-amen",
+      "name": "Ari-Amen",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ari-em-aua",
+      "name": "Ari-em-aua",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ari-hetch-f",
+      "name": "Ari-hetch-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ari-ren-f-tehesef",
+      "name": "Ari-ren-f-tehesef",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "arit-aakhu",
+      "name": "Arit-aakhu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ba-aakhu-ha-f",
+      "name": "Ba-aakhu-ha-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ba-em-uar-ur",
+      "name": "Ba-em-uar-ur",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ba-tau",
+      "name": "Ba-tau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ba-utcha-hau-f",
+      "name": "Ba-utcha-hau-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "bairthy",
+      "name": "Bairthy",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "baiut-s-amiu-heh",
+      "name": "Baiut-s-amiu-heh",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "besna",
+      "name": "Besna",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "djebuty",
+      "name": "Djebuty",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "dunanwi",
+      "name": "Dunanwi",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hapi-wet",
+      "name": "Hapi-Wet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "har-em-akhet",
+      "name": "Har-em-akhet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "heqaib",
+      "name": "Heqaib",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "heret-kau",
+      "name": "Heret-Kau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "heru-khu",
+      "name": "Heru-Khu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "heru-pa-kaut",
+      "name": "Heru-pa-kaut",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hery-sha-duat",
+      "name": "Hery-sha-duat",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hetepes-sekhus",
+      "name": "Hetepes-Sekhus",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hunit-pe",
+      "name": "Hunit Pe",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hunit-urit",
+      "name": "Hunit urit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hunit",
+      "name": "Hunit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hurit-urit",
+      "name": "Hurit urit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "hutchai",
+      "name": "Hutchai",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "iaaw",
+      "name": "Iaaw",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "jupiter-ammon",
+      "name": "Jupiter Ammon",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "khefthernebes",
+      "name": "Khefthernebes",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "khenti-en-sa-t",
+      "name": "Khenti-en-Sa-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "khenti-henthau",
+      "name": "Khenti-henthau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "khenti-het-anes",
+      "name": "Khenti-Het Anes",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "khenti-kha-t-anes",
+      "name": "Khenti-kha-t-anes",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "maa-atht-f",
+      "name": "Maa-atht-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "maa-en-ra",
+      "name": "Maa-en-Ra",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "maa-f-ur",
+      "name": "Maa-f-ur",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "maa-mer-f",
+      "name": "Maa-mer-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "maa-neter-s",
+      "name": "Maa-neter-s",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "matit",
+      "name": "Matit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "menu-nesu-heru",
+      "name": "Menu-nesu-Heru",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "menu-qet",
+      "name": "Menu-qet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "met-her",
+      "name": "Met-her",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "metes-ab",
+      "name": "Metes-ab",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "metes-neshen",
+      "name": "Metes-neshen",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-aa-t-then",
+      "name": "Neb Aa-t-Then",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-aa-t",
+      "name": "Neb Aa-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-aau",
+      "name": "Neb aau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-akeb",
+      "name": "Neb akeb",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-anit",
+      "name": "Neb Anit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-aq-t",
+      "name": "Neb aq-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-ari-t-qerr-t",
+      "name": "Neb ari-t-qerr-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-arit-tchetflu",
+      "name": "Neb arit-tchetflu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-as-hatt",
+      "name": "Neb as-hatt",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-as-ur",
+      "name": "Neb as-ur",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-ater-shema",
+      "name": "Neb ater-Shema",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-ater",
+      "name": "Neb Ater",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-aur",
+      "name": "Neb aur",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-aut",
+      "name": "Neb Aut",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-baa-t",
+      "name": "Neb Baa-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-hekau",
+      "name": "Neb hekau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-hetep",
+      "name": "Neb hetep",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-khasa",
+      "name": "Neb Khasa",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-khebit",
+      "name": "Neb Khebit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-kheper-khenti-tuat",
+      "name": "Neb Kheper-Khenti-Tuat",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-per-res",
+      "name": "Neb Per-res",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-petti",
+      "name": "Neb petti",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-sa",
+      "name": "Neb Sa",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-sam",
+      "name": "Neb Sam",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-sau-ta",
+      "name": "Neb sau-ta",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-seb-t",
+      "name": "Neb seb-t",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-sebu",
+      "name": "Neb sebu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-septi",
+      "name": "Neb Septi",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-t-aakhu",
+      "name": "Neb-t aakhu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-t-anemit",
+      "name": "Neb-t anemit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-t-atu",
+      "name": "Neb-t Atu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-t-au-t-ab",
+      "name": "Neb-t au-t-ab",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-t-kheper",
+      "name": "Neb-t Kheper",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-user",
+      "name": "Neb user",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neb-utchat-ti",
+      "name": "Neb utchat-ti",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nebt-annu",
+      "name": "Nebt Annu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nefer-hor",
+      "name": "Nefer Hor",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nehbet-anet",
+      "name": "Nehbet-Anet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nekenher",
+      "name": "Nekenher",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nekheny",
+      "name": "Nekheny",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neseret",
+      "name": "Neseret",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neter-hau",
+      "name": "Neter-hau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neter-ka-qetqet",
+      "name": "Neter-ka-qetqet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neter-kha",
+      "name": "Neter-kha",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "neterit-nekhenit-ra",
+      "name": "Neterit-nekhenit-Ra",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "netrit-fent",
+      "name": "Netrit fent",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "netrit-ta-meh",
+      "name": "Netrit-ta-meh",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "netrit-then",
+      "name": "Netrit-Then",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "nia-and-niat",
+      "name": "Nia and Niat",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "peteese",
+      "name": "Peteese",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "pihor",
+      "name": "Pihor",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ra-ateni",
+      "name": "Ra-ateni",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ra-horakhty",
+      "name": "Ra-Horakhty",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "sahekek",
+      "name": "Sahekek",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "sed-teda-nebareq-pet",
+      "name": "Sed-teda-nebareq-pet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "sekhat-hor",
+      "name": "Sekhat-Hor",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "shentayet",
+      "name": "Shentayet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "shenty",
+      "name": "Shenty",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "swenet",
+      "name": "Swenet",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "tafner",
+      "name": "Tafner",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "tasenetnofret",
+      "name": "Tasenetnofret",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "thermuthis",
+      "name": "Thermuthis",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "thmei",
+      "name": "Thmei",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "un-baiusit",
+      "name": "Un-baiusit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "unnti",
+      "name": "Unnti",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "up-hai",
+      "name": "Up-hai",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "up-shat-taui",
+      "name": "Up-shat-taui",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "upi-sekhemti",
+      "name": "Upi-sekhemti",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "upit",
+      "name": "Upit",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "upt-heka",
+      "name": "Upt-heka",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ur-ares",
+      "name": "Ur-ares",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "ur-henhenu",
+      "name": "Ur-henhenu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ur-henu",
+      "name": "Ur-henu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ur-khert",
+      "name": "Ur-khert",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ur-maati-f",
+      "name": "Ur-maati-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ur-metuu-her-aat-f",
+      "name": "Ur-metuu-her-aat-f",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "ur-pehti",
+      "name": "Ur-pehti",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "urit-ami-t-tuat",
+      "name": "Urit-ami-t-Tuat",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "urit-em-sekhemu-s",
+      "name": "Urit-em-sekhemu-s",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "urit-en-kru",
+      "name": "Urit-en-kru",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "urit-hekau",
+      "name": "Urit-hekau",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "urti-hethati",
+      "name": "Urti-hethati",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "wenenu",
+      "name": "Wenenu",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "wenty",
+      "name": "Wenty",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "yohmum",
+      "name": "Yohmum",
+      "tier": "no article",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "yam",
+      "name": "Yam",
+      "tier": "mislinked",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "common-word"
+    },
+    {
+      "slug": "baalat-gebal",
+      "name": "Baalat Gebal",
+      "tier": "mislinked",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "apedemak",
+      "name": "Apedemak",
+      "tier": "mislinked",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "amesemi",
+      "name": "Amesemi",
+      "tier": "mislinked",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    },
+    {
+      "slug": "sebiumeker",
+      "name": "Sebiumeker",
+      "tier": "mislinked",
+      "hits": 0,
+      "best_term": null,
+      "best_source": null,
+      "terms_with_hits": null,
+      "snippet_alts": null,
+      "verdict": "absent"
+    }
+  ]
+}

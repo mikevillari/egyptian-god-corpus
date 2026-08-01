@@ -1,0 +1,63 @@
+{
+  "slug": "ammit",
+  "display_name": "Ammit",
+  "headword": "ꜥm-mwt",
+  "epithet": "devourer of the dead",
+  "grade": "partial",
+  "status_date": "2026-07-28",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "Ammut, Ahemait, Am-mit (Budge-era forms)"
+  ],
+  "domains": [
+    "annihilation of the unjustified dead"
+  ],
+  "cult_centres": [
+    "none — see below"
+  ],
+  "iconography": "composite — crocodile head, lion forequarters, hippopotamus hindquarters",
+  "related": [
+    "osiris",
+    "anubis",
+    "thoth"
+  ],
+  "sections": {
+    "Overview": "Ammit sits beside the scales in the judgment hall and eats the hearts that fail\nthe weighing. Her name means, plainly, \"devourer of the dead.\"\n\nShe is a **partial** entry not because she is obscure — her image is among the\nmost reproduced in Egyptian art — but because the record shows her doing only\none thing, in one context. She appears in funerary scenes, and nowhere else of\nsubstance.\n\n**She had no cult.** No temple, no priesthood, no festival, no offerings are\nknown for her. This is worth stating because it cuts against the assumption\nthat everything in the Egyptian record was worshipped: Ammit is a consequence,\nnot a patron. There was nothing to ask her for.",
+    "Attestation history": "**New Kingdom (c. 1550 BCE onward).** Ammit belongs to the Book of the Dead\njudgment scene and to the vignettes accompanying BD 125 [budge-1901;\nbudge-1895]. She is not a figure of the Old or Middle Kingdom funerary corpora\nin this form.",
+    "What the texts say": "The dead recite the Negative Confession before forty-two assessors, and the\nheart is weighed against the feather of Maat — see\n[the-assessors-of-maat](../pages/the-assessors-of-maat.md). Anubis attends the\nscale; Thoth records the verdict; Osiris presides. Ammit waits. A heart heavier\nthan the feather is given to her, and the deceased is annihilated — not\npunished, **ended**, which in this system is the worse outcome, since the\nalternative to a good afterlife is not a bad one but none.",
+    "Iconography": "A composite of the three animals most dangerous to people living along the\nNile: **crocodile** head, **lion** forequarters, **hippopotamus** hindquarters.\nThe combination is not decorative — it assembles a single body out of the\nregion's actual causes of violent death.\n\nShe is normally shown small, crouched beneath or beside the balance, facing the\nscale. Position matters: she is composed into the scene as a standing threat\nrather than an actor.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "What she actually is",
+    "note_override": "",
+    "body": "Ammit sits under the scales and waits.\n\nThat is it. That is the whole role. She has no myth, no temple, no priesthood,\nno festival, and nobody in three thousand years of Egyptian religion ever\nprayed to her — because there was nothing to ask her for.\n\nShe is not a god you petition. She is a **consequence**.\n\n### The worst outcome is not punishment\n\nYou are brought into the hall. Your heart goes on one pan of the balance,\nMaat's feather on the other. Anubis steadies the beam. Thoth stands ready to\nwrite the result. Osiris presides.\n\nIf the heart balances, you go on.\n\nIf it does not, it is given to Ammit, and she eats it.\n\nNow — read that carefully, because the instinct is to file it as \"Egyptian\nhell,\" and it is not. There is no punishment here. No torment, no duration, no\nsentence being served. She eats the heart and **you stop existing**.\n\nIn a system where the good outcome is *continuation*, the bad outcome is not\nsuffering. It is ending. The Egyptians looked at the alternative to a good\nafterlife and concluded it was not a bad afterlife — it was none at all, and\nthat is what they were frightened of.\n\n### Assembled from the three ways to die\n\nShe is a composite, and the parts are not decorative.\n\nCrocodile head. Lion forequarters. Hippopotamus hindquarters.\n\nThose are the three animals most likely to actually kill you if you lived along\nthe Nile. Not mythical beasts, not chimeras assembled for strangeness — the\ncrocodile in the water, the lion at the desert edge, the hippo that overturns\nyour boat. Egyptians took the real causes of violent death, and built one body\nout of them.\n\nThere is something very clear-eyed about that. If you want to depict\nannihilation, you do not invent a monster. You collect the things that were\nalready killing people and put them together.\n\n### Look at how small she is\n\nHere is the detail that tells you everything about how the Egyptians actually\nhandled her.\n\nIn the judgment scenes she is almost never the focus. She is off to one side,\nor crouched underneath the balance, drawn small — while the gods conducting the\nweighing take up the register at full height.\n\nShe is composed into the picture the way a drop is composed into a gallows\nscene. Present. Not the subject.\n\nAnd that is a deliberate piece of staging. The scene is about the procedure —\nthe careful weighing, the recording, the forty-two judges each with their one\nquestion. Ammit is what the procedure is *for*, sitting at the edge of the frame\nso you cannot forget the stakes while you concentrate on the process.\n\n### Why there is no cult\n\nBecause she does not do anything for you.\n\nEgyptian religion is transactional in a very practical way — you make an\noffering, the god does a thing. There was no version of that with Ammit. She\ndoes not prevent, intercede, protect, heal, or bargain. She has one function\nand it is triggered by your own failure, elsewhere in the room, by someone\nelse's measurement.\n\nYou cannot bribe the outcome of a scale.\n\nSo she gets no temple, and no prayers, and she is nevertheless in one of the\nmost reproduced images in the history of Egyptian art, sitting quietly under\nthe balance in a hundred thousand copies of the Book of the Dead — waiting to\nsee how it goes.",
+    "words": 581
+  },
+  "attestations": [
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125 and its vignettes",
+      "attests": "presence at the weighing of the heart"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Papyrus of Ani, judgment vignette",
+      "attests": "the composite iconography"
+    }
+  ],
+  "sources": [
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain. Budge caveat applies.",
+    "`[budge-1895]` — Budge, *The Book of the Dead: The Papyrus of Ani* (1895). Public domain; used here for the plate."
+  ],
+  "open_threads": [
+    "Confirm the earliest dated occurrence of the composite form; \"New Kingdom\" is currently a corpus-level claim, not a dated one.",
+    "Check whether any Late Period or Ptolemaic temple text gives her a role outside the judgment scene. If one does, this entry upgrades to ● full.",
+    "Verify the absence of cult against a modern survey rather than treating absence of evidence as settled."
+  ],
+  "art_notes": [
+    "Historical plate: Papyrus of Ani judgment vignette [budge-1895] — she is at the foot of the scale.",
+    "New art: crocodile / lion / hippopotamus composite exactly as attested. Do not enlarge her or make her the focal actor; the sources keep her small and waiting, and that is the effect."
+  ]
+}

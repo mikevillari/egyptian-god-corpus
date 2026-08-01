@@ -1,0 +1,90 @@
+{
+  "slug": "imsety",
+  "display_name": "Imsety",
+  "headword": "jmstj",
+  "epithet": "the human-headed one, south",
+  "grade": "full",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Mestha, Amset, Amseth (Budge-era forms)",
+    "Imset, Amset"
+  ],
+  "domains": [
+    "protection of the stomach and large intestines; the south; one of the Four Sons of Horus"
+  ],
+  "cult_centres": [
+    "none of his own — a funerary god, present wherever a burial was equipped"
+  ],
+  "iconography": "a mummiform figure with a **human head**; the canopic jar lid bearing that head",
+  "related": [
+    "horus",
+    "hapy",
+    "duamutef",
+    "qebehsenuef",
+    "isis",
+    "osiris"
+  ],
+  "group": "the Four Sons of Horus",
+  "sections": {
+    "Overview": "Imsety is the one with the human face.\n\nOf the four gods who guard the viscera of the dead, three are given animal heads\n— ape, jackal, hawk — and Imsety alone keeps a man's. He takes the **south**, and\nhe protects the **stomach and large intestines** [budge-1904].\n\nHe is also the first-named of the four in nearly every list, which in Egyptian\npractice usually means something.",
+    "Attestation history": "**Old Kingdom.** Budge's roster of gods named in the Pyramid Texts gives **Amset\nat Teta 60 and 197** [budge-1904] — an Old Kingdom attestation, and among the\nearliest for any funerary deity.\n\nThe four are called \"**the children of Horus**\" in the Pyramid Texts, where they\n\"played a prominent part in connexion with the deceased\": at one point summoned\nto bring him the boat of the Eye of Tem on the Lake of Kha, at another \"exhorted\nto protect his life by their magical power and amulets,\" and finally, at **Pepi I\nl. 672**, the deceased \"is said to become one of these four gods\" [budge-1904].\n\n**Book of the Dead.** Imsety is among the four gods who stand on a lotus before\nthe enthroned Osiris in the judgment scene [budge-1904]. In **chapter cli. A** he\nspeaks to the deceased, telling him that he has \"stablished his house firmly\"\n[budge-1904].\n\n**With Isis.** Isis is his protecting counterpart, and the formula is\nfirst-person: \"**I conquer the foe, I make protection for Amseth who is in me**\"\n[budge-1904]. The phrasing is worth noting — *who is in me*. The goddess is the\njar.\n\n**The Souls of Pe.** Budge records that \"the Souls of the city of Pe were Horus,\nMestha, and Hapi\" (Book of the Dead ch. cxii) [budge-1904] — so Imsety is also\none of the deified predynastic rulers of the Delta capital. See\n[the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md).",
+    "What the texts say": "**The four are one system, and it is unusually tidy.** Each son takes a cardinal\npoint, a set of organs, a head, and a protecting goddess:\n\n| Son | Direction | Organs | Head | Goddess |\n|---|---|---|---|---|\n| Imsety (Mestha) | south | stomach, large intestines | man | Isis |\n| Hapy | north | small viscera | ape | Nephthys |\n| Duamutef (Tuamutef) | east | heart and lungs | jackal | Neith |\n| Qebehsenuef | west | liver, gall bladder | hawk | Serqet |\n\nBudge gives the directions and organs in vol. I and the heads from the judgment\nscene of the Papyrus of Ani in vol. II [budge-1904].\n\n**Why a human head.** The sources here do not explain it, and this entry will not\ninvent a reason. What can be said is that the asymmetry is deliberate and stable\nacross centuries: whoever fixed this scheme wanted one of the four to look like a\nperson, and put him first.\n\n**The body was distributed.** Budge records that \"the two arms of the deceased\nwere identified with Hapi and Tuamutef, and his two legs with Amset and\nQebhsennuf; and when he went into the Sekhet-Aaru they were his guides and went in\nwith him, two on each side\" [budge-1904].\n\nSo the four are not merely custodians of organs in jars. They are limbs. The dead\nperson walks into the field of reeds on gods.",
+    "Iconography": "A **mummiform figure with a human head**, most familiar as a canopic jar lid\n[budge-1904]. In the judgment scene he stands with his three brothers on a lotus\nbefore Osiris, the lotus sometimes rooted in a stream running from beneath the\ngod's throne.\n\nBudge notes that the four children of Horus are the \"gods with long flowing hair…\neach of whom wore a lock or tress\" [budge-1904].",
+    "Cult and practice": "No temple. Imsety's practice is the **canopic jar** — one of a set of four, placed\nin the burial chamber, holding an organ removed during embalming.\n\nThat makes him among the most materially attested gods in Egypt. Canopic sets\nsurvive in very large numbers, and every complete one contains him.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Pyramid Texts god-list, Teta 60 and 197",
+      "attests": "Amset among the gods of the Pyramid Texts"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the followers of Horus, citing Pepi I l. 672",
+      "attests": "the deceased becoming one of the four children of Horus"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the Four Children",
+      "attests": "Amset as god of the southern cardinal point; protects the stomach and large intestines"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on Neith and the four protecting goddesses",
+      "attests": "Isis: \"I conquer the foe, I make protection for Amseth who is in me\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Book of the Dead ch. cxii",
+      "attests": "the Souls of Pe: Horus, Mestha and Hapi"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, judgment scene, Papyrus of Ani",
+      "attests": "Mestha with the head of a man, standing on a lotus before Osiris"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, Book of the Dead ch. cli. A",
+      "attests": "Mestha tells the deceased he has \"stablished his house firmly\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The Pyramid Text line numbers, Book of the Dead chapters and the organ assignments are transcription and reporting, which is where Budge is most reliable.",
+    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify the Teta and Pepi I loci.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "Verify Teta 60, Teta 197 and Pepi I 672 against Sethe.",
+    "**Establish when the four heads become fixed.** Early canopic sets are all human-headed; the ape, jackal and hawk are a later development, and Budge — writing from the Ani papyrus — gives only the developed scheme. Getting the date would explain why Imsety is the odd one out: he may simply be the original form the other three moved away from. **This is the most promising thread on any of the four.**",
+    "Confirm the reading of the name; *jmstj* is given here without an etymology because the sources archived do not supply one.",
+    "Get a museum reference for a dated canopic set with all four lids.",
+    "Find the Book of the Dead ch. cli. A passage in a modern translation."
+  ],
+  "art_notes": [
+    "Historical plate: a canopic jar with a human-headed lid; the four sons on the lotus from the Ani judgment scene.",
+    "New art: the human-headed jar lid, **frontal and at eye level**, so the viewer is looked back at. Three of his brothers are animals; the whole point of him is that this one has a face."
+  ]
+}

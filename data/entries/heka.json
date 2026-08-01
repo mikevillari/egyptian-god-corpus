@@ -1,0 +1,97 @@
+{
+  "slug": "heka",
+  "display_name": "Heka",
+  "headword": "ḥkꜣ",
+  "epithet": "magic, at the tiller",
+  "grade": "full",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Hek, Hekau (Budge's forms)",
+    "the common noun *ḥkꜣ*, \"magic\" / \"word of power\""
+  ],
+  "domains": [
+    "magic; the efficacy of speech; steering the boat of the sun"
+  ],
+  "cult_centres": [
+    "no independent temple in the archived sources; later paired with Khnum and Menhit at Esna as their son — **not** attested in anything archived here"
+  ],
+  "iconography": "a man standing at the **stern** of the solar barque, at the steering paddles",
+  "related": [
+    "sia",
+    "hu",
+    "ra",
+    "khnum",
+    "thoth"
+  ],
+  "sections": {
+    "Overview": "Heka is magic — not a god who *does* magic, but the thing itself, personified.\n\nWhat makes him worth an entry rather than a footnote is **where he stands**. In\nthe great underworld books, as the sun is hauled through the twelve hours of the\nnight, the boat has a crew, and the crew is made of faculties. **Sa**,\nperception, stands in the bows and watches. **Heka**, magic, stands in the stern\nand steers.\n\nMagic in Egypt is not a rupture of the natural order. It is a **position on the\nboat**. It is how the sun gets through the night.",
+    "Attestation history": "**Old Kingdom.** Budge's list of gods named in the Pyramid Texts includes\n**Heka (Pepi I 583)** [budge-1904]. That is the earliest secure sighting in the\narchived sources, and it places the personification in the Sixth Dynasty.\n\n> **A homonym to keep separate.** The same list-heavy region of Budge's vol. I\n> gives a series of **serpents** named in Unas's formulae, and one of them is\n> also called **Heka** (with a companion *Hekret*) [budge-1904]. Budge suggests\n> each such name was \"probably the type of a class of venomous snakes.\" That is\n> not this god. The word *ḥkꜣ* is ordinary vocabulary, so it turns up attached\n> to more than one thing — the same trap as [khepri](khepri.md)'s *ḫpr*.\n\n**New Kingdom — the underworld books.** This is where he becomes legible, and\nthe citations are consistent across divisions of the **Book of Gates**:\n\n- In the ante-chamber of the Tuat: \"In the bows stands the god of divine\n  intelligence, whose name is **Sa**, and in the stern, near the two paddles,\n  stands **HEKA**, i.e., the personification of the word of power, or of magical\n  utterance\" [budge-1905].\n- Eighth Division: \"**SA** stands on the look-out, and **Heka** obeys his\n  instructions as to the steering\" [budge-1905].\n- Ninth Division: the same arrangement, in the same words [budge-1905].\n\n**At the exit.** When Ra finally emerges from the Tuat onto the waters of Nu,\nBudge lists who is aboard: \"the five gods Seb, Shu, **Hek** (for Heka), Hu, and\nSa, and the two goddesses Isis and Nephthys\" [budge-1904]. Heka is on the boat\nat the end of the journey as well as through it.",
+    "What the texts say": "**Ra asks for him by name.** The most interesting line is Ra's own, in the Book\nof Gates:\n\n> Let SA and HEKA unite themselves to me for the working out of plans for you,\n> and for making to come into being their attributes (or, forms) [budge-1905]\n\nNote the verbs. Ra does not ask for power, or for protection. He asks for **Sa\nand Heka together**, for \"the working out of plans\" and for \"making to come into\nbeing.\"\n\nThat is a description of how anything gets done: you need to perceive the\nsituation, and you need something that turns intention into fact. Sa is the\nfirst. Heka is the second.\n\n**The division of labour is explicit.** \"Sa stands on the look-out, and Heka\nobeys his instructions as to the steering\" [budge-1905]. Perception does not\nsteer. Magic does not decide where to go. Neither is sufficient; the boat needs\nboth, and the text says so twice in consecutive divisions.\n\nI find this the single most useful thing in the corpus for correcting what\n\"Egyptian magic\" is usually taken to mean. It is not a way of cheating. It is\nthe **executive faculty** — the component that makes a decision take effect. Put\nin a boat, that is obviously the tiller.\n\n**Magic is staffed, not summoned.** The same divisions show the machinery around\nhim. Marching ahead of the boat are \"six bearded male figures… described as\n'**those who are over the words of magical power**',\" and behind them \"four\ndog-headed apes… described as '**those who work magic**'\" [budge-1905].\n\nSo magic in the Tuat is a department with personnel. The nightly passage of the\nsun requires a magical staff the way a ship requires a crew, which is again the\npoint: this is infrastructure, not wonder-working. See\n[maintenance-not-completion](../pages/maintenance-not-completion.md) — the\nargument there is that Egyptian religion keeps arriving at upkeep rather than\ncompletion, and Heka's job description is the clearest single instance of it.\n\n**Hu is the usual third.** Budge notes that \"the god who usually accompanies SA\nis Hu\" [budge-1905], and the exit list has Hu, Sa and Heka all aboard together.\nThe triad is roughly **perception ([sia](sia.md)) — authoritative utterance\n([hu](hu.md)) — efficacy (Heka)**. Both of the other two are still stubs in this\ncorpus and both are blocked on the **Shabaka Stone**; see open threads.",
+    "Iconography": "Almost always **positional rather than pictorial**: a standing male figure at the\nstern of the barque, at the two steering paddles. He is identified by his post.\n\nBudge's Book of Gates plates show him small, undistinguished, and in the same\nplace every time — which is exactly what you would expect of a crewman.\n\nThe later iconography usually described for Heka — a child figure, crossed\nserpents, the *ḥkꜣ* hieroglyph on the head — is **not present in the archived\nsources** and is not asserted here.",
+    "Cult and practice": "Nothing in the archived material gives Heka a temple, a festival, or a\npriesthood of his own.\n\nThe standard modern account makes him the son of **Khnum** and **Menhit** in the\ntriad of **Esna**, which would give him a real cult. **That is not attested in\nanything archived here** — and Esna is precisely the fetch that is already at the\ntop of the queue for [khnum](khnum.md), [menhit](menhit.md) and\n[esna](esna.md). Adding Heka to it makes that one source responsible for four\nentries.\n\n\n> **See also [the Ninth Division companies](../pages/the-ninth-division-companies.md)** — an entire company of twelve whose only contribution to the sun's night passage is **speech**, which is the clearest illustration of magic-as-utterance outside this entry.\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "Ask most people what magic is for, and you get some version of *breaking the\nrules* — the shortcut, the thing that lets you skip the ordinary way.\n\nEgypt had a god who was magic itself. Here is his job.\n\n**He steers a boat.**\n\n### The crew\n\nEvery night, the sun has to get through the underworld. It is not a metaphorical\njourney — it is twelve hours of hostile country, hauled by teams of gods, past\ngates and guardians and a serpent that has to be put down again.\n\nThe boat has a crew, and the crew is unusual: it is made of **faculties**.\n\nIn the bows stands **Sa** — perception, awareness, the ability to know what is\nin front of you. He is the lookout.\n\nIn the stern, at the two steering paddles, stands **Heka** — magic.\n\nHe is the helmsman.\n\nThe text says it twice, in consecutive divisions, in almost the same words:\n*\"Sa stands on the look-out, and Heka obeys his instructions as to the\nsteering.\"*\n\n### Read that division of labour again\n\nPerception does not steer. Magic does not decide where to go.\n\nSa can see the rock. He cannot avoid it. Heka can turn the boat, but has no\nopinion about which way. Neither one is any use alone, and the sun does not come\nup unless both are at their posts.\n\nI think this is the most useful single thing in Egyptian religion for correcting\nwhat we assume about magic.\n\nHeka is not a way of cheating. He is not the supernatural intruding on the\nnatural. He is the **part of you that turns a decision into an event** — the\nfaculty that makes intention take effect in the world. Every action you have\never completed used it.\n\nAnd if you had to give that faculty a station on a ship, it would obviously be\nthe tiller. You are not the one who spots the hazard. You are the one whose\nhands make the vessel respond.\n\n### What Ra asks for\n\nThere is a line where the sun god says what he needs, and it is not what you\nwould expect a god to ask for.\n\nNot power. Not victory. Not protection.\n\n> Let Sa and Heka unite themselves to me for the working out of plans… and for\n> making to come into being.\n\n*The working out of plans.* *Making to come into being.*\n\nThat is a description of getting something done. You need to see the situation\nclearly, and you need something that converts seeing into doing. Ra is\nrequesting the two components of effective action, by name, as gods.\n\n### Magic has staff\n\nThe other thing that surprised me is how *administrative* it all is.\n\nMarching ahead of the boat, the texts describe six figures holding a bent rod,\ncalled **\"those who are over the words of magical power.\"** Behind them, four\ndog-headed apes, holding another rod, called **\"those who work magic.\"**\n\nSupervisors and operators. A department.\n\nThis is not how we picture magic. We picture a lone figure and a decisive\ngesture. Egypt pictured a night shift.\n\nBut that is consistent with everything else here. The sun does not rise because\nsomeone is powerful. It rises because a large number of specialists did their\njobs correctly for twelve consecutive hours, again, as they did yesterday, as\nthey will have to tomorrow.\n\n### The word came first\n\nOne last thing, and it is a guess I have flagged as a guess on the entry itself.\n\n*Heka* is an ordinary Egyptian word. It means magic — the effective word, the\npower in an utterance. People used it in normal speech.\n\nSo Heka may be the same kind of god as Khepri, who is the everyday verb *to\nbecome* with a beetle's head on it. Not a person who was later described with a\nword, but **a word that hardened into a person**.\n\nIf that is right, it says something about how this religion was built. You take\nthe abstract nouns a culture cannot function without — becoming, perception,\nauthoritative speech, efficacy — and you give them bodies and put them to work.\n\nAnd then, because the world is not safe and nothing finishes, you put them on a\nboat and send them out again every night.",
+    "words": 715
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Pyramid Texts god-list, citing **Pepi I 583**",
+      "attests": "Heka as a named god in the VIth Dynasty"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Gates* II, ante-chamber of the Tuat",
+      "attests": "Sa in the bows, Heka in the stern at the two paddles; \"the personification of the word of power, or of magical utterance\""
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Gates* II, Eighth Division",
+      "attests": "\"SA stands on the look-out, and Heka obeys his instructions as to the steering\""
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Gates* II, Ninth Division",
+      "attests": "the same arrangement repeated"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Gates* II, speech of Ra",
+      "attests": "\"Let SA and HEKA unite themselves to me for the working out of plans… and for making to come into being\""
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Gates* II, Ninth Division procession",
+      "attests": "\"those who are over the words of magical power\"; the four dog-headed apes \"who work magic\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, emergence from the Tuat",
+      "attests": "Seb, Shu, Hek, Hu and Sa aboard with Isis and Nephthys"
+    }
+  ],
+  "sources": [
+    "`[budge-1905]` — Budge, *The Egyptian Heaven and Hell / The Book of Gates*, vol. II (1905). Public domain, archived. The strongest source here, because the claims are descriptions of scenes rather than translations of theology.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived.",
+    "`[esna-inscriptions]` — the Esna temple inscriptions. **Not fetched.** Would establish or refute the Khnum–Menhit–Heka triad.",
+    "`[shabaka-stone]` — **Not fetched.** The Memphite theology text, and the key source for Sia and Hu."
+  ],
+  "open_threads": [
+    "**Fetch Esna.** It now carries four entries: [khnum](khnum.md), [menhit](menhit.md), [esna](esna.md) and the Heka filiation above.",
+    "**Fetch the Shabaka Stone.** [sia](sia.md) and [hu](hu.md) are both stubs, and Heka cannot be read properly with two of the three faculties missing — the same problem [khepri](khepri.md) had before [atum](atum.md) was written.",
+    "Verify **Pepi I 583** against Sethe, and confirm the Heka there is the god and not the serpent of the same name.",
+    "Establish the later iconography (child figure, crossed serpents) from an object, or leave it out.",
+    "Determine whether *ḥkꜣ* as a common noun is attested **earlier** than the personification. If the word precedes the god, Heka is the same kind of formation as [khepri](khepri.md) — vocabulary hardened into a deity — and that parallel is worth stating on both pages.",
+    "Find whether Heka ever steers alone, or whether Sa is always present. Every archived instance pairs them."
+  ],
+  "art_notes": [
+    "Historical plate: the solar barque from the Book of Gates with Sa in the bows and Heka at the stern paddles — the whole entry in one image.",
+    "New art: **the stern of the boat, from behind.** Heka's hands on the two steering paddles, the boat ahead of him, the hauling gods further ahead still. Resist making him grand or sorcerous. The argument is that magic is a job, and the picture should look like someone working a tiller through a long night."
+  ]
+}

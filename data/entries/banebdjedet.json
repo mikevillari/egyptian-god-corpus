@@ -1,0 +1,108 @@
+{
+  "slug": "banebdjedet",
+  "display_name": "Banebdjedet",
+  "headword": "bꜣ-nb-ḏdt",
+  "epithet": "the Ram, lord of Tettu, and the god a city is named after",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "**Ba-neb-Tettu**, **Ba-neb-Tatau** (Budge)",
+    "**Mendes** — the Greek name of the *city* is a corruption of the *god's* name"
+  ],
+  "domains": [
+    "Mendes and its nome; the ram as *ba*; the second great form of Khnemu"
+  ],
+  "cult_centres": [
+    "**Tettu** — Mendes, Arabic **Tamai al-Amdid**"
+  ],
+  "iconography": "a **ram**; Budge lists him among the plates as \"**Ba-neb-Tatau, the Ram-god of Mendes**\"",
+  "related": [
+    "khnum",
+    "hatmehit",
+    "harpocrates",
+    "osiris",
+    "isis",
+    "ra",
+    "heryshaf"
+  ],
+  "sections": {
+    "Overview": "Budge does not treat him as an independent god either. He is **the second of two great\nforms of Khnemu** — the first being Her-shef at Herakleopolis, who has the same problem\n(see [heryshaf](heryshaf.md)).\n\n> Coming now to the second great form of Khnemu, viz., that under which he was\n> worshipped at **Mendes**, we find that **at a very early date he was identified with\n> the great god of that city**, and was known as **Ba-neb-Tettu**, *i.e.*, **the Ram,\n> lord of Tettu**. [budge-1904]",
+    "The pun that made him a soul": "The name works twice over in Egyptian, and Budge sets out the mechanism:\n\n> Now as the word for \"**soul**\" in Egyptian was **Ba**, and as a name of the **ram** was\n> also **Ba**, the title Ba-neb-Tettu was sometimes held to mean the \"**Soul, the lord\n> Tettu**,\" and this was the name at Mendes of the local form of Khnemu, whose symbol\n> there, as elsewhere, was a ram. [budge-1904]\n\nSo the same three signs read either *the Ram, lord of Tettu* or *the Soul, lord of Tettu*,\nand the ambiguity was **used rather than resolved**. He is called \"the **living soul of\nRa**, the holy Sekhem\" [budge-1904].\n\nThis is the same *ba*/ram identity that lets a ram stand for a god's soul across Egyptian\nreligion — and here it is doing the work in a single title.",
+    "The city is named after him": "> Ba-neb-Tettu, **whose name was corrupted by the Greeks into Μένδης**, and **Tamai\n> al-Amdid by the Arabs**… [budge-1904]\n\n**Mendes** is not an Egyptian place-name that acquired a god. It is a Greek mangling of the\ngod's title, which then became the standard name of the city in every later language. The\nArabic form preserves the same root.",
+    "The four rams — and there are three sets of them": "This is the corpus's most tangled small problem, and reading the two Khnemu pages whole\nfinally separates it. **Budge describes four-ram sets three times, and they are not the\nsame set.**\n\n**Set one — Khnemu as *Sheft-hat*.** Four rams' heads on one human body:\n\n> The first ram's head was the head of **Ra**, and symbolized Khnemu of **Elephantine**; the\n> second was the head of **Shu**, and symbolized Khnemu of **Latopolis**; the third was the\n> head of **Seb**, and symbolized Khnemu of **Het-urt**; and the fourth was the head of\n> **Osiris**, and symbolized Khnemu as lord of **Hypselis**. [budge-1904]\n\nFour heads, four cities — **a map, not a cosmology.** Brugsch reads them as fire, air, earth\nand water; Budge reports that and does not endorse it.\n\n**Set two — \"from another text.\"** Budge changes source mid-paragraph, and the four rams\nstop being heads and become lives:\n\n> the **four rams** also symbolized **the life of Ra, the life of Shu, the life of Seb, and\n> the life of Osiris**, and **the ram of Ra gave him sovereignty over the South and North,\n> and identified him with the Ram of Mendes, Ba-neb-Tettu**. [budge-1904]\n\n**Set three — his own, thirteen pages later.** This one is Banebdjedet's rather than\nKhnemu's, and it comes with a picture:\n\n> Ba-neb-Tettu was originally a local form of Ra, but he subsequently was made to include\n> within himself not only the **Soul of Ra**, but the **Souls of Osiris, and Seb, and Shu**.\n> These four Souls are reproduced by Signor **Lanzone**, and appear in the form of **four\n> rams, the horns of each being surmounted by a uraeus**; they are described as \"The **Soul\n> of Seb, lord of Het-teft**; the **Soul of Osiris, lord of Ta-sent**; the **Soul of Shu,\n> lord of Anit**; and the **Soul of Ra**, dweller in [—].\" [budge-1904, after Lanzone,\n> *Dizionario*, pl. 68]\n\nAnd the consequence: \"the Ram of Mendes is sometimes described as the **Ram with Four\nfaces**.\"\n\n**So the same four gods — Ra, Shu, Seb, Osiris — are distributed three ways**: as *heads* on\nKhnemu, as *lives* in an unnamed text, and as *Souls* with their own cities on a plate\nLanzone reproduced. The names are stable; what the rams *are* is not.\n\n> ### C242 is now resolved\n>\n> The corpus carried **C242** — \"the four ram-forms of **Tathenen** are not on ptah\" — for\n> many batches, then **C375** proposed two distinct sets, then this entry flagged a possible\n> mis-attribution. Reading both Khnemu pages settles it: **there are three four-ram sets in\n> Budge, all of them Khnemu's or Banebdjedet's, and none of them Tathenen's.** The Tathenen\n> four rams belong to the **Eighth Division** of the Am-Tuat and are a separate group again\n> (see [tatenen](tatenen.md)). **C242 was right and the doubt raised here was wrong.**\n\nAlso worth marking: \"the Soul of **Shu, lord of Anit**.\" *Anit* is a **place** in this\nformula — which bears on [anit](anit.md), where the open question is which *An* the goddess\nbelongs to. **A lead, not an answer** (C381).",
+    "The family at Mendes": "Budge gives him a household, and then gives it away:\n\n> The **female counterpart of Ba-neb-Tettu was Hat-mehit**, and **her son by the god was\n> Heru-pa-khart**… [and] when the other aspects of the god were not considered of so much\n> importance, **Hat-Mehit was wholly identified with Isis**, and her son \"**Harpocrates, the\n> dweller in Mendes**,\" became to all intents and purposes \"Horus.\" [budge-1904]\n\nA local triad — ram, fish-goddess, child — **absorbed into the Osirian one** by\nidentification rather than replacement. See [hatmehit](hatmehit.md), whose name incidentally\ncaused the compound-bleed problem that mis-scored `mehit` (C342): the two findings come from\nthe same sentence.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "The city is named after the god, not the other way round",
+    "note_override": "",
+    "body": "Mendes is one of the well-known cities of the Nile Delta. Herodotus writes about\nit. It shows up in every atlas of ancient Egypt.\n\nAnd *Mendes* is not an Egyptian word. It is a Greek mangling of the name of the\ngod who lived there — passed through Greek mouths, worn down over centuries,\nuntil the god's title became the standard name of the town in every later\nlanguage including Arabic.\n\nMost cities acquire a god. This one is a god, misheard.\n\n### Two words that happen to be the same\n\nHis name is **Ba-neb-Tettu**, and the first element is a pun the Egyptians used\nrather than resolved.\n\n*Ba* means **ram**.\n\n*Ba* also means **soul** — the part of a person that survives, usually drawn as a\nbird with a human head, the thing that leaves the body and comes back to it.\n\nThe same three signs therefore read either **\"the Ram, lord of Tettu\"** or **\"the\nSoul, lord of Tettu,\"** and there is no evidence anyone was ever asked to choose.\nHe is called, in one of his titles, *the living soul of Ra*.\n\nThis is the mechanism behind something you see all over Egyptian religion — a ram\nstanding in for a god's soul, a soul depicted as a ram — and here it is, doing\nthe work inside a single name, in a single city.\n\n### Four rams, and then four more, and then four more\n\nI want to flag a mess, because sorting it out took an embarrassingly long time\nand the mess itself is instructive.\n\nEgyptian theology liked the number four, and it liked stacking gods. The result\nis that **four rams** turns up three separate times in the same book, meaning\nthree different things.\n\nOnce, they are **heads** — four rams' heads on one human body, belonging to\nKhnemu, each head a different god and each god a different city. Elephantine,\nLatopolis, Het-urt, Hypselis. A map wearing a face.\n\nOnce, they are **lives** — the life of Ra, the life of Shu, the life of Seb, the\nlife of Osiris — from a text the source does not name.\n\nAnd once, they are **Souls**, and these are his. Four rams, each with a cobra\nrising from its horns, captioned individually: *the Soul of Seb, lord of\nHet-teft; the Soul of Osiris, lord of Ta-sent; the Soul of Shu, lord of Anit;\nthe Soul of Ra.*\n\nSame four gods, three times, distributed three different ways. The names never\nchange. What the rams *are* changes completely.\n\nWhich is why he is sometimes called **the Ram with Four Faces**, and why a hymn\ndescribes him as the one *who riseth in the heavens with four heads*.\n\n### The family, and what happened to it\n\nMendes had a full household: the ram, a goddess called **Hat-Mehit** who wore a\nfish on her head, and their son, a child-god.\n\nThen Isis arrived.\n\nHat-Mehit was, in the source's phrase, *wholly identified with Isis*, and once\nthat happened her son became — to all intents and purposes — Horus. A complete\nlocal family, absorbed into the national one by the simple move of declaring the\nmembers equivalent.\n\nNobody was abolished. The mother became the great mother, the son became the\ngreat son, and the ram became a Soul of Osiris. Mendes kept its temple and lost\nits distinctiveness, which is a trade a lot of provincial cults seem to have\nmade.\n\n### The prior god nobody names\n\nOne line in all this bothers me, and I have not been able to get past it.\n\nThe account says that at Mendes, at *a very early date*, the god was identified\nwith **the great god of that city**.\n\nIdentified with. Which means there was already a great god of that city, and he\nwas not Ba-neb-Tettu, and he was somebody else, and the sentence moves on without\nnaming him.\n\nThe city that gave its god's name to the Greek world, and to the Arabic name it\nstill carries, had a god before that one — and he is a relative clause.",
+    "words": 678
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, Forms of Khnemu, p. 64",
+      "attests": "**Ba-neb-Tettu**, \"the Ram, lord of Tettu\"; the second great form of Khnemu; identified with the city-god of Mendes \"at a very early date\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*",
+      "attests": "the ***Ba*** pun — \"soul\" and \"ram\" the same word; the title read as \"the Soul, the lord Tettu\"; \"the living soul of Ra, the holy Sekhem\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*",
+      "attests": "the name \"**corrupted by the Greeks into Μένδης**, and Tamai al-Amdid by the Arabs\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*",
+      "attests": "**Hat-mehit** as female counterpart; **Heru-pa-khart** their son; Hat-Mehit later \"wholly identified with **Isis**\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, on Khnemu as **Sheft-hat**, p. 51",
+      "attests": "four rams' **heads** = **Ra/Elephantine, Shu/Latopolis, Seb/Het-urt, Osiris/Hypselis**; Brugsch's fire-air-earth-water reading"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, \"from another text\"",
+      "attests": "the four rams = the **life** of Ra, Shu, Seb, Osiris; the ram of Ra identifying him with the Ram of Mendes"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, p. 64, after **Lanzone, *Dizionario*, pl. 68**",
+      "attests": "Ba-neb-Tettu's own **four Souls** as **four rams, each horn surmounted by a uraeus** — Soul of **Seb, lord of Het-teft**; **Osiris, lord of Ta-sent**; **Shu, lord of Anit**; **Ra**; \"the **Ram with Four faces**\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, the hymn, after Brugsch p. 309",
+      "attests": "\"the **Ram of rams**… the Soul, the life of Ra, who is united with Shu and Tefnut… who **riseth in the heavens with four heads**\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, plate list, no. 16",
+      "attests": "\"**Ba-neb-Tatau, the Ram-god of Mendes**\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. **Budge subordinates him to Khnemu throughout**, as he does Heryshaf; whether that is Egyptian theology or Budge's filing is not settled here."
+  ],
+  "open_threads": [
+    "**Independent god or form of Khnemu?** Budge says he was \"identified with the great god of that city\" *at a very early date* — which implies a distinct city-god existed first and was assimilated. **That prior god is the interesting one and Budge does not name him.**",
+    "~~**C242 needs re-examining.**~~ **Closed.** Three four-ram sets exist in Budge and none is Tathenen's; C242 stands as originally recorded. See the correction box above.",
+    "**Get Lanzone pl. 68.** Budge describes the four Souls as rams with uraei on their horns and quotes their captions, but reproduces neither. *Dizionario di mitologia egizia* is public domain and the plate is a strong `plate-` target — **and it is the only image of this god's four-fold form the corpus knows of.**",
+    "**The Soul of Ra's city is lost to the scan.** Three of four Souls have a place — Het-teft, Ta-sent, Anit — and Ra's is cut off. Recover it from Lanzone.",
+    "**\"Shu, lord of Anit\"** — is this the same *Anit* as the goddess in [anit](anit.md), or an unrelated toponym? The epithet trap's sixth form is exactly *toponym + feminine ending* (C343). **Test before connecting.**",
+    "Establish the earliest dated attestation. The badge is **New Kingdom** conservatively; \"a very early date\" is Budge's phrase, not a date.",
+    "**Hat-Mehit** absorbed into Isis, **Heru-pa-khart** into Horus — is there a text showing the absorption, or is this Budge's summary of a late tendency?",
+    "The Arabic **Tamai al-Amdid** preserves the root. Worth a line on how the god's name outlived the cult by three languages."
+  ],
+  "art_notes": [
+    "Historical plate: Budge's plate 16, \"Ba-neb-Tatau, the Ram-god of Mendes\" — a sourced period engraving and a good `plate-` target.",
+    "New art: **a ram**, plainly. The temptation is four rams or four heads; **the four rams belong to Khnemu-Ra in this passage**, and drawing them here would assert the identification the entry declines to make."
+  ]
+}

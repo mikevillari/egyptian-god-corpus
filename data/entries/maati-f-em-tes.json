@@ -1,0 +1,50 @@
+{
+  "slug": "maati-f-em-tes",
+  "display_name": "Maati-f-em-tes",
+  "epithet": "the 7th assessor",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": true,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-name-only"
+  ],
+  "domains": [
+    "judgment of the dead"
+  ],
+  "cult_centres": [
+    "Sekhem (Letopolis) — the place this assessor \"comes forth from\""
+  ],
+  "related": [
+    "the-assessors-of-maat",
+    "maat",
+    "osiris"
+  ],
+  "sections": {
+    "Overview": "One of the forty-two assessors who hear the Negative Confession in the hall of\nthe Two Truths. This one comes forth from Sekhem (Letopolis), and the sin denied before them is acted deceitfully.\n\nThat is the whole of the attested record: a name, a position in the roster, and\n— where the text survives — a town and one sin. There is no myth, no cult, and\nno independent iconography. The entry stays this length until a further\nattestation is found.",
+    "What the texts say": "In Budge's 1901 translation of the same papyrus, declaration 7 runs:\n\n> \"Hail, thou whose two eyes are like flint, who comest forth from Sekhem (Letopolis), I have not acted deceitfully.\" [budge-1901]\n\nBudge translates the address rather than transliterating it there; the name **Maati-f-em-tes** comes from his 1904 list of the assessors, drawn from the same sheet of the same papyrus [budge-1904].\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, assessor list, no. 7",
+      "attests": "the Egyptian name"
+    },
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125, declaration 7",
+      "attests": "the home town and the sin judged"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians*, Vol. I (1904). Public domain. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is a transcribed name list, which is where he is most dependable.",
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain."
+  ],
+  "open_threads": [
+    "Compare against other witnesses (Papyrus of Ani, Papyrus of Nu, the Turin recension); assessor names and order vary between copies.",
+    "Confirm whether this is an independent being or an epithet of a known god."
+  ],
+  "art_notes": [
+    "No individual iconography attested. No character art. The roster diagram and the historical judgment vignette are the correct treatment."
+  ]
+}

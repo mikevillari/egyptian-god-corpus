@@ -1,0 +1,61 @@
+{
+  "slug": "un-hat",
+  "display_name": "Un-hat",
+  "epithet": "doorkeeper of the second Arit",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": true,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-in-roster",
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "as transliterated by Budge from the Papyrus of Ani"
+  ],
+  "domains": [
+    "guarding the second of the seven Arits on the road to Osiris — as **doorkeeper**",
+    "the officer who opens the gate"
+  ],
+  "cult_centres": [
+    "none — a being of the Duat, known from one chapter"
+  ],
+  "iconography": "a god with the head of a **lion**, seated at the entrance of the second Arit",
+  "related": [
+    "Seqe^-hra",
+    "Uset"
+  ],
+  "group": "the Gate Deities of the Underworld",
+  "sections": {
+    "Overview": "Un-hat is one of three officers stationed at the **second Arit** — the second of\nseven halls the dead must pass to reach Osiris.\n\nEvery Arit has the same establishment: a **doorkeeper**, a **watcher** and a\n**herald**. Un-hat holds the post of doorkeeper.",
+    "Attestation history": "**Book of the Dead, chapter CXLVII**, in the Papyrus of Ani. The formula is identical\nat every gate: \"The name of the doorkeeper is ——; the name of the watcher is\n——; the name of the herald is ——\" [budge-1895].\n\nThe vignette shows the three guardians seated at the entrance, animal-headed. At this\ngate this officer's position is given the head of a **lion**. The first of each\ntrio holds an **ear of corn**; the other two hold **knives**.",
+    "What the texts say": "**The name is the mechanism.** Nothing at these gates is fought. The dead person\nrecites the officers' names and makes a short speech — and the speeches are\ncredentials rather than pleas, statements of what the speaker has already done for\nOsiris. Knowing what Un-hat is called is the whole of what is required to pass him.\n\n**What this entry cannot tell you.** There is no cult, no epithet beyond the name, no\nspeech of his own, and no appearance outside this chapter. He is an office-holder in a\nlist, and the grade records exactly that. The comparative material — why the gates\nare staffed this way, what the corn and the knives are for, and why the names are so\noften repellent — is on the\n[group page](../pages/the-gate-deities-of-the-underworld.md) rather than repeated here.",
+    "Iconography": "A god with the head of a **lion**, seated at the entrance of the second Arit\n[budge-1895].",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "Book of the Dead ch. CXLVII, Papyrus of Ani",
+      "attests": "Un-hat as doorkeeper of the second Arit"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "same chapter, vignette",
+      "attests": "the three guardians of the second Arit; this position lion-headed"
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Book of the Dead: The Papyrus of Ani* (1895), ch. CXLVII. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`): the transliterated name is reliable, any translated meaning is his interpretation.",
+    "`[naville]` — Naville, *Das aegyptische Todtenbuch der XVIII. bis XX. Dynastie* (1886). Public domain. **The *Einleitung* — the introduction volume, in German — is archived as `naville-1886-todtenbuch-einleitung-de.txt`; the variant spellings are in the *plate* volumes, which are not.** Checked 2026-07-30: the archived volume contains none of these names. Corrected 2026-07-30: the earlier wording declared the whole work absent, which was wrong about the book and right about the gap (C390)."
+  ],
+  "open_threads": [
+    "**Get Naville's variant spelling.** Budge footnotes alternatives for many of these names in hieroglyphs the OCR destroys; they are not captured in `data/arits.json`.",
+    "Establish whether Un-hat appears in any recension other than Ani's, or in any composition other than chapter CXLVII. A second occurrence would raise this grade immediately.",
+    "Confirm the head type against a published facsimile of plates XI–XII."
+  ],
+  "art_notes": [
+    "Historical plate: plates XI–XII of the Papyrus of Ani, the seven Arits.",
+    "New art: **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition of the whole gate, never individual portraits."
+  ]
+}

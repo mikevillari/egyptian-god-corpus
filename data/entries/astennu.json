@@ -1,0 +1,74 @@
+{
+  "slug": "astennu",
+  "display_name": "Astennu",
+  "epithet": "a name of Thoth, standing next to Thoth",
+  "grade": "audit",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "Asten (the shorter form used in Budge's interlinear)"
+  ],
+  "domains": [
+    "judgment of the dead — as one of four \"great godlike rulers\""
+  ],
+  "cult_centres": [
+    "none identified"
+  ],
+  "iconography": "depicted in the Papyrus of Ani vignette as one of four gods; the archived text does not describe the figure",
+  "related": [
+    "thoth",
+    "osiris",
+    "anubis"
+  ],
+  "sections": {
+    "Overview": "Budge says two things about Astennu, roughly seventy pages apart, and they\ncannot both be straightforwardly true.\n\nIn the glossary: \"**Astennu**, a name given to the god Thoth\" [budge-1895].\n\nIn the text: \"The great godlike rulers in the judgment of the dead are **Thoth,\nOsiris, Anubis, and Astennu**\" [budge-1895].\n\nIf Astennu is a name of Thoth, then the list of four judges contains Thoth\ntwice, under two names, sitting in different seats.\n\nThe entry is graded ⚠ because **the contradiction is the content**. Resolving it\nwould take a source this project does not have; stating it precisely is\nachievable now and is worth more than picking a side.",
+    "What the texts say": "**The judgment passage.** Chapter xviii of the Book of the Dead, in the Papyrus\nof Ani, runs through a series of divine tribunals. One section reads:\n\n> **Vignette:** The gods Thoth, Osiris, Anubis, and Astennu.\n> **Text:** (1) The great godlike rulers in the judgment of the dead are Thoth,\n> Osiris, Anubis, and Astennu. [budge-1895]\n\nTwo things matter here. First, the list is fourfold and Thoth and Astennu occupy\n**separate places** in it. Second — and this is the stronger evidence — **the\nvignette shows four figures.** The scribe who illustrated Ani's papyrus drew\nfour gods, not three with one named twice.\n\nBudge's interlinear of the same passage gives the Egyptian: *Ausar pu, Anpu pu,\nAstennu pu* — \"Osiris is, and Anubis is, and Asten is\" [budge-1895].\n\n**The glossary statement.** Elsewhere Budge lists Astennu flatly among names of\nother gods: \"Astennu, a name given to the god Thoth,\" in the same run of\nglosses that identifies Un-nefer as a name of Osiris and Serq as a form of Isis\n[budge-1895].\n\n**He is also in the master list.** Budge's catalogue of gods named in the Theban\nRecension of the Book of the Dead includes **Astennu** as its own entry\n[budge-1904] — which tells us the name circulated independently enough to be\ncatalogued, and nothing about whether it was a distinct being.",
+    "The audit": "**Three readings, and what each would require.**\n\n1. **Astennu is a distinct god** who was later absorbed into Thoth, with the\n   glossary recording the late situation and the vignette preserving the early\n   one. *Would require:* an attestation of Astennu apart from Thoth, ideally\n   pre-New Kingdom.\n\n2. **Astennu is an aspect of Thoth**, and the fourfold list is a doubling — the\n   same god present in two capacities, which Egyptian texts do elsewhere without\n   apparent discomfort. *Would require:* a parallel case where one god is listed\n   twice under two names in a single tribunal.\n\n3. **Budge is simply wrong in the glossary.** *Would require:* checking his\n   source for the identification, which he does not give.\n\nThe corpus cannot currently choose. What it can do is refuse to smooth the\nproblem over — most accounts of Astennu state reading 2 without mentioning that\nthe primary vignette shows four separate figures.\n\n**Why this is worth an entry at all.** A name that appears in exactly one\ntribunal, in one papyrus, is a marginal thing. But the disagreement is between\n**a picture and a gloss**, and the picture is the older witness. When those two\nconflict, the discipline is to say so and let the reader see the seam.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "In one Egyptian papyrus, four gods judge the dead. Their names are Thoth,\nOsiris, Anubis, and Astennu.\n\nElsewhere in the same book, by the same author, we are told that **Astennu is a\nname of Thoth**.\n\nSo either the tribunal seats Thoth twice, or one of those statements is wrong.\n\n### The evidence, such as it is\n\nThe Papyrus of Ani has a chapter that runs through the divine courts of the\nunderworld. One section reads:\n\n> **Vignette:** The gods Thoth, Osiris, Anubis, and Astennu.\n> **Text:** The great godlike rulers in the judgment of the dead are Thoth,\n> Osiris, Anubis, and Astennu.\n\nNote that word *vignette*. It means there is a **picture**, and the picture has\n**four figures in it**.\n\nThat matters more than the list does. A scribe writing a name twice is a slip you\ncan imagine. A painter drawing four separate gods has committed to something.\n\nAnd the Egyptian underneath, in Budge's own word-by-word rendering, is equally\nplain: *Ausar pu, Anpu pu, Astennu pu* — \"Osiris is, and Anubis is, and Asten\nis.\"\n\nThen, seventy pages away, in a glossary of divine names, Budge writes: \"Astennu,\na name given to the god Thoth.\"\n\nHe does not notice. Or he notices and does not say.\n\n### Three ways it could go\n\n**One:** Astennu was once a separate god who later got absorbed into Thoth. The\npicture preserves the old arrangement; the glossary describes the new one. To\nbelieve this we would want to find Astennu somewhere Thoth is not.\n\n**Two:** Astennu is an aspect of Thoth, and the list is a deliberate doubling —\none god present in two capacities. Egyptian texts do this elsewhere without any\napparent discomfort. To believe it we would want a parallel: another tribunal\nwhere one god sits twice under two names.\n\n**Three:** Budge simply got the glossary wrong. He gives no source for the\nidentification, so we cannot check it.\n\nI cannot tell you which. That is the honest position and it is why the entry is\nmarked as an audit rather than graded like a normal god.\n\n### Why leave it unresolved\n\nBecause most accounts of Astennu pick option two and say nothing about the\npicture.\n\nThat is not dishonest exactly — option two is probably right — but it hides the\ninteresting part. The disagreement here is between **an image and a gloss**, and\nthe image is the older witness by a couple of thousand years. When those two\nconflict, the useful thing to do is say so and let you see the join, rather than\nquietly choosing and presenting the choice as a fact.\n\nThere is even a way to settle it. Budge's own footnote on the adjacent passage\ncites **Naville**, who collated the Book of the Dead across many papyri rather\nthan relying on one. If other copies of this chapter also list four judges, the\nfourfold reading is standard and option two gets much harder. If Ani is alone in\nit, option three looks better.\n\nNobody here has read Naville. It is on the list.",
+    "words": 510
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, BD ch. xviii, §G, vignette and text",
+      "attests": "four judges named — Thoth, Osiris, Anubis, Astennu — **and four figures drawn**"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, interlinear",
+      "attests": "*Ausar pu, Anpu pu, Astennu pu* — \"Osiris is, and Anubis is, and Asten is\""
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, glossary of divine names",
+      "attests": "\"Astennu, a name given to the god Thoth\" — **the conflicting statement**"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, gods of the Theban Recension",
+      "attests": "Astennu catalogued as an independent name"
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani* (1895). Public domain, archived. Both sides of the contradiction are his.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived.",
+    "`[naville-todtenbuch]` — Naville, *Das aegyptische Todtenbuch*, Bd. II Bl. 79 — cited by Budge on the adjacent passage. **Not fetched.** Naville collates multiple papyri, which is exactly what this question needs: **do other witnesses of ch. xviii also list four?**"
+  ],
+  "open_threads": [
+    "**Fetch Naville.** A collation across papyri would settle whether the fourfold list is standard or peculiar to Ani. This is the decisive move and the source is named in Budge's own footnote.",
+    "Find any attestation of Astennu **not** in a Thoth context.",
+    "Establish the etymology of *Astennu* / *Asten*, and whether it is a divine name or a title.",
+    "Check whether the Ani vignette's four figures are iconographically distinct — if the fourth has Thoth's ibis head, reading 2 gains considerably.",
+    "Look for other tribunals where a single god is listed twice under two names."
+  ],
+  "art_notes": [
+    "Historical plate: **the Ani vignette of the four judges** — it is the primary evidence and should be reproduced with all four figures visible.",
+    "New art: hold. The entry's subject is an unresolved identity, and an invented portrait would assert what the text will not."
+  ]
+}

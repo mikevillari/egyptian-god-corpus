@@ -1,0 +1,88 @@
+{
+  "slug": "resheph",
+  "display_name": "Resheph",
+  "headword": "ršpw",
+  "epithet": "the gazelle on the war god's brow",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "foreign-god"
+  ],
+  "also_known_as": [
+    "**Reshpu** (Budge's transcription)",
+    "Semitic *ršp*. Lanzone compares him to the **Apollo Amyclaeus** of the Greeks"
+  ],
+  "domains": [
+    "war; burning and destructive fire; lightning; sovereignty over the desert"
+  ],
+  "cult_centres": [
+    "**Het-Reshp** in the Delta, \"and… many small provincial shrines on the eastern frontier\""
+  ],
+  "iconography": "a warrior with **shield and spear in the left hand, club in the right**; the **White Crown with a turban bound round its base**, and a **gazelle's head projecting above the forehead**",
+  "related": [
+    "qetesh",
+    "anat",
+    "min",
+    "set",
+    "baal"
+  ],
+  "group": "the Foreign Gods",
+  "sections": {
+    "Overview": "Resheph is a Syrian war god who arrived in Egypt with a gazelle on his head.\n\nBudge describes the figure: \"a warrior who holds a shield and spear in his left hand,\nand a club in his right; on his head he wears the **White Crown**, round the base of\nwhich is bound a **turban**. Above his forehead, projecting from his turban, is the\n**head of a gazelle**, which appears to be a very ancient symbol of the god, and to\nindicate his **sovereignty over the desert**\" [budge-1904].\n\nThree layers in one headdress: an Egyptian crown, a Syrian turban, and an animal older\nthan either.",
+    "Attestation history": "**His Egyptian titles are extravagant.** \"In the Egyptian texts he is described as the\n'**great god, the lord of eternity, the prince of everlastingness, the lord of two-fold\nstrength among the company of the gods; great god, lord of heaven, governor of the\ngods**'\" [budge-1904].\n\nThose are not the titles of a tolerated foreigner. They are the titles of a principal\ndeity, and Egypt gave them to an import.\n\n**Where he was worshipped.** \"The chief centre of his worship was at **Het-Reshp** in\nthe Delta, but it is very probable that he was specially worshipped at many small\nprovincial shrines on the **eastern frontier** of Egypt\" [budge-1904].\n\nA Syrian god with his own Delta town, and a scatter of shrines along the road into Asia.\n\n**In a Semitic triad.** On British Museum stele No. 191 he stands with\n[Min](min.md) and [Qetesh](qetesh.md), who is called \"Kent, lady of heaven\" — and Budge\nadmits he cannot tell which of the two gods is her husband and which her son\n[budge-1904].\n\n**Fire and lightning.** \"Reshpu is connected with the god who was known to the\nPhoenicians under the name of [*ršp*], and was, no doubt, a god of **burning and\ndestructive fire, and of the lightning**\" [budge-1904].\n\n**The name.** Budge weighs two readings: \"*Reshef*, i.e., '**lightning**',\" and\n\"*Rashshaf*, i.e., '**he who shoots out fire and lightning**'.\" He judges that \"the\nEgyptian transcription **Reshpu supports the first**, and from every point of view it\nseems to be the correct one\" [budge-1904].",
+    "What the texts say": "**He is armed the same way as Anat, and that is the tell.** Shield, spear, club — the\nidentical kit. Egypt's own fierce deities are dangerous *by nature*: a lioness, a cobra,\na disc sent out to burn. These two carry **equipment**, and they carry the same\nequipment, because they come from the same place.\n\n**The gazelle is the oldest thing about him.** Budge calls it \"a very ancient symbol of\nthe god\" and reads it as desert sovereignty. It is also the one element of his\nappearance that is neither Egyptian nor military — the crown is borrowed, the turban is\nhis own culture's dress, the weapons are a soldier's. The gazelle is what he brought\nthat is genuinely archaic.\n\n**Import, on the diagnostic.** Partly borrowed regalia: an Egyptian White Crown fitted\nover a Syrian turban. That is the signature of a deity **imported** and then\naccommodated, as against one **invented** to fill a gap, whose equipment is borrowed\nentirely (see [Iusaaset](iusaaset.md)).\n\n**Lightning is a coherent brief.** Fire, destruction, war, the desert. Compare\n[Set](set.md), Egypt's own god of the desert and disorder — the two are natural\ncounterparts, and Egypt paired Syrian gods with Set repeatedly ([Anat](anat.md) was\nmade his daughter; [Baal](baal.md) was written with Set's animal as a determinative).",
+    "Iconography": "A warrior. **Shield and spear in the left hand, club in the right.** White Crown over a\nturban, with a **gazelle's head** above the brow [budge-1904].",
+    "Cult and practice": "**Het-Reshp** in the Delta, and provincial shrines along the eastern frontier\n[budge-1904]. He appears on private stelae as well — BM 191 is one.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, ch. XVIII",
+      "attests": "Reshpu as a Syrian war god of wide popularity in Syria"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "the Egyptian titles: \"great god, the lord of eternity… governor of the gods\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "Het-Reshp in the Delta as his chief centre; provincial shrines on the eastern frontier"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same, BM stele No. 191",
+      "attests": "Reshpu with Min and Qetesh in a Semitic triad"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "the iconography: shield, spear, club; White Crown over a turban; gazelle's head above the forehead"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same, citing Lanzone",
+      "attests": "comparison with the Apollo Amyclaeus of the Greeks"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XVIII \"Foreign Gods\". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). **The chapter closes with several pages of frankly racial argument about pre-Islamic Arabs** — his period, not evidence. See [the Foreign Gods](../pages/the-foreign-gods.md).",
+    "`[muller-asien]` — W. M. Müller, *Asien und Europa*, cited by Budge at second hand. Public domain; not archived here.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Get BM stele No. 191.** Shared with [Qetesh](qetesh.md); the object would settle the triad and supply a dated context.",
+    "**Locate Het-Reshp.** A Delta town named for a Syrian god is a substantial fact about how far the import went, and the site is not identified here.",
+    "Test the *Reshef* / \"lightning\" reading against a Semitic lexicon. Budge chooses between two readings on the strength of the Egyptian transcription alone.",
+    "Assess Lanzone's Apollo Amyclaeus comparison, which Budge repeats without evaluating.",
+    "**Get the Ugaritic Resheph material.** As with [Anat](anat.md), the Ras Shamra texts are where this god is actually documented, and none of it is archived here.",
+    "Establish the date of entry into Egypt."
+  ],
+  "art_notes": [
+    "Historical plate: Budge's \"Reshpu\" illustration; BM stele No. 191.",
+    "New art: the **headdress in detail** — White Crown, turban wound at its base, gazelle head projecting forward above the brow. Three cultures stacked on one skull, which is the most legible thing about him."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "baal",
+  "display_name": "Baal",
+  "headword": "bꜥr",
+  "epithet": "the god a pharaoh compared himself to",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "foreign-god"
+  ],
+  "also_known_as": [
+    "**Bar**, Pa-Bar (Budge's transcriptions)",
+    "Hebrew *baʿal*. Budge calls him \"**the greatest of all the Syrian gods known to the Egyptians**\""
+  ],
+  "domains": [
+    "the mountain and the desert; war and battle; possibly the burning heat of the sun and the desert wind"
+  ],
+  "cult_centres": [
+    "the **Delta**, chiefly around **Tanis**, where a temple of the god existed"
+  ],
+  "iconography": "**unknown.** No form is recorded — but Egyptian scribes wrote his name with the **Set animal** as its determinative",
+  "related": [
+    "set",
+    "resheph",
+    "anat",
+    "astarte"
+  ],
+  "group": "the Foreign Gods",
+  "sections": {
+    "Overview": "Baal is the most important foreign god in Egypt and the one we can least picture.\n\nBudge: \"The greatest of all the Syrian gods known to the Egyptians was **Bar**, or\nPa-Bar, i.e., Baal… **Of his form and worship we know nothing**\" [budge-1904].\n\nWhat survives instead is how the Egyptians *classified* him — and how a pharaoh used\nhim.",
+    "Attestation history": "**What he was.** \"Bar appears to have been a god of the **mountain and the desert**, and\nhis worship was introduced into Egypt under the **XVIIIth Dynasty**. Like most of the\nSemitic gods and goddesses he was primarily a **god of war and battle**, and he may have\nbeen a personification of the burning and destroying heat of the sun and blazing desert\nwind\" [budge-1904].\n\n**Why Egypt respected him.** \"To the Egyptians of the Delta he soon became familiar, and\nas he was supposed to be **the god who supported their foes the Syrians in many a\nhard-fought battle** they regarded him with a certain awe and reverence\" [budge-1904].\n\nThat is an unusual sentence. The god of the enemy, taken seriously *because* he was the\nenemy's — not demonised, not dismissed. Awe and reverence.\n\n**Written with Set's animal.** \"The Egyptians placed after their transliterations of his\nname a **figure of the fabulous animal in which the god [Set](set.md) became\nincarnate**, and it is clear that they must have believed Bar and Set to have qualities\nand attributes in common\" [budge-1904].\n\nThe determinative is the classification. Egyptian scribes had to decide what *kind* of\nthing Baal was in order to write his name at all, and they filed him under Set.\n\n**A king compares himself to him.** \"**Rameses II** boasts in his triumphal inscriptions\nthat when he put on his panoply of war, and mounted his chariot, and set out to attack\nthe Kheta soldiery **he was like the god Bar**\" [budge-1904].\n\nBudge draws the conclusion: \"the king of Egypt was proud to compare himself to the\nmighty Syrian war-god.\"\n\n**A temple.** \"Bar was worshipped in the Delta, chiefly in the neighbourhood of\n**Tanis**, where Rameses II carried out such extensive building operations, and where a\n**temple of the god existed**\" [budge-1904].",
+    "What the texts say": "**A god with a temple and no picture.** This is the reverse of almost every other entry\nhere. Usually the corpus has iconography and no cult — a plate, a headdress, no shrine.\nBaal has a **temple at Tanis**, a royal comparison, and a Delta following, and **not one\nrecorded image**.\n\nThat absence may itself be Semitic. Northwest Semitic worship was considerably less\nimage-centred than Egyptian, and a god imported without a standard figure would leave\nexactly this trace. **Offered as a reading; no source here says it.**\n\n**The determinative is a judgement.** Egyptian writing cannot avoid categorising: every\nnoun takes a sign saying what class of thing it belongs to. Writing Baal's name required\nan Egyptian scribe to decide what he *was*, and the answer was **the Set animal** — the\ncreature of the desert, of storms, of disorder and force.\n\nSet is also the parent assigned to [Anat](anat.md), and the counterpart of\n[Resheph](resheph.md)'s desert brief. Egypt had a consistent filing system for Syrian\ngods, and Set was the folder.\n\n**Rameses II's boast is the most interesting political fact in the chapter.** He is\nattacking the Hittites, and he says that in doing so he is **like their region's own\ngreat god**. Not that his gods are stronger — that he himself resembles theirs.\n\nThat is a very different posture from suppression, and it fits Budge's framing of\nEgyptian practice: tolerant of the god, ruthless with the city that owned it.",
+    "Iconography": "**None recorded.** The only visual trace is the **Set animal** used as the determinative\nafter his name [budge-1904].",
+    "Cult and practice": "**Tanis**, in the Delta, with a temple, under Rameses II [budge-1904]. Nothing further\nis described.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, ch. XVIII",
+      "attests": "Bar/Baal as \"the greatest of all the Syrian gods known to the Egyptians\"; god of mountain and desert; introduced under the XVIIIth Dynasty"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "\"Of his form and worship we know nothing\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "regarded with awe as the god who supported the Syrians in battle"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "his name written with the Set animal as determinative"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "Rameses II's triumphal inscriptions: in his war panoply \"he was like the god Bar\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "a temple of the god at Tanis"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XVIII \"Foreign Gods\". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). **The chapter closes with several pages of frankly racial argument about pre-Islamic Arabs** — his period, not evidence. See [the Foreign Gods](../pages/the-foreign-gods.md).",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Get the Rameses II inscription.** Budge paraphrases the boast without quoting or citing it, and it is the best thing on this entry.",
+    "**Locate the Tanis temple** in an excavation report. A temple to a Syrian god in a royal Delta capital is a substantial fact and is asserted here without a reference.",
+    "**Test the no-image reading.** The suggestion that Baal's formlessness in Egypt reflects Semitic aniconism is this reference's inference, not Budge's.",
+    "Get the Ugaritic Baal cycle — as with [Anat](anat.md) and [Resheph](resheph.md), the god is properly documented at Ras Shamra and none of it is archived here.",
+    "Establish whether Baal-Sephon and the Ba'alath of Tchapuna, whom Budge mentions alongside, belong in this corpus or are Phoenician figures merely named in Egyptian sources.",
+    "Determine whether any Egyptian text describes Baal's appearance, or whether the silence is complete."
+  ],
+  "art_notes": [
+    "Historical plate: none exists; Budge reproduces no figure.",
+    "New art: **hold the slot, and hold it loudly.** This is the corpus's clearest case of a god with a cult and no recorded image. Drawing him would mean importing a Syrian stela type Egypt never used, and the honest illustration is the **Set-animal determinative** — the one thing Egyptians actually drew when they wrote his name."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "sekhemus",
+  "display_name": "Sekhemus",
+  "epithet": "the name of the Fourth Hour of the night",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "domains": [
+    "an **hour of the night**",
+    "personified; it \"**conducts the boat of the Sun-god**\""
+  ],
+  "cult_centres": [
+    "none — a division of time"
+  ],
+  "iconography": "not described in these sources",
+  "related": [
+    "ra",
+    "neb-t-usha",
+    "sokar",
+    "the Fourth Division",
+    "the Twelve Hours",
+    "the Names of the Hours"
+  ],
+  "sections": {
+    "Overview": "> **The Fourth Hour of the night, which is called Sekhemus**, conducts the boat of the\n> Sun-god through a region of a very different character from the earlier divisions.\n> [budge-1904]\n\n**The hour is the subject of the sentence.** It does not merely contain the journey; it\n*conducts* the boat — the same active sense as [Nebt-usha](neb-t-usha.md), the Eighth Hour,\nwho \"guideth this great god.\"\n\nThe region she conducts him into is the one the corpus already knows as the strangest in the\nbook: the descriptive text names the Circle **Ankhet-kheperu** and its pylon **Ament-sthau**,\nand the god \"performeth the designs of the gods who are therein **by means of his voice\nwithout seeing them**\" [budge-1904]. See [the Fourth Division](../pages/the-fourth-division.md),\nwhere the river stops and the boat crosses Seker's sand.\n\n> ### This name corrects a conclusion of this reference's own\n>\n> Batch 98 established that the Am-Tuat's gate/city/**hour** formula appears in **seven of the\n> twelve divisions** and that the First, Third, Fourth, Fifth and Sixth carry none — checked\n> at every chapter boundary in **both archived scans of the Am-Tuat** (C400).\n>\n> **That check was sound and the conclusion was stated too broadly.** It was true of the two\n> books tested. **This sentence is in a third book** — *The Gods of the Egyptians*, vol. I —\n> and it names the Fourth Hour (C414).\n>\n> **And the correction was itself too cautious.** Batch 106 searched all eighteen sources:\n> **all twelve hours are named**, consecutively, in the *Book of Gates* summary, where the\n> Fourth is **Urt-em-sekhemu-set** (C417). See [the Names of the Hours](../pages/the-names-of-the-hours.md).",
+    "Two names for one hour": "The Fourth Hour has **two attested names**, in two books:\n\n- ***Gods of the Egyptians* I** — **Sekhemus**\n- ***Book of Gates* II**, summary — **Urt-em-sekhemu-set**\n\n**Both contain *sekhem*.** Whether *Sekhemus* is a shortening of the longer name, a variant\ntradition, or Budge compressing his own source is **not settled here** — but the shared\nelement is strong enough that they are almost certainly one hour under two renderings.\n\nThe complete set of twelve is on [the Names of the Hours](../pages/the-names-of-the-hours.md).\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Book of the Underworld, p. 216",
+      "attests": "\"**The Fourth Hour of the night, which is called Sekhemus**, conducts the boat of the Sun-god\"; the Circle **Ankhet-kheperu**; the pylon **Ament-sthau**; the god working \"by means of his voice **without seeing them**\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived. **His summary of the Book of the Underworld here is not identical to his 1905 translation of the Am-Tuat** — this hour-name is in the summary and not in the translation, which is why it went unfound."
+  ],
+  "open_threads": [
+    "~~**Re-run the hour-name search across every archived book.**~~ **Done, batch 106.** All twelve found in the *Book of Gates* summary (C417).",
+    "**Is *Sekhemus* the same name as *Urt-em-sekhemu-set*?** Two books, two forms, one shared element. **Test before merging** (C336).",
+    "**Does *sekhem* mean \"power\" here?** *Sekhem* is one of the commonest Egyptian words for might, and *Sekhemus* would then be something like \"she of power.\" **Test against a lexicon** — the seven Am-Tuat hour-names are mostly clauses, and this one is short like Nebt-usha.",
+    "**Why does the summary carry a name the translation lacks?** Budge was working from the same material eleven years apart. **Either the 1905 translation drops it or the 1904 summary adds it from elsewhere**, and which one matters.",
+    "**\"By means of his voice without seeing them\"** belongs in the acoustic dossier — the corpus already tracks the Eighth Division's sealed Circles, catalogued by the sound they make."
+  ],
+  "art_notes": [
+    "Historical plate: the Fourth Division register.",
+    "New art: **none of her.** No appearance is attested. The hour is a name and a function."
+  ]
+}

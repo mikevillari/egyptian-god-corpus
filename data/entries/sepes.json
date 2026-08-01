@@ -1,0 +1,58 @@
+{
+  "slug": "sepes",
+  "display_name": "Sepes",
+  "epithet": "a seated mummy with a boomerang, and a tree",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "osiris",
+    "ra",
+    "neb-uast",
+    "the Seventh Division",
+    "master index"
+  ],
+  "sections": {
+    "Identified": "> **Group:** the figures of the **Seventh Division of the Tuat**, called **Thephet-Asar**\n> [budge-1905]. He opens the upper register:\n>\n> > **1. The god Shepes, in mummied form, seated**, and holding in his right hand **some\n> > curved object, which resembles a boomerang**.\n> > 2. The goddess **Atii**, with the head of a lioness, holding the symbol of \"life\" in her\n> > right hand and a sceptre in her left.\n> > 3. The uraeus **Ankhuithit**, with the head of a woman.\n\n**Budge spells him *Shepes*; the census carries *Sepes*.** The *s*/*sh* difference is\nordinary in nineteenth-century transliteration and is not treated as evidence of two beings.\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry — but note that\nhe gets **more** description than most roster members: a **posture** (seated), a **form**\n(mummied), and **an object in a named hand**.",
+    "The boomerang": "The object is the interesting part, and Budge does not identify it — he describes its\n*shape*: \"**some curved object, which resembles a boomerang**.\"\n\nThat hedge is worth keeping exactly as written (C340, C377). A throwing-stick is a real\nEgyptian implement, used in fowling and carried by figures in tomb scenes; it is also a\nweapon. **A seated mummy holding one is not a combination this corpus has met elsewhere**,\nand Budge's refusal to name it is more useful than a confident guess would have been.",
+    "The Tree is his — read at last": "The *Book of the Dead* index carried \"**Tree of Sepes**, 608,\" and this entry recorded it as\npossibly a separate thing entirely. **The page has now been read, and it settles the\nownership.**\n\nFrom the **Papyrus of Nu**, in a chapter of self-identifications:\n\n> Let my speech of yesterday be given [unto me]. I come daily. I have come forth from the god\n> of creation. **I am Sepes coming forth from his Tree**, and I am **Nun** coming forth from\n> his might. I am the lord of the *ureret* crown… the god **Neheb-kau**. I am **Tesher** who\n> avengeth his Eye. **I died yesterday but I come to-day.** [budge-1901v3]\n\n**So it is not a tree called Sepes. It is Sepes' tree, and he comes out of it.**\n\nThe formula is the standard Book of the Dead move — the dead man claims to *be* a series of\ngods in turn, and each clause is a small myth in compressed form. **\"I am Sepes coming forth\nfrom his Tree\"** is one of them, sitting between Nun emerging from his own might and the\ndeclaration that closes the run: *I died yesterday but I come to-day.*\n\n**Whether this Sepes is the seated mummy of the Seventh Division remains open.** One is a\nfigure in a register holding a curved object; the other is a god who emerges from a tree in an\nidentification-spell. **The string is the same and nothing else is** (C336, C379). What has\nchanged is that the *tree* is no longer a loose end: it belongs to a god of this name,\nwhichever god that is.\n\n**Coming forth from a tree** is worth marking on its own. The corpus has a **persea** at the\nMnevis story, an **acacia of Anu** in the Book of Breathings, and now a god who emerges from\nhis own tree — **and no page collecting them.**\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat* I, **Seventh Division (Thephet-Asar)**, pp. 147–148",
+      "attests": "**Shepes**, no. 1 of the upper register: **mummied, seated**, holding \"some curved object, which resembles a **boomerang**\"; beside him **Atii** (lioness-headed) and the woman-headed uraeus **Ankhuithit**"
+    },
+    {
+      "source": "[budge-1906]",
+      "locus": "*Egyptian Heaven and Hell* I",
+      "attests": "the same passage in a second scan"
+    },
+    {
+      "source": "[budge-1901v3]",
+      "locus": "*Book of the Dead* III, index",
+      "attests": "\"**Tree of Sepes**, 608\" — **a different thing, unread**"
+    }
+  ],
+  "sources": [
+    "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I. Public domain, archived.",
+    "`[budge-1906]` — Budge, *The Egyptian Heaven and Hell* (1906), vol. I, alternative scan. Public domain, archived.",
+    "`[budge-1901v3]` — Budge, *The Book of the Dead* III (1901). Public domain, archived. **Index only** — the page carrying the Tree of Sepes has not been read."
+  ],
+  "open_threads": [
+    "~~**Read BD III page 608.**~~ **Done 2026-07-30.** The Tree belongs to Sepes; he comes forth from it. **It did not decide whether the two Sepes are one** — that is still open.",
+    "**Is the Seventh Division mummy the same god?** A seated figure with a curved object versus a god emerging from a tree. **Compare the hieroglyphs**; Budge prints both.",
+    "**The trees.** A persea, the acacia of Anu, and Sepes' tree. **Three named sacred trees in the archive and no page for them.**",
+    "**What is the curved object?** Budge declines to name it. Look for the same implement elsewhere in the Am-Tuat registers, and for throwing-sticks in the archive generally.",
+    "**A seated mummy holding a weapon** is a strange figure. Mummies in these books are usually inert; this one is equipped. **Check whether other mummied figures hold objects** — [seta-ta](seta-ta.md) and Nenuerbesta in the Fourth are mummies and Budge describes them holding nothing.",
+    "**Atii** and **Ankhuithit** are not in the census (C397), and both are describable — a lioness-headed goddess and a **woman-headed uraeus**.",
+    "***Shepes*** is also an ordinary word (roughly \"noble, august\"). **Test it as an epithet before treating it as a name** — trap form 3."
+  ],
+  "art_notes": [
+    "Historical plate: the Seventh Division upper register.",
+    "New art: **the seated mummy with the curved object** — it is fully specified and genuinely odd, which is the best combination this corpus gets. **Draw the object as the source describes it**, curved and boomerang-*like*, without resolving what it is."
+  ]
+}

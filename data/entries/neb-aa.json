@@ -1,0 +1,53 @@
+{
+  "slug": "neb-aa",
+  "display_name": "Neb-Aa",
+  "epithet": "third of the twelve who praise Ra at dawn",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "ra",
+    "osiris",
+    "apophis",
+    "neb-ankh",
+    "the Twelfth Division",
+    "master index"
+  ],
+  "sections": {
+    "Identified": "> **Group:** **the twelve gods who praise Ra at dawn**, in the **Twelfth Division** of the\n> Am-Tuat, called **Then-neteru** [budge-1906]. Budge: \"Twelve gods, **each of whom stands\n> upright, and has both hands raised in adoration** before him; their names are:\"\n>\n> > **1. Neb-ankh · 2. Hr… · 3. Neb-Aa · 4. Neb-Tuat · 5. Netchem-ab · 6–8. …Unnu ·\n> > 9. Sensaht · 10. Ma-tepu-neteru · 11. Thes-tepu-neteru · 12. Hekenu**\n>\n> And the text: \"Those who are in this picture **sing praises unto this great god from\n> dawn**, when he taketh…\"\n\n**Twelve figures standing upright with both hands raised**, in the last hour of the night —\nthe division where the sun is reborn. The register immediately before them is described as\ngods whose \"work upon the earth is to **drive away those who are in the darkness by the\nflames of their uraei**… and they guide Ra along, and they **smite Apep** for him in the sky\"\n[budge-1906].\n\n**So the Twelfth has both jobs in adjacent registers: fighting, and then applauding.**\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry. **Found by\nlocating the name and reading the register** (C393).\n\n> ### Not the Am-Tuat's only *Neb-aa*\n>\n> The census also carries **`neb-aatti`**-adjacent material: the **Ninth Division** has a\n> **Neb-aatti** among the nine gods under *Heru-her-she-tuati*. **The two are not merged**\n> — one letter and three divisions apart (C336).\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1906]",
+      "locus": "*Egyptian Heaven and Hell* I, **Twelfth Division (Then-neteru)**, pp. 268–269",
+      "attests": "**Neb-Aa**, third of twelve gods \"**each of whom stands upright, and has both hands raised in adoration**\"; the full roster; \"they **sing praises unto this great god from dawn**\""
+    },
+    {
+      "source": "[budge-1906]",
+      "locus": "*ibid.*, the preceding register",
+      "attests": "gods who \"drive away those who are in the darkness by **the flames of their uraei**… and they **smite Apep** for him in the sky\""
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat* I",
+      "attests": "the same division in the parallel scan"
+    }
+  ],
+  "sources": [
+    "`[budge-1906]` — Budge, *The Egyptian Heaven and Hell* (1906), vol. I, alternative scan. Public domain, archived. **The OCR of this roster is damaged** — positions 2, 6, 7 and 8 are partly or wholly lost, and Budge's own caption (\"Six gods who praise Ra at dawn\") does not match his count of twelve.",
+    "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I. Public domain, archived."
+  ],
+  "open_threads": [
+    "**Twelve or six?** Budge's running text says **twelve gods**; the plate caption on the same page says \"**Six gods who praise Ra at dawn**.\" **One of them is wrong and the entry does not choose.** A cleaner scan would settle it.",
+    "**Recover the lost names** — positions 2 and 6–8 are damaged. **Ma-tepu-neteru** and **Thes-tepu-neteru** are a matched pair (\"who *make* the heads of the gods\" / \"who *raise* the heads of the gods\"?) and worth translating.",
+    "**None of the other eleven is in the census** except **Neb-ankh** — see below.",
+    "**Is this the same Neb-aa as the Ninth Division's Neb-aatti?** One letter apart. **Do not merge without the hieroglyphs.**"
+  ],
+  "art_notes": [
+    "Historical plate: the Twelfth Division register — **twelve upright figures, both arms raised**. It is the most uniform composition in the book and it is the last thing before sunrise.",
+    "New art: **the set.** A single adoring figure is generic; twelve identical ones at dawn is the idea."
+  ]
+}

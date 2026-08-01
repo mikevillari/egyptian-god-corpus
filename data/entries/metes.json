@@ -1,0 +1,48 @@
+{
+  "slug": "metes",
+  "display_name": "Metes",
+  "epithet": "a name in Budge's index and nowhere else",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "uncertain",
+  "also_known_as": [
+    "none recorded"
+  ],
+  "domains": [
+    "unknown"
+  ],
+  "cult_centres": [
+    "none identified"
+  ],
+  "iconography": "not described",
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "What the archive holds": "**Metes** appears in Budge's index at **i. 200**, between *Meteni* and *Methra*\n[budge-1904]. The indexed page has not been read.\n\n**2026-07-30 — two of the index neighbours have been found in a primary text, and\nthey are doors.** *Metes-mau-at* and *Metes-en-neheh* are the second and third\ndoors of the **Re-stau** corridor in the **Fourth Division** of the Am-Tuat, and\nthe first door of that corridor, *Mates-sma-ta*, is the same element under a vowel\nvariant [budge-1905]. See [the Fourth Division](../pages/the-fourth-division.md).\n\nThis does not settle what stands at i. 200, which is still unread. What it does\nestablish is that ***Metes-* is a door-name formula in the Am-Tuat**, which makes\na standalone deity called Metes substantially less likely. The likeliest reading\nis that the index has caught **the first element of a compound door name** and\nlisted it as though it were a name in its own right — the epithet trap (C290) in a\nnew form.\n\nThat is the entire holding: **one index line**. Not a passage, not a list entry —\na pointer to a page.\n\nThe surrounding index neighbourhood is dense with Tuat beings of similar\ncharacter — *Metchet-at*, *Metchet-nebt-Tuatiu*, *Metes-mauat*, *Metes-neheh*,\n*Metes-sen* — which suggests Metes belongs to that class, but suggestion is not\nattestation and the entry does not grade on it.",
+    "Why the grade is ○ name-only": "An index entry establishes that Budge encountered the name and thought it worth\nindexing. It establishes nothing else.\n\n**The one thing worth doing here is cheap and has not been done**: read page 200\nof *Gods of the Egyptians* vol. I. That would either promote this entry or turn\nit into a searched-not-found.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, index",
+      "attests": "**Metes, i. 200** — the name, indexed"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat* I, Fourth Division, pp. 64–65",
+      "attests": "**Metes-mau-at** and **Metes-en-neheh** as doors on the Re-stau corridor; *Mates-sma-ta* as a variant of the same element"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived."
+  ],
+  "open_threads": [
+    "**Read p. 200.** The single cheapest open thread on any page in this reference.",
+    "Establish whether Metes belongs with **Metes-mauat** and **Metes-neheh**, indexed nearby, or is unrelated."
+  ],
+  "art_notes": [
+    "**Hold.** Nothing is known."
+  ]
+}

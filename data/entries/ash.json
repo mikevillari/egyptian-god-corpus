@@ -1,0 +1,29 @@
+{
+  "slug": "ash",
+  "display_name": "Ash",
+  "epithet": "not an Egyptian deity (census-mislink)",
+  "grade": "audit",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "census-mislink"
+  ],
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "Why this entry exists": "The census carries this name, and the census is a list of **Egyptian deities**.\nThis is an Amazigh (Berber) sky god.\n\nThe census link resolves to *\"**Ash or Yuc** (Tamazight: ⵢⵓⵛ)… was an **Amazigh** sky god\"* — North African, not Egyptian.\n\n**But the name may still be legitimate**, like `sed` before it (C178). Egypt had an **Ash**, god of the Libyan desert and the oases, attested from the Early Dynastic period. So the *link* is rejected here and the **name stays in the research queue**; only the article is wrong.",
+    "Why it survived so long": "This name sat in the **`common-word` tier** — the class where a search score is\nmeaningless because the name is also an ordinary word. `ash` scored hits in\nthe archive, but every one is the English or Egyptian common noun, not a god.\n\nThat tier was created (C143) precisely because counting could not triage it, and\nit required reading. It was then deferred for eight batches while\nbetter-scoring work kept appearing. **This is what was sitting in it.**",
+    "What was searched": "All 16 archived sources, 2026-07-30. Any hits are coincidental matches on ordinary\nwords.\n\n---"
+  },
+  "sources": [
+    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; **the origin of this error.**"
+  ],
+  "open_threads": [
+    "**The name `ash` stays in the research queue.** Egyptian Ash, god of the Libyan desert and the oases, is a real deity; only this census link is rejected.",
+    "Determine whether the underlying aggregate list held a genuine Egyptian name here that link-resolution lost, or whether the name was spurious from the start."
+  ],
+  "art_notes": [
+    "**Hold.** There is nothing to depict."
+  ]
+}

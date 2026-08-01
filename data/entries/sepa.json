@@ -1,0 +1,65 @@
+{
+  "slug": "sepa",
+  "display_name": "Sepa",
+  "epithet": "the lord the seven Shining Ones follow",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "the census glosses him \"a centipede god who protected people from snake bites\" — **unattested here**"
+  ],
+  "domains": [
+    "not stated; he is named only as **the lord of a following**"
+  ],
+  "cult_centres": [
+    "not stated"
+  ],
+  "iconography": "not described in these sources",
+  "related": [
+    "anubis",
+    "osiris",
+    "thoth",
+    "sobek",
+    "the epithet trap",
+    "master index"
+  ],
+  "sections": {
+    "Overview": "He appears in **chapter XVII** of the Book of the Dead — the chapter that keeps stopping to\nexplain itself — inside a plea to the gods who erase sin:\n\n> Destroy ye all the faults which are within me, **even as ye did for the seven Shining Ones\n> who are among the followers of their lord Sepa.** **Anubis appointed their place** on the\n> day [when was said], \"Come therefore thither.\" [budge-1895]\n\n**He is a lord with a following, and the following is seven.** The dead man's argument is\nprecedent: *you cleaned them, so clean me.* Sepa is named only as the one they belong to.\n\n**Anubis assigns their place**, which puts the group inside the funerary machinery rather\nthan outside it — someone had authority over where these seven stood, and it was not Sepa.",
+    "What the chapter does not do": "Chapter XVII glosses almost everything it says. It asks *\"What then is this?\"* immediately\nafterwards and identifies the lords of right and truth as **Thoth and Astes**, the holy ones\nbehind Osiris as the **four sons of Horus**, and the followers of Hetep-se-khus as **Sebek in\nthe waters** [budge-1895].\n\n**It never glosses Sepa.** The one figure in the passage a reader would most need explained is\nthe one the commentary walks past.",
+    "The centipede": "The census calls him a centipede god who protected against snakebite. That is the standard\nmodern identification — *spꜣ*, the centipede, a real Egyptian deity associated with Heliopolis\nand with venom.\n\n**Nothing in this archive says so.** No centipede, no snakebite, no Heliopolis. The eight hits\ngive a lord, seven followers, and Anubis. **The identification is very likely right and it is\nnot attested here**, which is the whole distinction this reference exists to keep.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, **BD ch. XVII**, lines 86–88",
+      "attests": "\"the **seven Shining Ones** who are among the followers of **their lord Sepa**\"; **Anubis appointed their place**"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*ibid.*, the interlinear transliteration",
+      "attests": "the same clause word by word — *aakhu VII apu amiu-khet en neb-sen **Sepa***"
+    },
+    {
+      "source": "[budge-1901v3]",
+      "locus": "*Book of the Dead* III, index",
+      "attests": "\"**Sepa, 100**\" — **a numbered page, unread**"
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Papyrus of Ani*. Public domain, archived. Carries the clause **twice**, in translation and in transliteration, which is why the reading is secure even though the name appears once.",
+    "`[budge-1901v3]` — Budge, *The Book of the Dead* III (1901). Public domain, archived. **Page 100 is unread.**"
+  ],
+  "open_threads": [
+    "**Read BD III p. 100.** A numbered page in an archived volume. **The cheapest outstanding",
+    "**Who are the seven Shining Ones?** *Aakhu* — the transfigured dead. **Seven of them, as a",
+    "**Why does Anubis appoint their place and not Sepa?** The sentence gives Sepa possession and",
+    "**Test the centipede.** A lexicon would confirm *spꜣ* and settle whether the census's gloss",
+    "**Re-run the other C169-style dismissals.** If one false-positive note concealed a real god,",
+    "**the others should be checked rather than trusted** — that is the finding here, and it is"
+  ],
+  "art_notes": [
+    "Historical plate: **none known.**",
+    "New art: **not yet.** The centipede is the obvious image and it is exactly what is"
+  ]
+}

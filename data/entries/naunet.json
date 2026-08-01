@@ -1,0 +1,71 @@
+{
+  "slug": "naunet",
+  "display_name": "Naunet",
+  "headword": "nwnt",
+  "epithet": "the primeval mother, and a name collision",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Ogdoad",
+  "chips": [
+    "attested-in-pair"
+  ],
+  "also_known_as": [
+    "Budge transliterates her **Nut** — the same spelling he uses for the sky goddess. Nunet, Naunet in modern usage"
+  ],
+  "domains": [
+    "the primeval water as mother; the female counterpart of Nu"
+  ],
+  "cult_centres": [
+    "Khemennu / Hermopolis, as second of the Ogdoad"
+  ],
+  "iconography": "a woman; or with the head of a **uraeus surmounted by a disk**; or with the head of a **cat**",
+  "related": [
+    "nu",
+    "nut",
+    "hathor",
+    "mut",
+    "neith"
+  ],
+  "group": "the Ogdoad of Hermopolis",
+  "sections": {
+    "Overview": "Naunet is the primeval water considered as a mother rather than as an abyss —\nthe female half of the first pair of the Ogdoad, and the counterpart of\n[nu](nu.md).\n\nShe also presents this corpus with its cleanest naming hazard. **Budge\ntransliterates her as *Nut*, which is exactly how he transliterates the sky\ngoddess.** Two entirely different deities, one spelling, in the same two\nvolumes. Modern Egyptology separates them as Naunet and Nut; a reader working\ndirectly from Budge has nothing to separate them by except context.",
+    "Attestation history": "She is named as second of the eight gods of Khemennu: \"Nu, Nut, Hehu, Hehut,\nKekui, Kekuit, Kerh, and Kerhet\" [budge-1904].\n\nBudge gives her a single short treatment, and its brevity is itself the finding:\n\"Of Nut, the female counterpart of Nu, **little need be said here**, except that\nshe was regarded as the primeval mother, with whom in later dynastic times were\nidentified several goddesses, e.g., Hathor, Mut, Nit, or Neith, and whose\nattributes were assigned to them\" [budge-1904].",
+    "What the texts say": "**She is a source that later goddesses drew on.** The one substantive claim is\nthat Hathor, Mut and Neith took over her attributes. That makes Naunet less a\nfigure with a career than a reservoir — a set of qualities about primeval\nmotherhood that got distributed to goddesses who had cults.\n\n**Whether she existed independently is contested.** Maspero held that the four\nfemale members of the Ogdoad were \"gods formed according to the laws of\ngrammar\" — invented to give the four male gods counterparts [budge-1904]. Budge\ndisagreed. The dispute is set out on the [group page](../pages/the-ogdoad-of-hermopolis.md);\nit applies to Naunet more sharply than to the others, because she is the one\nwhose name is most transparently the masculine name with a feminine ending.",
+    "Iconography": "Human form; or **uraeus-headed with a disk above**; or **cat-headed**\n[budge-1904]. The cat head is the standard female-Ogdoad marker, against the\nfrog and serpent heads of the males.",
+    "Cult and practice": "None recorded in the sources here.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, paut of Hermopolis",
+      "attests": "Naunet (as *Nut*) second of the eight gods of Khemennu"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the first pair",
+      "attests": "the primeval mother; attributes later assigned to Hathor, Mut and Neith"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Lanzone",
+      "attests": "uraeus-and-disk head; cat head"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.",
+    "`[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.",
+    "`[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here."
+  ],
+  "open_threads": [
+    "**The *Nut* / *Nut* collision needs a standing note in `05-TRANSLITERATION.md`.** Budge uses one spelling for two unrelated goddesses. Any automated extraction from his text will conflate them, and this corpus does automated extraction.",
+    "Find an attestation of Naunet **outside an Ogdoad list**. If there is none, Maspero's grammatical-artefact argument gains considerably and the entry should say so.",
+    "Establish which of Hathor, Mut and Neith actually absorb her attributes, with texts. Budge asserts the transfer without demonstrating it.",
+    "Verify the *nwnt* form against a modern lexicon."
+  ],
+  "art_notes": [
+    "Historical plate: the Ogdoad relief showing paired frog- and cat-headed figures.",
+    "New art: **hold this slot.** Until it is settled whether she is a figure or a grammatical shadow of Nu, a confident portrait would decide the question the entry says is open. If art is made, the cat-headed form over dark water, deliberately half-resolved."
+  ]
+}

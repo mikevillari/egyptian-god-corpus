@@ -1,0 +1,14 @@
+{
+  "slug": "neheb-kau",
+  "display_name": "Neheb-kau",
+  "epithet": "see Nehebkau",
+  "grade": "duplicate",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "related": [
+    "nehebkau"
+  ],
+  "sections": {
+    "This is not a separate deity": "`neheb-kau` and `nehebkau` are the same name. The census carried the name both hyphenated and solid. The researched entry is the solid one.\n\nKept rather than deleted so the census roster stays complete and so the variant\nspelling lands somewhere truthful. Found by `scripts/check-duplicates.py`; see\nfindings C129–C131."
+  }
+}

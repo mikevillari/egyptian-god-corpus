@@ -1,0 +1,29 @@
+{
+  "slug": "metni",
+  "display_name": "Metni",
+  "epithet": "searched, and the hit is the word for “deed”",
+  "grade": "stub",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "searched-not-found"
+  ],
+  "related": [
+    "maat",
+    "thoth",
+    "master index"
+  ],
+  "sections": {
+    "What the census claims": "> A Hippopotamus god of evil",
+    "What was searched, and what was found": "**Searched 2026-07-30** — the name and its generated Budge-era variants, whole-word and\nhyphen-insensitive, against all 18 archived sources. **One hit, and it is a common noun.**\n\nBudge, on the judgment of the dead: the judgment \"consisted in the **'weighing of words,'**\n*utcha **metn***, that is to say, the weighing of actions, **for the word *metu* means 'deed,\naction,' as much as 'word'**\" — and he compares the Hebrew *dābhār* [budge-1904].\n\nSo *metn* / *metu* is **vocabulary at the centre of the Egyptian idea of judgment**: the thing\nweighed against the feather is a *word* that is also a *deed*. That is worth knowing, and it is\nnot a deity.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.",
+    "Why this is not graded higher": "The grade stays **☐** because nothing is attested. The **searched-not-found** chip records that\nthe search happened and produced a result.",
+    "What would recover it": "**Leitz, *LGG*** — named as a fallback, not a lead. Nothing archived here points at a god of\nthis name.\n\n---"
+  },
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* I, on the weighing of words. Archived."
+  ],
+  "open_threads": [
+    "Check **LGG** for *Metni* as a divine name or epithet.",
+    "The *metu* = \"word/deed\" equation belongs on [maat](maat.md) — the balance weighs an utterance"
+  ]
+}

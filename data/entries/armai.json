@@ -1,0 +1,72 @@
+{
+  "slug": "armai",
+  "display_name": "Armai",
+  "epithet": "sixth hour, and the eighteenth finger",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Late Period",
+  "chips": [
+    "not-on-census",
+    "name-unstable"
+  ],
+  "also_known_as": [
+    "**Armai** (hours list), **Armaiu** (rota table), **Armaua** (cubit list) — three spellings in one chapter of one book"
+  ],
+  "domains": [
+    "the sixth hour of the day and of the night; the eighteenth finger-breadth of the royal cubit"
+  ],
+  "cult_centres": [
+    "none — a calendrical and metrological deity"
+  ],
+  "iconography": "none recorded",
+  "related": [
+    "heq",
+    "maa-tef-f",
+    "osiris"
+  ],
+  "group": "the Hours of the Day and Night",
+  "sections": {
+    "Overview": "Armai holds the **sixth hour** — midday, and midnight, since the same twelve gods\nserve both.\n\nHe is also the **eighteenth finger-breadth of the royal cubit** [budge-1904].\n\nAnd Budge spells him three different ways within a single chapter: *Armai* in the\nhours list, *Armaiu* in the rota table on the following page, and *Armaua* in the\ncubit list a few pages earlier. All three describe the same position in the same\nsequence.",
+    "Attestation history": "**The twelve.** Budge's list of the gods and goddesses of the hours of the day\n[budge-1904]:\n\n| Hour | God | | Hour | God |\n|---|---|---|---|---|\n| 1 | [Imsety](imsety.md) (Amseth) | | 7 | [Maa-tef-f](maa-tef-f.md) |\n| 2 | [Hapy](hapy.md) (Hap) | | 8 | [Ar-ren-f-tchesef](ar-ren-f-tchesef.md) |\n| 3 | [Duamutef](duamutef.md) (Tua-mat-f) | | 9 | [Hentch-hentch](hentch-hentch.md) |\n| 4 | [Qebehsenuef](qebehsenuef.md) | | 10 | [Qet](qet.md) |\n| 5 | [Heq](heq.md) | | 11 | [An-erta-nef-nebat](an-erta-nef-nebat.md) |\n| 6 | [Armai](armai.md) | | 12 | [Matchet](matchet.md) |\n\n**And the night is the same twelve.** Budge: \"The deities of the hours of the night\nare **the same as those of the hours of the day**, and their names follow each other\nin the order in which they occur as gods of the hours of the day\" [budge-1904].\n\n**The rota.** Budge also prints a table of the gods who watch \"before and behind\nOsiris-Serapis\" through the twelve hours, and it is a **shift rotation**: each god\nstands *behind* Osiris for one hour, then *before* him for the next [budge-1904].\n\nThis god is **behind Osiris in hour 6** and **before Osiris in hour 7**.\n\n**The cubit.** \"18. Armaua\" in the list of the twenty-eight finger-breadths\n[budge-1904] — immediately after [Heq](heq.md) at 17 and before\n[Maa-tef-f](maa-tef-f.md) at 19, matching their hour order exactly.",
+    "What the texts say": "**Midday and midnight are the same god.** Because the night hours repeat the day\nhours in order, the sixth hour of the day and the sixth hour of the night have the\nsame deity. Noon and midnight — the two extremes of the daily cycle — are held by one\nfigure.\n\nWhether the Egyptians intended that symmetry or simply reused a list is not\nanswerable from the sources here, and the entry does not assume.\n\n**Three spellings in one chapter.** This is the same failure already recorded for\n[Ut-metu](ut-metu.md), who is *Hetch-met* in Budge's other volume. Here it happens\nthree times inside a handful of pages, which suggests Budge was transcribing from\nseveral different tables without normalising them — useful to know, because it means\nhis lists may preserve genuine variants rather than errors.",
+    "Iconography": "**None recorded.**",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §V, p. 294",
+      "attests": "Armai as god of the sixth hour of the day"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §VI, p. 294",
+      "attests": "the same twelve serve the hours of the night"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §VII, p. 295",
+      "attests": "Armaiu behind Osiris in hour 6, before Osiris in hour 7"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §I, p. 291",
+      "attests": "Armaua as the eighteenth finger-breadth of the royal cubit"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XIX \"Miscellaneous Gods\", §V (hours of the day, p. 294), §VI (hours of the night, p. 294) and §VII (the watch before and behind Osiris-Serapis, p. 295). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); these are name-lists and tables, which is transcription rather than interpretation.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Settle the spelling** across Budge's three lists, and establish whether the variation is his or his sources'.",
+    "Identify the manuscript behind the hour-lists.",
+    "Test whether the noon/midnight identity is deliberate.",
+    "Determine whether the fingers 17–20 sequence is a shared source or a real link."
+  ],
+  "art_notes": [
+    "Historical plate: a marked cubit rod.",
+    "New art: hold the slot, as for the whole group."
+  ]
+}

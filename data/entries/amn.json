@@ -1,0 +1,29 @@
+{
+  "slug": "amn",
+  "display_name": "Amn",
+  "epithet": "not a deity (census mislink)",
+  "grade": "audit",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "chips": [
+    "census-mislink"
+  ],
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "Why this entry exists": "The census carries this name, and the census is a list of **deities**. This is\na disambiguation page.\n\nThe census link resolves to **\"Amn or AMN may refer to:\"** — a Wikipedia disambiguation page, not an article about a deity.",
+    "How it got here": "The census was built by taking an aggregate list of Egyptian deity names and\nfollowing each to its Wikipedia article. Where a name is ambiguous, that\nresolution silently lands on the wrong page — and the pipeline recorded the\nresult as though it described a god.\n\nThe corpus already tracks these as a **`mislinked`** tier, so the failure was\nknown in aggregate. What was not known is that some of them are not merely\nmislinked but **not Egyptian at all**. This entry records the specific case.\n\nKept rather than deleted so the roster stays complete and so the error is\nvisible rather than quietly removed. See finding C174.",
+    "What was searched": "The archived sources were searched for this name on 2026-07-29. Any hits are\ncoincidental matches on ordinary words, not attestations.\n\n---"
+  },
+  "sources": [
+    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; **the origin of this error.**"
+  ],
+  "open_threads": [
+    "Audit the whole **`mislinked`** tier (14 names) the same way. If three of the first handful examined are non-Egyptian, others will be.",
+    "Determine whether the underlying aggregate list actually contained an Egyptian name here that the link-resolution step lost, or whether the name was spurious from the start. These are different failures and only the second means the name should go."
+  ],
+  "art_notes": [
+    "**Hold.** There is nothing to depict."
+  ]
+}

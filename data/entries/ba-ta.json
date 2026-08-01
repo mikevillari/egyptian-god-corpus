@@ -1,0 +1,14 @@
+{
+  "slug": "ba-ta",
+  "display_name": "Ba-ta",
+  "epithet": "see Bata",
+  "grade": "duplicate",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "related": [
+    "bata"
+  ],
+  "sections": {
+    "This is not a separate deity": "Two writings of the same name. `bata` carries the census description — \"an Egyptian bull-god of the New Kingdom, who represents together with his brother Anubis the 17th Upper Egyptian nome\" — and `ba-ta` carries none; both scored the same 18 hits on the same Breasted passage.\n\nThe researched entry is **[bata](bata.md)**. This page is kept rather than\ndeleted so the census roster stays complete and the variant spelling lands\nsomewhere truthful.\n\nFound by `scripts/check-duplicates.py`, which since batch 41 reports **candidate\npairs** rather than whole consonant-skeleton buckets, and warns as soon as two\nsides are *queued* for research rather than waiting until one has been written."
+  }
+}

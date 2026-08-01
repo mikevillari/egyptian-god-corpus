@@ -1,0 +1,25 @@
+{
+  "slug": "urit",
+  "display_name": "Urit",
+  "epithet": "a place, not a deity",
+  "grade": "audit",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "census-mislink"
+  ],
+  "related": [
+    "the Assessors of Maat",
+    "master index"
+  ],
+  "sections": {
+    "Why this entry exists": "**Urit is a place.** In the Negative Confession the assessors are each introduced\nby where they come from, and one of them reads: *\"Hail, thou who orderest speech,\n**who comest forth from Urit**, I have not been a man of anger\"* [budge-1901].\n\nThe construction is identical to its neighbours — \"who comest forth from the Lake\nof Kaui\", \"from the city of Unes\", \"from the Lake of Heqat\". Urit is the\n**locality**, not the assessor standing in it, and the assessor there is\nunnamed.",
+    "How it got here": "The census was assembled from an aggregate name list. Chapter 125 of the Book of\nthe Dead names forty-two assessors *and* forty-two places, in alternating\nposition, and a list-builder scraping divine names from that chapter will pick up\nboth. **Some fraction of the thin tier is Egyptian toponyms**, not gods.\n\nThat is a distinct failure from the ones catalogued in C174 — the census link is\nnot wrong, the *category* is. See finding C180.\n\n---"
+  },
+  "sources": [
+    "`[budge-1901]` — Budge, *Book of the Dead* ch. 125, the Negative Confession. Public domain, archived."
+  ],
+  "open_threads": [
+    "**Sweep BD 125 for other toponyms that entered the census as gods.** The chapter alternates names and places throughout, so if one got through, others will have. Cross-check the forty-two place names against the `thin` and `no article` tiers."
+  ]
+}

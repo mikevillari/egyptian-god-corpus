@@ -1,0 +1,47 @@
+{
+  "slug": "huntheth",
+  "display_name": "Huntheth",
+  "epithet": "third of the four lioness-headed goddesses of the Tenth Division",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "the Tenth Division",
+    "usit",
+    "themath",
+    "horus",
+    "sekhmet",
+    "master index"
+  ],
+  "sections": {
+    "What is claimed": "The census carries this name with the following description, taken verbatim\nfrom the aggregate list it was extracted from:\n\n> A Lioness goddess\n\nSource grading in that list: **Minor deities / Goddesses**.\n\n**And for once the aggregate list is exactly right.** She is lioness-headed, and the\narchive says so — which is worth recording, because the corpus has spent many batches\nfinding census descriptions that were unattested, unconfirmable, or wrong. This one lands.",
+    "Identified": "> **Group:** **the eight goddesses of the Tenth Division** of the Am-Tuat — **third of the\n> four lioness-headed**. Budge's set: **Sekhet, Menkert, Huntheth, Usrit** (lioness-headed);\n> **Abet-neteru-s, Arit-Tatheth, Ahat, Themath-ermen (?)** (woman-headed) [budge-1905]. The\n> eight are described in one clause: they are \"the goddesses who make the **reckoning of his\n> Eye for Horus**.\"\n>\n> Under the **companies rule** (C246) this is a pointer rather than an entry: the source\n> names the member and describes only the set she belongs to. See\n> [the Tenth Division](../pages/the-tenth-division.md).\n\nHer two sisters in the same rank of eight — [usit](usit.md) and [themath](themath.md) —\nwere closed the same day and from the same passage. **Three census stubs, one paragraph**\n(C362).\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat*, Tenth Division, pp. 219–221",
+      "attests": "**Huntheth**, third of the lioness-headed four; the ape-god **Af(?)-ermen-maat-f**; the serpent holding the **utchat**; \"the goddesses who make the reckoning of his Eye for Horus\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, the Tenth Hour, p. 248",
+      "attests": "the same eight, **Huntheth** spelled identically in both books"
+    }
+  ],
+  "sources": [
+    "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I. Public domain, archived.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived. **Unlike Usrit/Usit and Themath, her name is spelled the same in both** — which is why triage could find her and not them."
+  ],
+  "open_threads": [
+    "**The lioness head.** Four lioness-headed goddesses in one register, the first of them named **Sekhet** — which is Budge's spelling of Sekhmet. Establish whether the rank is four aspects of one lioness or four separate beings.",
+    "**What is \"the reckoning of the Eye\"?** See [the Tenth Division](../pages/the-tenth-division.md); it is the open question for all eight.",
+    "**Does she appear anywhere else?** If not, ⧉ roster is her permanent grade."
+  ],
+  "art_notes": [
+    "Historical plate: the register of eight, four lioness-headed and four woman-headed. **Draw the set, never the member.**"
+  ]
+}

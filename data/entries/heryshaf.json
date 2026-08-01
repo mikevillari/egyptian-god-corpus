@@ -1,0 +1,91 @@
+{
+  "slug": "heryshaf",
+  "display_name": "Heryshaf",
+  "headword": "ḥrj-š=f",
+  "epithet": "the ram of Herakleopolis, and a name that means virility",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "**Her-shef**, **Hershef**, **Hersheft**, **Heru-shefit** (Budge's forms)",
+    "**Arsaphes** and **Harsaphes** (Greek)"
+  ],
+  "domains": [
+    "Herakleopolis and its nome; treated by Budge as a form of Khnemu; in the Amon hymn",
+    "the shape Amon takes at Herakleopolis"
+  ],
+  "cult_centres": [
+    "**Suten-henen** / **Henensu** / **Het-Henensu** — Herakleopolis Magna"
+  ],
+  "iconography": "**a horned, ram-headed man**, wearing the **White Crown with plumes** and a disk",
+  "related": [
+    "khnum",
+    "amun",
+    "osiris",
+    "ptah",
+    "atum",
+    "anit"
+  ],
+  "sections": {
+    "Overview": "The ram-god of Herakleopolis, attested in this archive under **six spellings across\nthree languages** — and very nearly missed because of it.\n\nBudge does not treat him as an independent god. He files him as one of two\nimportant forms of **Khnemu**:\n\n> **Khnemu who, under the form of Her-shef, was worshipped at Herakleopolis\n> Magna**, and 2. Khnemu who, under the form of Osiris, was worshipped at\n> Mendes. [budge-1904]\n\nAnd gives the cult and the image:\n\n> **Khnemu as Hershef**, or **Hersheft**, was worshipped at **Sutenhenen**, or\n> **Henensu**, or **Het-Henensu**, under the form of **a horned, ram-headed man**,\n> and wore **the White Crown with plumes, a disk**… [budge-1904]\n\nElsewhere Budge lists him under a fuller form — \"**Heru-shefit, lord of\nSuten-henen**\" — both in a plate caption and in a nome-and-deity list, standing\nbetween the goddess Anqet and the goddess [anit](anit.md) [budge-1904].",
+    "The Greek name, and what it was thought to mean": "Budge's index carries \"**Arsaphes**, ii. 58,\" pointing at the Hershef passage\n[budge-1904]. The Greek form is also in **Plutarch**, in a passage about what\nOsiris' name means:\n\n> Ariston, the author of *Athenian Colonization*, happened upon a letter of\n> Alexarchus, in which it is recorded that Dionysus was the son of Zeus and Isis,\n> and is called not Osiris, but **Arsaphes**, spelled with an \"a,\" **the name\n> denoting virility**. [plutarch]\n\nThat is a Greek report of a Greek etymology, at two removes (Plutarch citing\nAriston citing Alexarchus), and it is recorded here as such rather than as the\nmeaning of the Egyptian. The Egyptian *ḥrj-š=f* is usually read \"he who is upon\nhis lake,\" which is not the same idea at all — **the entry keeps both and endorses\nneither.**",
+    "Amon becomes him": "**Breasted** quotes the great Amon hymn making the theological move explicit:\n\n> …how [Amon] had gone from one great sanctuary to the other, and how in each one\n> he had established himself as **the god of the place**. At Heliopolis he had\n> become **Atum**, at Memphis he had become **Ptah**, at Heracleopolis he had\n> become **Harsaphes**. Not only are the gods but forms of Amon, **Amon is in all,\n> and he is all**. [breasted-1912]\n\nSo Heryshaf is one of the three named stops in a hymn arguing that every local god\nis Amon under another name. **Being annexed is his best-attested moment** —\nand note the direction, which is the opposite of [tatenen](tatenen.md), where the\nnewer god's name was joined to the older one's.",
+    "Why this entry nearly did not get written": "The stub triage scored Heryshaf **one hit** and filed him `marginal`. He is in\nfact attested in **four of the eighteen archived sources**. The generator produces\nvowel-shifted variants of the modern slug — *Herishaf*, *Heryshof* — and cannot\nproduce:\n\n- the **Budge compound** *Her-shef* / *Heru-shefit*, and\n- the **Greek** *Arsaphes* / *Harsaphes*.\n\nSee C365. It is the mirror of the collision problem (C336): there a variant\nmatched the wrong word; here the right word went unmatched because its attested\nforms are not vowel-shifts of the slug.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "A ram, and an argument about what his name means",
+    "note_override": "",
+    "body": "Heryshaf is the ram-god of Herakleopolis, and he is the clearest example I have\nfound of a god who nearly went missing because of spelling.\n\nHe appears in four separate books read for this reference. He appears under six\ndifferent forms of his name, across three languages. And a straightforward search\nfor the version in the modern handbooks turns up **nothing** — because nobody\nwho wrote him down in the nineteenth century spelled him that way.\n\nHer-shef. Hershef. Hersheft. Heru-shefit. Arsaphes. Harsaphes.\n\nSix doors, and the one marked *Heryshaf* is not among them.\n\n### What he looked like\n\nThe picture is unusually complete, which is a relief after all that.\n\nA **horned, ram-headed man**, wearing the **White Crown** — the tall bowling-pin\ncrown of Upper Egypt — with **plumes** rising from it and a **sun-disk**. Every\nelement of that comes out of a single sentence, which is why it is safe to draw.\n\nHis city had three names in one paragraph: Suten-henen, Henensu, Het-Henensu.\nThe Greeks called it Herakleopolis Magna. It sat at the mouth of the Faiyum, and\nin the unsettled centuries between the Old and Middle Kingdoms it was, briefly,\nthe capital of Egypt.\n\n### The lake, or the virility\n\nThe name is *ḥrj-š=f*, and the usual reading is **\"he who is upon his lake.\"**\nWhich is a fine name for a god whose city sat where it did, and which suggests a\nram standing at the water's edge.\n\nThen there is Plutarch, writing in Greek, who reports something else entirely.\nHe is quoting a man called Ariston, who was quoting a letter by a man called\nAlexarchus, and the claim is that Dionysus was the son of Zeus and Isis and was\ncalled not Osiris but **Arsaphes** — *the name denoting virility*.\n\nThird-hand, in the wrong language, about a different god, in an argument about\nwhat *Osiris* means.\n\nI record it because it is genuinely in the record and because it is a nice\nspecimen of how classical writers handled Egyptian religion: confidently, at\nseveral removes, and with an etymology attached. Whether the name means a lake or\na phallus, this reference does not know, and neither did Plutarch.\n\n### Being annexed was his best-attested moment\n\nThe strongest passage about him is not about him.\n\nThere is a great hymn to **Amon** — the Theban god who became the state god of\nthe empire — and it makes an argument that is close to monotheism, or at least to\na very aggressive kind of consolidation. It runs through the sanctuaries of Egypt\nand says that in each one, Amon had gone and established himself as the god of\nthat place.\n\nAt Heliopolis he had become **Atum**. At Memphis he had become **Ptah**. At\nHerakleopolis he had become **Harsaphes**.\n\nAnd then the conclusion: not only are the gods forms of Amon — *Amon is in all,\nand he is all*.\n\nThree of the oldest and most independent cults in Egypt, named in a row, and each\none redescribed as a local appearance of the Theban god. Heryshaf is one of the\nthree worth naming.\n\nThere is something bleak about a god whose most quotable moment is a hymn\nexplaining that he is somebody else. But the hymn is also, in its way, a\ncompliment. You do not bother annexing a god nobody cares about.\n\n### Filed under Khnum, and not on the evidence\n\nThe book that gives us most of this does not treat him as an independent god at\nall. It files him as one of two great forms of **Khnemu**, the ram-god of\nElephantine — the potter who shapes bodies on a wheel.\n\nThe other of the two is the Ram of Mendes.\n\nYou can see the reasoning: three ram-gods, so one ram-god with three addresses.\nAnd you can see the problem: they are three ram-gods with three cities, three\ncults and three sets of local myth, and the resemblance is the *animal*, which\nin a country where gods routinely wear animals is not much of an argument.\n\nThis reference records the filing and declines to adopt it. Herakleopolis was a\ncapital city. Its god was not a branch office.",
+    "words": 694
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on Khnemu, p. 58",
+      "attests": "**Her-shef** as a form of **Khnemu**, worshipped at **Herakleopolis Magna**"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*",
+      "attests": "**Hershef** / **Hersheft** at **Sutenhenen / Henensu / Het-Henensu**; **horned, ram-headed man**; **White Crown with plumes** and a disk"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, plate caption and deity list",
+      "attests": "\"**Heru-shefit, lord of Suten-henen**,\" listed between Anqet and Anit"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, index",
+      "attests": "\"**Arsaphes**, ii. 58\""
+    },
+    {
+      "source": "[plutarch]",
+      "locus": "*De Iside et Osiride*, citing Ariston citing Alexarchus",
+      "attests": "the Greek **Arsaphes**, \"the name denoting **virility**\""
+    },
+    {
+      "source": "[breasted-1912]",
+      "locus": "*Development of Religion and Thought*, quoting the Amon hymn",
+      "attests": "\"at Heracleopolis he had become **Harsaphes**,\" beside Atum at Heliopolis and Ptah at Memphis"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. **Budge subordinates him to Khnemu throughout**; whether that is Egyptian theology or Budge's arrangement is not settled here.",
+    "`[plutarch]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb). Archived. The Arsaphes etymology is Greek and third-hand.",
+    "`[breasted-1912]` — Breasted, *Development of Religion and Thought in Ancient Egypt*. Archived."
+  ],
+  "open_threads": [
+    "**Is he a form of Khnemu, or a god in his own right?** Budge files him under Khnemu without argument. Both are ram-gods, which makes the assimilation easy and the evidence thin.",
+    "**What does the Egyptian name mean?** *ḥrj-š=f*, \"he who is upon his lake,\" against Plutarch's \"denoting virility.\" Test against a lexicon.",
+    "Establish the **earliest dated attestation**. The badge here is Old Kingdom on the strength of Herakleopolis' antiquity, **not on a dated text in this archive** — downgrade it if nothing supports it.",
+    "**Suten-henen / Henensu / Het-Henensu** — three names for one city in one paragraph. Confirm they are the same place.",
+    "Recover the Amon hymn in full; Breasted quotes it and it names the annexations directly."
+  ],
+  "art_notes": [
+    "Historical plate: Budge reproduces \"HERU-SHEFIT, the Lord of Suten-Henen\" as a plate in vol. I — a sourced period engraving, and a good `plate-` target if the scan can be found.",
+    "New art: **a ram-headed man in the White Crown with plumes and a disk.** Every element is in one sentence of the source. Do not add a lake, however tempting the etymology — it is unsettled."
+  ]
+}

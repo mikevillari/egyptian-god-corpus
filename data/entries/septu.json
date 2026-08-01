@@ -1,0 +1,14 @@
+{
+  "slug": "septu",
+  "display_name": "Septu",
+  "epithet": "see Sopdu",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "related": [
+    "sopdu"
+  ],
+  "sections": {
+    "This is not a separate god": "**Septu** and **Sopdu** are the same deity — *spdw* — under two transliterations. Budge writes\nhim **Sept** and **Septu**; the modern standard form is **Sopdu**, and the researched entry is\n[sopdu](sopdu.md).\n\nThe census carried both as separate rows with different descriptions — `sopdu` as \"a god of the\nsky and of Egypt's eastern border regions,\" `septu` as \"a bearded, plume-wearing god\" — which is\nhow one deity occupied two slots in the unresearched residue while the archive named him\n**ninety-four times** under the spelling neither row used.\n\n**Do not merge the entry back.** The split is recorded here on purpose: it is a worked example\nof the census duplicating a god by describing him twice from two different handbooks."
+  }
+}

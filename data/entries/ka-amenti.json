@@ -1,0 +1,65 @@
+{
+  "slug": "ka-amenti",
+  "display_name": "Ka-Amenti",
+  "epithet": "the bull of the west",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Ka-Amenti, Ka-Ament (Budge). The name reads roughly \"**Bull of the West**\" — *ka*, bull, and *Amenti*, the west and the land of the dead"
+  ],
+  "domains": [
+    "calling to the gods of the boat of Ra",
+    "in the tenth division of the Tuat"
+  ],
+  "cult_centres": [
+    "none — a being of the Tuat"
+  ],
+  "iconography": "**bull-headed**, holding a sceptre",
+  "related": [
+    "banti",
+    "seshsha",
+    "renen-sbau",
+    "osiris",
+    "ra"
+  ],
+  "group": "the Akhemu-seku",
+  "sections": {
+    "Overview": "Ka-Amenti is bull-headed, and his name is the only one of the four that translates\ncleanly: *ka* is bull, *Amenti* is the west — the direction of sunset and the\nstandard Egyptian term for the land of the dead.\n\n**Bull of the West.** He stands in the tenth hour of the night with a sceptre, and\nBudge's caption for him reads: \"The god who is in this picture **crieth to the gods\nof the Boat of Ra**, and he goeth on his way with him\" [budge-1905-gates].",
+    "Attestation history": "**The register.** In the lower register of the tenth division, Budge lists\n[budge-1905-gates]:\n\n1. Twelve male beings, each carrying a **paddle** — \"gods who never diminish\"\n2. Twelve female beings, each grasping a rope, a **star above each head** — \"the\n   hours who tow along the boat of Ra\"\n3. **[Banti](banti.md)**, cynocephalus-ape-headed, holding a sceptre\n4. **[Seshsha](seshsha.md)**, man-headed, a star above him, holding a sceptre\n5. **[Ka-Amenti](ka-amenti.md)**, bull-headed, holding a sceptre\n6. **[Renen-sbau](renen-sbau.md)**, man-headed, a star above him, holding a sceptre\n7. A monkey with a star over his head, called \"the god of Rethenu\"\n8. A bracket, on which rests the Utchat\n9. **[Her-nest-f](her-nest-f.md)**, holding a sceptre\n\nBudge assigns the four descriptions by position and notes that the other figures\n\"remain without descriptions\" [budge-1905-gates]. **The attribution is his\ninference**; the caveat stands.",
+    "What the texts say": "**A god of the west, this close to the east.** The tenth division is near the end of\nthe night — two hours from sunrise, in a register entirely about the boat being\ntowed toward the horizon of the east. A \"Bull of the West\" standing in it is\nslightly against the grain, and worth noticing rather than smoothing over.\n\n*Khenti-Amenti*, \"foremost of the westerners,\" is one of [Osiris](osiris.md)'s\noldest titles, and *Amenti* names appear throughout the underworld books. The most\nlikely reading is that Ka-Amenti belongs to the Duat generally rather than to the\ntenth hour specifically. That is a guess, and it is recorded as one.\n\n**He shouts at the crew.** Where [Banti](banti.md) commands the gates and\n[Seshsha](seshsha.md) announces to the stars, Ka-Amenti calls to the gods *in the\nboat* — the towing party itself. Read the four together and they are a\ncommunications chain: the doors, the sky, the crew, and — with\n[Renen-sbau](renen-sbau.md) — the stars' positions.\n\n**No star above his head.** Seshsha and Renen-sbau are star-marked; Ka-Amenti and\nBanti are not. Whatever the star signifies, these two are outside it, and both of\nthem are the animal-headed ones. Recorded as an observation, unexplained.",
+    "Iconography": "**Bull-headed**, holding a sceptre [budge-1905-gates].",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, tenth division, lower register",
+      "attests": "Ka-Amenti, bull-headed, holding a sceptre"
+    },
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, tenth division, third of four descriptions",
+      "attests": "\"crieth to the gods of the Boat of Ra, and he goeth on his way with him\" — attribution is Budge's inference"
+    }
+  ],
+  "sources": [
+    "`[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* / *The Book of Gates* (1905), vol. II, tenth division of the Tuat, pp. 273–278. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is scene description and translated caption, his most reliable register.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the beings of Sekhet-Aaru. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Verify the \"Bull of the West\" reading.** Budge does not translate the name; the reading above is assembled from the standard values of *ka* and *Amenti* and needs a lexicon.",
+    "Establish whether Ka-Amenti is connected to Osiris Khenti-Amenti, or whether the shared element is coincidental.",
+    "Confirm Budge's positional attribution of the descriptions.",
+    "**Explain why two of the four carry stars and two do not**, and why the split falls along animal-headed / man-headed lines."
+  ],
+  "art_notes": [
+    "Historical plate: the tenth-division lower register.",
+    "New art: a bull's head in **three-quarter profile, calling**, the boat and its crew implied behind. Heavy where the star-gods are light — he is the one piece of solid animal in a register about celestial bodies."
+  ]
+}

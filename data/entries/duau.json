@@ -1,0 +1,30 @@
+{
+  "slug": "duau",
+  "display_name": "Duau",
+  "epithet": "searched, not found",
+  "grade": "stub",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "searched-not-found"
+  ],
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "What the census claims": "**a moon god** per the census description.",
+    "What was searched, and what was found": "All **17 archived sources**, on 2026-07-30, with generated Budge-era spelling\nvariants and a hyphen-insensitive pass.\n\n**No occurrence, under any spelling.** Unlike most names in the marginal tier —\nwhich score a hit somewhere in Budge's Tuat registers — this one is absent\noutright.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.",
+    "What would recover it": "Lunar-cult material — the Khonsu temple texts at Karnak, or a study of Egyptian lunar deities. Note the corpus already has [iah](iah.md) and [khonsu](khonsu.md) and cannot currently distinguish three moon gods.\n\n---"
+  },
+  "sources": [
+    "Searched but not matched: all 17 archived sources.",
+    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; census use only, never evidence of attestation."
+  ],
+  "open_threads": [
+    "Obtain the source named above and search it directly.",
+    "Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the 17 books behind it."
+  ],
+  "art_notes": [
+    "**Hold the slot.** Nothing is known about this figure's appearance."
+  ]
+}

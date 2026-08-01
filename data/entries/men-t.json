@@ -1,0 +1,48 @@
+{
+  "slug": "men-t",
+  "display_name": "Men-t",
+  "epithet": "possibly one of the Meskhenu",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "appears as **Meskhen Ment** in Budge's list"
+  ],
+  "domains": [
+    "if the reading holds",
+    "one of the **Meskhenu** — the birth-brick goddesses"
+  ],
+  "cult_centres": [
+    "none identified"
+  ],
+  "iconography": "not described",
+  "related": [
+    "meskhenet",
+    "osiris",
+    "heqet"
+  ],
+  "sections": {
+    "What the archive holds": "In Budge's list of **\"The Names of Osiris in Every Shrine Wherein He Dwelleth,\"**\nitems 128–132 are a run of **Meskhenu** — birth-goddesses:\n\n> 128. Ta ftu Meskhenu amu Abtu · 129. **Meskhen Aat** · 130. **Meskhen Seqebet** ·\n> 131. **Meskhen Ment (?)** · 132. **Meskhen Nefert** [budge-1904]\n\n**Budge's own question mark** sits on the reading of *Ment*.\n\nSo the census name `men-t` most likely corresponds to the third of four named\nMeskhenu — an aspect of [Meskhenet](meskhenet.md), the goddess of the birth\nbrick, appearing here as one of a set of four inside a list of Osiris's names.\n\n**That is a chain of three inferences**: that `men-t` is Budge's *Ment*, that\nBudge's uncertain reading is right, and that \"Meskhen Ment\" is a distinct figure\nrather than an epithet. The entry records the chain rather than the conclusion.",
+    "Why this is interesting even unresolved": "The four Meskhenu sit inside a list of **the names of Osiris**. Birth-goddesses,\nenumerated among the titles of the god of the dead.\n\nThat is not obviously a contradiction — Egyptian funerary thought treats death as\na birth to be assisted, and the same [Meskhenet](meskhenet.md) who attends a\ndelivery attends the rebirth of the dead. But it is a striking place to find\nthem, and it is the sort of detail that survives only because someone printed the\nwhole list.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, Names of Osiris, nos. 128–132",
+      "attests": "four **Meskhenu** — Aat, Seqebet, **Ment (?)**, Nefert — among the names of Osiris"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived. **The reading of *Ment* carries Budge's own query.**"
+  ],
+  "open_threads": [
+    "**Confirm that census `men-t` is Budge's *Ment*.** The identification is plausible and unverified.",
+    "Resolve Budge's query on the reading.",
+    "Establish whether the four Meskhenu are distinct goddesses or four epithets of [meskhenet](meskhenet.md).",
+    "**Ask why birth-goddesses appear among the names of Osiris.** The answer is probably that death is a delivery, but nothing archived says so."
+  ],
+  "art_notes": [
+    "**Hold.** Nothing describes this figure; the Meskhenet birth-brick iconography belongs on her own page."
+  ]
+}

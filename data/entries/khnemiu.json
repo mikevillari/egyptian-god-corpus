@@ -1,0 +1,69 @@
+{
+  "slug": "khnemiu",
+  "display_name": "Khnemiu",
+  "epithet": "four in red crowns",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-as-company"
+  ],
+  "also_known_as": [
+    "Khnemiu (Budge). A **company of four**, not an individual. **Unrelated to [Khnum](khnum.md)** (Budge's *Khnemu*), despite the near-identical transliteration"
+  ],
+  "domains": [
+    "attendance on the boat of Ra in the eleventh division of the Tuat; mourning Osiris; raising up Maat"
+  ],
+  "cult_centres": [
+    "none — beings of the Tuat"
+  ],
+  "iconography": "four figures wearing the **red crown** of Lower Egypt",
+  "related": [
+    "setheniu-tep",
+    "renniu",
+    "akebiu",
+    "ra",
+    "khnum"
+  ],
+  "group": "the Companies of the Eleventh Division",
+  "sections": {
+    "Overview": "The Khnemiu are four beings in red crowns — the Lower Egyptian answer to the\nwhite-crowned [Setheniu-tep](setheniu-tep.md), standing in the same register of the\neleventh hour.\n\n**A caution about the name.** Budge writes the great ram-god of Elephantine as\n**Khnemu**, and this company as **Khnemiu**. One letter apart, entirely unrelated,\nand both indexed in the same volume — Khnemiu at i. 201, Khnemu across dozens of\npages. Any search conflates them. See [khnum](khnum.md).",
+    "Attestation history": "**They stand in one register, and only make sense as a set.** Budge lists what is\non the left of the boat of Ra in the eleventh division [budge-1904]:\n\n1. **Setheniu-tep** — four beings wearing **white crowns**\n2. **Akebiu** — four bearded gods, \"wailers\"\n3. **Khnemiu** — four beings wearing **red crowns**\n4. **Renniu** — four bearded gods\n5. **Twelve goddesses**, the female counterparts of the first three groups\n6. Four gods with bowed bodies\n7. **Mati**, the cat-headed goddess\n\nTheir shared duty, and their shared sentence, is on the\n[group page](../pages/the-companies-of-the-eleventh-division.md).\n\n**The sentence.** Budge gives the terms exactly: \"though their souls rose up, they\nwere never able to leave this Division of the Tuat or pass out of the pylon. Their\nduty was to weep for Osiris after Ra had passed out of Ament, and to be with him,\nas far as their souls were concerned, but **their bodies had to stay in their\nplaces**; they also had to raise up Maat and to stablish it\" [budge-1904].\n\nSo the arrangement is this: the soul travels, the body does not, and the job is\nmourning. These are gods serving an indefinite term.",
+    "What the texts say": "**Red against white.** The register pairs four red crowns with four white ones.\nThat is Lower Egypt against Upper Egypt, staged in the underworld an hour before\ndawn — the same argument the royal titulary makes above ground with\n[Nekhbet](nekhbet.md) and [Wadjet](wadjet.md).\n\n**They have no story.** This is worth stating plainly rather than dressing up: the\nKhnemiu have a name, a count, a crown, a position in a scene, and a duty. There is\nno narrative, no cult, no epithet, no individual member. The corpus records them at\n◐ partial because that is precisely what the evidence is.",
+    "Iconography": "Four standing figures in the **red crown** [budge-1904], with four unnamed female\ncounterparts among the twelve goddesses of the same register.",
+    "Cult and practice": "None recorded.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, eleventh division of the Tuat",
+      "attests": "Khnemiu as four beings in red crowns, left of the boat of Ra"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, same passage",
+      "attests": "never able to leave the division; duty to weep for Osiris and to raise up Maat"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, index",
+      "attests": "Khnemiu, i. 201"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the eleventh division of the Tuat (p. 201). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is scene description and transliteration, his most reliable register.",
+    "`[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* / *The Book of Gates* (1905), vol. II. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Record the Khnemiu / Khnemu collision in `05-TRANSLITERATION.md`.** Third such collision found in Budge, after the three-way *Nut* (C15) and the two Hapis (C20).",
+    "Find the Book of Gates plate and confirm the crowns and count.",
+    "Establish the meaning of the name; Budge transliterates without translating.",
+    "Determine whether any member is individually named in the primary text."
+  ],
+  "art_notes": [
+    "Historical plate: the eleventh-division register.",
+    "New art: four identical figures in the red crown, deliberately uniform — paired compositionally with the Setheniu-tep so the two companies read as one diagram."
+  ]
+}

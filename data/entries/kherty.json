@@ -1,0 +1,51 @@
+{
+  "slug": "kherty",
+  "display_name": "Kherty",
+  "epithet": "the power the sun-god took the king away from",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "**Kherti** (Breasted's form)"
+  ],
+  "domains": [
+    "a power of the dead",
+    "named in opposition to Osiris"
+  ],
+  "cult_centres": [
+    "not stated in these sources"
+  ],
+  "iconography": "not described in these sources",
+  "related": [
+    "osiris",
+    "ra",
+    "horus",
+    "anubis",
+    "khenti-amentiu"
+  ],
+  "sections": {
+    "Overview": "He appears in **one sentence** in this archive, and the sentence is doing something\ninteresting.\n\nBreasted is arguing that the Solar and Osirian views of the afterlife were **in open\ncompetition** — that the priesthood of the sun resisted the dead king being handed over to\nOsiris at all. Among his evidence:\n\n> Likewise it is said of the Sun-god: \"**He has freed king Teti from Kherti, he has not\n> given him to Osiris**.\" [breasted-1912]\n\nRead the parallelism. *Freed from Kherti* / *not given to Osiris*. The two clauses say the\nsame thing twice, which makes **Kherti a power on the same side as Osiris** — something the\ndead king has to be got away from, and the sun-god is the one who does the getting.\n\nThat is the whole of the attested record here: **a name, and a position in an argument.**",
+    "The company the sentence keeps": "The surrounding passage is worth having, because it establishes that this is not an\nisolated hostility. Breasted cites exorcisms \"intended to restrain **Osiris and his kin**\nfrom entering the pyramid, a Solar tomb, with evil intent,\" and a text addressing the dead\nking as a star: \"Thou lookest down upon Osiris commanding the Glorious (= the dead). There\nthou standest, **being far from him**, for **thou art not of them**, thou belongest not\namong them\" [breasted-1912].\n\nAnd then the accommodation: Horus, Osiris' own son, is made into the god \"**who puts not\nthis Pepi over the dead, he puts him among the gods, he being divine**.\"\n\n**The prehistoric Osiris faith, Breasted concludes, \"involved a forbidding hereafter which\nwas dreaded.\"** Kherty belongs to that dreaded version — the one the solar theology spent\ncenturies negotiating with.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[breasted-1912]",
+      "locus": "*Development of Religion and Thought*, ch. on the Osirianization of the hereafter, p. 142",
+      "attests": "\"He has freed king **Teti** from **Kherti**, he has not given him to Osiris,\" quoted from the Pyramid Texts"
+    }
+  ],
+  "sources": [
+    "`[breasted-1912]` — Breasted, *Development of Religion and Thought in Ancient Egypt*. Public domain, archived. **He quotes the Pyramid Texts in translation with paragraph numbers**, and the numbers immediately around this line (§§1266–7, §251) belong to the *neighbouring* quotations; **the citation for the Kherti sentence itself is not cleanly recoverable from the scan.**"
+  ],
+  "open_threads": [
+    "**Get the paragraph number.** Breasted footnotes the sentence and the OCR loses which note belongs to it. **Sethe's edition or Faulkner's translation would place it exactly**, and the corpus already has Maspero's *Inscriptions des pyramides de Saqqarah* archived — the pyramid of Teti is in it.",
+    "**Who is Kherty?** One sentence gives a side and no attributes. The standard identification — a ram-god of Letopolis, a ferryman and earth-power — is **entirely absent from this archive** and is recorded as unconfirmed rather than repeated.",
+    "**Is this the same element as *Khenti-*?** Almost certainly not: *Khenti* is \"foremost\" and forms dozens of compounds here. But the two are one letter apart and the corpus has been burned by exactly that distance (C336). **Test against a lexicon before connecting them.**",
+    "**The dreaded hereafter.** Breasted's thesis — that the Osirian afterlife was feared and the solar one preferred — is a strong claim on which this entry's only sentence depends for its sense. **Worth testing against the Am-Tuat**, where the corpus has found the opposite emphasis (C267)."
+  ],
+  "art_notes": [
+    "Historical plate: none. Nothing in this archive depicts him.",
+    "New art: **none.** One sentence, no attributes, and the only description available comes from outside the sources read here."
+  ]
+}

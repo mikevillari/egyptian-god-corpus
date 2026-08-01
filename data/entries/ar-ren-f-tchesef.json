@@ -1,0 +1,73 @@
+{
+  "slug": "ar-ren-f-tchesef",
+  "display_name": "Ar-ren-f-tchesef",
+  "epithet": "eighth hour, and the twentieth finger",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Late Period",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "as printed by Budge",
+    "no variant spellings recorded unless noted"
+  ],
+  "domains": [
+    "the eighth hour of the day and of the night; a finger-breadth of the royal cubit"
+  ],
+  "cult_centres": [
+    "none — a calendrical deity"
+  ],
+  "iconography": "none recorded",
+  "related": [
+    "heq",
+    "armai",
+    "matchet",
+    "osiris"
+  ],
+  "group": "the Hours of the Day and Night",
+  "sections": {
+    "Overview": "Ar-ren-f-tchesef holds the **eighth hour** of the day and of the night, and the\n**twentieth finger-breadth of the royal cubit**.\n\nHis name is the most transparently sentence-like in the group: *ar* \"to make,\"\n*ren-f* \"his name,\" *tchesef* \"himself\" — **\"he who made his own name.\"**\n\nThat reading is offered with the usual caution, since Budge does not gloss it. But if\nit is right it is a significant name. Making one's own name, in a religion where a\nbeing does not fully exist until it is named and where erasing a name erases the\nbearer, is a claim of self-existence — the same claim [Atum](atum.md) and\n[Khepri](khepri.md) make in their creation formulas.",
+    "Attestation history": "**The twelve.** Budge's list of the gods and goddesses of the hours of the day\n[budge-1904]:\n\n| Hour | God | | Hour | God |\n|---|---|---|---|---|\n| 1 | [Imsety](imsety.md) (Amseth) | | 7 | [Maa-tef-f](maa-tef-f.md) |\n| 2 | [Hapy](hapy.md) (Hap) | | 8 | [Ar-ren-f-tchesef](ar-ren-f-tchesef.md) |\n| 3 | [Duamutef](duamutef.md) (Tua-mat-f) | | 9 | [Hentch-hentch](hentch-hentch.md) |\n| 4 | [Qebehsenuef](qebehsenuef.md) | | 10 | [Qet](qet.md) |\n| 5 | [Heq](heq.md) | | 11 | [An-erta-nef-nebat](an-erta-nef-nebat.md) |\n| 6 | [Armai](armai.md) | | 12 | [Matchet](matchet.md) |\n\n**And the night is the same twelve.** Budge: \"The deities of the hours of the night\nare **the same as those of the hours of the day**, and their names follow each other\nin the order in which they occur as gods of the hours of the day\" [budge-1904].\n\n**The rota.** Budge prints a table of the gods who watch \"before and behind\nOsiris-Serapis\" through the twelve hours, and it is a **shift rotation**: each god\nstands *behind* Osiris for one hour, then *before* him for the next [budge-1904].\nThis god is **behind Osiris in hour 0** and **before Osiris in hour 1**.\n\n**The cubit.** Budge's list of the twenty-eight finger-breadths of the royal cubit\ngives **20. Ar-ren-f-tchesef** [budge-1904] — one of four hour-gods appearing consecutively at\nfingers 17–20, in their hour order.",
+    "What the texts say": "**Self-naming as self-creation.** Budge records elsewhere that \"no creature,\nanimate or inanimate, could be said to have an existence until it possessed a name,\"\nand that \"to destroy or blot out a name was to wipe out of existence the being who\nbore it\" [budge-1904]. A god called *he who made his own name* is, on that logic,\na god who caused himself to exist.\n\nWhether the twelfth-hour list intends anything of the kind, or simply inherited a\ngrand name for a minor office, cannot be settled here.\n\n**What this entry cannot tell you.** Budge prints these gods as bare list entries —\na name and a position. There is no iconography, no epithet, no speech, no cult and no\nnarrative for any of the twelve. The grade is ◐ partial because the attestation is\nreal and precise, and because that is genuinely all of it.",
+    "Iconography": "**None recorded.**",
+    "Cult and practice": "None. These are gods of divisions, not of places.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §V, p. 294",
+      "attests": "god of the eighth hour of the day"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §VI, p. 294",
+      "attests": "the same twelve serve the hours of the night"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §VII, p. 295",
+      "attests": "position in the before-and-behind rota round Osiris-Serapis"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §I, p. 291",
+      "attests": "20. Ar-ren-f-tchesef of the royal cubit"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XIX \"Miscellaneous Gods\", §V (hours of the day, p. 294), §VI (hours of the night, p. 294) and §VII (the watch before and behind Osiris-Serapis, p. 295). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); these are name-lists and tables, which is transcription rather than interpretation.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Identify the manuscript behind Budge's hour-lists.** He prints them without a",
+    "Establish the meaning of the name; Budge does not gloss it.",
+    "**Verify the \"he who made his own name\" parse.** It is the most consequential",
+    "Check for any appearance outside the list literature — a single narrative or"
+  ],
+  "art_notes": [
+    "Historical plate: a marked cubit rod, or an hour-table from a temple ceiling.",
+    "New art: **hold the slot.** No iconography is recorded for any of the twelve."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "sesenet-khu",
+  "display_name": "Sesenet-khu",
+  "epithet": "the lion-headed goddess of the Second Hour",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "osiris",
+    "met-en-asar",
+    "sekhmet",
+    "the Twelve Hours",
+    "master index"
+  ],
+  "sections": {
+    "What is claimed": "The census carries this name with the following description, taken verbatim\nfrom the aggregate list it was extracted from:\n\n> A goddess in Duat\n\nAccurate as far as it goes, and the archive adds the one thing that matters: **she is lion-headed.** That is a real attested attribute, and it is more than most members of these rosters get.",
+    "Identified": "> **Group:** **the gods who minister to Osiris in the Second Hour of the Night**\n> [budge-1904] — she is **last named** in that roster, and the only one given a head.\n> Budge: \"…Horus-Set, Mest-en-Asar, [met-en-asar](met-en-asar.md), the term of Osiris,\n> and **a lion-headed goddess Sesenet-khu**.\" Behind the whole group come **seven\n> goddesses** — Mest-tcheses, Amam-mitu, Her-tuaiu, Sekhet of Thebes, Amet-tcheru,\n> Ament-nefert, Nit-tep-Ament — and on the far side of the boat some twenty more gods.\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry: the source\nnames the member and describes only the set it belongs to. **Found by reading the scene\nwhole rather than searching the name** — none of these names is printed outside its list\n(C362).\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, the **Second Hour of the Night**, p. 211",
+      "attests": "\"**a lion-headed goddess Sesenet-khu**,\" closing the roster of gods who minister to Osiris"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived. A transcribed roster with an accompanying description of the scene, which is Budge at his most dependable."
+  ],
+  "open_threads": [
+    "**Why is she the only one with a head?** In a list of some fifteen ministering gods, Budge describes the appearance of exactly one. Either the source singles her out or Budge does — worth establishing which.",
+    "**Another lioness.** Egypt has a great many, and the corpus now tracks several. Check whether *Sesenet-khu* is an epithet of a known lion-goddess rather than an independent one (the epithet trap, C290).",
+    "The seven goddesses who come behind this group are named and not in the census. **Check them against the roster** — that is another set, already located."
+  ],
+  "art_notes": [
+    "Historical plate: the Second Hour register.",
+    "New art: **a lion-headed goddess, and nothing else.** One attribute is attested; anything added would be invention. Better still, **draw the set** — she is the last figure in a procession and that is how the source presents her."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "rekhyt",
+  "display_name": "Rekhyt",
+  "epithet": "see Rekhit",
+  "grade": "duplicate",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "related": [
+    "rekhit"
+  ],
+  "sections": {
+    "This is not a separate deity": "Two transliterations of *rḫyt*, the lapwing-people. The census carries both with no description on either.\n\nThe researched entry is **[rekhit](rekhit.md)**. This page is kept rather than\ndeleted so the census roster stays complete and the variant spelling lands\nsomewhere truthful.\n\nFound by `scripts/check-duplicates.py`, which since batch 41 reports **candidate\npairs** rather than whole consonant-skeleton buckets, and warns as soon as two\nsides are *queued* for research rather than waiting until one has been written."
+  }
+}

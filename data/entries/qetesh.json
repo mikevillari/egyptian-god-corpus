@@ -1,0 +1,82 @@
+{
+  "slug": "qetesh",
+  "display_name": "Qetesh",
+  "headword": "qdšt",
+  "epithet": "naked, on a lion, facing you",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "foreign-god"
+  ],
+  "also_known_as": [
+    "**Qetash**, Qetetshu (Budge)",
+    "**Kent** on British Museum stele No. 191. Semitic *qdš*, \"holy\""
+  ],
+  "domains": [
+    "love and beauty; the moon; a nature goddess. Titles: \"**mistress of all the gods",
+    "the eye of Ra",
+    "without a second**\"; \"Kent",
+    "lady of heaven\""
+  ],
+  "cult_centres": [
+    "none of her own recorded; she appears on stelae, not in temples"
+  ],
+  "iconography": "an **entirely naked woman standing on a lion**, crescent and disk on her head, **lotus flowers and a mirror in her right hand, two serpents in her left**. Later, the Hathor headdress. **Always shown full face**",
+  "related": [
+    "anat",
+    "resheph",
+    "astarte",
+    "min",
+    "hathor",
+    "bes"
+  ],
+  "group": "the Foreign Gods",
+  "sections": {
+    "Overview": "Qetesh is the only deity in this reference shown **naked**, and one of only two shown\n**facing forward**.\n\nEgyptian art is a profile art. Gods are drawn in strict side view, one shoulder\nforward, and the convention is so consistent that the exceptions carry meaning. Budge\nnotes it directly: \"like [Bes](bes.md), she is **always represented full face**\"\n[budge-1904].\n\nShe stands on the back of a lion, holding flowers in one hand and snakes in the other,\nlooking straight out at the viewer.",
+    "Attestation history": "**Her titles.** She is called \"the **mistress of all the gods, the eye of Ra, without a\nsecond**\" [budge-1904] — the second of which is a serious Egyptian claim, placing her\nwith [Hathor](hathor.md), [Sekhmet](sekhmet.md) and [Wadjet](wadjet.md).\n\n**In Egypt she becomes a form of Hathor.** \"She, like Astharthet, was regarded in Egypt\nas a form of Hathor, the goddess of love and beauty, and as a **Moon-goddess**\"\n[budge-1904]. Her later images take the Hathor headdress outright.\n\n**British Museum stele No. 191.** Budge describes it: the goddess, \"here called\n**'Kent, lady of heaven,'** standing on a lion between **Amsu, or [Min](min.md)**, and\n**[Reshpu](resheph.md)**, and with these gods she appears to form a **Semitic triad**\"\n[budge-1904].\n\nAnd then an honest admission: \"it is not clear which of these two gods was her son, and\nwhich was her husband.\"\n\n**The iconography, in full.** \"She is represented in the form of an absolutely naked\nwoman, who stands upon a lion; on her head she wears a **crescent and disk**, which\nprove her connexion with the Moon. The later representations… give her the peculiar\nheaddress of Hathor, and she wears a deep necklace or collar and a tight-fitting garment\nwhich is held up on her shoulders by two straps, and which extends to her ankles. In her\nright hand she holds **lotus flowers and a mirror (?)**, and in her left **two\nserpents**\" [budge-1904].",
+    "What the texts say": "**Full face is the whole argument.** Egyptian profile convention is not a limitation —\nit is a grammar. A figure in profile is *in the scene*, oriented to the other figures,\npart of an action.\n\nA figure facing outward is **addressing you**. Bes does it; Qetesh does it. Both are\ngods you were meant to meet at close range — Bes in the birth chamber, Qetesh on a small\nstele somebody owned.\n\n**The two hands say opposite things.** Flowers and a mirror in one; **two live serpents**\nin the other. Beauty and danger, held simultaneously and offered to the viewer.\n\n**Import, not invention — and the diagnostic holds.** Her regalia is **partly** borrowed:\nthe crescent-and-disk and later the Hathor headdress are Egyptian, but the nudity, the\nlion and the snakes are not, and no Egyptian goddess in this corpus is drawn nude. That\npattern — some elements native, the core foreign — is what an imported deity looks like,\nagainst [Iusaaset](iusaaset.md), whose outfit is *entirely* assembled from other\ngoddesses and who was invented to fill a gap.\n\n**A word about Budge's last remark on her.** He writes that \"it was probably the\nlicentiousness of her worship, at all events in Syria, which gave to the Hebrew word\n[*qedeshah*] the meaning which it bears in the Bible,\" citing Genesis, Deuteronomy,\nNumbers and Hosea.\n\nThe **etymological connection is real** — Semitic *qdš*, \"holy,\" underlies both her name\nand the Hebrew term. **The characterisation of her cult is not sourced**; Budge offers\nno Egyptian or Syrian evidence for it, and the \"sacred prostitution\" reading of those\nbiblical passages has been heavily contested since he wrote. Recorded here as his\ninference, not as a finding.",
+    "Iconography": "As above. The constant elements across all periods: **naked, standing on a lion, full\nface, serpents in the left hand**.",
+    "Cult and practice": "No temple or festival is recorded. Her surviving presence is on **stelae** — private,\nportable objects, which fits a goddess drawn to be looked at directly.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, ch. XVIII",
+      "attests": "titles \"mistress of all the gods, the eye of Ra, without a second\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "regarded in Egypt as a form of Hathor and as a Moon-goddess"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same, British Museum stele No. 191",
+      "attests": "\"Kent, lady of heaven,\" on a lion between Min and Reshpu, forming a Semitic triad"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "the full iconography: naked, on a lion, crescent and disk, lotus and mirror, two serpents, always full face"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XVIII \"Foreign Gods\". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). **The chapter closes with several pages of frankly racial argument about pre-Islamic Arabs** — that material is his period, not evidence, and nothing here rests on it. See [the Foreign Gods](../pages/the-foreign-gods.md).",
+    "`[muller-asien]` — W. M. Müller, *Asien und Europa*, cited by Budge at second hand. Public domain; not archived here.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Get British Museum stele No. 191 at first hand.** It is the single most informative object for this entry and for [Resheph](resheph.md), and Budge describes it without reproducing the text.",
+    "**Settle the triad.** Budge cannot say which of Min and Reshpu is husband and which is son. A Semitic goddess flanked by one Egyptian and one Syrian god is an unusual arrangement and deserves resolving.",
+    "Establish whether the \"eye of Ra\" title is genuinely applied to her in an Egyptian text or is Budge's assimilation to Hathor.",
+    "**Do not repeat the \"licentious worship\" claim without evidence.** It is unsourced in Budge and contested in modern scholarship.",
+    "Find her in a dated inscription; everything above is undated beyond \"New Kingdom\" by inference from the other foreign gods.",
+    "Establish why she and Bes alone are drawn full face. The observation is Budge's; the explanation offered above is this reference's reading."
+  ],
+  "art_notes": [
+    "Historical plate: Budge's \"Qetash\" illustration; BM stele No. 191 with Min and Reshpu.",
+    "New art: **full face, standing on the lion, flowers in one hand and the snakes live in the other.** The frontality is the entire point and must not be softened into a three-quarter view. She should be looking at the person looking at her."
+  ]
+}

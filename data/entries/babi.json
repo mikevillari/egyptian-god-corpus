@@ -1,0 +1,102 @@
+{
+  "slug": "babi",
+  "display_name": "Babi",
+  "headword": "bꜣbꜣ",
+  "epithet": "first-born of Osiris, and the Bebon of the Greeks",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "**Baba**, **Bebi**, **Babai**, **Baabu**, **Babua** (Budge gives all of these)",
+    "**Βέβων** *Bebon* (Plutarch)",
+    "**Βάβυς** *Babys* (Hellanicus)"
+  ],
+  "domains": [
+    "virility; a \"Typhonic\" — that is",
+    "Set-aligned — power; rule over one region of the underworld"
+  ],
+  "cult_centres": [
+    "none identified in the archived sources"
+  ],
+  "iconography": "not described; Budge notes the name is **determined by the skin of an animal**",
+  "related": [
+    "set",
+    "osiris",
+    "shu"
+  ],
+  "sections": {
+    "Overview": "Babi is the entry the triage nearly lost.\n\nSearched under the census spelling he returns a single hit — a bare line in a\nPyramid Texts name-list. Searched as **Baba**, he returns eleven, including a\nfiliation, a Greek identification, and an underworld office. The variant\ngenerator that saved the Akhemu-seku missed this one because it shifts leading\nvowels and not trailing ones; that gap is now closed in the script.\n\nWhat he turns out to be is a dangerous god of male potency, counted among Set's\ncompany, and identified by two classical writers under two different names.",
+    "Attestation history": "**Old Kingdom.** Budge's Pyramid Texts god-list carries the cluster across four\nreigns [budge-1904]:\n\n- **Baba** — Unas 532\n- **Babi** — Unas 644, 647\n- **Baabu** — Pepi I 568\n- **Babua** — Pepi I 604\n\nWhether these are one god with unstable orthography or several related figures\nis not settled here, but the density is the point: some form of this name is in\nthe Pyramid Texts repeatedly, across the Fifth and Sixth Dynasties.\n\n**Book of the Dead.** Budge places him in the underworld administration: \"Ra,\nOsiris, Shu, and **Bebi** were the princes of the portion of the Underworld which\nwas known by the name of **Anrut-f**\" [budge-1904].\n\nThat is a striking company to keep. Ra, Osiris and Shu are three of the largest\ngods in Egypt, and the fourth prince of that region is Babi.",
+    "What the texts say": "**First-born son of Osiris.** Budge states it plainly: Bebi, or Baba, or Babai\n\"was the **first-born son of Osiris**\" [budge-1904].\n\nThis deserves to be flagged as strange rather than passed over. The famous son\nof Osiris is Horus, and the entire Osirian legal drama turns on Horus being the\nheir. A *first-born* son who is not Horus, and who is aligned with Set, is a\nloose thread in the best-known story in Egyptian religion — and Budge drops it\nin a subordinate clause while writing about Shu.\n\n**The Typhonic animal and the phallus.** Budge, reporting Brugsch: \"Baba was\npersonified in the form of some Typhonic mythological animal, and was **the god\nwho presided over the phallus**; the blood which fell from his nose grew up into\nplants which subsequently changed into cedars\" [budge-1904].\n\n\"Typhonic\" is the period's term for Set-aligned — Typhon being the Greek\nidentification of Set. So Babi belongs to the disorderly side of the pantheon,\nand his department is virility.\n\nThe nosebleed detail is the sort of thing that is either a garbled version of\nsomething specific or a genuine aetiology for cedar. Budge attributes it to\nBrugsch and does not vouch for it; neither does this entry.\n\n**Two Greek names for him.** Budge reports Pleyte as having \"rightly identified\nBebi or Baba with the **Βέβων** or **Βέβωνα** of Plutarch (*De Iside*, § 62) and\nwith the **Βάβυς** of Hellanicus\" [budge-1904], adding that \"**Bebon was a name\nof Typhon**, i.e., Set.\"\n\n**Plutarch, fetched 2026-07-29, settles the ambiguity by preserving it.** The\npassage is now archived and reads:\n\n> Some say that one of the companions of Typhon was **Bebon**, but **Manetho says\n> that Bebon was still another name by which Typhon was called**. The name\n> signifies \"**restraint**\" or \"**hindrance**,\" as much as to say that, when\n> things are going along in a proper way and making rapid progress towards the\n> right end, the power of Typhon obstructs them. [plutarch-de-iside]\n\nTwo things this gives us that Budge's second-hand report did not.\n\nFirst, **the disagreement is ancient**. Plutarch does not decide whether Bebon is\na companion of Set or another name for Set — he records both readings, and\nattributes the identification to **Manetho**, an Egyptian priest writing in Greek\nin the third century BC. So the question this entry raised is not a modern\nconfusion; it was already open two thousand years ago, between sources who were\nmuch closer to the material.\n\nSecond, **an etymology**: \"restraint\" or \"hindrance.\" Bebon is the power that\n*obstructs* — the thing that gets in the way when matters are running well. That\nis a precise and rather unglamorous job description, and it sits oddly beside\nBrugsch's phallus god. Whether the Egyptian *bꜣbꜣ* supports \"hindrance\" is a\nquestion for a lexicon, not for Plutarch.\n\nSo the Greek tradition knew this figure twice over, and at least one of those\nwitnesses treated the name as belonging to Set himself rather than to a separate\ngod. That is consistent with Babi being either a distinct Set-aligned deity or\nan epithet of Set that hardened — the same ambiguity as\n[astennu](astennu.md), arriving from a different direction.\n\n**The determinative.** Budge notes the hieroglyphic writing \"is determined by\nthe skin of an animal\" [budge-1904] — the sign that marks a word as belonging to\nthe animal-hide category. He offers it as proof that Bebon \"was represented by\nan animal.\" It does not tell us which.\n\nThe standard modern identification is the **baboon**, and the baboon fits the\ndepartment: aggressive, conspicuously virile, and already a religious animal in\nEgypt. **The archived sources do not say so**, and this entry does not assert\nit. See open threads.",
+    "Iconography": "Undescribed in the archived material beyond the animal-skin determinative.",
+    "Cult and practice": "Nothing. No temple, festival or priesthood appears in the archived sources.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "There is a god in the Pyramid Texts who is called the **first-born son of\nOsiris**, and he is not Horus.\n\nThat should stop you, if you know the story.\n\n### Why it should stop you\n\nThe Osiris myth is the load-bearing narrative of Egyptian religion. Osiris is\nmurdered by his brother Set. Isis recovers him and conceives a son. That son,\nHorus, grows up and spends eighty years in litigation against his uncle to\nrecover his father's throne — and the whole point, the thing the case turns on,\nis that **Horus is the rightful heir**.\n\nSo an older son, who is on Set's side, is a loose brick in the foundation.\n\nBudge mentions it in a subordinate clause while writing about a different god\nentirely: Bebi, or Baba, or Babai, \"was the first-born son of Osiris.\" Then he\nmoves on.\n\nI have flagged it as an open thread rather than built anything on it, because it\ncomes to us third-hand and one clause is not much to hang a succession crisis\non. But it is there.\n\n### The god nearly lost to a spelling\n\nBefore any of that, a confession about method.\n\nThis corpus keeps a list of names still to research, and it searches every\narchived book for each one before deciding whether the material exists. Under\nthe census spelling — **Babi** — the search returned exactly one hit: a bare\nline in a list of gods.\n\nOne hit means \"not worth a batch.\" He was nearly written off.\n\nBut the search also generates alternative spellings, because Victorian\nEgyptologists transliterated inconsistently, and the generator had a gap: it\ntried swapping the *first* vowel of a name and never the last.\n\n**Babi → Baba** returns eleven hits.\n\nThat is where the filiation is, and the Greek identifications, and the animal,\nand the underworld office. All of it was sitting behind a single letter at the\nend of a word.\n\nThe gap is now fixed. But it is the second time this has happened — an earlier\ngroup of gods was almost abandoned before someone tried *Akhemu-seku* instead of\n*Ikhemu-sek* — and the lesson is not really about vowels. It is that **a\nnegative result is only as good as the spellings you thought to try.**\n\n### What he actually is\n\nSet-aligned, and in charge of virility.\n\nBudge, reporting Brugsch, says Baba was \"personified in the form of some\nTyphonic mythological animal\" — Typhon being the Greek name for Set, so\n\"Typhonic\" means he belongs to the disorderly faction — \"and was the god who\npresided over the phallus.\"\n\nThere is also a strange detail: the blood from his nose fell to the ground and\ngrew into plants, which then turned into cedars. I have no idea what to do with\nthat. It reads like the tail end of a real story that nobody wrote down.\n\nHe holds actual office, too. In one region of the underworld, called Anrut-f,\nthere are four princes: **Ra, Osiris, Shu, and Bebi.** Three of those are among\nthe largest gods in Egypt. The fourth is this one.\n\n### The Greeks knew him twice\n\nTwo classical writers have him under two different names — Plutarch calls him\n**Bebon**, Hellanicus calls him **Babys** — and Budge adds that \"Bebon was a name\nof Typhon,\" which is to say, a name of Set.\n\nSo we have a figure who is either a distinct god who fought on Set's side, or an\nepithet of Set that drifted loose and started being counted separately.\n\nEgyptian religion does this constantly, and it is one of the genuinely hard\nthings about it. A name can be a god, or an aspect of a god, or a job a god does\non Tuesdays, and the texts do not always distinguish. Astennu has the same\nproblem from the other direction — a name that Budge says *is* Thoth, sitting in\na list of four judges next to Thoth.\n\n### What he looks like\n\nUnknown, and I want to be careful here.\n\nBudge notes that the way the name is written ends with a sign meaning *animal\nhide* — the marker Egyptians used to file a word under \"animal.\" So he is an\nanimal. That is all it tells us.\n\nEveryone says **baboon**, and it fits: baboons are aggressive, conspicuously\nvirile, and already sacred in Egypt. It is very probably right.\n\nBut \"very probably right\" is not the same as attested, and nothing in the\narchived material names the species. So the entry says animal, and the\nillustration is on hold, because drawing a baboon would quietly convert a good\nguess into evidence.",
+    "words": 770
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Pyramid Texts god-list",
+      "attests": "**Baba** (Unas 532), **Babi** (Unas 644, 647), **Baabu** (Pepi I 568), **Babua** (Pepi I 604)"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on Shu",
+      "attests": "Ra, Osiris, Shu and Bebi as princes of **Anrut-f**"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, same passage",
+      "attests": "\"the first-born son of Osiris\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, citing Brugsch",
+      "attests": "Typhonic animal form; presided over the phallus; the nosebleed-and-cedars aetiology"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, citing Pleyte",
+      "attests": "identification with Plutarch's **Bebon** and Hellanicus's **Babys**; \"Bebon was a name of Typhon\""
+    },
+    {
+      "source": "[plutarch-de-iside]",
+      "locus": "*De Iside* **§ 49**, direct",
+      "attests": "\"Some say that one of the companions of Typhon was Bebon, but **Manetho says that Bebon was still another name by which Typhon was called**\""
+    },
+    {
+      "source": "[plutarch-de-iside]",
+      "locus": "*De Iside* § 49, direct",
+      "attests": "the name \"signifies 'restraint' or 'hindrance'\" — the obstructing power"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II",
+      "attests": "the name determined by the skin of an animal"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. Note that most of the substance here is Budge relaying **Brugsch** and **Pleyte**, so it is third-hand and should be treated as such.",
+    "`[plutarch-de-iside]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb) translation. Public domain, **archived 2026-07-29**. Note the Bebon passage is at **§ 49**, not § 62 as Budge's citation gives it.",
+    "`[sethe-1908]` — Sethe, *Pyramidentexte*. **Not fetched.** Needed to determine whether Baba / Babi / Baabu / Babua are one god or several."
+  ],
+  "open_threads": [
+    "~~Fetch Plutarch *De Iside*~~ — **closed 2026-07-29**, archived. It confirms the identification, supplies an etymology (\"restraint\"/\"hindrance\"), attributes the Bebon-is-Set reading to **Manetho**, and shows the ambiguity is ancient rather than modern. **Budge's section number is wrong** — the passage is § 49, not § 62.",
+    "Test \"restraint / hindrance\" against the Egyptian *bꜣbꜣ* in a lexicon. Plutarch is giving a Greek gloss on an Egyptian word and those are frequently folk-etymologies.",
+    "Reconcile Plutarch's obstructing power with Brugsch's phallus god. They do not obviously describe the same deity.",
+    "**Settle whether the four Pyramid Text spellings are one god.** Sethe would answer it.",
+    "Establish the **baboon** identification from a source, or leave the animal unnamed. It is the standard reading and is currently unsupported here.",
+    "Chase the **\"first-born son of Osiris\"** claim to its origin. If it holds, it needs to be reflected on [osiris](osiris.md) and probably on [horus](horus.md), because it complicates the succession that the whole Osirian cycle is about.",
+    "Determine whether Babi is a distinct god or an epithet of [set](set.md) that acquired independence — and note that Hellanicus and Plutarch may not agree."
+  ],
+  "art_notes": [
+    "Historical plate: none identified.",
+    "New art: **hold** until the animal is established. The determinative says \"an animal hide\" and nothing more; picking a species now would be illustrating a guess."
+  ]
+}

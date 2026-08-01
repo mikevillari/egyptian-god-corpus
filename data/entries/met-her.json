@@ -1,0 +1,29 @@
+{
+  "slug": "met-her",
+  "display_name": "Met Her",
+  "epithet": "searched, not found",
+  "grade": "stub",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "searched-not-found"
+  ],
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "What was searched, and what was found": "All **17 archived sources**, on 2026-07-30, with generated Budge-era spelling variants\nand a hyphen-insensitive pass.\n\nNo occurrence in any archived source.",
+    "Why this took so long": "`met-her` sat in the **`common-word` tier** — names where a search score is\nmeaningless because the name is also an ordinary word (C143). Counting could not\ntriage it; only reading could. **Of the 29 names in that tier, 22 turned out never\nto have been research at all** — nine Wikipedia disambiguation pages, six false\npositives, and this set.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+  },
+  "sources": [
+    "Searched but not matched: all 17 archived sources.",
+    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; census use only."
+  ],
+  "open_threads": [
+    "Obtain a source outside the current archive and search it directly.",
+    "Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the 17 books behind it."
+  ],
+  "art_notes": [
+    "**Hold the slot.** Nothing is known about this figure."
+  ]
+}

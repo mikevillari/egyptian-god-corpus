@@ -1,0 +1,69 @@
+{
+  "slug": "renniu",
+  "display_name": "Renniu",
+  "epithet": "four bearded gods",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-as-company"
+  ],
+  "also_known_as": [
+    "Renniu (Budge). A **company of four**, not an individual"
+  ],
+  "domains": [
+    "attendance on the boat of Ra in the eleventh division of the Tuat; mourning Osiris; raising up Maat"
+  ],
+  "cult_centres": [
+    "none — beings of the Tuat"
+  ],
+  "iconography": "four **bearded** male figures. No crown is recorded",
+  "related": [
+    "setheniu-tep",
+    "khnemiu",
+    "akebiu",
+    "ra",
+    "osiris"
+  ],
+  "group": "the Companies of the Eleventh Division",
+  "sections": {
+    "Overview": "The Renniu are four bearded gods in the eleventh division, and they are described\nby their beards.\n\nThat is not a joke at the source's expense — it is the whole of what Budge records\nabout their appearance. Where the [Setheniu-tep](setheniu-tep.md) get white crowns\nand the [Khnemiu](khnemiu.md) red ones, the Renniu and the\n[Akebiu](akebiu.md) are distinguished only as \"bearded.\" Two of the four companies\nin this register are marked by regalia; two are not.",
+    "Attestation history": "**They stand in one register, and only make sense as a set.** Budge lists what is\non the left of the boat of Ra in the eleventh division [budge-1904]:\n\n1. **Setheniu-tep** — four beings wearing **white crowns**\n2. **Akebiu** — four bearded gods, \"wailers\"\n3. **Khnemiu** — four beings wearing **red crowns**\n4. **Renniu** — four bearded gods\n5. **Twelve goddesses**, the female counterparts of the first three groups\n6. Four gods with bowed bodies\n7. **Mati**, the cat-headed goddess\n\nTheir shared duty, and their shared sentence, is on the\n[group page](../pages/the-companies-of-the-eleventh-division.md).\n\n**The sentence.** Budge gives the terms exactly: \"though their souls rose up, they\nwere never able to leave this Division of the Tuat or pass out of the pylon. Their\nduty was to weep for Osiris after Ra had passed out of Ament, and to be with him,\nas far as their souls were concerned, but **their bodies had to stay in their\nplaces**; they also had to raise up Maat and to stablish it\" [budge-1904].\n\nSo the arrangement is this: the soul travels, the body does not, and the job is\nmourning. These are gods serving an indefinite term.",
+    "What the texts say": "**A company defined by absence of insignia.** The register's logic seems to be\ncrowned / uncrowned as much as north / south. The Renniu are on the uncrowned side\nof it, paired with the Akebiu — who at least have a translated name (\"wailers\").\nThe Renniu have neither a crown nor a gloss.\n\n**What this entry declines to claim.** The name *Renniu* looks as though it should\nrelate to *ren*, \"name\" — a loaded word in Egyptian thought, where knowing a being's\nname confers power over it. That would be an attractive reading for gods stationed\nat a gate. **No source archived here supports it**, and it is recorded as a\nhypothesis to test rather than as a fact. See open threads.",
+    "Iconography": "Four **bearded** male figures [budge-1904], with four unnamed female counterparts\namong the twelve goddesses of the register — which is itself slightly odd, given\nthe beards.",
+    "Cult and practice": "None recorded.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, eleventh division of the Tuat",
+      "attests": "Renniu as four bearded gods, left of the boat of Ra"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, same passage",
+      "attests": "never able to leave the division; duty to weep for Osiris and to raise up Maat"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, index",
+      "attests": "Renniu, i. 201"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the eleventh division of the Tuat (p. 201). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is scene description and transliteration, his most reliable register.",
+    "`[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* / *The Book of Gates* (1905), vol. II. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Test the *ren* / \"name\" etymology.** It is the obvious guess and it is unsupported here. A lexicon check would either give this company its only real content or close the question.",
+    "Find the Book of Gates plate; confirm the count and the absence of a crown.",
+    "Determine whether any member is individually named.",
+    "**Reconcile the bearded gods with their female counterparts.** Budge says twelve goddesses are the counterparts of the *first three* groups — which excludes the Renniu, the fourth. Check whether the Renniu genuinely have no female counterparts; if so, they are the only company in the register without them."
+  ],
+  "art_notes": [
+    "Historical plate: the eleventh-division register.",
+    "New art: four bearded figures, **no regalia at all** — the point is that two companies here have insignia and two do not, and flattering them with crowns would erase the distinction the source draws."
+  ]
+}

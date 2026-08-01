@@ -1,0 +1,68 @@
+{
+  "slug": "sah",
+  "display_name": "Sah",
+  "headword": "sꜣḥ",
+  "epithet": "Orion, and a name of Osiris",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "the constellation **Orion**",
+    "**Asar Sah**, \"Osiris-Sah,\" in the Theban name-list"
+  ],
+  "domains": [
+    "the constellation Orion; the stellar form of the dead king",
+    "and of Osiris"
+  ],
+  "cult_centres": [
+    "none — a sky god, not a temple god"
+  ],
+  "iconography": "not described in the archived sources",
+  "related": [
+    "osiris",
+    "sopdet",
+    "nut",
+    "ra",
+    "the Names of Osiris"
+  ],
+  "sections": {
+    "Overview": "Sah is Orion. Not a god associated with the constellation — **the constellation\nitself**, treated as a divine being, and identified with Osiris.\n\nThat last identification is what makes him more than a star-name. In the Theban\nlist of the names of Osiris, item 6 is **Asar Sah** [budge-1904]: Osiris-Orion.\nThe god who dies and returns is the constellation that disappears below the\nhorizon and comes back.",
+    "What the texts say": "**Unas becomes greater than Orion.** The Pyramid Text of Unas, at ll. 516–517,\nhas the dead king surpassing the constellation:\n\n> Unas hath gone round thousands and he hath offered oblations unto hundreds; he\n> hath manifested his might as the Great Form through **Sah (Orion)** [who is\n> greater] than the gods. Unas repeateth his rising in heaven and he is the crown\n> of the lord of the horizon [budge-1895]\n\nTwo things worth catching. Budge glosses the name **\"(Orion)\"** in his own\ntranslation, so the identification is not modern inference — it is how he read\nthe Egyptian.\n\nAnd the verb is *\"Unas repeateth his rising in heaven.\"* A constellation's\ndefining behaviour is that it sets and rises again on a schedule. The dead king\nis being assigned that property.\n\n**Osiris-Sah.** Budge's chapter \"The Names of Osiris in Every Shrine Wherein He\nDwelleth\" (Theban recension, c. 1600 BC) lists **Asar Sah** as the sixth of a\nlong series that also includes Asar Un-nefer, Asar Ankhti, Asar Neb-ankh and Asar\nNebertcher [budge-1904].\n\nSo by the New Kingdom, Orion is one of the standard names under which Osiris is\naddressed in his shrines.\n\n**Why Orion.** The archived sources do not explain the pairing, and the obvious\nreading should be marked as inference: Orion vanishes from the night sky for\nroughly seventy days each year and then reappears at dawn. A god who dies, is\nabsent, and returns has an exact match in the sky, visible to anyone.\n\nThat is not stated in anything archived here. It is, however, the same\nobservational logic the corpus keeps meeting — [khepri](khepri.md)'s beetle, the\n[bennu](bennu.md)'s heron — where the doctrine follows something you could\nactually watch.",
+    "Why the grade is ◐ partial": "Two solid attestations from two periods, one of them quoted with the\nidentification made explicit by the translator. That is more than name-only.\n\nBut there is no iconography, no cult, no myth, and no statement of *why* Orion —\nand the relationship to **Sopdet** (Sirius), Orion's inseparable companion in\nEgyptian astronomy, is not covered by anything archived.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "Most of the gods in this reference you cannot go and look at.\n\nSah you can. He is up most winter nights, and you already know him by a different\nname.\n\n### Orion\n\nSah is the constellation. Not a god who lives there, not a god who governs it —\nBudge, translating a Pyramid Text, simply writes the name and then puts the\nidentification in brackets: *\"through **Sah (Orion)**.\"*\n\nThe three stars of the belt, the bright shoulders, the sword. That is the god.\n\n### And Osiris is Orion too\n\nHere is the part worth sitting with.\n\nThere is a list, from around 1600 BC, of the names under which Osiris was\naddressed in his shrines — Osiris the Perfect Being, Osiris Lord of Life, Osiris\nLord of All. Sixth on that list is **Asar Sah**.\n\n**Osiris-Orion.**\n\nSo the god who is murdered, dismembered, mourned, reassembled and restored is\nalso a pattern of stars that anyone in Egypt could point at.\n\n### Why that pairing, probably\n\nI want to flag clearly that what follows is my inference and appears in none of\nthe sources here.\n\nOrion is not visible all year. For roughly seventy days it is too close to the\nsun to see — it vanishes entirely from the night sky. Then, on a predictable\nmorning, it reappears just before dawn.\n\nGone, absent for a fixed period, back on schedule.\n\nIf you were looking for something in the physical world that behaves like a god\nwho dies and returns, you would struggle to find a better candidate, and it is\noverhead for free.\n\nThe Egyptians did this repeatedly, and it is one of the things I have come to\nadmire about them. The scarab rolls a ball and beetles come out of the ground, so\nthe sun is a beetle. A heron stands at the waterline at dawn, so the sunrise is a\nheron. **The doctrine keeps turning out to be downstream of something you could\nactually watch.**\n\n### One line I liked\n\nThe Pyramid Text has the dead king outdoing the constellation — *\"Unas repeateth\nhis rising in heaven.\"*\n\n*Repeateth.* Not rises once, gloriously, and is done. **Rises again.** The thing\nbeing promised to the dead king is not a single ascent but a recurrence — the\nproperty that makes a constellation a constellation rather than a meteor.\n\nEven in a boast about surpassing the gods, the model of survival is a schedule.",
+    "words": 405
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, quoting Unas ll. 516–517",
+      "attests": "Unas manifests his might \"through **Sah (Orion)**\"; \"Unas repeateth his rising in heaven\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, Names of Osiris, no. 6",
+      "attests": "**Asar Sah** — Osiris-Orion, among the names under which Osiris is addressed"
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived. Supplies the Unas passage **and** the \"(Orion)\" gloss.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* vol. II. Public domain, archived."
+  ],
+  "open_threads": [
+    "**Establish the Orion/Sopdet pairing.** Sah and Sopdet (Sirius) travel together throughout Egyptian astronomy and neither entry can currently source the other. `sopdet` remains a stub.",
+    "**Source the seventy-day disappearance**, if it is attested. The reading offered above — Orion vanishing and returning as the model for Osiris — is this project's inference and appears nowhere archived.",
+    "Verify **Unas 516–517** independently. Maspero cannot help (C220).",
+    "Find whether Sah has any **iconography** — the striding figure with a star is standard in the literature and is not archived here.",
+    "Determine whether Osiris-Sah is early or a New Kingdom development; the two attestations are a thousand years apart and the entry cannot bridge them."
+  ],
+  "art_notes": [
+    "Historical plate: none identified.",
+    "New art: **the constellation, drawn as a constellation.** Sah is one of very few Egyptian gods whose actual appearance is still visible every winter, and the honest image is the stars rather than an invented figure."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "about": "Grade counts over time. A grade rises only when a new attestation is found, never by writing more prose.",
+  "snapshots": [
+    {
+      "date": "2026-07-27",
+      "grades": {
+        "full": 1,
+        "partial": 1,
+        "name-only": 5,
+        "audit": 1,
+        "stub": 492
+      },
+      "total": 500,
+      "note": "Corpus enumerated; entry format defined; first worked examples."
+    },
+    {
+      "date": "2026-07-28",
+      "grades": {
+        "full": 9,
+        "partial": 1,
+        "name-only": 42,
+        "audit": 1,
+        "stub": 484
+      },
+      "total": 536,
+      "note": "Assessors of Maat merged from two witnesses — 41 of 42 named."
+    },
+    {
+      "date": "2026-07-29",
+      "grades": {
+        "full": 45,
+        "partial": 59,
+        "name-only": 69,
+        "audit": 17,
+        "stub": 411
+      },
+      "total": 601,
+      "note": ""
+    }
+  ]
+}

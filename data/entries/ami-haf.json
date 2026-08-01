@@ -1,0 +1,50 @@
+{
+  "slug": "ami-haf",
+  "display_name": "Ami-haf",
+  "epithet": "a single index line pointing at one page",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "also_known_as": [
+    "**Ami-haf**",
+    "*ami* is the common prefix \"he who is in\""
+  ],
+  "domains": [
+    "not stated"
+  ],
+  "cult_centres": [
+    "not stated"
+  ],
+  "iconography": "not described",
+  "related": [
+    "ami-seshet",
+    "ammit",
+    "hra-f-ha-f",
+    "master index"
+  ],
+  "sections": {
+    "Overview": "The whole of him, in this archive, is four characters and a page number:\n\n> **Ami-haf, 342** [budge-1901v3]\n\nThat is the index to Budge's *Book of the Dead* vol. III, and **it is the only occurrence of\nthe name in eighteen archived sources.** The page it points at is not in the archived text —\nthese volumes were scanned as running text without a page grid the corpus can navigate, so\n**the reference survives and the referent does not.**",
+    "What the prefix tells you, and what it does not": "*Ami-* — \"**he who is in**\" — is one of the most productive name-elements in the Book of the\nDead, and the index page around him is full of it: **Ami-seshet the Fire-god**, **Ami-unnut-f**,\n**Am-khent the priest**, **Am-Nit the god**, **Am-mit**.\n\nLook at that run carefully. It contains **a god Budge labels as such** (Am-Nit), **a god\nidentified by function** (Ami-seshet the Fire-god), **the devourer of the dead** (Am-mit,\n= [ammit](ammit.md)), **and a human priestly office** (Am-khent, *the priest*).\n\n**Four kinds of thing, one prefix, one column of the same index.** This is the epithet trap\nin its purest form (see [the epithet trap](../pages/the-epithet-trap.md), form 6): *Ami-haf*\nis built the way a god's name is built, and so is the title of a man who works in a temple.\n**Budge marks two of these entries with what they are and leaves the rest bare.** This one is\nbare.\n\nSo the grade is ○ name-only rather than ⚠ audit: **there is no evidence he is not a god, and\nnone that he is.** He is a name the index vouches for and nothing else does.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1901v3]",
+      "locus": "*Book of the Dead* III, index",
+      "attests": "\"**Ami-haf, 342**\" — the name and a page reference, nothing more"
+    }
+  ],
+  "sources": [
+    "`[budge-1901v3]` — Budge, *The Book of the Dead* (1901), vol. III. Public domain, archived. **The index is navigable; the paginated body is not**, which is the whole reason this entry stops here."
+  ],
+  "open_threads": [
+    "**Read BD III p. 342.** This is the one thing that would move the entry, and it is a",
+    "**Note what shares the page.** The same index gives \"**Am-mehet, the, 241, 342**\" — the",
+    "*Am-mehet* is on p. 342 as well. **Two names, one page**: if they are in the same passage,",
+    "**Is *haf* the serpent?** *Hfꜣw* is a common word for snake. If so the name reads roughly",
+    "**serpents carried rather than fought**. **A guess, flagged as one.**"
+  ],
+  "art_notes": [
+    "Historical plate: **none.** Nothing is described.",
+    "New art: **none.** An index line is not a description."
+  ]
+}

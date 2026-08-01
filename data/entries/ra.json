@@ -1,0 +1,87 @@
+{
+  "slug": "ra",
+  "display_name": "Ra",
+  "headword": "rꜥ",
+  "epithet": "the sun, and the journey it makes",
+  "grade": "full",
+  "status_date": "2026-07-28",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Re, Rê, Râ (Budge-era and modern variants). Composite forms: Ra-Horakhty, Amun-Ra, Khepri (morning), Atum (evening), Sobek-Ra"
+  ],
+  "domains": [
+    "the sun",
+    "creation",
+    "kingship",
+    "the order of time"
+  ],
+  "cult_centres": [
+    "Heliopolis / Iunu (Lower Egypt, nome 13) — the theological capital of solar religion"
+  ],
+  "iconography": "falcon-headed man with a sun disk encircled by a cobra; the scarab (as Khepri); a ram-headed man in the underworld books",
+  "family": [
+    "self-created in the Heliopolitan account; father of Shu and Tefnut; the Eye of Ra is his daughter"
+  ],
+  "related": [
+    "osiris",
+    "horus",
+    "set",
+    "apophis",
+    "sekhmet",
+    "thoth"
+  ],
+  "sections": {
+    "Overview": "Ra is the sun, and Egyptian religion is largely the working-out of one\nobservation about the sun: **it dies every evening, and its return is not\nguaranteed.** Each night the sun god enters the underworld, travels twelve hours\nof hostile country, is attacked, is defended, is regenerated, and emerges at\ndawn. That journey is the subject of the New Kingdom underworld books, and it\nis the closest thing Egyptian religion has to a central drama.\n\nThe consequence is a religion of maintenance rather than salvation. The world\nis not waiting for an end; it is being kept going, nightly, at some cost, and\nritual is participation in that upkeep.",
+    "Attestation history": "**Old Kingdom.** Ra is dominant from the Fourth and Fifth Dynasties. Kings take\nthe title **\"Son of Ra\"**, and Fifth Dynasty rulers build dedicated open-air sun\ntemples at Abu Ghurab and Abusir. The Pyramid Texts are substantially concerned\nwith getting the king into the solar cycle [sethe-1908].\n\n**Middle Kingdom.** The solar and Osirian afterlives coexist and increasingly\ninterlock; the sun's nightly regeneration and Osiris's resurrection are treated\nas aspects of a single problem.\n\n**New Kingdom.** The underworld books — the **Amduat**, the **Book of Gates**,\nthe **Litany of Re** — are painted on royal tomb walls and map the night journey\nhour by hour, division by division, naming the beings in each [budge-1905]. The\nLitany enumerates **seventy-five forms** of the god. At Thebes, Ra fuses with\nAmun as **Amun-Ra**, effectively the state god of the empire.\n\n**The Amarna interruption.** Under Akhenaten the **Aten** — the visible sun\ndisk itself — is promoted above all other gods and the older cults are\nsuppressed. It does not survive him. The episode is unique in Egyptian history\nand is usually the first thing modern readers know about Egyptian religion,\nwhich distorts the picture: it is an outlier, not a summary.",
+    "What the texts say": "**The night journey.** Ra travels in the **Mandjet** barque by day and the\n**Mesektet** by night. In the underworld books he passes through twelve\ndivisions of the Tuat — the first is called *Net-Ra*, the fifth *Ament*, the\nsixth *Metchet-mu-nebt-Tuat* [budge-1905]. In the deepest hours he unites with\nthe body of Osiris, and that union is what regenerates him. Solar and Osirian\nreligion are not rivals here; they are two halves of one mechanism.\n\n**The nightly enemy.** [Apophis](apophis.md), a vast serpent, attacks the barque\nevery night and must be destroyed every night. He is never destroyed\npermanently. [Set](set.md) stands at the prow and spears him.\n\n**The three phases.** Morning **Khepri** (the scarab, \"he who comes into being\"),\nnoon **Ra**, evening **Atum** — one god across the day, named by phase.\n\n**The Eye of Ra.** The sun's disk personified as a goddess, and a genuinely\ndangerous one: sent out on the god's behalf, she becomes [Sekhmet](sekhmet.md)\nand has to be stopped. The Eye is also identified with Hathor, Bastet, Wadjet,\nand others depending on period and place — a role filled by different goddesses\nrather than a fixed identity.\n\n**The theft of the name.** [Isis](isis.md) obtains Ra's secret name by\npoisoning him and withholding the cure — a story in which the supreme god is\noutmanoeuvred, and which sits comfortably in a tradition with no requirement\nthat gods be invulnerable.",
+    "Iconography": "Most often a **falcon-headed man wearing a sun disk encircled by a rearing\ncobra**. As **Khepri** he is a scarab beetle, or a man with a scarab for a head —\nfrom the observation that the dung beetle rolls a ball before it, as the sun is\nrolled across the sky. In the underworld books he travels as a **ram-headed**\nfigure, the night form, standing in a shrine within the barque; Budge renders\nhis night name as *Af* [budge-1905].",
+    "Cult and practice": "**Heliopolis** was the centre and the source of the Ennead cosmogony, in which\nAtum-Ra creates himself on the primeval mound and generates the first pair.\nAlmost nothing of the site survives above ground; it lies under modern Cairo,\nand its most visible remains are obelisks now standing in London, New York, Paris,\nand Rome.\n\nSolar hymns were recited at sunrise; the Fifth Dynasty sun temples were built\nopen to the sky, with the altar under the sun rather than in a dark sanctuary.",
+    "Reception": "\"Ra\" is among the most recognised Egyptian names in modern culture and is\nroutinely flattened into a generic supreme sun god, which loses the thing that\nmade him theologically interesting: not that he ruled, but that he was\n**vulnerable nightly and had to be helped**.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "Egyptian religion begins with one observation, and it is not a comforting one:\n**the sun dies every evening, and nothing guarantees it comes back.**\n\nWe know it will. They did not. What they saw was a light going down into the\nground, and a night, and then — if things went well — a light coming up on the\nother side. Ra is that light, and the entire machinery of Egyptian religion is\nbuilt around getting him through the gap.\n\n### The night is a journey, and it is not safe\n\nAt sunset Ra enters the underworld and starts crossing it. Twelve hours, twelve\nregions, each with a name and a gate and a population.\n\nThe New Kingdom books that map this — the Amduat, the Book of Gates — are\npainted on the walls of royal tombs, and they are startlingly specific. Hour by\nhour you can see what the country looks like. The first hours are water and the\nboat sails. By the fourth the water is gone and the land turns strange; the boat\ncannot sail any more. In the fifth, fourteen gods take ropes and *drag* it\nacross the sand.\n\nHe is not sailing in glory. He is being hauled through a desert by a work party.\n\nAnd he is not himself. In the underworld Ra is a ram-headed figure standing in a\nshrine on the deck, and the texts call him the dead sun-god. Whatever is being\ncarried through those twelve hours is a corpse.\n\n### The middle of the night\n\nAt the sixth hour something happens that is the hinge of the whole thing.\n\nThe dead sun meets the body of Osiris, and for a moment they are one — the soul\nthat travels and the body that stays, joined. That union is what recharges the\nsun. Everything after the sixth hour is the return journey.\n\nWhich means the two great strands of Egyptian religion, the solar and the\nOsirian, are not rivals at all. They are two halves of one mechanism. The sun\nneeds the corpse. The corpse needs the sun. Neither works alone.\n\nAt the seventh hour, **Apep** attacks.\n\n### It never ends, and that is the point\n\nApep is destroyed every night. Apep is back the following night. Nobody in\nEgyptian religion ever expects this to stop.\n\nThat is the thing worth carrying away, because it is genuinely different from\nwhat most of us are used to. There is no final battle here, no last day, no\npromised end where order wins permanently. The world is not heading anywhere.\nIt is being *maintained* — nightly, at cost, by a crew that has to do the same\njob again tomorrow.\n\nEgyptian religion is a religion of upkeep. Ritual is not petitioning for\nrescue; it is taking a shift.\n\n### Three names for one day\n\nMorning is **Khepri**, the scarab — from watching a dung beetle push a ball\nalong the ground and deciding that is exactly what is happening overhead.\n\"Khepri\" means something like *the one who comes into being*, and it is the\nsame word as \"become.\"\n\nNoon is **Ra**.\n\nEvening is **Atum**, the old one, who at Heliopolis is also the god who made\nhimself out of nothing on the first morning of the world.\n\nOne god, three names, by time of day. Egyptians did not find this confusing.\n\n### His eye is a person, and she is a problem\n\nThe sun's disk gets treated as separate from the god who owns it, and sent out\nto do things. That is the **Eye of Ra** — and the Eye is female, independent,\nand extremely dangerous.\n\nSent to punish humanity, she becomes Sekhmet and cannot be called off. She is\nHathor in other tellings, and Bastet, and Wadjet, and others, depending on who\nis writing and where. The Eye is a role rather than a person.\n\nYou want a sense of how much control Ra actually has? Isis poisons him with a\nserpent she built from his own spit, and holds the antidote hostage until he\ngives up his secret name. The supreme god of the Egyptian pantheon gets\ncomprehensively outplayed, and the story is told without embarrassment, because\nnothing in this system requires a god to be invulnerable.\n\nHe just has to come back up in the morning. That is the job.",
+    "words": 722
+  },
+  "attestations": [
+    {
+      "source": "[sethe-1908]",
+      "locus": "Pyramid Texts",
+      "attests": "the king's admission to the solar cycle"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "Book of Am-Tuat, divisions 1–12",
+      "attests": "the night journey; division names; the ram-headed night form"
+    },
+    {
+      "source": "[naville-1875]",
+      "locus": "Litany of Re",
+      "attests": "the seventy-five named forms"
+    },
+    {
+      "source": "[budge-1901]",
+      "locus": "Book of the Dead",
+      "attests": "solar hymns"
+    }
+  ],
+  "sources": [
+    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain.",
+    "`[budge-1905]` — Budge, *The Egyptian Heaven and Hell*, Vol. I (1905). Public domain. Budge caveat applies; division names here are drawn from an OCR extraction pending verification (`data/amduat-hours.json`).",
+    "`[naville-1875]` — Naville, *La litanie du soleil* (1875). Public domain (French).",
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain."
+  ],
+  "open_threads": [
+    "Verify the Amduat division names against the page images; the current list is OCR-derived (`data/amduat-hours.json`, `requires_verification: true`).",
+    "Extract the seventy-five forms from the Litany of Re and give them their own roster page.",
+    "Cite the Fifth Dynasty sun temples from an excavation publication.",
+    "Confirm the Mandjet / Mesektet barque names from a primary text rather than a secondary summary."
+  ],
+  "art_notes": [
+    "Historical plate: the barque of Af from the Book of Am-Tuat [budge-1905]; solar disk with cobra.",
+    "New art: the night form — ram-headed, in the shrine, in the boat — is more distinctive and less clichéd than the daytime falcon-and-disk. Prefer it."
+  ]
+}

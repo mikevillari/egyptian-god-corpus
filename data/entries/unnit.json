@@ -1,0 +1,73 @@
+{
+  "slug": "unnit",
+  "display_name": "Unnit",
+  "epithet": "Nebt-Unnut, the crown set on the head of Ra",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "attested as **Nebt-Unnut**, \"**Lady of Unnut**\"",
+    "the census carries both `unnit` and `unnuit`"
+  ],
+  "domains": [
+    "the crown worn by the sun-god; **the South and the North**",
+    "divided on his forehead"
+  ],
+  "cult_centres": [
+    "**Unnut** — Hermopolis, if the element is the hare-nome"
+  ],
+  "iconography": "not described; she is stated to be **placed upon the head**, which makes her a **uraeus or crown** rather than a figure",
+  "related": [
+    "ra",
+    "wadjet",
+    "nekhbet",
+    "thoth",
+    "the epithet trap"
+  ],
+  "sections": {
+    "Overview": "She appears in the great hymn to Ra at the head of the Papyrus of Ani, in the moment the god is\nacclaimed as king of heaven:\n\n> All the gods are in rejoicing when they see thee in the condition of king of heaven.\n> **Nebt-Unnut is placed upon thy head; her portion of the south and her portion of the north\n> are on thy forehead.** [budge-1895]\n\n**She is worn.** Not a companion, not an escort — a thing set on the head of the sun-god at the\nmoment of his kingship, which is the standard language for the **uraeus**, the rearing cobra of\nthe royal brow.",
+    "The south and the north, on one forehead": "The second clause is the interesting one. **She has a portion of the south and a portion of the\nnorth**, and both are on his forehead at once.\n\nThat is the **Two Ladies** idea — the vulture [nekhbet](nekhbet.md) of Upper Egypt and the cobra\n[wadjet](wadjet.md) of Lower Egypt, the pair whose joint protection makes a king a king of both\nlands. **Here the doubling happens inside one goddess** rather than between two, which the\ncorpus has not seen elsewhere.\n\n**Whether Nebt-Unnut is a third name for that pairing, or a distinct crown-goddess who happens\nto be divided the same way, these sources do not say.**",
+    "The name": "*Nebt-Unnut* is \"**Lady of Unnut**\" — and *Unnut* is a place-name element: the hare-nome, whose\ncapital the Greeks called **Hermopolis**, home of [thoth](thoth.md) and the Ogdoad.\n\n**So the name is trap form 5** — a toponym with a feminine ending (C343), the same formation as\n[anit](anit.md) from An and Apit from Apt. **Lady of Unnut tells you where and not who**, and\nwhat she does — sit on the sun-god's head — comes from the sentence, not the name.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "A goddess who is worn on the forehead",
+    "note_override": "",
+    "body": "Most of the figures in this reference stand somewhere, hold something, or do\nsomething. This one is **put on**.\n\nIn the great hymn that opens the most famous Book of the Dead papyrus, the sun\ngod is being acclaimed. All the other gods are rejoicing to see him as king of\nheaven. And then:\n\n**\"Nebt-Unnut is placed upon thy head; her portion of the south and her portion\nof the north are on thy forehead.\"**\n\nThat is the whole sentence, and it is the whole file.\n\n### What kind of thing is she, then\n\nThe language of being *placed upon the head* is the language of the **uraeus** —\nthe rearing cobra that sits on the brow of every Egyptian king and most Egyptian\ngods, hood spread, facing outward. It is not decoration. It is understood to be a\nliving goddess in a defensive posture, poised at eye level to spit fire at anyone\napproaching from the front.\n\nSo she is a crown that is also a person, which Egypt saw no difficulty in at all.\n\n### The odd half of the sentence\n\nNow the second clause, which is where it gets interesting.\n\n**\"Her portion of the south and her portion of the north are on thy forehead.\"**\n\nShe has a southern part and a northern part, and both are up there together.\n\nThat should sound familiar if you have read much about Egypt, because there is a\nfamous pair who do exactly this job: **Nekhbet**, the vulture of Upper Egypt, and\n**Wadjet**, the cobra of Lower Egypt. Together they are called the Two Ladies,\nand their joint presence on a king's brow is what makes him ruler of both halves\nof the country rather than one. A pharaoh's titles include a Two Ladies name.\n\nHere, though, that doubling is happening **inside a single goddess**. One deity,\ndivided south and north, on one forehead.\n\nNobody in these books explains that, and it may mean she is a third name for the\nfamiliar pair, or a separate crown-goddess who happens to be split the same way.\nEither would be worth knowing. The text simply doesn't say.\n\n### Where the name points\n\n**Nebt-Unnut** means **\"Lady of Unnut.\"** And *Unnut* is a place — the hare\ndistrict of Middle Egypt, whose capital the Greeks renamed **Hermopolis**, the\ncity of Thoth.\n\nWhich is a pattern this reference runs into constantly: take a town, add a\nfeminine ending, and you have a goddess of that town. It is a completely\nlegitimate way to make a goddess — nobody's worship becomes imaginary because the\ngrammar is regular — but it does mean that **the name tells you where, not who**.\nEverything we actually know about her comes from the one sentence, not from what\nshe is called.\n\n### Why this page exists at all\n\nHere is the part worth telling.\n\nUntil today this goddess had a page in this reference **formally stating that she\ndoes not appear in any of these books.** Not \"we haven't looked\" — a dated\nrecord, listing the sixteen sources searched and the spellings tried, concluding\nthat there was no occurrence.\n\nShe appears sixteen times. Including that sentence, in the opening hymn of the\nsingle most famous manuscript on the shelf, and an index entry with a page number\nof her own.\n\nThe disproof was written when the archive was smaller, and it was true then, of\nthat archive. Then more books arrived and nobody re-ran it — because a reference\nwork checks its **positive** claims obsessively and almost never rechecks the\nthings it decided were absent.\n\nShe is the first negative result this reference has formally taken back. She will\nnot be the last: two hundred and twenty-nine other disproofs are in the same\nposition, written against a shelf that has since grown.\n\nThere is a general lesson in that and it is not really about Egypt. **A record of\nhaving looked and found nothing quietly turns into a record that there is nothing\nto find** — and the second is a much stronger claim than the first, made without\nanybody deciding to make it.",
+    "words": 684
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, **BD ch. XV**, the hymn to Ra",
+      "attests": "\"**Nebt-Unnut is placed upon thy head; her portion of the south and her portion of the north are on thy forehead**\""
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*ibid.*, interlinear transliteration",
+      "attests": "the same clause word by word, which secures the reading"
+    },
+    {
+      "source": "[budge-1901v3]",
+      "locus": "*Book of the Dead* III, index",
+      "attests": "\"**Nebt-Unnut, 72**\" — **a numbered page, unread**"
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Papyrus of Ani*. Public domain, archived. Carries the clause in translation and transliteration.",
+    "`[budge-1901v3]` — Budge, *The Book of the Dead* III (1901). Public domain, archived. **Page 72 unread.**"
+  ],
+  "open_threads": [
+    "**Read BD III p. 72.** One numbered page; the cheapest item attached to this entry.",
+    "**Is she the Two Ladies under another name?** South and north on one forehead is the",
+    "**Which Unnut?** If the hare-nome, she belongs to Hermopolis and to [thoth](thoth.md) — and",
+    "**Unnut/Unnut-the-hare-goddess is a known figure the census carries separately.** Test for a",
+    "**Is she a crown or a wearer of one?** \"Placed upon thy head\" reads as an object. **The corpus",
+    "*Nebt*, \"Lady,\" which the others were not."
+  ],
+  "art_notes": [
+    "Historical plate: **none identified.** A uraeus on a solar brow is common; **a plate captioned",
+    "New art: **the forehead, not the figure.** What is attested is a crown set on a head and"
+  ]
+}

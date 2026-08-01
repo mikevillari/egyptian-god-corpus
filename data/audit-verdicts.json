@@ -1,0 +1,158 @@
+{
+  "audit": "Provenance audit — verdicts for the 17 weakly-sourced census names",
+  "date": "2026-07-28",
+  "method": [
+    "1. Searched every archived source text for the name, including a consonantal-skeleton match to allow for Budge-era vs modern spellings (scripts/lookup.py).",
+    "2. Checked whether the census's own linked Wikipedia article exists, and what it is actually about.",
+    "3. Recorded a verdict, the evidence for it, and the check that would settle it."
+  ],
+  "important_limits": [
+    "Our archived corpus is entirely Budge-era. Absence from it is WEAK evidence for a modern spelling, because the same god may be written quite differently there.",
+    "Wikipedia is an aggregate list (Tier C). It can establish what a claim IS and how it is classified, but never that a name is attested. No verdict below promotes a name on Wikipedia's authority alone.",
+    "'Unsupported' here means 'no support found by these checks', not 'proven fabricated'."
+  ],
+  "verdict_types": {
+    "not-a-deity": "The name is real but belongs to another category — a concept, a person, a place, or an animal.",
+    "epithet": "The name is a byname of a known god rather than an independent deity.",
+    "plausible-pending-primary": "Described as a deity by sources we do not accept as sufficient; no primary attestation found yet.",
+    "unsupported-pending": "No support found by any check available to us. Remains open."
+  },
+  "verdicts": [
+    {
+      "name": "Ba",
+      "verdict": "not-a-deity",
+      "confidence": "high",
+      "evidence": "The census's only citation is a student virtual-classroom page. The *ba* is one of the components of the person in Egyptian thought — conventionally 'soul', represented as a human-headed bird — not a god. It appears throughout the funerary corpus as something a person HAS, not something worshipped.",
+      "consequence": "Reclassify. This belongs in a glossary of the parts of the person alongside the ka, the akh, and the name, not in a list of deities.",
+      "settles_it": "Any standard treatment of Egyptian funerary belief; the term is ubiquitous in the Book of the Dead."
+    },
+    {
+      "name": "Abtu",
+      "verdict": "not-a-deity",
+      "confidence": "medium",
+      "evidence": "Wikipedia's own article — the census's source — describes Abtu as a sacred fish and as the name of the city of Abydos (Egyptian ꜣbḏw). A sacred fish that escorts the solar barque is a real element of the tradition, but it is an animal and a place name, not a named god.",
+      "consequence": "Reclassify as a sacred animal / toponym. May still deserve an entry, framed correctly.",
+      "settles_it": "Check the Abtu-fish references in the Book of the Dead solar-barque passages."
+    },
+    {
+      "name": "Kemwer",
+      "verdict": "epithet",
+      "confidence": "medium",
+      "evidence": "Cited to godchecker.com, which is excluded. Wikipedia's own article describes Kemwer ('great black one') as an epithet of Horus, and separately as a name for a sacred bull of Athribis.",
+      "consequence": "Merge as an epithet rather than standing as an independent deity; keep the name as a searchable variant per 05-TRANSLITERATION.md.",
+      "settles_it": "Find the epithet applied to Horus in a dated text, or the Athribis bull cult in a temple source."
+    },
+    {
+      "name": "Iaret",
+      "verdict": "not-a-deity",
+      "confidence": "medium",
+      "evidence": "Cited only to a personal Weebly site. Wikipedia's article of that title is about a Great Royal Wife of the mid-Eighteenth Dynasty — a queen, not a goddess. Separately, *iaret* is the Egyptian word for the uraeus, the rearing cobra, which is personified and can carry divine associations.",
+      "consequence": "The census entry appears to conflate a queen's name with the uraeus term. Neither is an independent deity under this name.",
+      "settles_it": "Establish whether any text treats the uraeus under this name as a goddess in its own right, distinct from Wadjet."
+    },
+    {
+      "name": "Khereduankh",
+      "verdict": "plausible-pending-primary",
+      "confidence": "medium",
+      "evidence": "Cited to worldhistory.org, which is edited but not a primary source. Described as a goddess credited as the mother of Imhotep in the Late and Ptolemaic periods — the deified mother of a deified man, which is a well-attested pattern in that period.",
+      "consequence": "Likely genuine and late. Keep open until a Ptolemaic temple or stela source is cited.",
+      "settles_it": "Ptolemaic material relating to the Imhotep cult, principally at Saqqara."
+    },
+    {
+      "name": "Irer",
+      "verdict": "plausible-pending-primary",
+      "confidence": "low",
+      "evidence": "Cited only to a personal Weebly site. Wikipedia describes Irer ('sight') as joining Sedjem, Hu, and Sia as creative powers. Hu (authoritative utterance) and Sia (perception) ARE well attested, so a pairing of personified senses is not implausible.",
+      "consequence": "Keep open. The company it is placed in is real, which is a point in its favour and not evidence.",
+      "settles_it": "Look for the name alongside Hu and Sia in a Pyramid Text or Coffin Text spell."
+    },
+    {
+      "name": "Sedjem",
+      "verdict": "plausible-pending-primary",
+      "confidence": "low",
+      "evidence": "Cited only to a personal Weebly site. Described as 'hearing' personified, paired with Irer. Same reasoning as Irer: Hu and Sia are attested, so the class is real.",
+      "consequence": "Keep open, paired with Irer — if one is confirmed the other very likely follows.",
+      "settles_it": "As Irer. Note the Budge-era spelling would differ (Setem or similar); search for that too."
+    },
+    {
+      "name": "Denwen",
+      "verdict": "plausible-pending-primary",
+      "confidence": "low",
+      "evidence": "Cited to worldhistory.org. Commonly described as a serpent figure associated with fire in the Pyramid Texts.",
+      "consequence": "Keep open. A Pyramid Text attestation would settle it immediately and is the obvious place to look.",
+      "settles_it": "Search the Pyramid Texts serpent spells by utterance number."
+    },
+    {
+      "name": "Gereh and Gerehet",
+      "verdict": "plausible-pending-primary",
+      "confidence": "low",
+      "evidence": "Cited only to an excluded aggregator, and no Wikipedia article exists. A masculine/feminine pair of this shape fits the Hermopolitan Ogdoad pattern, where four male–female pairs personify aspects of the pre-creation state.",
+      "consequence": "Keep open. If genuine, this belongs with the Ogdoad rather than as a free-standing pair.",
+      "settles_it": "Compare against the standard Ogdoad rosters (Nun/Naunet, Heh/Hauhet, Kek/Kauket, Amun/Amaunet) and against Hermopolitan temple material."
+    },
+    {
+      "name": "Aa",
+      "verdict": "unsupported-pending",
+      "confidence": "medium",
+      "evidence": "Cited only to a personal Weebly site. The census's own Wikipedia link resolves to the disambiguation page for the letter pair 'AA' — that is, there is no article about a deity of this name at all. No occurrence in any archived source text. Note that *aa* is a common Egyptian element meaning 'great', which is exactly the kind of fragment that can be mistaken for a name.",
+      "consequence": "Remains an audit entry.",
+      "settles_it": "A search of Leitz's LGG, which indexes name-elements as well as names."
+    },
+    {
+      "name": "Aby",
+      "verdict": "unsupported-pending",
+      "confidence": "medium",
+      "evidence": "Cited only to a personal Weebly site. The Wikipedia title is a disambiguation page unrelated to Egyptian religion. No occurrence in any archived source text.",
+      "consequence": "Remains an audit entry.",
+      "settles_it": "The Amduat and Book of Gates rosters, once recovered from better scans; failing that, the LGG."
+    },
+    {
+      "name": "Dua",
+      "verdict": "unsupported-pending",
+      "confidence": "medium",
+      "evidence": "Cited only to a personal Weebly site. The census's Wikipedia link resolves to an article on Islamic prayer — entirely unrelated, which means the census carries no supporting article for this name at all.",
+      "consequence": "Remains an audit entry. The mislinking is itself worth recording as an example of how these lists degrade.",
+      "settles_it": "The LGG, or an Amduat roster hit."
+    },
+    {
+      "name": "Fetket",
+      "verdict": "unsupported-pending",
+      "confidence": "low",
+      "evidence": "Cited only to touregypt.net, which is excluded. No Wikipedia article. No occurrence in any archived source text. Described in circulation as a butler or cup-bearer of Ra.",
+      "consequence": "Remains an audit entry.",
+      "settles_it": "Solar-barque crew lists in the Amduat, where attendant figures of this kind are named."
+    },
+    {
+      "name": "Hez-Ur",
+      "verdict": "unsupported-pending",
+      "confidence": "low",
+      "evidence": "Cited only to godchecker.com, which is excluded. No Wikipedia article. No occurrence in any archived source text. The elements would read as something like 'great white one', which is a plausible epithet shape.",
+      "consequence": "Remains an audit entry; likely an epithet if genuine at all.",
+      "settles_it": "The LGG, which indexes epithets."
+    },
+    {
+      "name": "Tenem",
+      "verdict": "unsupported-pending",
+      "confidence": "low",
+      "evidence": "Cited only to a personal Weebly site. No Wikipedia article. No occurrence in any archived source text.",
+      "consequence": "Remains an audit entry. Note the near-identical 'Tenemu' on the same list and from the same source — duplicated or variant entries are a known failure mode of aggregate lists.",
+      "settles_it": "The LGG. Treat together with Tenemu."
+    },
+    {
+      "name": "Tenemu",
+      "verdict": "unsupported-pending",
+      "confidence": "low",
+      "evidence": "Cited only to a personal Weebly site. No Wikipedia article. No occurrence in any archived source text. Almost certainly the same name as 'Tenem' above.",
+      "consequence": "Remains an audit entry, cross-linked to Tenem; if either is confirmed, merge.",
+      "settles_it": "The LGG. Treat together with Tenem."
+    },
+    {
+      "name": "Aperet-Isis",
+      "verdict": "unsupported-pending",
+      "confidence": "low",
+      "evidence": "Cited only to a personal Weebly site. No Wikipedia article. No occurrence in any archived source text. The form suggests a compound with Isis, which would point to a late local manifestation rather than an independent goddess.",
+      "consequence": "Remains an audit entry; if genuine, likely belongs under Isis as a local form.",
+      "settles_it": "Ptolemaic temple material; the Isis entry's local-variation section is where it would land."
+    }
+  ]
+}

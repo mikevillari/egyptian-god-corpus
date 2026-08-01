@@ -1,0 +1,95 @@
+{
+  "slug": "qerti",
+  "display_name": "Qerti",
+  "headword": "qrtj",
+  "epithet": "the two caverns, sitting in judgement",
+  "grade": "partial",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "assessor"
+  ],
+  "also_known_as": [
+    "**Qererti** — Budge's form for the same assessor in the Papyrus of Ani"
+  ],
+  "domains": [
+    "judgment of the dead; and",
+    "on Budge's gloss",
+    "the source of the Nile"
+  ],
+  "cult_centres": [
+    "none identified. Amentet is where this assessor \"comes forth from,\" not a cult site"
+  ],
+  "iconography": "none attested individually",
+  "related": [
+    "maat",
+    "hapi",
+    "osiris",
+    "qererti",
+    "the Assessors of Maat"
+  ],
+  "sections": {
+    "Overview": "One of the forty-two assessors who hear the Negative Confession in the hall of\nthe Two Truths. This one comes forth from Amentet, and the sin denied before them\nis uttered evil words.\n\nWhat lifts it above a roster line is the name. **It is not a person's name.** It\nreads as a **dual noun**, and Budge glosses it as \"**the two sources of the\nNile**.\"",
+    "What the texts say": "Declaration 11 of BD 125, in full:\n\n> Hail, **Qerti**, (*i.e.*, the two sources of the Nile), who come forth from\n> **Amentet**, **I have not uttered evil words**. [budge-1901]\n\n> ### Correction, 2026-07-30 — this entry previously dropped the gloss\n>\n> An earlier version quoted the same line as *\"Hail, Qerti, who comest forth from\n> Amentet, I have not uttered evil words\"* — **omitting Budge's parenthetical**,\n> which is the most informative thing in the sentence. The omission was silent,\n> and it made the assessor look anonymous when the source names what it is.\n> Re-checked against the archived text; see C335.\n\n**The Papyrus of Ani gives the same assessor as *Qererti*.** Budge's running\ntransliteration reads \"*a Qererti per em Amentet*\" — \"Hail, Qererti, coming forth\nfrom Amentet\" — in the same sequence position, immediately after the declaration\naddressed to the assessor who comes forth from **Het-ka-Ptah**, Memphis, which is\nnumber ten [budge-1895]. **Two of Budge's own books, two spellings, one\nassessor.** [qererti](qererti.md) is now a pointer here.",
+    "What the name is": "The element behind it is **`qerert`**, and it is ordinary vocabulary rather than a\ndivine name. Budge lists it among four words the underworld books use for a\ndivision of the Tuat:\n\n> the divisions are called \"Field,\" *sekhet*, or \"City,\" *nut*, or \"Hall,\"\n> *arret*, or \"**Circle**,\" ***qerert***. [budge-1904]\n\nSo *qerert* means something like **circle, cavern, or enclosed place** — it names\na region. The same element carries the title \"the lord of **Qerert** (*i.e.*, the\nUnderworld)\" applied to Horus [budge-1904], and it sits inside the name of the\n**Eleventh Division of the Tuat**, **Re-en-qerert-apt-khatu** [budge-1905].\n\n*Qerti* reads as the **dual** of that word — *the two caverns*.",
+    "Why two caverns": "This meets something the [hapi](hapi.md) entry documents at length. The Egyptians\ncould not see where the Nile came from. They placed its source **between two\nmountains near Elephantine**, and Budge notes they \"had no exact idea where and\nhow the Inundation took place, and the rise and fall of the river were undoubtedly\na genuine mystery to them\" [budge-1904].\n\nIf Qerti is that pair of caverns, then **the unfindable source of the Nile has\nbeen given a seat among the forty-two judges** and assigned a sin to hear. The one\nplace in Egypt nobody could locate is asked whether you have spoken evil.\n\n**This rests on Budge's parenthetical and is marked as such.** He supplies the\ngloss without argument, and the Egyptian is not reproduced at that point in the\narchived text. The dual form and the *qerert* etymology make it plausible. They do\nnot make it established.",
+    "Cult and practice": "None identified. The Assessors are a **judgement-hall roster**, not a pantheon\nwith temples — addressed in a funerary text and, so far as these sources show,\nnowhere else.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "The place nobody could find, sitting in judgement",
+    "note_override": "",
+    "body": "The dead person walks into the hall and finds forty-two gods sitting there.\n\nYou go along the row. To each one you deny a specific sin — *I have not stolen, I\nhave not lied, I have not held back water when it should have flowed.* Forty-two\ngods, forty-two offences, one at a time. It is the closest thing Egyptian\nreligion has to an itemised moral code, and most of the forty-two are otherwise\nunknown: a name, a home town, a sin, and nothing else anywhere.\n\nThe eleventh is different, and the difference is in his name.\n\n### It is not a person's name. It is a dual.\n\nDeclaration eleven runs:\n\n*Hail, Qerti, who come forth from Amentet, I have not uttered evil words.*\n\nAnd in the middle of that line the translator inserts a parenthesis — *(i.e., the\ntwo sources of the Nile)*.\n\nThat gloss is the most informative thing in the sentence, and for a while the\nworking notes for this reference quoted the line **without it**, which made the\nassessor look anonymous when the source had actually said what it was. Getting it\nback was worth more than most of the research done that week.\n\n### The word underneath\n\n*Qerert* is not a divine name. It is ordinary vocabulary.\n\nThe underworld books use four different words for a division of the other world:\nField, City, Hall — and **Circle**, *qerert*. It means something like a cavern, an\nenclosed space, a place that is closed round. Horus is called *the lord of\nQerert*, meaning the lord of the underworld. The eleventh division of the night\ncarries the word inside its name.\n\n**Qerti** reads as the dual of that word. Not a cavern. **The two caverns.**\n\n### Why two caverns matters\n\nEgypt was made by the Nile and had no idea where the Nile came from.\n\nThis is easy to forget, because we have satellite photographs and they had a\nriver that arrived from the south every year, rose, flooded, deposited the silt\nthe entire country ate off, and receded. The rise and fall were, in the phrase of\nthe source, a genuine mystery to them. Nobody had been to the source. Nobody\ncould go.\n\nWhat they had instead was a location: the water came out from **between two\ncaverns near Elephantine**, at the southern border, where the granite comes down\nto the river.\n\nSo if Qerti is that pair of caverns, then the arrangement in the judgment hall is\nthis: the one place in Egypt that nobody could locate, the unfindable origin of\neverything the country depended on, has been given a seat among the forty-two and\nassigned a sin to hear.\n\nAnd of all the sins, it hears *I have not uttered evil words*.\n\n### How much of this is solid\n\nLess than I would like, and the entry says so.\n\nThe identification rests on the translator's parenthesis, offered without\nargument, with the Egyptian not reproduced at that point. The dual form is real\nand the *qerert* etymology is real, and together they make the reading plausible.\nThey do not make it established.\n\nThere is also a spelling wrinkle of the kind that plagues this material: the same\nassessor appears in another translation of another papyrus as **Qererti**, in the\nsame position in the sequence, immediately after the assessor who comes forth\nfrom Memphis. Two books by the same translator, two spellings, one god.\n\n### The caverns had a chapter of their own\n\nOne more thing, because it is the sort of discovery that justifies reading\nprimary texts instead of summaries.\n\nThere is a whole chapter of the Book of the Dead — chapter 168 — titled *The\nBooks of Offerings to the Gods of the Qerti*. Sixty-three vignettes. Petitions\naddressed cavern by cavern to the gods who live in them, each one answered with\nan offering, and the offering is the same every single time: **one vase of\nwater**.\n\nSixty-three requests, and the price never changes.",
+    "words": 660
+  },
+  "attestations": [
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125, declaration 11",
+      "attests": "**Qerti**, \"who come forth from Amentet\"; the sin denied; **the gloss \"the two sources of the Nile\"**"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, transliteration of BD 125",
+      "attests": "the same assessor as **Qererti**, in the same sequence position (after the assessor from Het-ka-Ptah)"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, assessor list, no. 11",
+      "attests": "the Egyptian name"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I",
+      "attests": "***qerert*** as one of four words for a Tuat division — \"Circle,\" beside *sekhet*, *nut*, *arret*"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I",
+      "attests": "\"the lord of **Qerert** (*i.e.*, the Underworld),\" of Horus"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat* I",
+      "attests": "the Eleventh Division, **Re-en-qerert-apt-khatu**, carrying the same element"
+    }
+  ],
+  "sources": [
+    "`[budge-1901]` — Budge, the Negative Confession of BD 125. Public domain, archived in `sources-texts/`. **The parenthetical glosses are Budge's editorial additions, not translations of the Egyptian.**",
+    "`[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani*. Public domain, archived. OCR; transliteration interleaved with the English, hieroglyphs garbled by the scan.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived. Budge caveat applies; this is a transcribed name list, where he is most dependable.",
+    "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I. Public domain, archived."
+  ],
+  "open_threads": [
+    "**Verify the gloss.** Establish from a lexicon whether *qrtj* is attested meaning the Nile's twin sources, or whether Budge is importing the Elephantine tradition into a name that only means \"the two caverns.\"",
+    "**Confirm the dual** against a grammar.",
+    "Compare **other witnesses** — Papyrus of Nu, the Turin recension — for this assessor's name and place; the roster varies between copies. Establish whether *Qererti* is Ani's spelling specifically or a wider variant.",
+    "Determine whether **any** of the forty-two Assessors received cult, which would settle how to grade the whole roster.",
+    "Establish whether the Eleventh Division **is** the qerert this name refers to, or whether the element is simply reused."
+  ],
+  "art_notes": [
+    "Historical plate: the judgement scene from the Papyrus of Ani, with the register of assessors ranked above. Individual assessors are rarely distinguishable, which is itself the point.",
+    "New art: **not recommended as a figure.** The sources give Qerti no body. Two dark cavern-mouths under a cliff with water coming out would be truer to the name than an invented deity portrait."
+  ]
+}

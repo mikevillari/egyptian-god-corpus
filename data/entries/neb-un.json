@@ -1,0 +1,58 @@
+{
+  "slug": "neb-un",
+  "display_name": "Nebun",
+  "epithet": "the god a stele-owner was prophet of",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "Late Period",
+  "also_known_as": [
+    "**Neb-Un** (the census slug)",
+    "Budge writes **Nebun**"
+  ],
+  "domains": [
+    "not stated — the name survives only in a priestly title"
+  ],
+  "cult_centres": [
+    "not stated; the stele was found at **Alexandria**"
+  ],
+  "iconography": "not described in these sources",
+  "related": [
+    "isis",
+    "horus",
+    "thoth",
+    "heka",
+    "master index",
+    "the Metternich Stele"
+  ],
+  "sections": {
+    "Overview": "He is attested once, in a job description — and the object carrying it is famous.\n\n> [The legend] is cut in hieroglyphs upon a large stone stele which was made for\n> **Ankh-Psemthek, a prophet of Nebun**, in the reign of **Nectanebus I**, who reigned from\n> **373 B.C. to 360 B.C.** The stele was **dug up in 1828 at Alexandria**, and was given to\n> **Prince Metternich** by Muhammad Ali Pasha. [budge-1914]\n\n**This is the Metternich Stele** — one of the most important magical texts to survive from\nEgypt, a *cippus* of Horus covered in spells against snakebite and scorpion sting, and the\nfullest source for the legend of **Isis and the Seven Scorpions** and the poisoning of the\ninfant Horus.\n\n**And the man who commissioned it was a prophet of Nebun.**",
+    "What that is worth, and what it is not": "A **prophet of X** is a real priestly office, held by a named man, on a dated monument. It\nestablishes that **Nebun was a god with a priesthood in the fourth century BC** — which is\nmore than a bare name-list entry gives.\n\n**It establishes nothing else.** Budge names the god in passing while explaining the stele's\nprovenance, and never returns to him. **No domain, no city, no image, no myth.**\n\nThe temptation here is the one this reference exists to resist: the stele is spectacular, the\nlegend on it is famous, and it would be easy to let that spill onto the god in the ownership\nline. **It does not.** *Ankh-Psemthek's priesthood tells us Nebun existed and was served. The\nsnakebite spells are Isis' and Horus'.*\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1914]",
+      "locus": "*Literature of the Ancient Egyptians*, on the **Metternich Stele**, p. 88",
+      "attests": "\"**Ankh-Psemthek, a prophet of Nebun**,\" in the reign of **Nectanebus I** (373–360 BC); the stele **dug up in 1828 at Alexandria** and given to **Prince Metternich**"
+    },
+    {
+      "source": "[budge-1914]",
+      "locus": "*ibid.*, index",
+      "attests": "\"**Nebun**, 88\" — pointing back at the same sentence"
+    }
+  ],
+  "sources": [
+    "`[budge-1914]` — Budge, *Literature of the Ancient Egyptians*. Public domain, archived. **The god is named only in the provenance note**; the stele's actual text, which Budge translates at length, is about Isis and Horus and does not mention him."
+  ],
+  "open_threads": [
+    "**Is *Nebun* a place rather than a god?** \"Prophet of X\" takes a divine name in the overwhelming majority of cases, **but the corpus has been caught by exactly this construction before** — [hebit](hebit.md) turned out to be a town inside \"Harmakhis in Hebit\" (C416). **Test it.**",
+    "~~**Read the Metternich Stele text in full.**~~ **Closed 2026-07-30.** Budge translates it",
+    "**Nebun is named nowhere in it.** The legend belongs to Isis, Horus and Thoth; this god's",
+    "**Nectanebus I** gives a hard date range, 373–360 BC. **That is one of the firmest dates attached to any name in this corpus** and worth keeping visible.",
+    "**Does *neb-un* parse?** *Neb* is \"lord\"; *un* may be \"existence/being\" or the hare-sign. **A lord of X, if so** — trap form 1 territory."
+  ],
+  "art_notes": [
+    "Historical plate: **the Metternich Stele itself**, which is in the Metropolitan Museum and has been photographed exhaustively. **A strong target** — though the caption must say it is the *object naming him*, not an image *of* him.",
+    "New art: **none.** Nothing about his appearance is attested."
+  ]
+}

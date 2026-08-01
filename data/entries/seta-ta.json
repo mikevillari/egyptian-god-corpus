@@ -1,0 +1,47 @@
+{
+  "slug": "seta-ta",
+  "display_name": "Seta-ta",
+  "epithet": "one of the two mummies in the Fourth Division corridor",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "osiris",
+    "anubis",
+    "the Fourth Division",
+    "the Twelve Hours",
+    "master index"
+  ],
+  "sections": {
+    "What is claimed": "The census carries this name with the following description, taken verbatim\nfrom the aggregate list it was extracted from:\n\n> A mummified god in the fourth division of Duat\n\n**The census is exactly right**, which is worth recording because it so often is not. He is a mummied form, he is in the Fourth Division, and the archive says so in one sentence.",
+    "Identified": "> **Group:** **the two mummied gods of the Fourth Division corridor** [budge-1904].\n> The pylon of the Fourth Division is called **Nebt-s-tchefau** and the serpent guarding it,\n> standing upon its tail, is **Tchetbi**. Budge: \"The gods in mummied forms who stand **one\n> at the beginning and one at the end of the corridor** are called **Nenuerbesta** and\n> **Seta-ta** respectively.\"\n>\n> He is therefore **the far end** of a corridor with a mummy at each end. Also in this\n> division: nine gods guarding the wall, called \"the third company of the great god\";\n> twelve gods described as \"**the bringers of their doubles**\"; twelve jackal-headed figures\n> **walking on the Lake of Life**; and ten uraei rising out of the Lake of uraei.\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry: the source\nnames the member and describes only the set it belongs to. **Found by reading the scene\nwhole rather than searching the name** — none of these names is printed outside its list\n(C362).\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, the **Fourth Division / Fourth Hour**",
+      "attests": "**Seta-ta**, mummied, standing at **the end of the corridor**, paired with **Nenuerbesta** at the beginning; pylon **Nebt-s-tchefau**, serpent **Tchetbi**"
+    },
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II",
+      "attests": "the name occurs again; the locus is unread"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived. A transcribed roster with an accompanying description of the scene, which is Budge at his most dependable."
+  ],
+  "open_threads": [
+    "**Read the Book of Gates occurrence.** The name appears there too and this entry has not gone to it. **Same name or a second being?**",
+    "**Nenuerbesta**, his opposite number at the other end, is not in the census. Check.",
+    "**Why two mummies, one at each end?** The Fourth Division corridor is a passage, and it is bracketed. Whether the pair are guards, markers or something else is not said.",
+    "The **twelve jackal-headed figures walking on the Lake of Life** are a set worth reading whole (C362)."
+  ],
+  "art_notes": [
+    "Historical plate: the Fourth Division corridor with its two mummies, if a scan can be found.",
+    "New art: **the corridor with a mummy at either end**, which is the whole of what is attested and is a strong composition. **Do not draw him alone** — a single mummy loses the only fact about him, which is that there are two."
+  ]
+}

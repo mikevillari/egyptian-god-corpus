@@ -1,0 +1,102 @@
+# Licence — The Egyptian God Corpus
+
+**Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
+
+Full legal text: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>
+Plain-language summary: <https://creativecommons.org/licenses/by-sa/4.0/>
+
+---
+
+## What this covers
+
+The **original content of this reference**, namely:
+
+- the entry prose, attestation tables, source notes and open threads (`entries/`)
+- the plain-English retellings (`retellings/`)
+- the thematic and group pages (`pages/`)
+- the grading system, editorial standard and findings log
+- the commissioned artwork published under the `art-` and `card-` filenames
+
+is licensed **CC BY-SA 4.0**.
+
+**You may** copy, redistribute, adapt, remix and build upon it, including commercially.
+
+**You must** give appropriate credit, link to the licence, and indicate whether changes
+were made — and **you must license your version under CC BY-SA 4.0 as well**.
+
+## What this does not cover
+
+Three categories of material here are **not** the corpus's to license, and each carries
+its own terms.
+
+### 1. The primary sources — public domain
+
+Everything in `sources-texts/` is a public-domain work. Most were published between 1882
+and 1914 (Budge, Maspero, Naville, Mariette, Petrie, Breasted, Herodotus in Macaulay's
+translation). Two are later translations that entered the US public domain through
+copyright non-renewal: Mercer's *Pyramid Texts* (1952 — Stanford renewal database
+searched 2026-07-31, zero records for title or author) and Babbitt's Loeb *De Iside et
+Osiride* (1936 — widely documented as unrenewed). **Quotations from these are public
+domain and free of this licence.** They are listed with dates in `04-BIBLIOGRAPHY.md`.
+
+### 2. The historical plates — their own terms
+
+Files named `plate-*` are **not** original artwork. They are sourced engravings and
+photographs from Wikimedia Commons, each fetched under a verified public-domain or CC0
+declaration. **Every plate's licence and source URL is recorded in `data/plates.json`**
+and displayed on the page beside it.
+
+**Do not treat `plate-*` and `art-*` as the same thing.** `art-*` is new work made for
+this reference and captioned as such. `plate-*` is a historical image. Passing one off as
+the other is the single failure this project is built to prevent.
+
+### 3. The census — inherited CC BY-SA, and the reason for this licence
+
+The list of 497 names this reference audits was extracted programmatically from the raw
+wikitext of **English Wikipedia's "List of Egyptian deities"**, retrieved 2026-07-28.
+
+**Wikipedia text is licensed CC BY-SA 4.0.** Roughly 278 entries here quote its short
+descriptions verbatim, in blockquotes headed *"What the census claims"* or *"What is
+claimed"* — because the whole method of this reference is to set what the aggregate list
+asserts beside what the primary sources actually say.
+
+**That inheritance is why this work is CC BY-SA rather than anything more permissive.**
+Share-alike is not a preference expressed here; it is a condition carried in with the
+material, and it is honoured deliberately.
+
+---
+
+## Attribution
+
+### Attributing this work
+
+> *The Egyptian God Corpus*, CC BY-SA 4.0.
+
+If you adapt it, say so, and license your adaptation CC BY-SA 4.0.
+
+### Attribution carried by this work
+
+**English Wikipedia contributors**, *List of Egyptian deities*, retrieved 2026-07-28,
+CC BY-SA 4.0 — the source of the census this reference audits.
+
+The census is used to establish **that a name is in circulation**, and never to establish
+that a god is attested. Where a census description turns out to be unsupported by the
+primary sources — or plainly wrong — the entry says so and records the disagreement.
+**That is a use of Wikipedia, not an endorsement of it**, and the licence obligation is
+the same either way.
+
+Per-source citation keys, editions and dates are in `04-BIBLIOGRAPHY.md`; the reliability
+tiers and the standing Budge caveat are in `06-EDITORIAL-STANDARD.md`.
+
+---
+
+## A note on the grades
+
+The grades (● full, ◐ partial, ○ name-only, ⚠ audit, ⧉ duplicate, ☐ stub) are claims about
+**evidence**, not about importance. If you reuse this material, please carry the grades
+with it. Stripping them turns a carefully bounded statement — *this name appears once, in
+an index, in a book by an unreliable author* — into an unqualified assertion that a god
+existed and had these attributes.
+
+**That transformation is how most bad reference material about Egypt was made**, and this
+reference exists to run it backwards.

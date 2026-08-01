@@ -1,0 +1,45 @@
+{
+  "slug": "aati",
+  "display_name": "Aati",
+  "epithet": "the seventeenth assessor",
+  "grade": "name-only",
+  "status_date": "2026-07-28",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-name-only"
+  ],
+  "domains": [
+    "judgment of the dead"
+  ],
+  "cult_centres": [
+    "Annu / Heliopolis (Lower Egypt, nome 13) — as the place he \"comes forth from\""
+  ],
+  "related": [
+    "the-assessors-of-maat",
+    "osiris",
+    "maat"
+  ],
+  "sections": {
+    "Overview": "Aati is one of the forty-two assessors who hear the Negative Confession in the\nhall of the Two Truths. He comes forth from Heliopolis, and the sin denied\nbefore him is speaking against another person.\n\nThat is the entire attested record. He is named once, in a spell, with a home\ntown and a sin — and there is no myth, no cult, no image, and no other text.\nThis entry is short because the evidence is short, and it will stay short\nunless a further attestation is found.",
+    "What the texts say": "In Budge's translation of the Papyrus of Nebseni, the seventeenth declaration\nruns:\n\n> \"Hail, Aati, who comest forth from Annu (Heliopolis), I have not set my mouth\n> in motion [against any man].\" [budge-1901]\n\nThe bracketed words are the translator's supplement. The formula is fixed\nacross the list: a hail, an address, a place of origin, and one specific sin\ndenied — see [the-assessors-of-maat](../pages/the-assessors-of-maat.md) for the\nstructure and the full roster.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125, declaration 17 (Papyrus of Nebseni, BM 9,900, sheet 30)",
+      "attests": "the name, the home town, and the sin judged"
+    }
+  ],
+  "sources": [
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain. Budge caveat applies (`04-BIBLIOGRAPHY.md`); the name and place are transcription, which is where he is most reliable."
+  ],
+  "open_threads": [
+    "Compare the assessor lists in other witnesses (Papyrus of Ani, Papyrus of Nu, the Turin recension) — assessor names and their order vary between copies, and a variant reading may exist for this figure.",
+    "Determine whether \"Aati\" here is a distinct being or an epithet shared with another deity of Heliopolis. Until resolved, do not merge."
+  ],
+  "art_notes": [
+    "No individual iconography is attested. Do not generate character art.",
+    "Appropriate visual treatment is the roster diagram on the Assessors page, plus the historical judgment vignette, not a portrait."
+  ]
+}

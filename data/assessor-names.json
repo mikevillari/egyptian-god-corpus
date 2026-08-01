@@ -1,0 +1,263 @@
+{
+  "roster": "The forty-two Assessors of Maat — Egyptian names",
+  "source": "budge-1904",
+  "edition": "Budge, The Gods of the Egyptians, Vol. I (1904)",
+  "archive_id": "godsofegyptianso00budg",
+  "witness": "Papyrus of Nebseni, British Museum No. 9,900, sheet 30",
+  "licence": "public domain",
+  "extraction": "OCR full text, positional recovery of a broken column",
+  "extracted": 41,
+  "missing_numbers": [
+    16
+  ],
+  "missing_note": "Numbers absent here were lost in the scan (the OCR drops the entry between two adjacent names). They are NOT reconstructed from memory or from secondary retellings; recover them from the page image.",
+  "cross_validation": "Numbers 5, 11, 17, 19 and 22 also appear as names in Budge's 1901 translation of the same papyrus (data/assessors-of-maat.json), and the two independent extractions agree.",
+  "assessors": [
+    {
+      "number": 1,
+      "name": "Usekht-nemmat",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 2,
+      "name": "Hept-shet",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 3,
+      "name": "Fenti",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 4,
+      "name": "Am-khaibetu",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 5,
+      "name": "Neha-hau",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 6,
+      "name": "Rerti",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 7,
+      "name": "Maati-f-em-tes",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 8,
+      "name": "Neba-per-em-khetkhet",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 9,
+      "name": "Set-kesu",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 10,
+      "name": "Uatch-nes",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 11,
+      "name": "Qerti",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 12,
+      "name": "Hetch-abehu",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 13,
+      "name": "Am-senf",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 14,
+      "name": "Am-beseku",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 15,
+      "name": "Neb-Maat",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 17,
+      "name": "Aati",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 18,
+      "name": "Tutu-f",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 19,
+      "name": "Uamemti",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 20,
+      "name": "Maa-an-f",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 21,
+      "name": "Heri-seru",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 22,
+      "name": "Khemi",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 23,
+      "name": "Shet-kheru",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 24,
+      "name": "Nekhen",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 25,
+      "name": "Ser-khera",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 26,
+      "name": "Basti",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 27,
+      "name": "Hra-f-ha-f",
+      "ocr_corrected": true,
+      "budge_uncertain": false
+    },
+    {
+      "number": 28,
+      "name": "Ta-ret",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 29,
+      "name": "Kenemti",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 30,
+      "name": "An-hetep-f",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 31,
+      "name": "Neb-hrau",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 32,
+      "name": "Serekhi",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 33,
+      "name": "Neb-abui",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 34,
+      "name": "Nefer-Tem",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 35,
+      "name": "Tem-sep",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 36,
+      "name": "Ari-em-ab-f",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 37,
+      "name": "Ahi-mu",
+      "ocr_corrected": true,
+      "budge_uncertain": true
+    },
+    {
+      "number": 38,
+      "name": "Utu-rekhit",
+      "ocr_corrected": true,
+      "budge_uncertain": false
+    },
+    {
+      "number": 39,
+      "name": "Neheb-nefert",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 40,
+      "name": "Neheb-kau",
+      "ocr_corrected": true,
+      "budge_uncertain": false
+    },
+    {
+      "number": 41,
+      "name": "Tcheser-tep",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    },
+    {
+      "number": 42,
+      "name": "An-a-f",
+      "ocr_corrected": false,
+      "budge_uncertain": false
+    }
+  ]
+}

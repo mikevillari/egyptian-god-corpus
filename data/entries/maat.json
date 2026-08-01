@@ -1,0 +1,90 @@
+{
+  "slug": "maat",
+  "display_name": "Maat",
+  "headword": "mꜣꜥt",
+  "epithet": "truth, order, and the way things ought to run",
+  "grade": "full",
+  "status_date": "2026-07-28",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Ma'at, Mayet, Maāt (Budge-era forms)",
+    "Μαάτ (Greek transcription)"
+  ],
+  "domains": [
+    "truth",
+    "justice",
+    "cosmic order",
+    "balance",
+    "law",
+    "the proper functioning of the world"
+  ],
+  "cult_centres": [
+    "a chapel within the precinct of Montu at Karnak; present in most temples rather than concentrated in one"
+  ],
+  "iconography": "a woman with a single ostrich feather on her head; sometimes winged; the feather alone stands for her",
+  "family": [
+    "daughter of Ra"
+  ],
+  "related": [
+    "thoth",
+    "osiris",
+    "ra",
+    "ammit",
+    "the assessors of Maat"
+  ],
+  "sections": {
+    "Overview": "Maat is a **concept that is also a goddess**, and the concept came first. The\nword means something English needs several words for at once: truth, justice,\norder, balance, reciprocity, and the correct running of the world — the state in\nwhich the river floods on time, the courts are honest, and the sun comes back.\nIts opposite is *isfet*: chaos, falsehood, violence, injustice.\n\nEgyptian kingship is defined by this word. **The king's essential duty is to\nuphold maat and repel isfet.** Reliefs across three thousand years show the\npharaoh offering a small figure of the goddess to the gods — presenting order\nitself as the offering, which is about as compact a statement of political\ntheology as any culture has produced.",
+    "Attestation history": "**Old Kingdom.** Maat is present in the Pyramid Texts and in the earliest royal\ntitulary and administrative language [sethe-1908]. The vizier — the highest\nofficial under the king — held the title **\"priest of Maat\"**, so the concept was\nnot only theological but the operating standard of the actual justice system.\n\n**Middle Kingdom.** The wisdom literature makes maat the subject of practical\ninstruction. The *Instruction of Ptahhotep* and comparable texts teach how to\nconduct oneself in accordance with it; the *Eloquent Peasant* is a long,\ndeliberate meditation on the failure of a magistrate to deliver it.\n\n**New Kingdom.** Maat is at the centre of the judgment of the dead. The heart of\nthe deceased is weighed against her feather [budge-1901], and the hall in which\nthis happens is the **Hall of the Two Truths** (*Maāti*, the dual form of her\nname) — see [the assessors of Maat](../pages/the-assessors-of-maat.md).",
+    "What the texts say": "**The weighing.** The heart — regarded as the seat of character and memory, and\nthe one organ left in the body during mummification — is set against the feather.\nBalance means vindication. Imbalance means the heart goes to\n[Ammit](ammit.md), and the deceased ends.\n\nThe moral logic deserves attention: the standard is not perfection but\n**equilibrium**. The heart must not outweigh the feather. Egyptian ethics as\nexpressed here is a matter of not tipping the scale, which is a different\nproposition from atonement or from a tally of merits against sins.\n\n**The declarations.** Before the weighing, the dead person addresses forty-two\ngods and denies a specific offence to each — murder, theft, false measure,\neavesdropping, anger without cause. The list is the closest thing the tradition\noffers to an itemized moral code, and it is notable for how ordinary the\noffences are.\n\n**What is actually on the scale.** The judgment is regularly called the \"**weighing of\nwords**,\" which sounds like a trial of speech — and Budge stops to say it is not:\n\n> …it seems as if the judgment consisted in the \"**weighing of words**,\" *utcha metu*, that\n> is to say, **the weighing of actions**, for **the word *metu* means \"deed, action,\" as much\n> as \"word\"** (like the Hebrew *dābhār*). [budge-1904]\n\n**One Egyptian word covers what a person said and what a person did**, and the phrase for\nthe judgment sits on top of both at once. English forces a choice the Egyptian never made;\n\"weighing of words\" is a translation artefact that has narrowed the scene for a century of\nreaders. Budge's Hebrew parallel is apt — *dābhār* runs the same range.\n\nThis matters for the declarations below. Forty-two denials, spoken aloud, are not a\nperformance of speech being tested — **they are deeds, uttered.** In a world where the word\nand the act are one lexical item, saying \"I have not killed\" is the same kind of thing as\nnot having killed, and the balance weighs the whole of it.\n\n**Fed on maat.** Texts describe the gods as living on maat, and offerings of the\ngoddess-figure are made to them. Order is not merely enforced by the gods; it is\nwhat sustains them.",
+    "Iconography": "A seated or standing woman with a single upright **ostrich feather** on her head.\nShe is often **winged**, arms extended. The **feather alone** frequently stands\nfor her, and it is the object on the scale in every judgment scene.\n\nSmall **figurines of Maat** were presented by the king in the offering ritual and\nsurvive in quantity.",
+    "Cult and practice": "Maat had comparatively little in the way of independent temple cult — a chapel\nin the Montu precinct at Karnak is among the few dedicated structures — because\nher observance was distributed. She was present wherever judgment was given.\nCourt officials swore by her; the vizier's title invoked her; the offering of\nmaat was performed in temples the length of the country.\n\nThis is a useful corrective to the assumption that importance in Egyptian\nreligion tracks temple size. Maat is arguably the most important single idea in\nthe system and has almost no real estate.",
+    "Reception": "The weighing of the heart is the single most reproduced Egyptian religious image\nin the modern world, and the feather-against-heart motif circulates far beyond\nany interest in Egypt. Comparisons are frequently drawn between the Negative\nConfession and later moral codes; those comparisons are old, contested, and\nusually made with more confidence than the evidence supports.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The idea, plainly",
+    "heading": "What Maat actually means",
+    "note_override": "",
+    "body": "Maat is a goddess, and that is the least interesting thing about her.\n\nShe is first a *word*, and the word does a job that English needs a whole\nhandful to cover: truth, justice, order, balance, fairness, reciprocity, and\nthe ordinary sense that things are running as they should. The river arriving\non time. Judges who cannot be bought. The sun coming back.\n\nIts opposite is *isfet* — chaos, falsehood, violence, the world not working.\nEgyptian thought is largely the management of one against the other.\n\n### The king's actual job description\n\nReliefs across three thousand years show the pharaoh holding out a small seated\nfigure of Maat, offering her to a god.\n\nHe is not giving them a statue. He is presenting *order itself* — saying, in\neffect, here is the thing I was put here to maintain, and I have maintained it.\nThat was the deal. Not conquest, not piety exactly, but upkeep. A king who let\nmaat slip was failing at the one task that justified him.\n\nAnd it went all the way down the administration. The vizier — the most powerful\nofficial in Egypt, the man who actually ran the country — held the title\n**priest of Maat**. Judges wore her image. She was not an abstraction floating\nabove the legal system; she *was* the legal system's name for itself.\n\n### The feather\n\nHere is where most people meet her.\n\nYou die. You are brought into a hall, and there is a balance. On one pan they\nplace your heart — which the Egyptians understood as the seat of character and\nmemory, and which is the one organ left in the body during mummification, for\nexactly this reason.\n\nOn the other pan: a single ostrich feather. Hers.\n\nAnd the test is not whether you were good. Read the scene carefully and the\nlogic is stranger and more interesting than that. The heart must not *outweigh*\nthe feather. What is being measured is **balance** — whether you tipped the\nscale, whether you took more than you put back.\n\nThat is a different moral universe from the one most of us grew up in. Not a\ntally of sins against merits, not atonement, not forgiveness. Equilibrium. Did\nyou leave the world level.\n\n### Forty-two ways to get it wrong\n\nBefore the weighing, you speak. Not to the judge — to a bench of forty-two\ngods, each addressed by name, each from a real Egyptian town, and each owning\nexactly one offence.\n\nYou deny them one at a time. *I have not done iniquity. I have not robbed with\nviolence. I have not made light the bushel* — that one is short measure at the\nmarket, cheating on the scales. Others cover eavesdropping, stirring up\ntrouble, losing your temper without cause, being deaf to the words of truth.\n\nIt is worth noticing how small most of them are. There is murder in the list,\nand theft. But an enormous proportion of it is just the ordinary business of\nnot being a nuisance to the people around you — don't gossip, don't cheat, don't\npry, don't fly off the handle. A moral code delivered as a roll-call, and the\nthings it worries about are the things that actually make a village\nunliveable.\n\n### Almost no temples\n\nFor an idea this central, she has strikingly little real estate. A chapel here,\na shrine there. No Karnak, no Dendera.\n\nWhich is the tell. Maat did not need a temple because she was not somewhere —\nshe was *everywhere the thing was happening*. In the courtroom, in the market,\nin the offering ritual performed the length of the country every day. The gods\nwere said to live on her.\n\nIf you want one sentence for what the Egyptians thought the world was for: it\nwas for keeping the scale level, and the scale was a goddess, and the standard\nwas a feather.",
+    "words": 649
+  },
+  "attestations": [
+    {
+      "source": "[sethe-1908]",
+      "locus": "Pyramid Texts",
+      "attests": "earliest presence of the concept and the goddess"
+    },
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125",
+      "attests": "the weighing against the feather; the Hall of the Two Truths; the forty-two declarations"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Papyrus of Ani vignette",
+      "attests": "the iconography of the balance"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on the judgment",
+      "attests": "\"**weighing of words**,\" *utcha metu*, glossed \"**the weighing of actions**\"; ***metu* = \"deed, action,\" as much as \"word\"**; the Hebrew parallel *dābhār*; the scales called **Makhaat**, presided over by Thoth as **Ap-rehui**"
+    }
+  ],
+  "sources": [
+    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain.",
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain. Budge caveat applies.",
+    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived. The *metu* gloss is **lexical, not interpretive** — Budge is reporting the range of an Egyptian word, which is the kind of claim he is most reliable on.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "Cite the vizier's \"priest of Maat\" title from a primary administrative source.",
+    "Get a public-domain translation of the *Eloquent Peasant* for the sources-texts archive; Erman/Blackman (1927) is a candidate.",
+    "Confirm the Karnak Maat chapel attribution and date.",
+    "Assemble the offering-of-Maat relief examples with sites and dynasties."
+  ],
+  "art_notes": [
+    "Historical plate: the balance scene, Papyrus of Ani [budge-1895]; a king offering the Maat figure.",
+    "New art: the feather is the strongest single image in the corpus and should carry the badge system's visual language. Keep the goddess herself plain — the concept outranks the character."
+  ]
+}

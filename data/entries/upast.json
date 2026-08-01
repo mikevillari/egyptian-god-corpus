@@ -1,0 +1,38 @@
+{
+  "slug": "upast",
+  "display_name": "Upast",
+  "epithet": "searched, not found",
+  "grade": "audit",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "searched-not-found"
+  ],
+  "also_known_as": [
+    "census forms **upast**, **apast**, **Apast**"
+  ],
+  "related": [
+    "apertra",
+    "the epithet trap",
+    "master index"
+  ],
+  "sections": {
+    "The disproof": "The aggregate census this corpus started from carries the name **Upast** (also written\n**Apast**). **Eighteen archived sources contain it zero times**, in any of these forms:\n\n`Upast` · `upast` · `Apast` · `apast` · `Upas-` · `Apas-` — searched **unanchored at the tail**,\nso any inflection or suffix would have matched, and case-insensitively across every archived\nvolume including all the indexes.\n\n**Not one hit.** Not in an index, not in a name-list, not in a plate caption. This is a\nstronger negative than most in the corpus, because the searches that usually rescue a name —\nthe de-hyphenated index, the alternates table, the loosened tail — were all applied and all\nreturned empty.",
+    "Why it was read together with Apert-re": "The census pairs *Upast* and *Apertra* as a possible spelling collision (C257) — *p-s-t*\nagainst *p-r-t*, the kind of pair that OCR and nineteenth-century romanisation confuse\nroutinely. **They were resolved in the same pass, and the pairing turned out to be wrong.**\n\n[Apert-re](apertra.md) **exists and is now placed**: fifth of the twelve goddesses who sing to\nRa in the First Division of the Am-Tuat. **Upast is not a corruption of her** — her name is\nattested in full, with hieroglyphs, in a numbered roster, and it is not this.\n\nSo the collision hypothesis is closed. **One of the pair is a real goddess in a real register;\nthe other has left no trace at all.**",
+    "What this does and does not conclude": "**It does not say Upast is not a god.** This archive is eighteen books, overwhelmingly Budge,\noverwhelmingly funerary. A name attested only in a temple inscription, a Ptolemaic list, or a\nsource published after 1920 would be invisible here **and would still be real**.\n\n**It says the name cannot be checked from this shelf**, and records exactly what was tried so\nthat nobody spends another batch on it. That is the whole function of the searched-not-found\ngrade.\n\n---"
+  },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "A name with nothing behind it",
+    "note_override": "",
+    "body": "This one is a negative result, and it is worth reading anyway, because the\nnegative results are where you can watch the method work.\n\n**Upast** appears on the master list of Egyptian deities this reference set out\nto check. Every name on that list gets looked for. This one was looked for in\neighteen books — every source on the shelf, including all the indexes, in six\ndifferent spellings, searched loosely enough that any ending would have matched.\n\n**Zero hits.** Not a list, not an index, not a caption. Nothing.\n\n### It was supposed to be a spelling mistake\n\nThere was a theory, and the theory was reasonable.\n\nSitting near Upast on the same master list is a name called **Apertra**. Look at\nthem in letters: *p-s-t* against *p-r-t*. Nineteenth-century scholars were\ntranscribing hieroglyphs into the Latin alphabet with no agreed system, and then\nthose books were scanned by machines that confuse *r* and *s* constantly. Two\nnear-identical names that both appear once and nowhere else is exactly the shape\nof one name copied twice, badly.\n\nSo the two were investigated together, deliberately, as a pair.\n\n**And Apertra turned out to be real.** She is Apert-re, fifth of twelve goddesses\nwho sing to the sun in the first hour of the night, printed with her hieroglyphs\nin a numbered register.\n\nWhich kills the theory. Upast is not a garbled Apert-re, because Apert-re is\nsitting right there, intact, spelled out in the original writing. There is\nnothing left for Upast to be a corruption of.\n\n### What the empty result actually means\n\nIt does **not** mean no such god existed.\n\nThe shelf here is eighteen books, mostly by one man, mostly about funerals. A\ngoddess known only from a temple wall at Dendera, or a Greek-period papyrus, or\na book published in 1960, would be completely invisible on it — and completely\nreal.\n\nWhat the empty result means is narrower and more useful: **these books cannot\nanswer the question, and here is exactly what was tried, so nobody tries it\nagain.** That is the whole job of marking something searched-not-found. It is\nnot a verdict on the god. It is a note to the next reader, saying: this door has\nbeen opened, there was nothing behind it, spend your afternoon elsewhere.\n\n### The question that would actually crack it\n\nWhere did the master list get the name?\n\nThat list is compiled, and it has no footnotes. Somebody put Upast on it,\npresumably from a book — or presumably from another list, which got it from\nanother list, and somewhere back there is either a real citation or a typo that\nhas been faithfully copied for a hundred years.\n\nTracing that would settle Upast, and it would settle every other name in the\nsame category at the same time. It is the single most valuable unopened door in\nthe whole undertaking.",
+    "words": 479
+  },
+  "sources": [
+    "**The aggregate census** — the assembled deity list this corpus is auditing. **It is the"
+  ],
+  "open_threads": [
+    "**Where did the census get it?** The list is compiled and unfootnoted. **Tracing its own",
+    "**A modern lexicon.** *Lexikon der ägyptischen Götter und Götterbezeichnungen* (Leitz) would"
+  ]
+}

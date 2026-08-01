@@ -1,0 +1,60 @@
+{
+  "slug": "neb-pehti",
+  "display_name": "Neb-pehti",
+  "epithet": "audit verdict: this is a door",
+  "grade": "audit",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "compound-fragment"
+  ],
+  "related": [
+    "maat",
+    "anubis",
+    "the Door of the Hall of Two Truths",
+    "the Assessors of Maat",
+    "provenance audit",
+    "master index"
+  ],
+  "sections": {
+    "What the census claims": "> A goddess",
+    "What was found": "**It is the left-hand leaf of a door.**\n\nThe Hall of Double Right and Truth — where the dead address the forty-two assessors — has a\ndoor at each end, and each **leaf of the door has a name the deceased must know and speak**\nbefore being admitted. Budge describes the vignette directly:\n\n> At each end is a door; that on the right is called \"**Neb-Maat-heri-tep-retui-f**,\" and\n> that on the left \"**Neb-pehti-thesu-menmenet**.\" [budge-1895]\n\n**There is no god called Neb-pehti.** There is a door-leaf called\n*Neb-pehti-thesu-menmenet*, and the census took the first two elements of its name.\n\nBudge's index confirms the name is a single unit and never occurs shortened:\n\n> **Neb-Maat-heri-tep-retui-f**, 365 · **Neb-pehti-ḳesu-menmenet**, 365 [budge-1901v3]\n\nand in *Gods of the Egyptians*:\n\n> **Neb-pehti-thesu-menmenet**, i. 418 · **Neb-pehtet-petpet-seba**, ii. 332 [budge-1904]\n\nTwo different *Neb-pehti-* compounds, neither ever standing alone. **Four occurrences across\nthree books, and all four are the same door.**",
+    "Why the door has a name at all": "This is not an oddity — it is the mechanism of the chapter. Having satisfied the forty-two\nassessors, the dead person still cannot leave: he must know **the magical names of the\nvarious parts of the door**, and address them one at a time. The lintel, the leaves, the\nbolt, the socket, the threshold each answer to a name.\n\n**Egyptian funerary religion names its architecture, and a name is not a person.** That is\nthe whole finding, and it generalises: any list of Egyptian \"deities\" assembled by scraping\nnames out of these chapters will contain furniture.",
+    "Verdict — identified, not a deity": "**In plain English: somebody read the name of a door and filed it as a goddess.** The\nidentification is secure — the source describes the door, draws it, and names both leaves in\none sentence.\n\n**This is the epithet trap in a new form** — see [the Epithet Trap](../pages/the-epithet-trap.md), which sets out all seven with worked examples. The corpus has tracked six: title × roster (C290);\ncompound first element indexed as a name (C300); an element used both ways (C310); variant\ncollision in search (C336); toponym + feminine ending (C343); priestly office read as a deity\n(C347). **This is the seventh — a named object or piece of architecture read as a deity**\n(C394). See also [ur-heka](ur-heka.md), found the same batch and the same way.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "*Papyrus of Ani*, plates XXXI–XXXII, BD ch. CXXV",
+      "attests": "the Hall of Double Right and Truth; a door at each end; the left called **Neb-pehti-thesu-menmenet**, the right **Neb-Maat-heri-tep-retui-f**"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, p. 418",
+      "attests": "the two door-leaf names, with **Anubis** guarding the entrance door and the lintel called **Khersek-Shu**; the names \"had to be learnt and uttered by the deceased before he was allowed to enter\""
+    },
+    {
+      "source": "[budge-1901v3]",
+      "locus": "*Book of the Dead* III, index, p. 365",
+      "attests": "both leaf-names indexed as single units"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, index",
+      "attests": "**Neb-pehti-thesu-menmenet** and the distinct **Neb-pehtet-petpet-seba** — no bare *Neb-pehti*"
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani*. Public domain, archived. Describes the vignette and names both leaves.",
+    "`[budge-1904]`, `[budge-1901v3]` — Budge, *The Gods of the Egyptians* (1904) and *The Book of the Dead* III (1901). Public domain, archived."
+  ],
+  "open_threads": [
+    "**Name the rest of the door.** Budge says the deceased had to know the names of \"the various parts\"; this entry has the two leaves and the lintel (**Khersek-Shu**). The full set is in BD 125's closing address and would make a good page.",
+    "**How many other census names are furniture?** This one was caught by reading the passage. **A systematic pass over the ⚠ audit and marginal tiers looking for compound fragments is now worth doing** — the door names alone could account for several.",
+    "***Menmenet*** — the third element. If it means \"cattle\" or \"herd,\" as it does elsewhere, the leaf's name is a sentence and worth translating whole."
+  ],
+  "art_notes": [
+    "Historical plate: the Ani vignette of the Hall — the two doors, the forty-two judges in a row, the seated deity on the roof under uraei and Maat-feathers. Already a strong target for [the Assessors of Maat](../pages/the-assessors-of-maat.md).",
+    "New art: **none for this entry.** There is no figure. If anything is drawn it is **the door**, and it belongs on the assessors page, not here."
+  ]
+}

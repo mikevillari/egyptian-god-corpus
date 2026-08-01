@@ -1,0 +1,69 @@
+{
+  "slug": "maa-ha-f",
+  "display_name": "Maa-ha-f",
+  "headword": "mꜣ-ḥꜣ=f",
+  "epithet": "\"he who sees behind him,\" the ferryman of the gods",
+  "grade": "partial",
+  "status_date": "2026-07-31",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "the census slug is `maa-ha-f`",
+    "Mercer translates the name inline — \"**(thou) who seest behind him**\""
+  ],
+  "domains": [
+    "**the ferry** — of heaven",
+    "of Nut",
+    "of the gods; the crossing to the Marsh of Reeds"
+  ],
+  "cult_centres": [
+    "none stated; he is a function of the sky's geography"
+  ],
+  "iconography": "not described in these sources — **the name is the image**: a boatman looking astern",
+  "related": [
+    "hra-f-ha-f",
+    "nut",
+    "osiris",
+    "ra",
+    "aqen",
+    "master index"
+  ],
+  "sections": {
+    "Overview": "The dead king reaches the waterway between this world and the sky, and wakes the boatman:\n\n> **383a.** To say: Awake thou in peace, **(thou) whose face is behind him** in peace, **(thou)\n> who seest behind him** in peace, **383b.** **ferryman of heaven** in peace, **ferryman of\n> Nut** in peace, **383c.** **ferryman of the gods** in peace. **384a.** N. comes to thee,\n> **384b.** that thou mayest **ferry him over in that ferry in which thou ferriest the gods\n> over.** [mercer-1952, Utterance 270]\n\nThree titles in ascending order — heaven, the sky-goddess, the gods themselves — and then the\nrequest: take me across **in the same boat the gods use.** The king does not ask for special\ntransport. He asks for the ordinary divine ferry, which is the whole theology of the Pyramid\nTexts in one line: the dead king travels as the gods travel.",
+    "One line, two names — and both are in the census": "Look at §383a again. It greets the boatman twice: **\"whose face is behind him\"**, then **\"who\nseest behind him.\"**\n\nThe first epithet is **Hra-f-ha-f** (*ḥr=f-ḥꜣ=f*), who already has an entry in this corpus from\nBudge's Book of the Dead material. The second is **Maa-ha-f** (*mꜣ-ḥꜣ=f*) — this entry. **The\ncensus carries both as separate gods; the oldest attestation puts both phrases on one being in\na single breath.**\n\nWhether they were always one ferryman under two epithets, or two who merged, or one who split,\nis exactly the kind of question this corpus does not settle from a single line (C424, C431).\n**The two entries stand, each pointing at the other, and §383a is quoted in both directions.**\n\nAnd §493b deepens it rather than resolving it:\n\n> **493b.** O thou, **whose face is before him, whose face is behind him**, **494a.** bring\n> this (boat) to N. — *Which boat shall I bring to thee, O N.?* [mercer-1952, before Utterance 311]\n\n**Before him and behind him at once** — a boatman who watches both banks. And note the form:\n**the ferryman talks back.** The exchange runs as a dialogue, question for answer, which is the\nsame interrogation-at-the-crossing that BD 99 later builds into a full catechism (see the open\nthread on [aqen](aqen.md)).",
+    "The destination": "> **1091a.** O **thou whose face is behind thee, ferry me over to the Marsh of Reeds.**\n> **1091b.** *Whence art thou come here?* [mercer-1952]\n\nThe Marsh of Reeds — *Sekhet-Aaru*, the field of the blessed dead. Again the challenge:\n**\"Whence art thou come?\"** The ferryman is not an obstacle and not a servant. He is a\n**checkpoint**, and the texts treat being questioned by him as the normal cost of the crossing.",
+    "Why \"sees behind him\"?": "The sources do not say, and this entry does not guess past them. What can be said: **a boatman\nfacing his passengers while rowing looks astern by trade** — the name may be no more mysterious\nthan an accurate description of rowing. What is *attested* is only the epithet itself, in three\npassages, always attached to the ferry.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[mercer-1952]",
+      "locus": "**Utterance 270, Pyr. §383a–384b**",
+      "attests": "\"**(thou) who seest behind him**\" beside \"whose face is behind him\"; **ferryman of heaven, of Nut, of the gods**; the request to cross **in the ferry the gods use**"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "**Pyr. §493b–494a**",
+      "attests": "\"**whose face is before him, whose face is behind him**\"; the ferryman **answers back** — \"Which boat shall I bring to thee?\""
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "**Pyr. §1091a–b**",
+      "attests": "\"ferry me over to **the Marsh of Reeds**\"; the challenge \"**Whence art thou come here?**\""
+    }
+  ],
+  "sources": [
+    "`[mercer-1952]` — Mercer, *The Pyramid Texts in Translation and Commentary* (1952). **Public domain by verified non-renewal** (Stanford renewal database, searched 2026-07-31: no records); retrieved via Wayback Machine snapshots of the sacred-texts transcription. **The first post-Budge translation on this shelf**, and it cites by Sethe § numbers — the modern standard."
+  ],
+  "open_threads": [
+    "**Is Maa-ha-f Hra-f-ha-f?** §383a greets one being by both epithets. **Do not merge without a",
+    "**Read the full ferryman dialogues.** §494 and §1091 both run as question-and-answer; **BD 99",
+    "**Aqen** — the corpus's other ferry-adjacent figure — stands on one Middle Kingdom passage.",
+    "**Test whether Mercer's ferryman material touches him.**",
+    "**\"My companion is the uraeus-serpent\"** (§1091c) — the passenger travels with a snake.",
+    "**Budge-era loci.** The two old hits that scored this stub were never read; with the PT"
+  ],
+  "art_notes": [
+    "Historical plate: none identified — PT-era material predates the vignette tradition.",
+    "New art: **the boatman rowing, face turned astern, both banks in frame.** The name is a"
+  ]
+}

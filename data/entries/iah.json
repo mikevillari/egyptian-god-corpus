@@ -1,0 +1,50 @@
+{
+  "slug": "iah",
+  "display_name": "Iah",
+  "headword": "jꜥḥ",
+  "epithet": "the moon, as a bare name",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "**Aah** (Budge's form)",
+    "compounded as **Aah-Tehuti** (moon-Thoth)"
+  ],
+  "domains": [
+    "the moon"
+  ],
+  "cult_centres": [
+    "none identified in the archived sources"
+  ],
+  "iconography": "not described in the archived sources",
+  "related": [
+    "thoth",
+    "khonsu",
+    "osiris"
+  ],
+  "sections": {
+    "Overview": "This entry is **○ name-only**: the name is attested, and almost nothing else is.\nThat is a real finding rather than an absence of work — it records that the name\nwas searched across every archived source and says exactly what came back.",
+    "What the archive holds": "Budge's catalogue of gods named in the Theban Recension of the Book of the Dead\nincludes **Aah** [budge-1904]. His index carries **Aah** (ii. 323), **Ah (Aah)**\n(ii. 325), and the compound **Aah-Tehuti** (i. 412–413) [budge-1904].\n\nThat is the whole of it. A name in a list, and a compound with Thoth.\n\n**One trap worth recording**, because a careless search finds it and mistakes it\nfor the god: Budge's festival calendar contains **Heb-aah**, a festival name,\nwhich is not this deity [budge-1904]. The triage flagged nine hits for \"aah\";\nseveral are that calendar entry.\n\nThe compound **Aah-Tehuti** is the one substantive thing here. Thoth is a lunar\ngod, and the fusion says the moon and the god of reckoning were close enough to\nshare a name — which is consistent with the moon being the instrument by which\nEgyptian time was counted.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians*, as cited above",
+      "attests": "the name, in the loci given"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived."
+  ],
+  "open_threads": [
+    "Establish Iah as an **independent** deity rather than a lunar epithet attached to Thoth or Khonsu. Nothing archived does this.",
+    "Read the loci behind Budge's index references (ii. 323, ii. 325) — a list entry may sit beside a real passage.",
+    "Determine the relationship between Iah, [khonsu](khonsu.md) and [thoth](thoth.md). Egypt had at least three lunar deities and the division of labour is not obvious.",
+    "Check whether **Ahmose** (\"Iah is born\"), the founder of the XVIIIth Dynasty, is theophoric in this god — a royal name would be strong evidence of an active cult, exactly as **Nit-hetep** is for [neith](neith.md).",
+    "Searched 2026-07-29 across all 8 archived sources with generated spelling variants; the loci above are everything that returned."
+  ],
+  "art_notes": [
+    "**Hold.** Nothing archived describes this figure. An image would be invention, and the grade exists precisely to mark that line."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "ahti",
+  "display_name": "Ahti",
+  "epithet": "not an Egyptian deity (out-of-scope-pantheon)",
+  "grade": "audit",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "out-of-scope-pantheon"
+  ],
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "Why this entry exists": "The census carries this name, and the census is a list of **Egyptian deities**.\nThis is a deity of the **Finnish** pantheon, not the Egyptian one.\n\n*\"Ahti is a water god in Finnish mythology. In the Kalevala…\"* — a genuine deity, of the wrong continent.",
+    "How it got here": "The census was built by taking an aggregate list of deity names and following\neach to its Wikipedia article. Where a name is ambiguous, that resolution lands\nsilently on the wrong page, and the pipeline records the result as though it\ndescribed a god.\n\nThe corpus already tracked these as a **`mislinked`** tier. Auditing that tier\n(finding C178) showed it conflates **three different failures**, which need\ndifferent handling:\n\n| Failure | Treatment |\n|---|---|\n| the article is not about a deity at all | ⚠ audit, `census-mislink` — this page |\n| a real deity of a pantheon with no Egyptian presence | ⚠ audit, `out-of-scope-pantheon` |\n| a deity of an adjacent culture genuinely entangled with Egypt | **stays in the research queue** |\n\nKept rather than deleted so the roster stays complete and the error stays visible.\n\n---"
+  },
+  "sources": [
+    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; **the origin of this error.**"
+  ],
+  "open_threads": [
+    "Determine whether the underlying aggregate list held a genuine Egyptian name here that the link-resolution step lost, or whether the name was spurious from the start. Only the second means it should go."
+  ],
+  "art_notes": [
+    "**Hold.** There is nothing to depict."
+  ]
+}

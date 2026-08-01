@@ -1,0 +1,58 @@
+{
+  "slug": "djefa",
+  "display_name": "Tchefa",
+  "epithet": "\"abundance,\" the 6th of the fourteen doubles of Ra",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "chips": [
+    "roster-member"
+  ],
+  "also_known_as": [
+    "the census slug is `djefa`",
+    "Budge writes **Tchefa**"
+  ],
+  "related": [
+    "ra",
+    "hu",
+    "sia",
+    "khepri",
+    "the epithet trap",
+    "master index"
+  ],
+  "sections": {
+    "Identified": "> **Group:** the **fourteen doubles (*kau*) of Ra** [budge-1904]. Budge is setting out the\n> parts of a being — body, heart, shadow, name, soul — and notes that a god \"might possess\n> several souls and doubles,\" and that **the souls of Ra were seven in number, and his doubles\n> fourteen.**\n\nEach double is **a named quality**, and Budge translates all fourteen:\n\n> 1. **Heq** \"intelligence\" · 2. **Nekht** \"strength\" · 3. **Khu** \"splendour\" ·\n> 4. **Usr** \"power\" · 5. **Uatch** \"vigour\" · 6. **Tchefa** \"abundance\" ·\n> 7. **Sheps** \"wealth\" · 8. **Senem** \"interment\" · 9. **Sept** \"provision\" ·\n> 10. **Tet** \"stability\" · 11. **Maa** \"sight\" · 12. **Setem** \"hearing\" ·\n> 13. **Sa** \"intelligence\" · 14. **Hu** \"taste\"\n\n**Tchefa is number 6 — \"abundance.\"**",
+    "Why this matters more than a roster usually does": "**Two of the fourteen already have full entries in this corpus as gods in their own right.**\nNumber 13 is **Sa** ([sia](sia.md)), perception personified. Number 14 is **Hu**\n([hu](hu.md)), the creative utterance — the pair who stand in the solar boat and through whom,\nin the Heliopolitan account, the world is spoken into being.\n\n**Here they are items 13 and 14 on a list of one god's attributes.**\n\nSo the same names are, depending on the passage, **independent deities of the first rank** and\n**components of Ra**. The corpus does not resolve that — it is the central ambiguity of\nEgyptian theology and not a transcription problem. But it does mean this roster is **not a bin\nof minor names**: it is a list in which two entries are major gods, which is the same lesson\nthe First Division's singing goddesses taught (C427).\n\n**And it is a warning about the rest.** *Nekht* is \"strength,\" *Maa* is \"sight,\" *Setem* is\n\"hearing.\" **These are ordinary nouns.** A census that harvests names from such a list will\nproduce gods called Strength and Hearing — see [the epithet trap](../pages/the-epithet-trap.md).\n**Tchefa is a real name in a real text, and it is also just the word for abundance.**\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on the parts of a being, **p. 300**",
+      "attests": "the **fourteen doubles of Ra**, each a named quality, with **Tchefa** as no. 6, \"abundance\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, index",
+      "attests": "\"**Tchefa, ka of Ra, ii. 300**\" — **Budge indexes these as kas, not as gods**"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*",
+      "attests": "\"**the souls of Ra were seven in number, and his doubles fourteen**\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived. **He indexes the list under \"ka of Ra\"**, which is the clearest signal available that he did not regard these as independent deities."
+  ],
+  "open_threads": [
+    "**The seven souls of Ra.** Budge gives the number and not the names. **If they are listed",
+    "**Are Sa and Hu here the same beings as the gods?** The corpus carries both at ● full on the",
+    "**How many of the fourteen are in the census?** `hu` and `sia` are. **The other twelve",
+    "**Recover the hieroglyphs.** Budge prints a sign for each; the transliterations are his."
+  ],
+  "art_notes": [
+    "Historical plate: **none of Tchefa individually.** If the group is illustrated it should be",
+    "**the fourteen as one diagram**, since no member is described.",
+    "New art: **hold the slot.** No iconography is recorded for any of the fourteen, and inventing"
+  ]
+}

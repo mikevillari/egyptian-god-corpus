@@ -1,0 +1,81 @@
+{
+  "about": "Plain-English glance lines for the site's own vocabulary.",
+  "why": [
+    "A reader meeting 'Old Kingdom' or 'name-only' or 'epithet, not a deity' for the first time should not have to go and look it up. Every label the site puts on an entry carries one ordinary sentence explaining it, in place.",
+    "Same principle as the hour glance lines: the jargon stays, because it is precise, but it never travels alone."
+  ],
+  "chronology_note": "Date ranges follow the conventional Egyptological chronology and are approximate — scholars differ by decades, and more at the earlier end.",
+
+  "badges": [
+    {
+      "badge": "Old Kingdom",
+      "dates": "c. 2686–2181 BCE",
+      "glance": "Attested in the Pyramid Texts — the oldest religious writing that survives from anywhere on earth. A god badged this way has been worshipped for well over four thousand years.",
+      "short": "In the record from the very beginning."
+    },
+    {
+      "badge": "Middle Kingdom",
+      "dates": "c. 2055–1650 BCE",
+      "glance": "First appears in the Coffin Texts, when the afterlife stopped being a royal privilege and opened to anyone who could afford a decorated coffin.",
+      "short": "Arrives when the afterlife opens to everyone."
+    },
+    {
+      "badge": "New Kingdom",
+      "dates": "c. 1550–1069 BCE",
+      "glance": "First appears in the Book of the Dead or in the underworld books painted on royal tomb walls. This is the era most people picture when they picture Egypt.",
+      "short": "Arrives with the Book of the Dead."
+    },
+    {
+      "badge": "Late & Ptolemaic",
+      "dates": "c. 664–30 BCE",
+      "glance": "First attested in the great temple theologies — Edfu, Dendera, Kom Ombo — where the latest and most systematised version of Egyptian religion is written out at length.",
+      "short": "Known first from the late temples."
+    },
+    {
+      "badge": "Greco-Roman",
+      "dates": "c. 332 BCE – 395 CE",
+      "glance": "Known mainly through outsiders writing in Greek, or through gods deliberately blended for a mixed population. Real, and a long way downstream of the Egyptian sources.",
+      "short": "Known mainly through Greek and Roman writers."
+    },
+    {
+      "badge": "Modern reception",
+      "dates": "19th century onward",
+      "glance": "A modern construction with a traceable birth date — usually Victorian occultism or later revival. Recorded here as reception history, never as ancient practice.",
+      "short": "A modern invention, and we can date it."
+    }
+  ],
+
+  "grades": [
+    { "grade": "full",      "short": "Well documented. Several independent sources across different periods." },
+    { "grade": "partial",   "short": "Real, but the surviving record is thin or comes from one period only." },
+    { "grade": "name-only", "short": "A name and a job. Nothing else survives — and that is the finding, not a gap in our work." },
+    { "grade": "audit",     "short": "We could not trace this name to a source we trust. The page is the investigation." },
+    { "grade": "stub",      "short": "Not researched yet. Recorded so the roster is complete. Do not cite it." }
+  ],
+
+  "chips": [
+    { "chip": "attested-name-only",     "short": "Everything that survives of this figure is a name and a function." },
+    { "chip": "suspected contamination","short": "Reached our list from a source we do not accept. Under investigation." },
+    { "chip": "reclassified",           "short": "Turned out not to be a deity at all — see the entry for what it actually is." },
+    { "chip": "epithet",                "short": "A byname of a better-known god rather than a god in its own right." },
+    { "chip": "living practice",        "short": "Still worshipped today, by people, somewhere." },
+    { "chip": "unresearched",           "short": "Nobody has checked this one against a primary source yet." },
+    { "chip": "documentary register",   "short": "Handled soberly: excavation, human remains, repatriation." },
+    { "chip": "Nubian / Kushite",       "short": "Belongs to its own tradition, not to Egypt with a footnote." }
+  ],
+
+  "verdicts": [
+    { "verdict": "not-a-deity",
+      "plain": "This is real — but it is not a god.",
+      "short": "A real thing, wrongly filed as a god." },
+    { "verdict": "epithet",
+      "plain": "This is a nickname for a god we already have, not a separate one.",
+      "short": "A byname of another god." },
+    { "verdict": "plausible-pending-primary",
+      "plain": "Probably genuine, but nobody has yet shown us an ancient text that names it.",
+      "short": "Probably real. Not yet proven." },
+    { "verdict": "unsupported-pending",
+      "plain": "We looked and found nothing. That is not proof it was invented — only that nothing we can check supports it.",
+      "short": "Nothing found. Still open." }
+  ]
+}

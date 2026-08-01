@@ -1,0 +1,20 @@
+{
+  "slug": "serket",
+  "display_name": "Serket",
+  "epithet": "see Serqet",
+  "grade": "duplicate",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "related": [
+    "serqet",
+    "qebehsenuef",
+    "isis"
+  ],
+  "sections": {
+    "This is not a separate goddess": "**Serket** and **Serqet** are the same deity, *srqt*, under two transliterations.\nThe researched entry is **[serqet](serqet.md)**.",
+    "How the duplicate happened, and why it is recorded": "This one is worth keeping visible, because it was a real failure and it was\ncaught by a script rather than by reading.\n\nThe 497-name census carries her as **Serket**, in the moderate tier. She was\nseparately written up as **Serqet** in an earlier batch, from Budge's spelling,\nand that entry wrongly declared her *absent from the census* and carried a\n`census-omission` chip. Because the two slugs never collided in any check, the\ntriage pass then listed `serket` as an unresearched moderate stub — and it was\nresearched into a second full entry before anyone noticed there was already one.\n\n**Roughly a batch of work went into a page that already existed.**\n\nThe two have now been merged into [serqet](serqet.md), which keeps the earlier\nentry's sourced etymology and gains the later entry's Apep chain, Ani teeth\nvignette, swallow formula and Dendera listing.\n\nWhat caught it was a **consonantal-skeleton sweep** across all 601 slugs, added\nthis batch after the [anuket](anuket.md)/[anqet](anqet.md) pair turned up the\nsame way. That sweep should have existed before the census was expanded into\nentries. See findings C129–C131."
+  },
+  "open_threads": [
+    "The skeleton sweep flagged other pairs still to adjudicate: `nehebkau`/`neheb-kau`, `nefertem`/`nefer-tem`, `hraf-haf`/`hra-f-ha-f`, `khemi`/`khemiu`. Work through them before writing any further stubs."
+  ]
+}

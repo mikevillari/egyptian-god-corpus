@@ -1,0 +1,59 @@
+{
+  "slug": "amunet",
+  "display_name": "Amunet",
+  "headword": "jmnt",
+  "epithet": "the hidden one, feminine",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "also_known_as": [
+    "**Ament** (Budge). The feminine of *jmn*, \"hidden\" — the same root as [Amun](amun.md)"
+  ],
+  "domains": [
+    "female counterpart of Amun; one of the four goddesses of the Hermopolitan company"
+  ],
+  "cult_centres": [
+    "**Thebes**, where Mut displaced her; Hermopolis, within the Ogdoad"
+  ],
+  "iconography": "not recorded in the archived sources",
+  "related": [
+    "amun",
+    "mut",
+    "naunet",
+    "nu"
+  ],
+  "group": "the Ogdoad of Hermopolis",
+  "sections": {
+    "Overview": "Amunet is Amun's name with a feminine ending, and both things Budge says about her\ndescribe her **being replaced**.",
+    "Attestation history": "Two clauses, both from the section on [Mut](mut.md), and both about what happened to\nAmunet rather than what she did [budge-1904]:\n\n**Displaced at Thebes.** Mut \"locally… usurped the position of **Ament**, the **old female\ncounterpart of Amen**.\"\n\n**Absorbed at Hermopolis.** Mut was also identified \"with the primeval goddess **Ament**,\nwho formed **one of the four goddesses of the company of the gods of Hermopolis**, which\nwas adopted in its entirety by the priests of Amen for their gods.\"\n\nThat second clause records the Ogdoad takeover from the Theban side — see\n[the Ogdoad of Hermopolis](../pages/the-ogdoad-of-hermopolis.md), where the standard\nmodern roster opens with **Amun–Amunet** while Budge's opens with Nu and closes with a\npair Amun displaced.",
+    "What the texts say": "**She is the older wife.** Budge's phrase is \"the **old** female counterpart of Amen\" —\nthe one who held the position before Mut. This corpus has documented five Theban\nacquisitions; Amunet is the casualty of one of them.\n\n**And she is a grammatical construction.** *Amunet* is *Amun* with a feminine *-t*. Compare\n[Naunet](naunet.md) from Nu, [Hehut](hehut.md) from Hehu, [Kekuit](kekuit.md) from Kekui —\nthe whole female half of the Ogdoad is formed this way, which is precisely the ground of\n**Maspero's argument** that those four goddesses were \"gods formed according to the laws of\ngrammar.\"\n\nAmunet is the clearest case, because her masculine counterpart is the best-attested god in\nEgypt and she is two clauses in a footnote to someone else's story.\n\n**What she is not.** No narrative, no epithet, no iconography, no locus, no cult of her own\nis recorded here. The grade says so.",
+    "Iconography": "**None recorded.**",
+    "Cult and practice": "None independent of Amun. At Thebes her position was taken by Mut.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on the forms of Mut",
+      "attests": "Mut \"usurped the position of Ament, the old female counterpart of Amen\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "Ament as \"the primeval goddess… one of the four goddesses of the company of the gods of Hermopolis,\" adopted in its entirety by the priests of Amen"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). **He gives her no independent treatment** — both mentions are incidental to Mut.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Find Amunet acting independently anywhere.** If she never does, that is a positive finding and materially strengthens Maspero's grammatical-artefact reading of the Ogdoad's four goddesses.",
+    "**Get her Karnak evidence.** She has a known presence in the Theban festival record and among the statuary at Karnak, and none of it is in the archive.",
+    "Establish when Mut displaced her, with a dated text — that would date one of the five Theban acquisitions.",
+    "Distinguish Amunet from *Amentet*, the goddess of the West, whose name is close enough in Budge's transliteration to be a collision risk. **A sixth possible name-collision.**"
+  ],
+  "art_notes": [
+    "Historical plate: none listed by Budge.",
+    "New art: **hold the slot.** No iconography is recorded, and the entry's own argument is that she may be a grammatical form rather than a figure."
+  ]
+}

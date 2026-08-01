@@ -1,0 +1,75 @@
+{
+  "slug": "satet",
+  "display_name": "Satet",
+  "headword": "sṯt",
+  "epithet": "the star over the cataract",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Early Dynastic",
+  "also_known_as": [
+    "**Sati** (Budge's usual form), Satis (Greek)"
+  ],
+  "domains": [
+    "the First Cataract; the female counterpart of Khnum. Identified with the star **Sept** (Sothis) and with **Menhet",
+    "lady of Latopolis**"
+  ],
+  "cult_centres": [
+    "**Elephantine** and Philae — \"the two ends of the First Cataract\""
+  ],
+  "iconography": "a woman in the **White Crown** flanked by antelope or gazelle horns. Budge reproduces a coloured plate, \"The goddess Sati\"",
+  "related": [
+    "khnum",
+    "anqet",
+    "kekui",
+    "kekuit",
+    "isis"
+  ],
+  "group": "the Triad of Elephantine",
+  "sections": {
+    "Overview": "Satet is the second member of the Elephantine triad, and the interesting thing about\nher is what she was identified *with*.\n\nBudge: \"the goddess Satet was identified as a form of the **star Sept** of Elephantine\nand of **Menhet, lady of Latopolis**\" [budge-1904].\n\n**Sept** is Sothis — Sirius, whose heliacal rising after seventy days of invisibility\nannounced the inundation and opened the Egyptian year. A goddess of the cataract\nidentified with the star that predicts the flood, at the place the flood was thought to\ncome out of the ground.",
+    "Attestation history": "**From the earliest dynasties.** Khnum \"was the god *par excellence* of the First\nCataract, throughout which, with his female counterpart **Satet** and the local Nubian\ngoddess **Anqet**, he was worshipped **from the earliest dynasties**\" [budge-1904].\n\n**Where.** The triad's reach \"extended from Thebes to Philae, but the principal\nsanctuaries of the god were at the two ends of the First Cataract, i.e., on Elephantine\non the north and on Philae and the adjoining islands on the south\" [budge-1904].\n\n**Absorbed by the Ogdoad, at one period.** \"At one period [Kekui](kekui.md) and\n[Kekuit](kekuit.md) were considered to be gods of Elephantine, and their attributes\nwere identified with those of the Nubian god Khnemu and his female counterpart Sati\"\n[budge-1904] — the primeval darkness pair, mapped onto the cataract pair.\n\n**A plate.** Budge reproduces a coloured plate, \"The goddess Sati\" [budge-1904].",
+    "What the texts say": "**Three identifications, and they point the same way.** Satet is a form of Sept\n(Sirius), of Menhet of Latopolis, and — from the other direction — a counterpart of\nKekuit of the Ogdoad. All three attach her to something that *announces* or *precedes*:\nthe star before the flood, the darkness before the light.\n\nThat is a reading, not a claim from any source, and it is offered as one.\n\n**The geography is the theology.** Egypt believed the Nile emerged from a double cavern\nat the First Cataract. Sirius announced its rising. Put those together and a goddess who\nis both the cataract's mistress and the star's form is standing at the two ends of the\nsame event — the sign in the sky and the water at the rock.\n\n**What this entry cannot tell you.** Budge treats the Elephantine triad as Khnum's\nchapter, and Satet is described almost entirely in terms of him — \"his female\ncounterpart.\" She has no narrative here, no speech, no independent function, and no\nPyramid Text locus in the archived sources. The grade records that; the identifications\nabove are the substance of what survives.",
+    "Iconography": "Budge gives her a coloured plate but the archived text does not describe her form. The\nstandard image — a woman wearing the **White Crown of Upper Egypt flanked by horns** —\nis well known and **is not in any archived source here**; it is recorded in the open\nthreads rather than asserted.",
+    "Cult and practice": "**Elephantine and Philae**, from the earliest dynasties, as part of the triad\n[budge-1904]. No festival or independent cult is recorded here.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, ch. III",
+      "attests": "Satet as Khnum's female counterpart, worshipped at the First Cataract from the earliest dynasties"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same",
+      "attests": "identified as a form of the star Sept, and of Menhet, lady of Latopolis"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "same, on the Ogdoad at Elephantine",
+      "attests": "Kekui and Kekuit identified with Khnemu and Sati"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, plate 12",
+      "attests": "the coloured plate \"The goddess Sati\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. III \"The Triad of Elephantine\". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[lanzone]`, `[brugsch-religion]` — cited by Budge at second hand for the Khnum titles. Public domain; not archived here.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Get her iconography from a source.** The White Crown with horns is the standard image and appears nowhere in the archived text; only the plate exists, undescribed.",
+    "**Find a Pyramid or Coffin Text locus.** Budge dates the cult \"from the earliest dynasties\" without citing a line, and that is the entry's only claim to antiquity.",
+    "Establish the Sept / Sothis identification independently — it is the most substantial thing here and rests on one clause.",
+    "Identify **Menhet, lady of Latopolis**, who has no entry and appears only in this identification.",
+    "Get the Elephantine and Philae excavation record; the temple of Satet at Elephantine has been extensively dug and none of it is cited here.",
+    "Determine whether Satet is ever attested acting independently of Khnum."
+  ],
+  "art_notes": [
+    "Historical plate: Budge's coloured \"The goddess Sati\".",
+    "New art: **hold until the iconography is sourced.** Drawing the White Crown with horns would be reproducing general knowledge, not the archived evidence. If made: the star above the cataract, the goddess below it, and the water coming out of the rock."
+  ]
+}

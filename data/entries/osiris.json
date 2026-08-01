@@ -1,0 +1,107 @@
+{
+  "slug": "osiris",
+  "display_name": "Osiris",
+  "headword": "wsjr",
+  "epithet": "lord of the dead and foremost of the westerners",
+  "grade": "full",
+  "status_date": "2026-07-28",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "chips": [
+    "living practice"
+  ],
+  "also_known_as": [
+    "Asar, Ausar, Usir, Wesir (Budge-era and revival forms)",
+    "Ⲟⲩⲥⲓⲣⲉ *Usire* (Coptic)",
+    "Ὄσιρις (Greek)"
+  ],
+  "domains": [
+    "death",
+    "resurrection",
+    "kingship",
+    "fertility",
+    "the grain",
+    "the inundation"
+  ],
+  "cult_centres": [
+    "Abydos (Upper Egypt, nome 8)",
+    "Busiris / Djedu (Lower Egypt, nome 9)"
+  ],
+  "iconography": "mummiform body; atef crown; crook and flail; green or black skin; the djed pillar",
+  "family": [
+    "son of Geb and Nut",
+    "brother of Set, Isis, and Nephthys",
+    "consort of Isis",
+    "father of Horus"
+  ],
+  "related": [
+    "isis",
+    "set",
+    "horus",
+    "anubis",
+    "ammit",
+    "the Names of Osiris"
+  ],
+  "sections": {
+    "Overview": "Osiris is a murdered king who does not come back to life so much as come back\nto *office*. Killed by his brother, reassembled by his wife, he does not\nresume his throne among the living — he takes a different one, below, and\nbecomes the permanent ruler and judge of the dead. Every subsequent Egyptian\nhope about death runs through that arrangement.\n\nHe is also a god who spread downward through society. In the Old Kingdom, to\nbecome Osiris after death was a royal privilege. By the Middle Kingdom it was\navailable to anyone who could afford a decorated coffin, and the dead are\naddressed as \"Osiris N\" — Osiris Ani, Osiris Nebseni — as a matter of course\n[budge-1901]. Few religious ideas anywhere are documented spreading so\nlegibly.\n\nThe name is written *wsjr*. How it was pronounced is not known; \"Osiris\" is\nGreek, and the Coptic *Usire* is the closest surviving vocalization. The\nEgyptological reading of the hieroglyphs has been debated for over a century.",
+    "Attestation history": "**Old Kingdom (from c. 2350 BCE).** Osiris appears in the Pyramid Texts, the\noldest substantial religious corpus known [sethe-1908], and in Fifth-Dynasty\noffering formulae. His role there is royal and specific: the dead king becomes\nOsiris, and the living king is Horus. The Pyramid Texts allude to his death\nconstantly and describe it almost never — the murder is assumed known.\n\n**A borrowed title.** At Abydos, the presiding funerary god was originally\n*Khenti-amentiu*, \"Foremost of the Westerners\" — the west being where the sun\nsets and the dead go. Osiris absorbs him: by the Middle Kingdom the name has\nbecome one of Osiris's standard epithets, and the older god effectively\ndisappears into it [wilkinson-2003]. This kind of absorption is normal here\nand is one reason the divine name-count runs so high (see\n`05-TRANSLITERATION.md`, the epithet trap).\n\n**Middle Kingdom (c. 2100–1750 BCE).** The Coffin Texts extend the Osirian\nafterlife beyond the king [faulkner-1973 — cite only, in copyright]. Abydos\nbecomes a mass pilgrimage site; those who could not attend sent stelae to stand\nin for them.\n\n**New Kingdom (c. 1550–1070 BCE).** In the Book of the Dead, Osiris presides\nover the judgment hall where the heart is weighed against the feather of Maat\n[budge-1901]. The vignette of that scene is the single most reproduced image\nfrom ancient Egypt.\n\n**Classical period.** The fullest continuous narrative of the myth from\nantiquity is Plutarch's *De Iside et Osiride*, written in Greek, by a priest of\nDelphi, around 100 CE — roughly **two thousand four hundred years after Osiris\nfirst appears in the Egyptian record** [plutarch-iside]. Egyptian sources give\nallusion, ritual, and episode; they do not give the connected story. Most\npopular retellings are, without saying so, retellings of Plutarch.",
+    "What the texts say": "**The murder.** Set kills his brother Osiris and takes the kingship. In\nPlutarch's version Set tricks him into a chest, seals it, and casts it into the\nNile; later he dismembers the recovered body into fourteen pieces and scatters\nthem [plutarch-iside]. Egyptian sources of the pharaonic period allude to the\nkilling and to the scattering of the body without narrating them at length.\n\n**The reassembly.** [Isis](isis.md), with [Nephthys](nephthys.md), searches for\nand reassembles the body — the episode that makes Isis the pre-eminent\nmourner and magician of the tradition. She conceives [Horus](horus.md) from the\nreassembled Osiris, posthumously.\n\n**The succession.** Horus contends with Set for the throne. The best-preserved\nEgyptian narrative treatment is *The Contendings of Horus and Seth* (Papyrus\nChester Beatty I, Twentieth Dynasty), which is by turns legal, obscene, and\ncomic — a useful corrective to the assumption that this material was uniformly\nsolemn.\n\n**The judgment.** In the hall of the Two Truths the heart is weighed against\nthe feather. The dead recite the Negative Confession before forty-two assessors\n[budge-1901] — see [the-assessors-of-maat](../pages/the-assessors-of-maat.md).\nOsiris presides; [Ammit](ammit.md) waits beside the scale.",
+    "Iconography": "Osiris is among the easiest gods to identify. He is **mummiform** — legs\nwrapped, arms crossed on the chest — which no other major god is by default. He\nholds the **crook** and **flail**, the two royal insignia. He wears the **atef**\ncrown: the White Crown of Upper Egypt flanked by two ostrich plumes, often with\nhorns.\n\nHis skin is **green** or **black**, and the two are not interchangeable: green\nfor vegetation and regeneration, black for the fertile silt the flood leaves\nbehind. Neither signifies decay.\n\nThe **djed** pillar — a column with four crossbars, read as stability — is his\nemblem and was understood as his backbone. Raising the djed was a ritual act\nperformed by the king.",
+    "Cult and practice": "**Abydos** was the principal cult site. An Early Dynastic royal tomb at Umm\nel-Qa'ab (that of King Djer) was reidentified in the Middle Kingdom as the tomb\nof Osiris himself and became a destination for offerings for the next fifteen\ncenturies — an act of reinterpretation that can be dated archaeologically.\nAnnual festival processions at Abydos dramatized the death and vindication of\nthe god before crowds.\n\n**Busiris (Djedu)** in the Delta was the other principal centre and is where the\ndjed emblem is at home.\n\n**The Khoiak festival**, in the fourth month of the inundation season, tied the\ngod to the agricultural year. Among its practices were **corn mummies** and\n\"Osiris beds\" — Osiris-shaped frames packed with soil and barley, watered and\nleft to sprout. A germinating figure of the god is about as direct as religious\nsymbolism gets, and surviving examples are in museum collections today.",
+    "Local variation": "Osiris is not one figure evenly across Egypt. At Abydos he is the buried king;\nat Busiris he is the djed and the agricultural cycle; in the Book of the Dead he\nis principally a judge; in the temple theologies of the Ptolemaic period he is\nelaborately fused with other gods. In Ptolemaic Alexandria, the syncretic\n**Serapis** — Osiris blended with the Apis bull and given a Greek appearance —\nwas promoted as a deity Greeks and Egyptians could share.",
+    "Reception": "**Greek.** Herodotus identifies Osiris with Dionysus [herodotus-ii], and\nPlutarch develops the comparison at length [plutarch-iside]. Both are outsiders\ninterpreting through their own pantheon, and both should be read as such.\n\n**Modern.** Osiris was central to nineteenth-century European fascination with\nEgypt and to the ritual systems of the Golden Dawn and its successors — modern\nconstructions, dated, and not evidence for ancient practice. Contemporary\nKemetic revival includes active Osirian devotion; it is documented here as\nmodern practice, on its own terms.\n\n\n> **See also [the Ninth Division companies](../pages/the-ninth-division-companies.md)** — a company of twelve goddesses in the ninth hour whose entire function is to praise Osiris and \"embrace the hidden Soul by means of their words.\"\n\n> **See also [the Eighth Division](../pages/the-eighth-division.md)** — Osiris, Isis and Horus occupy the Circle *Asneteru*, and the sound from inside is \"like unto the sound of men who lament.\"\n---"
+  },
+  "retelling": {
+    "eyebrow": "The myth, retold",
+    "heading": "The story as it is told",
+    "note_override": "",
+    "body": "Osiris was a king, and his brother killed him for the throne.\n\nThat is where every version starts, and it is worth sitting with how ordinary\nit is. Not a war in heaven, not a rebellion of the damned — a succession\ndispute. One brother wanted what the other had.\n\n### The murder\n\nSet invites Osiris to a feast. There is a beautiful chest, made to a secret\nmeasurement, and Set offers it to whichever guest fits it exactly. Everyone\ntries. Osiris climbs in, because of course he does — it was built to his body.\nThe lid goes down, the seams are sealed, and the chest goes into the Nile.\n\nLater, when Isis has recovered the body, Set finds it again and takes no\nchances. He cuts his brother into pieces and scatters them the length of Egypt.\n\nYou should know that this is Plutarch's version, written in Greek, around a\nhundred years into the Roman empire — something like two and a half thousand\nyears after Osiris first appears in Egyptian writing. The Egyptians themselves\nalmost never tell it straight through. Their texts *allude*: they mention the\nwater, the scattering, the grief, and move on, the way you would reference a\nstory everyone in the room already knows. The connected narrative we all repeat\nwas written down by a Greek priest, very late, and it is the version that\nsurvived.\n\n### The search\n\nIsis looks for him. She finds the pieces — most of them — and puts him back\ntogether. This is the part the Egyptians *do* dwell on, because it is the part\nthat matters: the reassembly, the wrapping, the rites said over the body. Every\nmummification afterwards is a repetition of what was done for Osiris, and every\ndead Egyptian is, in the funeral texts, addressed as Osiris. Osiris Ani. Osiris\nNebseni. You take his name because you are hoping for his outcome.\n\nAnd then she conceives a son from him. After his death. That detail is not\nincidental — it is the entire point of the arrangement. What is dead produces\nwhat is living.\n\n### He does not come back\n\nHere is where the story refuses to do what you expect.\n\nOsiris is restored, and he does not return to his throne. He does not walk back\ninto Egypt and resume being king. He goes down instead, and stays there, and\nbecomes the ruler and judge of the dead — a different office, permanently held.\nHis son Horus takes the living kingship and fights Set for eighty years to keep\nit.\n\nSo this is not a resurrection story in the sense most people arrive expecting.\nNobody gets their old life back. What Osiris gets is a *continuation*, in a\ndifferent place, under different terms. And that, it turns out, is the thing on\noffer to everyone else too. Not a return. A continuation.\n\n### Green skin, and a god you could grow\n\nHe is usually painted green, sometimes black. Neither means decay. Green is new\ngrowth; black is the silt the flood leaves behind, the richest soil in the\nworld. They are both colours of things about to become fertile.\n\nEgyptians took that literally. At the Khoiak festival they made **corn\nmummies** — a wooden or cloth frame in the shape of Osiris, packed with soil\nand barley, watered, and left in the dark. After a few days the god sprouted.\nSome of these survive in museums, still shaped like a man, the grain long dead\nnow but the intent perfectly legible.\n\nIt is hard to think of a more direct piece of religious symbolism anywhere. You\nwant to know what happens to a dead thing put in the ground? Here. Water it.\n\n### Why he mattered so much\n\nIn the beginning this was royal property. In the Old Kingdom, to become Osiris\nafter death was a thing that happened to kings, and only kings.\n\nBy the Middle Kingdom it had spread — down through the officials, then to\nanyone who could afford a decorated coffin and the spells to go in it. You can\nwatch it happen in the archaeology, which is rare and rather wonderful: a\nreligious idea moving through a society, class by class, over centuries, until\na carpenter in Thebes is buried with the same claim a pharaoh once made alone.\n\nThe god at the centre of it is a murdered man who was put back together by\nsomeone who loved him, and who now runs the place everyone is going.",
+    "words": 751
+  },
+  "attestations": [
+    {
+      "source": "[sethe-1908]",
+      "locus": "Pyramid Texts (Unas onward)",
+      "attests": "earliest attestation; the dead king as Osiris"
+    },
+    {
+      "source": "[budge-1901]",
+      "locus": "BD 125, Negative Confession",
+      "attests": "presides over the judgment of the dead"
+    },
+    {
+      "source": "[plutarch-iside]",
+      "locus": "*De Iside et Osiride*, c. 100 CE",
+      "attests": "the only continuous ancient narrative of the myth"
+    },
+    {
+      "source": "[herodotus-ii]",
+      "locus": "*Histories* II",
+      "attests": "Greek identification with Dionysus"
+    },
+    {
+      "source": "[wilkinson-2003]",
+      "locus": "—",
+      "attests": "absorption of Khenti-amentiu; iconographic summary"
+    }
+  ],
+  "sources": [
+    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain (German).",
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain. **Budge caveat applies** (`04-BIBLIOGRAPHY.md`): used here for the text of the confession, not for interpretation.",
+    "`[plutarch-iside]` — Plutarch, *De Iside et Osiride*, trans. King (1908). Public domain.",
+    "`[herodotus-ii]` — Herodotus, *Histories* II, trans. Rawlinson (1858). Public domain.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses of Ancient Egypt*. In copyright; cited, not reproduced.",
+    "`[faulkner-1973]` — Faulkner, *The Ancient Egyptian Coffin Texts*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "Get exact Pyramid Text utterance numbers for the earliest Osiris passages; currently cited at corpus level only.",
+    "Confirm the earliest dated attestation of the Khenti-amentiu absorption against a primary source rather than a modern summary.",
+    "Date range for the Umm el-Qa'ab reidentification — narrow to a dynasty with an excavation citation.",
+    "Khoiak festival: find a primary temple-calendar source (Dendera) for the corn-mummy rite."
+  ],
+  "art_notes": [
+    "Historical plate: the judgment vignette, Papyrus of Ani facsimile [budge-1895] — public domain, high resolution on Commons.",
+    "Historical plate: djed-raising relief, Abydos.",
+    "New art: mummiform, atef crown, crook and flail, green skin. No invented attributes; do not add a beard style not in the plates."
+  ]
+}

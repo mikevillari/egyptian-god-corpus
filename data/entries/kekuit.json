@@ -1,0 +1,86 @@
+{
+  "slug": "kekuit",
+  "display_name": "Kekuit",
+  "headword": "kkwt",
+  "epithet": "the raiser up of the night",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Ogdoad",
+  "chips": [
+    "attested-in-pair"
+  ],
+  "also_known_as": [
+    "Kauket, Kauket (modern)",
+    "Kekuit (Budge). Identified in one scene with **Kait**, \"grandmother of the divine company\""
+  ],
+  "domains": [
+    "the female power of the darkness over the primeval water; the first part of the night",
+    "after dusk"
+  ],
+  "cult_centres": [
+    "Khemennu / Hermopolis, as sixth of the Ogdoad. Associated at one period with Elephantine"
+  ],
+  "iconography": "**frog-headed or cat-headed**; as Kait, serpent-headed with a disk above",
+  "related": [
+    "kekui",
+    "nu",
+    "khnum"
+  ],
+  "group": "the Ogdoad of Hermopolis",
+  "sections": {
+    "Overview": "Kekuit is the beginning of the night, and she is the best-defined of the four\ngoddesses of the Ogdoad.\n\nShe and [kekui](kekui.md) split the darkness between them. He is \"the raiser up\nof the light\" — the last stretch of night before dawn. She is \"**the raiser up of\nthe night**,\" and Budge is precise about which stretch: \"Kekuit is that period of\nthe night which **immediately follows the day**\" [budge-1904].\n\nSo the dark is not one thing. It arrives, held up by her, and it departs, lifted\naway by him. Two goddesses-and-gods for one phenomenon, distinguished purely by\nwhich direction it is going.",
+    "Attestation history": "Named sixth among the eight gods of Khemennu [budge-1904].\n\nBudge treats this pair as the securest of the four: their characteristics \"are\neasier to determine, and it is tolerably certain that these deities represent\nthe male and female powers of the darkness which was supposed to cover over the\nprimeval abyss of water\" [budge-1904]. Brugsch compared them with Erebos.\n\n**Both night and day.** Budge adds that \"in some aspects they appear to represent\nboth the night and the day\" [budge-1904] — which follows from the epithets: a\ngod who raises the light and a goddess who raises the night are between them\nresponsible for the whole cycle, not just half of it.\n\n**Elephantine.** With Kekui, associated at one period with Elephantine and\nidentified with the attributes of Khnemu and **Sati**, his female counterpart\n[budge-1904].\n\n**Kait.** In one scene Kekuit is identified with **Kait**, called \"the\ngrandmother of the divine company,\" and there depicted with \"the head of a\nserpent surmounted by a disk\" [budge-1904] — the serpent head being the male\nmarker in the usual arrangement.",
+    "What the texts say": "**She is the one goddess of the four with an independent function.** Naunet is\ndescribed in a sentence and dissolved into other goddesses; Hehut and Kerhet are\nrecorded mainly as mirrors. Kekuit has a defined job — the onset of night — an\nepithet naming it, and an identification as the grandmother of the gods.\n\nThat matters for Maspero's argument that the four Ogdoad goddesses were \"gods\nformed according to the laws of grammar\" [budge-1904]. Whatever is true of the\nothers, Kekuit does something none of the males do, and a purely grammatical\ninvention would not need a separate half of the night to look after. She is the\nstrongest single piece of evidence against the grammatical reading, and the\n[group page](../pages/the-ogdoad-of-hermopolis.md) argues it there.",
+    "Iconography": "**Frog-headed or cat-headed** in the standard Ogdoad scenes [budge-1904]. As\nKait, serpent-headed with a disk.",
+    "Cult and practice": "None recorded in the sources here, beyond the borrowed association with\nElephantine.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, paut of Hermopolis",
+      "attests": "Kekuit sixth of the eight gods of Khemennu"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "female power of the darkness over the abyss; compared with Erebos"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "\"the raiser up of the night\"; the part of night immediately following day"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "the pair as representing both night and day"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the third pair",
+      "attests": "Elephantine association; Khnemu and Sati"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Lanzone pll. 168 ff.",
+      "attests": "the Kait scene: \"grandmother of the divine company\"; serpent head with disk"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.",
+    "`[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.",
+    "`[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here."
+  ],
+  "open_threads": [
+    "**Get a text locus for \"the raiser up of the night.\"** It is the epithet that makes her an independent figure rather than a counterpart, and Budge supplies no citation.",
+    "Find the Kait scene; \"grandmother of the divine company\" is a significant title resting on one uncited image.",
+    "Check the Ptolemaic Ogdoad material at Dendera, Edfu and Hibis for Kekuit; the Ogdoad had a genuine late revival and she may be better attested there than in Budge's sources.",
+    "Establish whether Sati's identification with Kekuit runs in both directions."
+  ],
+  "art_notes": [
+    "Historical plate: an Ogdoad register showing cat- and frog-headed goddesses.",
+    "New art: **dusk, not night** — the light already gone from the ground but still in the top of the sky, a cat-headed figure with arms raised, drawing the dark up over the world like a covering. The gesture should be deliberate and unhurried. She is not an absence; she is doing this on purpose."
+  ]
+}

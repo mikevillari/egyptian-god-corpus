@@ -1,0 +1,84 @@
+{
+  "about": "Plain-English orientation lines for the twelve hours of the Amduat.",
+  "what_these_are": [
+    "A skimmer meets names like METCHET-MU-NEBT-TUAT and learns nothing. These lines say, in ordinary English, what is happening at that point in the night.",
+    "They are ORIENTATION, not translation, and they are not attestations. Each records what in Budge's 1905 text it rests on, so the claim can be checked.",
+    "Where `grounded` is true, the line is supported by the archived source text (sources-texts/budge-1905-am-tuat-vol1-ocr.txt) at the place noted. Where it is false, the line describes structure or position only and must not be read as a claim about content."
+  ],
+  "source": "budge-1905",
+  "requires_verification": true,
+  "hours": [
+    {
+      "hour": 1,
+      "glance": "The sun has just died. Its boat enters the underworld and the crossing begins.",
+      "grounded": true,
+      "grounded_in": "Budge names the vessel 'the Boat of Af, the dead Sun-god' from the First Division onward."
+    },
+    {
+      "hour": 2,
+      "glance": "Open water. The boat sails a river, and for now the going is easy.",
+      "grounded": true,
+      "grounded_in": "'the Boat of the Ram-headed god Af is seen making its way along the stream which flows…'"
+    },
+    {
+      "hour": 3,
+      "glance": "Still afloat, still sailing — the last of the easy country.",
+      "grounded": true,
+      "grounded_in": "'we see the boat of the god making its way over the waters of the river'."
+    },
+    {
+      "hour": 4,
+      "glance": "The water runs out. The country changes completely and the boat can no longer sail.",
+      "grounded": true,
+      "grounded_in": "'a region which is entirely different from anything seen previously is entered'; the three-register arrangement breaks; 'drawn along' first appears here."
+    },
+    {
+      "hour": 5,
+      "glance": "Seven gods and seven goddesses haul the boat by rope. From here it is dragged, not sailed.",
+      "grounded": true,
+      "grounded_in": "'we see the boat of the sun being drawn along by seven gods and seven goddesses'."
+    },
+    {
+      "hour": 6,
+      "glance": "The deepest point of the night, and the turn. The dead sun stands upright in his boat again.",
+      "grounded": true,
+      "grounded_in": "'we see, in the middle register, the dead Sun-god Afu-Ra… once again standing in his boat'."
+    },
+    {
+      "hour": 7,
+      "glance": "The serpent attacks. This is the hour at which the crossing can fail.",
+      "grounded": true,
+      "grounded_in": "Apep is named seven times in this division — more than in any other — and nowhere between hours 8 and 11."
+    },
+    {
+      "hour": 8,
+      "glance": "Past the worst of it. The gods of this region are addressed in their shrines.",
+      "grounded": false,
+      "grounded_in": "Structural only. The scan of this division is largely hieroglyph noise; the content of the hour is not recoverable from the text we hold."
+    },
+    {
+      "hour": 9,
+      "glance": "The middle of the return. The boat is under way again toward the east.",
+      "grounded": false,
+      "grounded_in": "Positional only — Budge states the boat 'arrives at the Ninth Division' having passed the eighth. Nothing further survives legibly in this scan."
+    },
+    {
+      "hour": 10,
+      "glance": "Serpent country. This division is dense with them — more than any other hour.",
+      "grounded": true,
+      "grounded_in": "The word 'serpent' occurs 32 times in this division, the highest count in the book."
+    },
+    {
+      "hour": 11,
+      "glance": "Nearly out. The last stretch before the horizon.",
+      "grounded": false,
+      "grounded_in": "Positional only. This division's heading did not survive the scan at all — see the Twelve Hours caveat."
+    },
+    {
+      "hour": 12,
+      "glance": "Dawn. The sun leaves the underworld and is reborn as the scarab.",
+      "grounded": true,
+      "grounded_in": "Khepera — the scarab form, 'he who comes into being' — is named repeatedly in this final division."
+    }
+  ]
+}

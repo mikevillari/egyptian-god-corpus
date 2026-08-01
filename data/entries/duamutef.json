@@ -1,0 +1,89 @@
+{
+  "slug": "duamutef",
+  "display_name": "Duamutef",
+  "headword": "dwꜣ-mwt-f",
+  "epithet": "the jackal-headed one, east",
+  "grade": "full",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Tuamutef, Tua-mut-f (Budge-era forms). The name is read \"he who adores his mother\""
+  ],
+  "domains": [
+    "protection of the heart and lungs; the east; one of the Four Sons of Horus"
+  ],
+  "cult_centres": [
+    "none of his own — a funerary god"
+  ],
+  "iconography": "a mummiform figure with the head of a **jackal**; the canopic jar lid bearing that head",
+  "related": [
+    "horus",
+    "imsety",
+    "hapy",
+    "qebehsenuef",
+    "neith",
+    "anubis"
+  ],
+  "group": "the Four Sons of Horus",
+  "sections": {
+    "Overview": "Duamutef takes the **east** and the **heart and lungs** — the two organs that\nmatter most, in a religion where the heart is what gets weighed [budge-1904].\n\nHe is jackal-headed, which puts him visually alongside [anubis](anubis.md) without\nbeing him. And his name, unusually for this group, appears to say something:\n*dwꜣ-mwt-f*, \"he who adores his mother.\"",
+    "Attestation history": "**Old Kingdom.** Budge's roster of gods named in the Pyramid Texts gives\n**Tuamutef at Teta 60** [budge-1904]. He is among the four \"children of Horus\" who\n\"played a prominent part in connexion with the deceased\" in that corpus, and at\n**Pepi I l. 672** the deceased becomes one of them [budge-1904].\n\n**Book of the Dead.** In the judgment scene: \"the third, Tuamutef, the head of a\njackal\" [budge-1904]. In the **seventh hour**, a serpent \"bears on its back the\nheads of the four Children of Horus, Mestha, Hapi, Tuamutef, and Qebhsennuf\"\n[budge-1904].\n\nBudge also records that Set \"was accompanied by the four children of Horus… who\nwere said to be 'behind the…'\" [budge-1904] — the passage breaks off in the\narchived scan and is flagged below rather than guessed at.\n\n**With Neith.** Her protection formula is the most temporal of the four: \"**I pass\nthe morning and I pass the night of each day in making protection for Tuamutef who\nis in me**\" [budge-1904]. Budge notes that Neith is one of four goddesses \"who\nshot forth flame and worked protection on behalf of the god Nu when he was seated\non his throne,\" and that the same four then assist the Four Sons with the canopic\njars [budge-1904].\n\n**The Souls of Nekhen.** \"The Souls of the city of Nekhen were Horus, Tuamutef,\nand Qebhsennuf\" (Book of the Dead ch. cxiii) [budge-1904] — placing him in the\nUpper Egyptian half of that scheme, against Imsety and Hapy in the Delta. See\n[the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md).",
+    "What the texts say": "**The four are one system, and it is unusually tidy.** Each son takes a cardinal\npoint, a set of organs, a head, and a protecting goddess:\n\n| Son | Direction | Organs | Head | Goddess |\n|---|---|---|---|---|\n| Imsety (Mestha) | south | stomach, large intestines | man | Isis |\n| Hapy | north | small viscera | ape | Nephthys |\n| Duamutef (Tuamutef) | east | heart and lungs | jackal | Neith |\n| Qebehsenuef | west | liver, gall bladder | hawk | Serqet |\n\nBudge gives the directions and organs in vol. I and the heads from the judgment\nscene of the Papyrus of Ani in vol. II [budge-1904].\n\n**He guards the organ that testifies.** The heart is not an ordinary viscus in\nEgyptian thought — it is the seat of the person, and at the judgment it is placed\non the scale and can speak against its owner. The heart scarab exists precisely to\nkeep it quiet (see [khepri](khepri.md)).\n\nWhich makes Duamutef's assignment the most consequential of the four, and raises a\nquestion the sources here do not resolve: the heart was normally left *in* the\nbody, not placed in a canopic jar. Recorded as unresolved rather than smoothed\nover.\n\n**An arm.** \"The two arms of the deceased were identified with Hapi and Tuamutef\"\n[budge-1904].\n\n**A name that means something.** Most of this group's names resist translation.\n\"He who adores his mother\" does not, and it points at the Osirian story — the son\nwhose devotion to his mother is the whole plot is [horus](horus.md), whose sons\nthese are.",
+    "Iconography": "A **mummiform figure with a jackal's head** [budge-1904]. Canopic jar lid; on the\nlotus before Osiris in the judgment scene; among the heads carried on a serpent's\nback in the seventh hour of the night.\n\nThe jackal is the animal of the desert cemetery and of [anubis](anubis.md). Two\ndifferent gods wearing the same animal, in the same tomb, doing different jobs.",
+    "Cult and practice": "No temple. His practice is the **canopic jar** and the funerary equipment — coffin\ntexts, boats, and the images beneath the bier [budge-1904].\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Pyramid Texts god-list, Teta 60",
+      "attests": "Tuamutef among the gods of the Pyramid Texts"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, citing Pepi I l. 672",
+      "attests": "the deceased becoming one of the four children of Horus"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the Four Children",
+      "attests": "Tuamutef represents the east; protects the heart and lungs"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, on the four protecting goddesses",
+      "attests": "Neith: \"I pass the morning and I pass the night of each day in making protection for Tuamutef who is in me\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Book of the Dead ch. cxiii",
+      "attests": "the Souls of Nekhen: Horus, Tuamutef and Qebhsennuf"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, judgment scene, Papyrus of Ani",
+      "attests": "\"the third, Tuamutef, the head of a jackal\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, the seventh hour",
+      "attests": "a serpent bearing the heads of the four Children of Horus"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The Pyramid Text line numbers, Book of the Dead chapters and the organ assignments are transcription and reporting, which is where Budge is most reliable.",
+    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify the Teta and Pepi I loci.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Resolve the heart problem.** Duamutef is assigned the heart and lungs, but the heart was normally left in the body during embalming. Either Budge's assignment is loose, or the tradition and the practice diverged. Check a modern account of canopic contents. **This is the sharpest unresolved question on the four.**",
+    "Verify the \"he who adores his mother\" reading of *dwꜣ-mwt-f* against a lexicon.",
+    "Recover the broken passage on Set being accompanied by the four children of Horus; the OCR fails mid-sentence and the claim is interesting enough to want whole.",
+    "Verify Teta 60 and Pepi I 672 against Sethe.",
+    "Establish the relationship between Duamutef's jackal and Anubis's — same animal, same tomb, different gods, and no source here explains the overlap."
+  ],
+  "art_notes": [
+    "Historical plate: a jackal-headed canopic lid; the seventh-hour serpent bearing four heads.",
+    "New art: the jackal head **turned three-quarters away, ears up, listening** — east is the direction of sunrise and his job is the watch before it. Not the crouching Anubis posture; this one is standing guard over a jar."
+  ]
+}

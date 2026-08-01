@@ -1,0 +1,61 @@
+{
+  "slug": "aqen",
+  "display_name": "Aqen",
+  "epithet": "the god the rope goes into",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "also_known_as": [
+    "**Agen** (Budge's variant in the same passage)"
+  ],
+  "domains": [
+    "the hauling of the sun's boat; the place where **the hours are born**"
+  ],
+  "cult_centres": [
+    "none — a figure of the Book of Gates"
+  ],
+  "iconography": "not described; **the rope enters his mouth**",
+  "related": [
+    "ra",
+    "apophis",
+    "osiris",
+    "mehen",
+    "the Gods of the Qererts"
+  ],
+  "sections": {
+    "Overview": "He appears in the **Seventh Division of the Book of Gates**, in the scene of the gods who\nhold the rope, and what is said to them is an instruction about his mouth:\n\n> Seize ye the rope, and tie ye therewith **the mouth of Aqen**. Your hours come forth, and\n> there is benefit to you therein. Rest ye upon your throne[s], and **let the rope enter into\n> the mouth of the god Aqen when he cometh to the place where the hours are born**; Ra crieth\n> out, and it resteth in its place, and it maketh an end of **Aneq**. [budge-1905-gates]\n\n**The rope is put into his mouth**, and the place he comes to is \"**where the hours are\nborn**.\" Then the gods report back: \"**The god Nag is tied up with the rope**, the hours of\nthe gods are to thee, O Ra, with light.\"",
+    "What is actually happening is not clear, and the entry says so": "Three names sit within four lines — **Aqen**, **Aneq**, **Nag** — and the OCR of this scan is\npoor. *Aqen* and *Aneq* are anagrams of each other; *Nag* is the serpent-fiend elsewhere in\nthe Book of Gates. **Whether the rope binds Aqen or is fed through him to bind something\nelse, the passage does not settle**, and the corpus does not decide it.\n\nWhat is legible and worth having: **the rope, the mouth, and a place where hours are born.**\nThe hauling-rope of the sun-boat is one of the recurring objects of the underworld books, and\nthis is the only passage the corpus has met in which it goes into somebody.\n\nThe gods who hold it are then fed: \"Their provisions of loaves of bread are to them, their\nbeer is **tchesert**, and their libations are of **cool water**, and offerings are made to\nthem upon earth\" [budge-1905-gates].\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, **Seventh Division**, pp. 209–210",
+      "attests": "\"let the rope enter into **the mouth of the god Aqen** when he cometh to **the place where the hours are born**\"; the gods who hold the rope; **Aneq**; \"the god **Nag** is tied up with the rope\"; the offerings of bread, *tchesert* beer and cool water"
+    },
+    {
+      "source": "[budge-1914]",
+      "locus": "*Literature of the Ancient Egyptians*, **the boundary stela of Usertsen III at Semnah**, p. 101",
+      "attests": "\"**the country of Aqen**\" — **a place in Nubia, not this god**"
+    },
+    {
+      "source": "[budge-1914]",
+      "locus": "*ibid.*, index",
+      "attests": "\"Aqen, 101\" — pointing at the same passage"
+    }
+  ],
+  "sources": [
+    "`[budge-1905-gates]` — Budge, *The Book of Gates* (1905), vol. II. Public domain, archived. **The scan of these pages is among the worst in the archive** — plate captions and running text interleave — and the reading above is what survives it intact.",
+    "`[budge-1914]` — Budge, *Literature of the Ancient Egyptians*. Public domain, archived. **Read 2026-07-30, and both hits are a different thing** — see the caution below."
+  ],
+  "open_threads": [
+    "**Aqen / Aneq / Nag.** Three names in four lines, two of them anagrams. **Establish whether the OCR has produced a phantom.**",
+    "**\"The place where the hours are born.\"** The corpus now has eight named hours ([sekhemus](sekhemus.md), [nebt-usha](neb-t-usha.md) and six more) and **a location where hours are born** is a new thing entirely. Find it elsewhere.",
+    "***Tchesert* beer** — a named drink, offered to the rope-holders. Worth tracking with the offering vocabulary.",
+    "Budge writes **Agen** in one line and **Aqen** in the next. Scribal or OCR?"
+  ],
+  "art_notes": [
+    "Historical plate: the Seventh Division rope-hauling scene from the Book of Gates.",
+    "New art: **the rope entering the mouth.** It is the one thing the passage states plainly and it is a genuinely arresting image. **Do not draw him bound** — the text says the rope goes *into* him, and whether that is a binding is exactly what is unresolved."
+  ]
+}

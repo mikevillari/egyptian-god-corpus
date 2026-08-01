@@ -1,0 +1,70 @@
+{
+  "slug": "her-khu",
+  "display_name": "Her-khu",
+  "epithet": "first of the four who provide food",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Her-khu (Budge, both books)"
+  ],
+  "domains": [
+    "providing food in the fifth circle of the Tuat; leading the four sovereign chiefs"
+  ],
+  "cult_centres": [
+    "none — a being of the Tuat"
+  ],
+  "iconography": "a god holding a **staff**",
+  "related": [
+    "an-hetep",
+    "heru-hequi",
+    "ut-metu",
+    "isis",
+    "ra",
+    "sokar"
+  ],
+  "group": "the Her-Hequi",
+  "sections": {
+    "Overview": "Her-khu is the first of four gods who stand in front of the sun boat in the fifth\nhour of the night, and their collective job is **catering**.\n\nBudge's Am-Tuat translation calls them \"the great sovereign chiefs who **provide\nfood** in this Circle\" [budge-1905-amtuat]. In *Gods of the Egyptians* he calls them\nsimply \"the divine sovereign chiefs\" [budge-1904].\n\nSovereign chiefs who provide food. In the underworld, at the hour of the sun's\ndeepest passage, four high-ranking gods are running the supply.",
+    "Attestation history": "**The scene.** In the fifth hour Ra travels in his serpent boat, towed by seven gods\nand seven goddesses \"who represent the gods of fourteen days of the month,\" and\n\"before these are the divine sovereign chiefs\" [budge-1904]. The Am-Tuat text calls\nthe four \"the **great sovereign chiefs who provide food** in this Circle,\" and places\nthem \"under the guidance of **Isis of Amentet**\" [budge-1905-amtuat]:\n\n| | God | Holds |\n|---|---|---|\n| 1 | [Her-khu](her-khu.md) | a staff |\n| 2 | [An-hetep](an-hetep.md) | a sceptre |\n| 3 | [Heru-hequi](heru-hequi.md) | a crook — **hawk-headed** |\n| 4 | [Ut-metu](ut-metu.md) | **a tree**, in his left hand |\n\nTheir address from Ra is lost: \"The text containing the address of the Sun-god to the\nseven gods is broken away\" [budge-1905-amtuat].",
+    "What the texts say": "**Food is a recurring underworld anxiety, and it is administrative.** Budge notes of\nthe fifth division that \"Ra addresses the beings who are in it, and **makes\narrangements for their supply of food**, and reminds them of their duties to him\ntheir creator\" [budge-1904].\n\nThat is not a metaphor about spiritual sustenance. The Egyptian dead needed feeding,\nthe funerary cult existed to feed them, and the underworld books describe the same\nlogistics on a divine scale. Her-khu and his colleagues are the department that\nhandles it.\n\n**Isis is their supervisor.** The four march \"under the guidance of Isis of Amentet\"\n[budge-1905-amtuat] — Isis in her western, funerary aspect. Four sovereign chiefs\nreporting to a goddess is worth noting; the Tuat registers rarely specify a chain of\ncommand.\n\n**We do not know what Ra said to them.** The address is \"broken away\"\n[budge-1905-amtuat]. The gap is in the manuscript, not the reporting.",
+    "Iconography": "A god holding a **staff** [budge-1905-amtuat]. No head type is recorded — only\n[Heru-hequi](heru-hequi.md) is described as hawk-headed, which implies the other\nthree are human-headed but does not state it.",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Fifth Hour, p. 222",
+      "attests": "Her-khu first of the four divine sovereign chiefs"
+    },
+    {
+      "source": "[budge-1905-amtuat]",
+      "locus": "*Book of Am-Tuat* I, fifth circle",
+      "attests": "\"the great sovereign chiefs who provide food in this Circle\"; Her-khu holds a staff; under the guidance of Isis of Amentet"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, index",
+      "attests": "Her-khu, i. 222"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the Fifth Hour of the Book of the Underworld, p. 222. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[budge-1905-amtuat]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`. **Budge transcribes the fourth chief differently in the two books** — see open threads.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "Establish the meaning of the name. *Her* is \"upon\" or \"face\"; *khu* relates to the *akh*, the transfigured spirit. A reading like \"over the spirits\" is available and **not asserted here**.",
+    "Find the broken address of Ra in another witness — the Amduat survives in many tombs, and what is lost in one copy often survives in another.",
+    "Confirm whether the four are human-headed; only the third has a head type recorded.",
+    "Establish what \"sovereign chiefs\" translates, and whether it is the same term used of the assessors at the Balance."
+  ],
+  "art_notes": [
+    "Historical plate: the fifth-hour register from the Book of Am-Tuat.",
+    "New art: a figure with a staff, **at the head of a short procession**, Isis behind rather than in front — the text puts them under her guidance but marches them ahead of her."
+  ]
+}

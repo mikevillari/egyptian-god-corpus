@@ -1,0 +1,33 @@
+{
+  "slug": "ta-bitjet",
+  "display_name": "Ta-Bitjet",
+  "epithet": "searched, not found",
+  "grade": "stub",
+  "status_date": "2026-07-29",
+  "generated": true,
+  "chips": [
+    "searched-not-found"
+  ],
+  "related": [
+    "master index"
+  ],
+  "sections": {
+    "What the census claims": "> Ta-Bitjet is an ancient goddess of Egyptian mythology. She is identified as the consort of Horus. Ta-Bitjet is a scorpion goddess and the blood that flowed from",
+    "What was searched, and what was found": "The whole archive was searched on **2026-07-30** — 16 sources:\n`breasted-1912-development-of-religion-and-thought`, `budge-1895-book-of-the-dead-ani`, `budge-1901-bd125-negative-confession`, `budge-1904-gods-of-the-egyptians-vol1`, `budge-1904-gods-of-the-egyptians-vol2`, `budge-1905-am-tuat-vol1`, `budge-1905-book-of-gates-vol2`, `budge-1914-literature-of-the-ancient-egyptians`, `herodotus-book2-account-of-egypt-macaulay`, `mariette-1882-serapeum-de-memphis-fr`, `maspero-1894-inscriptions-pyramides-saqqarah-fr`, `maspero-1912-hymne-au-nil-fr`, `naville-1886-todtenbuch-einleitung-de`, `petrie-1895-egyptian-tales-second-series-griffith`, `petrie-1895-egyptian-tales-westcar`, `plutarch-de-iside-et-osiride-babbitt-loeb`.\n\nTerms tried: **Ta-Bitjet**, together with generated Budge-era spelling variants\n(consonant substitutions, leading- and trailing-vowel shifts) and a\nhyphen-insensitive pass, since Budge writes names like *Ap-uat* and *Khenti-Amenti*\nthat a plain word match would miss.\n\n**Result: no occurrence in any archived source.**",
+    "Why this is recorded rather than left blank": "A stub can mean *nobody has looked yet*, or *somebody looked properly and the\nsources do not contain this*. This is the second kind, and the difference matters:\none is a gap in the work, the other is a gap in the library.\n\nNothing here says this deity is unattested. It says the material is **not in the\neight books this reference has read**, and names what to read next.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.",
+    "What would recover it": "**No specific recovery source has been identified.** The census description is not detailed enough to route this name to a body of material, and guessing one would be worse than leaving it open. The general answer is **Leitz, *Lexikon der ägyptischen Götter und Götterbezeichnungen*** — it indexes divine names and epithets on a scale nothing else approaches, and it is the correct first stop for any name this thin.\n\n---"
+  },
+  "sources": [
+    "Searched but not matched: all 16 archived sources listed above.",
+    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; census use only, never evidence of attestation."
+  ],
+  "open_threads": [
+    "Obtain the source named above and search it directly.",
+    "Establish the Egyptological transliteration and the earliest attested period.",
+    "Determine whether this is an independent deity, an epithet, or a title — a large fraction of thin census names turn out to be one of the latter two.",
+    "Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the eight books behind it."
+  ],
+  "art_notes": [
+    "**Hold the slot.** Nothing is known about this figure's appearance. Drawing one would be inventing evidence."
+  ]
+}

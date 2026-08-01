@@ -1,0 +1,55 @@
+{
+  "slug": "neb-t-khu",
+  "display_name": "Nebt-khu",
+  "epithet": "one of the four goddesses seated on serpents in the Eleventh Division",
+  "grade": "duplicate",
+  "status_date": "2026-07-30",
+  "generated": true,
+  "chips": [
+    "roster-member"
+  ],
+  "related": [
+    "ra",
+    "mehen",
+    "osiris",
+    "qerti",
+    "the Companies of the Eleventh Division",
+    "the Twelve Hours",
+    "master index"
+  ],
+  "sections": {
+    "What is claimed": "The census carries this name with the following description, taken verbatim\nfrom the aggregate list it was extracted from:\n\n> A goddess in Duat",
+    "Identified": "> **Group:** **the four goddesses seated on serpents in the Eleventh Division** of the\n> Am-Tuat — the division called **Re-en-Qerert-Apt-Khatu** [budge-1905]. Budge describes the\n> leader in detail and then names the other three:\n>\n> > A goddess, seated on the backs of **two serpents which lie side by side, and appear to\n> > issue from her feet**; her **left hand grasps the body of one serpent**, and her **right\n> > is held up before her face**. Her name is **Nebt-ankhiu**. In front of her are three\n> > other goddesses, who are similarly seated; their names are **Nebt-khu**, **Nert-abui**,\n> > and **Mer-ent-neteru**.\n>\n> Four goddesses, each sitting on a pair of snakes that come out of her own feet.\n\n**And the text says what they are doing:**\n\n> Those who are in this picture have their **arms on the earth and their feet and legs in\n> the darkness**. When this great god crieth to them in their own bodies, they utter cries;\n> they do not depart from… [budge-1905]\n\n**Arms in the world above, legs in the dark.** They are drawn across the boundary — half in\nthe land of the living, half in the Tuat — and the sun-god's voice reaches them *inside their\nown bodies* and makes them cry out.\n\nUnder the **companies rule** (C246) this is a pointer rather than an entry. **Found by\nlocating the name and reading the scene** (C393); the same name also appears in Budge's\nalphabetical index, where its neighbours mean nothing (C395).\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905]",
+      "locus": "*Book of Am-Tuat* I, **Eleventh Division** (Re-en-Qerert-Apt-Khatu), pp. 247–248",
+      "attests": "**Nebt-khu** among the four seated goddesses; **Nebt-ankhiu** on two serpents issuing from her feet, one grasped in her left hand, right hand raised before her face; the other three **Nebt-khu, Nert-abui, Mer-ent-neteru**"
+    },
+    {
+      "source": "[budge-1905]",
+      "locus": "*ibid.*",
+      "attests": "\"their **arms on the earth and their feet and legs in the darkness**\"; the god cries to them \"in their own bodies\" and they utter cries"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, index",
+      "attests": "listed among the gods of the Book of the Dead — **alphabetically, not as a roster**"
+    }
+  ],
+  "sources": [
+    "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I. Public domain, archived. A described scene with the names transcribed beneath it, which is Budge at his most dependable.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived. **Index only.**"
+  ],
+  "open_threads": [
+    "**Nert-abui** and **Mer-ent-neteru**, the other two of the four, are **not in the census** — the standing pattern (C397).",
+    "**Which serpents?** The Eleventh Division is *Re-en-Qerert-Apt-Khatu*, and *qerert* is the cavern-word documented at [qerti](qerti.md). Establish whether the serpents under these goddesses are named anywhere.",
+    "**\"Arms on the earth, feet and legs in the darkness.\"** A posture that straddles the two worlds. **Check whether it recurs** — the corpus already tracks the reversed-head posture across divisions (C299, C318) and this may be a second such marker.",
+    "**Serpents issuing from her own feet** is unusual even by Am-Tuat standards. Look for other figures generated from a body part; the fabrication dossier (C230, C280) is the right home."
+  ],
+  "art_notes": [
+    "Historical plate: the Eleventh Division register — four goddesses in a row on paired serpents. A strong composition if a scan can be found.",
+    "New art: **the leader, Nebt-ankhiu**, is the only one described: seated on two side-by-side serpents that issue from her feet, left hand on one serpent's body, right hand raised before her face. Every element is in one sentence. **The other three are \"similarly seated\" and nothing more** — draw the set, not the individual (C361)."
+  ]
+}

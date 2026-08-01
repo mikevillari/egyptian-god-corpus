@@ -1,0 +1,4125 @@
+{
+  "about": "Research priority for stub entries, by how much documented tradition exists.",
+  "method": "Article length on the aggregate list, plus a relevance check on the opening text. Length is a proxy for how much someone has written, NOT for whether it is well sourced.",
+  "hard_limit": "This ranks RESEARCH PRIORITY only. It never establishes attestation, and a high rank does not raise an entry's grade. Only finding the name in a dated primary source does that.",
+  "mislink_note": "The census's own links are unreliable: Sed → the Unix stream editor, Ur → the Sumerian city, Menu → restaurant menus, Pelican → the bird. Flagged rather than inherited.",
+  "counts": {
+    "substantial — clear research target": 0,
+    "moderate — a real entry is possible": 44,
+    "thin — a paragraph at best": 90,
+    "no article — nothing to research from here": 263,
+    "mislinked — census target is the wrong article": 14
+  },
+  "entries": [
+    {
+      "slug": "ptahhotep",
+      "display_name": "Ptahhotep",
+      "wikipedia": "Ptahhotep",
+      "article_bytes": 10874,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ptahhotep (Ancient Egyptian: ptḥ ḥtp \"Peace of Ptah\"; fl. c. 2400 BC), sometimes referred to as Ptahhotep I or Ptahhotpe, was a vizier during the reign of Djedk",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "teka-her",
+      "display_name": "Teka-her",
+      "wikipedia": "Teka-her",
+      "article_bytes": 10585,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Teka-her, literally \"He with the enlightened face\", is a monstrous serpent from Egyptian mythology. His existence is mentioned in the Book of Gates, a compositi",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "bennu",
+      "display_name": "Bennu",
+      "wikipedia": "Bennu",
+      "article_bytes": 9892,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Bennu () is an ancient Egyptian deity linked with the Sun, creation, and rebirth. He may have been the original inspiration for the phoenix legends that develop",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "serket",
+      "display_name": "Serket",
+      "wikipedia": "Serket",
+      "article_bytes": 9588,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Serket /ˈsɜːrˌkɛt/ (Ancient Egyptian: srqt) is the goddess of protection against the venomous stings and bites of scorpions in Egyptian mythology. She was prima",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "wepwawet",
+      "display_name": "Wepwawet",
+      "wikipedia": "Wepwawet",
+      "article_bytes": 9580,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Wepwawet (hieroglyphic wp-wꜢwt; also rendered Upuaut, Wep-wawet, Wepawet, Apuat, and Ophois) was originally a jackal deity of funerary ri",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "sokar",
+      "display_name": "Sokar",
+      "wikipedia": "Sokar",
+      "article_bytes": 9480,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Sokar (; also spelled Seker, and in Greek, Sokaris or Socharis) is a hawk or falcon god of the Memphite necropolis in the Ancient Egyptian religion, who was kno",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "heh-and-hauhet",
+      "display_name": "Heh and Hauhet",
+      "wikipedia": "Heh (god)",
+      "article_bytes": 9369,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Hẹh (hẹh, also Huh, Hah, Hauh, Huah, and Hehu) was the personification of infinity or eternity in the Ogdoad in ancient Egyptian religion. His name originally m",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "nun-and-naunet",
+      "display_name": "Nun and Naunet",
+      "wikipedia": "Nun (mythology)",
+      "article_bytes": 9047,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Nun (\"The Inert One\") or Nu (\"Watery One\") (Ancient Egyptian: 𓏌𓐱𓏌𓐱𓏌𓐰𓇯𓈗𓀭, romanized: nnw, Ancient Egyptian pronunciation: [ˈnaːnaw]; Coptic: Ⲛⲟⲩⲛ, romanized: Nou",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "neith",
+      "display_name": "Neith",
+      "wikipedia": "Neith",
+      "article_bytes": 8114,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Neith (Koine Greek: Νηΐθ), also spelled Nit, Net, or Neit, was an ancient Egyptian goddess, possibly of Libyan origin. She was associated with warfare, symboliz",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "babi",
+      "display_name": "Babi",
+      "wikipedia": "Babi (mythology)",
+      "article_bytes": 7936,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Babi, also Baba, in ancient Egyptian religion, was the deification of the hamadryas baboon, one of the animals present in ancient Egypt. His name is usually tra",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "heka",
+      "display_name": "Heka",
+      "wikipedia": "Heka (god)",
+      "article_bytes": 7569,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Heka (; Ancient Egyptian: ḥkꜣ(w); Coptic: ϩⲓⲕ hik; also transliterated Hekau) was the deification of magic and medicine in ancient Egypt. The name is the Egypti",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "sopdet",
+      "display_name": "Sopdet",
+      "wikipedia": "Sopdet",
+      "article_bytes": 7340,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Sopdet is the Ancient Egyptian name of the star Sirius and its personification as an Egyptian goddess. Known to the Greeks as Sothis, she was conflated with Isi",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "satis",
+      "display_name": "Satis",
+      "wikipedia": "Satis (goddess)",
+      "article_bytes": 7232,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Satet, Satit or Satjet, Satjit in Ancient Egyptian (Ancient Egyptian: Sṯt or Sṯı͗t, lit. \"Pourer\" or \"Shooter\"), Greek: Satis, also known by numerous related na",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "iunmutef",
+      "display_name": "Iunmutef",
+      "wikipedia": "Iunmutef",
+      "article_bytes": 7175,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Iunmutef (spelled Iwn-mwt.f; translating to \"Pillar of His Mother\"), also known as Horus-Iunmutef or Her-iunmutef, was an ancient Egyptian deity and an aspect o",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "hapi",
+      "display_name": "Hapi",
+      "wikipedia": "Hapi (Nile god)",
+      "article_bytes": 7142,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Hapi (Ancient Egyptian: ḥꜥpj) (also spelled Hapy) was the god of the annual flooding of the Nile in ancient Egyptian religion. The flood deposited rich silt on ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "mehet-weret",
+      "display_name": "Mehet-Weret",
+      "wikipedia": "Mehet-Weret",
+      "article_bytes": 6847,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Mehet-Weret or Mehturt is an ancient Egyptian deity of the sky in ancient Egyptian religion. Her name means \"Great Flood\". She was mentioned in the Pyramid Text",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "anuket",
+      "display_name": "Anuket",
+      "wikipedia": "Anuket",
+      "article_bytes": 6837,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Anuket was the ancient Egyptian goddess of the cataracts of the Nile and Lower Nubia in general, worshipped especially at Elephantine near the First Cataract.",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "pataikos",
+      "display_name": "Pataikos",
+      "wikipedia": "Ptah-Patek",
+      "article_bytes": 6743,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ptah-Patek, or Pataikos, is protective dwarf deity in ancient Egyptian religion that appears primarily on amulets. Many of these have been found in Phoenician a",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "tjenenyet",
+      "display_name": "Tjenenyet",
+      "wikipedia": "Tjenenyet",
+      "article_bytes": 6706,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Tjenenyet, alternatively Tenenet, Tjenenet, Zenenet, Tanenet, Tenenit, Manuel de Codage transliteration Tnn.t, was an ancient Egyptian goddess of childbirth and",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "kek-and-kauket",
+      "display_name": "Kek and Kauket",
+      "wikipedia": "Kek (mythology)",
+      "article_bytes": 6308,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Kek is the deification of the concept of primordial darkness in the ancient Egyptian Ogdoad cosmogony of Hermopolis. The Ogdoad consisted of four pairs of deiti",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "pakhet",
+      "display_name": "Pakhet",
+      "wikipedia": "Pakhet",
+      "article_bytes": 6056,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Pakhet, Egyptian Pḫ.t, meaning she who scratches (also spelt Pachet, Pehkhet, Phastet, and Pasht) is a lioness goddess of war.",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "tatenen",
+      "display_name": "Tatenen",
+      "wikipedia": "Tatenen",
+      "article_bytes": 5952,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Tatenen (also Ta-tenen, Tatjenen, Tathenen, Tanen, Tenen, Tanenu, and Tanuu) was the deity of the primordial mound in ancient Egyptian religion. His name means ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "hemen",
+      "display_name": "Hemen",
+      "wikipedia": "Hemen",
+      "article_bytes": 5928,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Hemen is a falcon god in the Ancient Egyptian religion.",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "hedjhotep",
+      "display_name": "Hedjhotep",
+      "wikipedia": "Hedjhotep",
+      "article_bytes": 5863,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Hedjhotep (also Hedj-hotep from ḥḏ-ḥtp) was a minor ancient Egyptian deity, a god of fabrics and clothes and, to a lesser extent, of weaving and the deceased. H",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "renpetneferet",
+      "display_name": "Renpetneferet",
+      "wikipedia": "Renpetneferet",
+      "article_bytes": 5829,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Renpetneferet (Ancient Egyptian: rnpt-nfrt) is a minor goddess who is credited as being either the sister or the wife of Imhotep in Late Period Egyptian texts. ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "bat",
+      "display_name": "Bat",
+      "wikipedia": "Bat (goddess)",
+      "article_bytes": 5601,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Bat is a cow goddess in Egyptian mythology who was depicted as a human face with cow ears and horns or as a woman. Evidence of the worship of Bat exists from th",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "hermanubis",
+      "display_name": "Hermanubis",
+      "wikipedia": "Hermanubis",
+      "article_bytes": 5547,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "shezmu",
+      "display_name": "Shezmu",
+      "wikipedia": "Shezmu",
+      "article_bytes": 5543,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Shezmu (alternatively Schesmu and Shesmu) is an ancient Egyptian deity with a contradictory character. He is an Underworld judge of the damned. He was worshiped",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "maahes",
+      "display_name": "Maahes",
+      "wikipedia": "Maahes",
+      "article_bytes": 5434,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Maahes (also spelled in Greek: Maches, Michos, Miysis, Mios, and Maeches) (Greek: Μαχές, Μιχός, Μίυσις, Μίος, or Μάιχες) was an ancient Egyptian lion-headed god",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "iah",
+      "display_name": "Iah",
+      "wikipedia": "Iah",
+      "article_bytes": 5433,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Iah (Ancient Egyptian: jꜥḥ; 𓇋𓂝𓎛𓇹, Coptic ⲟⲟϩ) is a lunar deity in ancient Egyptian religion. The word jꜥḥ simply means \"Moon\". It is also transcribed as Yah, Ja",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "tayt",
+      "display_name": "Tayt",
+      "wikipedia": "Tayt",
+      "article_bytes": 5351,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Tayt (also Tait, Tayet, and Taytet) was an Egyptian goddess. Some attest her husband was Neper while others state she was possibly the consort of Hedjhotep. ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "djedefhor",
+      "display_name": "Djedefhor",
+      "wikipedia": "Djedefhor",
+      "article_bytes": 5298,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Djedefhor or Hordjedef (died c. 2530 BC) was a noble Egyptian of the 4th Dynasty. He was the son of King Khufu and his name means \"Enduring Like Horus\". ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "aker",
+      "display_name": "Aker",
+      "wikipedia": "Aker (deity)",
+      "article_bytes": 5282,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Aker was an ancient Egyptian personification of the horizon, and an earth and underworld god, believed to guard the eastern (Bakhu) and western (Manu) horizons.",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "kolanthes",
+      "display_name": "Kolanthes",
+      "wikipedia": "Kolanthes",
+      "article_bytes": 5279,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Kolanthes or Kolanthes the Child (Koine Greek: Κολάνθης, Ancient Egyptian: 𓈎𓄓𓍑𓄿𓏤𓀔 ) is a child deity from the late period of ancient Egyptian religion. He has b",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "onuris",
+      "display_name": "Onuris",
+      "wikipedia": "Onuris",
+      "article_bytes": 5256,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Ancient Egyptian mythology, Onuris (also known as Onouris, Anhur, Anhuret, Han-Her, Inhert) was a god of war who was worshipped in the Egyptian area of Abydo",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "heryshaf",
+      "display_name": "Heryshaf",
+      "wikipedia": "Heryshaf",
+      "article_bytes": 5103,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Heryshaf, or Hershef (Ancient Egyptian: ḥrj š f \"He who is on His Lake\"), transcribed in Greek as Harsaphes or Arsaphes (Koine Greek: Ἁρσ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "nehmetawy",
+      "display_name": "Nehmetawy",
+      "wikipedia": "Nehmetawy",
+      "article_bytes": 4955,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Nehmetawy (nḥm.t-ˁw3ỉ; \"she who embraces those in need\") is a goddess in the ancient Egyptian religion. She is not very widely known. Nehmetawy was the wife of ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "mafdet",
+      "display_name": "Mafdet",
+      "wikipedia": "Mafdet",
+      "article_bytes": 4806,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Mafdet (also Mefdet, Maftet) was a goddess in the ancient Egyptian religion. She was often depicted wearing a skin of a cheetah, and protected against the bite ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "harsomtus",
+      "display_name": "Harsomtus",
+      "wikipedia": "Harsomtus",
+      "article_bytes": 4700,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Harsomtus (also known as Harsomptus and Somtus) was an ancient Egyptian child god with main cult places at Dendera and Edfu. This less-known deity was worshippe",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "andjety",
+      "display_name": "Andjety",
+      "wikipedia": "Andjety",
+      "article_bytes": 4530,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Andjety (meaning \"He of Andjet\") is a local ancient Egyptian deity of the ninth nome, centered at Andjet, which was known as Busiris to the Greeks. This deity i",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "banebdjedet",
+      "display_name": "Banebdjedet",
+      "wikipedia": "Banebdjedet",
+      "article_bytes": 4455,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Banebdjedet also spelled Banebdjed or Banebdjetet is an Ancient Egyptian ram god with a cult centre at Mendes. Khnum was the equivalent god in Upper Egypt. He i",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "astennu",
+      "display_name": "Astennu",
+      "wikipedia": "Astennu",
+      "article_bytes": 4409,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Jamie Stinson, known professionally as Astennu, is an Australian heavy metal musician. His name is derived from a creature in Egyptian mythology.",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "khenti-amentiu",
+      "display_name": "Khenti-Amentiu",
+      "wikipedia": "Khenti-Amentiu",
+      "article_bytes": 4129,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Khenti-Amentiu, also Khentiamentiu, Khenti-Amenti, Kenti-Amentiu and many other spellings, is an ancient Egyptian deity whose name was also used as a title for ",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "shed",
+      "display_name": "Shed",
+      "wikipedia": "Shed (deity)",
+      "article_bytes": 4043,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Shed was a deity from ancient Egyptian religion. The meaning of the name Shed (šd) is \"one who saves\" or \"the saviour\". He is first recorded after the Amarna Pe",
+      "tier": "moderate — a real entry is possible"
+    },
+    {
+      "slug": "nemty",
+      "display_name": "Nemty",
+      "wikipedia": "Nemty",
+      "article_bytes": 3985,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Nemty (Antaeus in Greek, but probably not connected to the Antaeus in Greek mythology) was a god whose worship centered at Antaeopolis in",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "buchis",
+      "display_name": "Buchis",
+      "wikipedia": "Buchis",
+      "article_bytes": 3953,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Buchis (Ancient Greek: Βουχις, Coptic: ⲃⲱⲱϩ, ⲃⲟϩ) (also spelt Bakh and Bakha) was the deification of the kꜣ (\"power, life-force\", Egyptol",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ash",
+      "display_name": "Ash",
+      "wikipedia": "Ash (deity)",
+      "article_bytes": 3898,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ash or Yuc (Tamazight: ⵢⵓⵛ, romanized: Yuc, IPA: [jʊʃ]) was an Amazigh sky god worshipped by the Libyan and Tehenu tribes of the Western Desert, an area of dese",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "repyt",
+      "display_name": "Repyt",
+      "wikipedia": "Repyt",
+      "article_bytes": 3847,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Repyt, or Repit, was an ancient Egyptian goddess. Typically, she was portrayed as one of the lioness goddesses of Egypt. Her husband was Min. During the late pe",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "hesat",
+      "display_name": "Hesat",
+      "wikipedia": "Hesat",
+      "article_bytes": 3800,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Hesat is an ancient Egyptian goddess in the form of a cow. She was said to provide humanity with milk (called \"the beer of Hesat\") and in particular to suckle t",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "kherty",
+      "display_name": "Kherty",
+      "wikipedia": "Kherty",
+      "article_bytes": 3744,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Kherty is an ancient Egyptian deity. Despite being archaeologically attested since the early 2nd Dynasty, his original mythological role during this era is uncl",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "aani",
+      "display_name": "Aani",
+      "wikipedia": "Aani",
+      "article_bytes": 3742,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "The word for baboon in ancient Egyptian was jꜥnr, with later variants such as jꜥnj and jꜥnꜥ, rendered in the obsolete Lepsius romanization as respectively ȧāni ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "nefertem",
+      "display_name": "Nefertem",
+      "wikipedia": "Nefertem",
+      "article_bytes": 3731,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Nefertem (; possibly \"beautiful one who closes\" or \"one who does not close\"; also spelled Nefertum or Nefer-temu) was a lotus flower at t",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "dedun",
+      "display_name": "Dedun",
+      "wikipedia": "Dedun",
+      "article_bytes": 3688,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Dedun (or Dedwen) was a Kushite or Nehasi (C-Group culture) god worshipped during ancient times in ancient Egypt and Sudan and attested as early as 2400 BCE. Th",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "igai",
+      "display_name": "Igai",
+      "wikipedia": "Igai (deity)",
+      "article_bytes": 3651,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Igai was a lesser deity associated with the oases of Egypt's Western Desert, bearing the title “the Lord of the Oasis.” Igai is portrayed in human form, with tw",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "mandulis",
+      "display_name": "Mandulis",
+      "wikipedia": "Mandulis",
+      "article_bytes": 3501,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Mandulis (also Merul and Melul) was a god of ancient Nubia also worshipped in Egypt. The name Mandulis (Μανδουλις) is the Greek form of Merul or Melul, a non-Eg",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "sopdu",
+      "display_name": "Sopdu",
+      "wikipedia": "Sopdu",
+      "article_bytes": 3427,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Sopdu (also rendered Septu or Sopedu) was a god of the sky and of eastern border regions in the religion of Ancient Egypt. He was Khensit's husband. As a sky go",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "mnevis",
+      "display_name": "Mnevis",
+      "wikipedia": "Mnevis",
+      "article_bytes": 3360,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Mnevis (Ancient Greek: Μνέυις, Coptic: ⲉⲙⲛⲉⲩⲓ) is the Hellenized name of an ancient Egyptian bull god which had its centre of worship at Heliopolis, and was kno",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "anput",
+      "display_name": "Anput",
+      "wikipedia": "Anput",
+      "article_bytes": 3315,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Anput is a goddess in ancient Egyptian religion. Her name is written in hieroglyphs as jnpwt (reconstructed in Middle Egyptian as /ʔan.ˈpa.wat/ or /jan.ˈpa.wat/",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "anet",
+      "display_name": "Anet",
+      "wikipedia": "Anet",
+      "article_bytes": 3307,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Anet (French pronunciation: [anɛt]) is a commune in the Eure-et-Loir department in the Centre-Val de Loire region of north-central France. It lies 14 km north-n",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "dionysus-osiris",
+      "display_name": "Dionysus-Osiris",
+      "wikipedia": "Dionysus-Osiris",
+      "article_bytes": 3252,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Dionysus-Osiris, alternatively Osiris-Dionysus, is a deity arising from the syncretism of the Egyptian god Osiris and the Greek god Dionysus.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "sah",
+      "display_name": "Sah",
+      "wikipedia": "Sah (god)",
+      "article_bytes": 3146,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Sah (sꜣḥ) was a god in Ancient Egyptian religion, representing a constellation that encompassed the stars in Orion and Lepus, as well as stars found in some nei",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "iat",
+      "display_name": "Iat",
+      "wikipedia": "Iat",
+      "article_bytes": 3078,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Iat (Ancient Egyptian: jꜣt) is an ancient Egyptian minor goddess of milk and, by association, of nurturing and childbirth. The goddess is sparsely attested, and",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "weneg",
+      "display_name": "Weneg",
+      "wikipedia": "Weneg (deity)",
+      "article_bytes": 3022,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Weneg (also read as Uneg) was a sky and death deity from ancient Egyptian religion, who was said to protect the earth and her inhabitants against the arrival of",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "imentet",
+      "display_name": "Imentet",
+      "wikipedia": "Imentet",
+      "article_bytes": 2972,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Imentet (Ament, Amentet or Imentit, meaning \"She of the West\") was a goddess in ancient Egyptian religion representing the necropolises west of the Nile. She wa",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "unut",
+      "display_name": "Unut",
+      "wikipedia": "Unut",
+      "article_bytes": 2923,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Unut, also known as Wenut or Wenet, was a prehistoric Ancient Egyptian hare and snake goddess of fertility and new birth. Known as \"The swift one\", the animal s",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "tutu",
+      "display_name": "Tutu",
+      "wikipedia": "Tutu (Egyptian god)",
+      "article_bytes": 2909,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Tutu (Ancient Egyptian: twtw - meaning \"image\"; Tithoes in Greek) was an Egyptian god worshipped by ordinary people all over Egypt during the Late Period. The o",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "akhty",
+      "display_name": "Akhty",
+      "wikipedia": "Akhty (deity)",
+      "article_bytes": 2837,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Akhty (also read Netjer-akhty) was an ancient Egyptian deity. He was rarely mentioned.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "khenti-kheti",
+      "display_name": "Khenti-kheti",
+      "wikipedia": "Khenti-kheti",
+      "article_bytes": 2826,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Khenti-kheti (also spelt Chenti-cheti), was a crocodile-god, though he was later represented as a falcon-god. His name means \"foremost re",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "izi",
+      "display_name": "Izi",
+      "wikipedia": "Izi (nomarch)",
+      "article_bytes": 2787,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Izi was a local governor of the Wetjes-Hor nome in the Ancient Egyptian Old Kingdom, around 2400 BC. He is mainly known from his mastaba at Edfu. In the late Mi",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "mehit",
+      "display_name": "Mehit",
+      "wikipedia": "Mehit",
+      "article_bytes": 2757,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Mehit (also called Mehyt, Mekhit, and Mekit) was an ancient Egyptian and Nubian lion goddess of Nubian origin.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "abu",
+      "display_name": "Abu",
+      "wikipedia": "Abu",
+      "article_bytes": 2733,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Abu or ABU may refer to: ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "kagemni-i",
+      "display_name": "Kagemni I",
+      "wikipedia": "Kagemni I",
+      "article_bytes": 2641,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Kagemni I was an ancient Egyptian who lived from the end of the 3rd Dynasty to the beginning of the 4th Dynasty. He was a vizier to both Pharaoh Huni and Pharao",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "amu-aa",
+      "display_name": "Amu-Aa",
+      "wikipedia": "Amu-Aa",
+      "article_bytes": 2640,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Amu-Aa (also known as \"eater of the donkey/ass\", or \"eater of the phallus\") is one of the gods that goes with Osiris during the second hour of the night.(To lea",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "kebechet",
+      "display_name": "Kebechet",
+      "wikipedia": "Kebechet",
+      "article_bytes": 2619,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Kebechet (spelt in hieroglyphs as Qbḥt (Qebehet) and also transliterated as Khebhut, Kebehut, Qébéhout, Kabehchet and Kebehwet) is a godd",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ihy",
+      "display_name": "Ihy",
+      "wikipedia": "Ihy",
+      "article_bytes": 2611,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ihy is a young god in Egypt usually portrayed with the sistrum. This is in allusion to his mother Hathor who was associated with the instrument. Ihy's symbols a",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "fa",
+      "display_name": "Fa",
+      "wikipedia": "Fa",
+      "article_bytes": 2603,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "wadj-wer",
+      "display_name": "Wadj-wer",
+      "wikipedia": "Wadj-wer",
+      "article_bytes": 2573,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Wadj-wer, also spelled Uatch-ur is an Egyptian god of fertility and the personification of the Mediterranean Sea, whose name means the \"great green\". He also sy",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "mehen",
+      "display_name": "Mehen",
+      "wikipedia": "Mehen",
+      "article_bytes": 2521,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, the name Mehen (Coptic: Ⲙⲉϩⲉⲛ), meaning 'coiled one', referred to a mythological snake-god and to a board game.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "raet-tawy",
+      "display_name": "Raet-Tawy",
+      "wikipedia": "Raet-Tawy",
+      "article_bytes": 2511,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Raet-Tawy or Raet is an ancient Egyptian solar deity, the female aspect of Ra. Her name is simply the female form of Ra's name; the longer name Raet-Tawy means ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ipy",
+      "display_name": "Ipy",
+      "wikipedia": "Ipy (goddess)",
+      "article_bytes": 2496,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ipy is an ancient Egyptian goddess of fertility. She is also known as Opet. At Karnak she is called Ipet, and in the Demotic Magical Papyrus, she is called Apet",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "neper-and-nepit",
+      "display_name": "Neper and Nepit",
+      "wikipedia": "Neper (mythology)",
+      "article_bytes": 2447,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In ancient Egyptian religion, Neper (alts. Nepra or Nepri) was a god of grain. His female counterpart was Nepit, the goddess of grain. His consort may have been",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ha",
+      "display_name": "Ha",
+      "wikipedia": "Ha (mythology)",
+      "article_bytes": 2436,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ha (Ancient Egyptian: ḥꜣ), in ancient Egyptian religion, was a god of the Western Desert and the fertile oasis of Western Desert of Egypt. He was associated wit",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "wosret",
+      "display_name": "Wosret",
+      "wikipedia": "Wosret",
+      "article_bytes": 2210,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Wosret, Waset, or Wosyet meaning \"the powerful female one\" was an Egyptian goddess whose cult was centered on Thebes in Upper Egypt and her name was the same as",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "meret",
+      "display_name": "Meret",
+      "wikipedia": "Meret",
+      "article_bytes": 2134,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Meret (also spelled Mert) was a goddess who was strongly associated with rejoicing, such as singing and dancing.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "nebnerou",
+      "display_name": "Nebnerou",
+      "wikipedia": "Nebnerou",
+      "article_bytes": 2132,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Nebnerou also spelled Neb-nerou or Nebneru (phonetic: /Nĕb/ nĕruː/, Egyptian: nb nrii, nb nryw or nb nrwii – \"lord of fear or terror\") is an ancient Egyptian de",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "temet",
+      "display_name": "Temet",
+      "wikipedia": "Temet",
+      "article_bytes": 2096,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Temet is the second studio album by Tuareg band Imarhan, released on the German City Slang label in 2018. A reviewer for the Financial Times wrote that the albu",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "werethekau",
+      "display_name": "Werethekau",
+      "wikipedia": "Werethekau",
+      "article_bytes": 2064,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Werethekau (Egyptian: wrt-ḥk3w \"great one of magic, great enchantress\"; alternately Urthekau, Weret Hekau, Wusa) was an ancient Egyptian and ancient Nubian deit",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "kneph",
+      "display_name": "Kneph",
+      "wikipedia": "Kneph",
+      "article_bytes": 2042,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Kneph, also as Kmeph, is a god and motif of divinity in ancient Egyptian religious art, variously represented as a winged egg, a globe surrounded by one or more",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "arensnuphis",
+      "display_name": "Arensnuphis",
+      "wikipedia": "Arensnuphis",
+      "article_bytes": 1988,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Arensnuphis (in Egyptian: Iryhemesnefer, ỉrỉ-ḥms-nfr, \"the good companion\") is a deity from the Kingdom of Kush, first attested at Musawwarat el-Sufra in the 3r",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ari",
+      "display_name": "Ari",
+      "wikipedia": "Ari",
+      "article_bytes": 1987,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Ari may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "abaset",
+      "display_name": "Abaset",
+      "wikipedia": "Abaset",
+      "article_bytes": 1920,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Abaset is an ancient Egyptian hedgehog goddess, known to have been venerated at the capital, El-Bawiti, of the Bahariya Oasis during the 26th Dynasty. She is de",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "neb",
+      "display_name": "Neb",
+      "wikipedia": "Neb",
+      "article_bytes": 1913,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Neb or NEB may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "henet",
+      "display_name": "Henet",
+      "wikipedia": "Henet",
+      "article_bytes": 1881,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Henet or the Pelican is the Ancient Egyptian goddess of pelicans. She is mentioned in the Pyramid Texts. The Pelican (Henet in Egyptian) is depicted in livestoc",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "mau",
+      "display_name": "Mau",
+      "wikipedia": "Mau",
+      "article_bytes": 1811,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Mau may refer to: ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ay",
+      "display_name": "Ay",
+      "wikipedia": "Ay",
+      "article_bytes": 1799,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Ay, AY or variants, may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "duau",
+      "display_name": "Duau",
+      "wikipedia": "Duau (god)",
+      "article_bytes": 1789,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Duau, the name of this ancient Egyptian moon god, also known as Dauau, is seen in the inscriptions found in the middle of the ancient Egyptian pyramid of Unas. ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ken",
+      "display_name": "Ken",
+      "wikipedia": "Ken",
+      "article_bytes": 1787,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Ken or KEN may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "bata",
+      "display_name": "Bata",
+      "wikipedia": "Bata (god)",
+      "article_bytes": 1781,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Bata from Saka is an Egyptian bull-god of the New Kingdom, who represents together with his brother Anubis the 17th Upper Egyptian Nome.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "apesh",
+      "display_name": "Apesh",
+      "wikipedia": "Apesh",
+      "article_bytes": 1735,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Apesh was an Ancient Egyptian god of the night who had the head of a turtle or tortoise. He was considered to be an evil god because turtles were considered to ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "renpet",
+      "display_name": "Renpet",
+      "wikipedia": "Renpet",
+      "article_bytes": 1735,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Renpet was, in the Egyptian language, the word for \"year\". Its hieroglyph was figuratively depicted in art as a woman wearing a palm shoot (symbolizing time) ov",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "shemanefer",
+      "display_name": "Shemanefer",
+      "wikipedia": "Shemanefer",
+      "article_bytes": 1718,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Shemanefer (also represented in Greek as Samanouphis) was a crocodile god worshipped in Esna in the Greco-Roman period of Ancient Egypt. He had an ambiguous ide",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "khensit",
+      "display_name": "Khensit",
+      "wikipedia": "Khensit",
+      "article_bytes": 1714,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Khensit (also spelled Chensit, Khenset), which means \"placenta\", was the patron goddess of the twentieth nome of Lower Egypt. Khensit was",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "rem",
+      "display_name": "Rem",
+      "wikipedia": "Rem (mythology)",
+      "article_bytes": 1696,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Rem (\"to weep\"), also Rem-Rem, Remi, or Remi the Weeper, who lives in Rem-Rem, the realm of weeping, is a fish god in Egypt who fertilized the land with his tea",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "sait",
+      "display_name": "Sait",
+      "wikipedia": "Sait",
+      "article_bytes": 1682,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Sait may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "nebtuwi",
+      "display_name": "Nebtuwi",
+      "wikipedia": "Nebtuwi",
+      "article_bytes": 1582,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Nebtuwi is an ancient Egyptian goddess personifying fertility, wife of Khnum. Her name translates as \"the lady of the fields.\" The cult centre of her was Latopo",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "am-heh",
+      "display_name": "Am-heh",
+      "wikipedia": "Am-heh",
+      "article_bytes": 1516,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Am-heh was a minor god from the underworld, whose name means either \"devourer of millions\" or \"eater of eternity\". He was depicted as a m",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "kis",
+      "display_name": "Kis",
+      "wikipedia": "Kis",
+      "article_bytes": 1514,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Kis or KIS may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ta-bitjet",
+      "display_name": "Ta-Bitjet",
+      "wikipedia": "Ta-Bitjet",
+      "article_bytes": 1461,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ta-Bitjet is an ancient goddess of Egyptian mythology. She is identified as the consort of Horus. Ta-Bitjet is a scorpion goddess and the blood that flowed from",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ba-pef",
+      "display_name": "Ba-Pef",
+      "wikipedia": "Ba-Pef",
+      "article_bytes": 1438,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ba-Pef was a minor underworld god in Egyptian mythology. The name literally means that Ba, meaning that soul (ba). Ba-Pef is commonly portrayed as an obscure ma",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "iunit",
+      "display_name": "Iunit",
+      "wikipedia": "Iunit",
+      "article_bytes": 1433,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Iunit was a minor goddess in ancient Egyptian religion, whose name means \"She of Armant\". She is the consort of Montu.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "gengen-wer",
+      "display_name": "Gengen-Wer",
+      "wikipedia": "Gengen-Wer",
+      "article_bytes": 1426,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Gengen-Wer or Negeg-Wer (Ngg wr) is an Ancient Egyptian god of creation who appeared like a goose, possibly an Egyptian goose. His name can translate to great h",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "hedetet",
+      "display_name": "Hedetet",
+      "wikipedia": "Hedetet",
+      "article_bytes": 1387,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Hededet or Hedjedjet (ḥdd.t) is a scorpion goddess of the ancient Egyptian religion. She resembles Serket in many ways, but was in later periods merged into Isi",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "shesmetet",
+      "display_name": "Shesmetet",
+      "wikipedia": "Shesmetet",
+      "article_bytes": 1377,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Shesmetet (šsm.t.t) is an ancient Egyptian goddess. She was mentioned in the Pyramid Texts and was usually referred to as the deceased's mother. She was depicte",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "hery-maat",
+      "display_name": "Hery-Maat",
+      "wikipedia": "Hery-Maat",
+      "article_bytes": 1375,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "wepset",
+      "display_name": "Wepset",
+      "wikipedia": "Wepset",
+      "article_bytes": 1374,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Wepset (wps.t) is an ancient Egyptian goddess. She is one of the personifications of the uraeus cobra that protected the kings; she is also an Eye of Ra and is ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "perit",
+      "display_name": "Perit",
+      "wikipedia": "Perit (goddess)",
+      "article_bytes": 1359,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Perit is an underworld deity in Egyptian mythology. She is one of the twelve goddesses in the ninth sector of Duat. She utters words that give life and strength",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "sepa",
+      "display_name": "Sepa",
+      "wikipedia": "Sepa (god)",
+      "article_bytes": 1329,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Sepa was an ancient Egyptian centipede deity. He was believed to have control over venomous animals and was worshiped to prevent attacks from venomous animals. ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "petbe",
+      "display_name": "Petbe",
+      "wikipedia": "Petbe",
+      "article_bytes": 1310,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "In Egyptian mythology, Petbe was the god of revenge, worshipped in the area around Akhmim, in central Egypt. His name translates as Sky-Ba, roughly meaning \"Sou",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "wai",
+      "display_name": "Wai",
+      "wikipedia": "Wai",
+      "article_bytes": 1307,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Wai or WAI may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "shepsy",
+      "display_name": "Shepsy",
+      "wikipedia": "Shepsy",
+      "article_bytes": 1295,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Shepsy (also spelled Shepsi) was an Ancient Egyptian sun god worshiped in Hermopolis. He is believed to be either the son of or husband of Nehmetawy and was oft",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "amn",
+      "display_name": "Amn",
+      "wikipedia": "Amn",
+      "article_bytes": 1278,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Amn or AMN may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "nebethetepet",
+      "display_name": "Nebethetepet",
+      "wikipedia": "Nebethetepet",
+      "article_bytes": 1246,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Nebethetepet (nb.t-ḥtp.t) is an ancient Egyptian goddess. Her name means \"Lady of the Offerings\" or \"Satisfied Lady\". She was worshipped in Heliopolis as a fema",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "aqen",
+      "display_name": "Aqen",
+      "wikipedia": "Aqen",
+      "article_bytes": 1219,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Aqen was a rarely mentioned ancient Egyptian deity of the underworld. He is first mentioned in the famous Book of the Dead. There, he guided the sun god Ra as t",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "ruty",
+      "display_name": "Ruty",
+      "wikipedia": "Ruty",
+      "article_bytes": 1198,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Ruty was an ancient Egyptian god. He was commonly depicted as two lions sejant facing away from each other, with the sign for Horizon placed on their backs. Rut",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "maga",
+      "display_name": "Maga",
+      "wikipedia": "Maga",
+      "article_bytes": 1197,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Maga, maga, or MAGA may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "qed-her",
+      "display_name": "Qed-her",
+      "wikipedia": "Qed-her",
+      "article_bytes": 1192,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Qed-her was an ancient Egyptian minor warrior and gate goddess of the underworld.",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "panebtawy",
+      "display_name": "Panebtawy",
+      "wikipedia": "Panebtawy",
+      "article_bytes": 1174,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Panebtawy (Egyptian; pȝ nb tȝwy) is an Egyptian deity representing the Pharaoh as the son of Haroeris (Heru-ur). His name translates to “the lord of the two lan",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "iabet",
+      "display_name": "Iabet",
+      "wikipedia": "Iabet",
+      "article_bytes": 1172,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Iabet (Iabtet, Iab, Abet, Abtet, Ab) is a goddess in Egyptian mythology, counterpart of Imentet. ",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "heb",
+      "display_name": "Heb",
+      "wikipedia": "Heb",
+      "article_bytes": 1134,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "iw",
+      "display_name": "Iw",
+      "wikipedia": "Iw",
+      "article_bytes": 1134,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "sak",
+      "display_name": "Sak",
+      "wikipedia": "Sak",
+      "article_bytes": 923,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "baty",
+      "display_name": "Baty",
+      "wikipedia": "Baty",
+      "article_bytes": 526,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Baty may refer to:",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "meni",
+      "display_name": "Meni",
+      "wikipedia": "Meni",
+      "article_bytes": 506,
+      "egypt_relevant": true,
+      "mislinked": false,
+      "snippet": "Meni is a Jewish given name. Notable people with the name include: Meni Koretski (born 1974), Israeli footballer and manager Meni Levi (born 1980), Israeli foot",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "seret",
+      "display_name": "Seret",
+      "wikipedia": "Seret",
+      "article_bytes": 447,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "Seret may refer to: Seret (river), a tributary of the Dniester in Ternopil Oblast, Ukraine Seret (Drohobych), a small tributary of the Tysmenytsia in Drohobych,",
+      "tier": "thin — a paragraph at best"
+    },
+    {
+      "slug": "aakhu-hetch-t",
+      "display_name": "Aakhu-hetch-t",
+      "wikipedia": "Aakhu-hetch-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "aakhu-ra",
+      "display_name": "Aakhu-ra",
+      "wikipedia": "Aakhu-ra",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "aakhu-sa-ta-f",
+      "display_name": "Aakhu-sa-ta-f",
+      "wikipedia": "Aakhu-sa-ta-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "aakhu",
+      "display_name": "Aakhu",
+      "wikipedia": "Aakhu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "aakhui",
+      "display_name": "Aakhui",
+      "wikipedia": "Aakhui",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ahmose-nefertari",
+      "display_name": "Ahmose-Nefertari",
+      "wikipedia": "Ahmose-Nefertari#Death and deification",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "amathaunta",
+      "display_name": "Amathaunta",
+      "wikipedia": "Amathaunta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "amenhotep-son-of-hapu",
+      "display_name": "Amenhotep, son of Hapu",
+      "wikipedia": "Amenhotep, son of Hapu#Legacy",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-beq",
+      "display_name": "Ami-beq",
+      "wikipedia": "Ami-beq",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-haf",
+      "display_name": "Ami-haf",
+      "wikipedia": "Ami-haf",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-he-t-serqet-ka-hetep-t",
+      "display_name": "Ami-He-t-Serqet-Ka-hetep-t",
+      "wikipedia": "Ami-He-t-Serqet-Ka-hetep-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-kar",
+      "display_name": "Ami-kar",
+      "wikipedia": "Ami-kar",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-kehau",
+      "display_name": "Ami-kehau",
+      "wikipedia": "Ami-kehau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-khent-aat",
+      "display_name": "Ami-khent-aat",
+      "wikipedia": "Ami-khent-aat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-naut-f",
+      "display_name": "Ami-naut-f",
+      "wikipedia": "Ami-naut-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-neht-f",
+      "display_name": "Ami-neht-f",
+      "wikipedia": "Ami-neht-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-neter",
+      "display_name": "Ami-neter",
+      "wikipedia": "Ami-neter",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-nu",
+      "display_name": "Ami-Nu",
+      "wikipedia": "Ami-Nu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-pe",
+      "display_name": "Ami-Pe",
+      "wikipedia": "Ami-Pe",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-pet-seshem-neterit",
+      "display_name": "Ami-pet-seshem-neterit",
+      "wikipedia": "Ami-pet-seshem-neterit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-ret",
+      "display_name": "Ami-ret",
+      "wikipedia": "Ami-ret",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-sehseh",
+      "display_name": "Ami-sehseh",
+      "wikipedia": "Ami-sehseh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-sekhet-f",
+      "display_name": "Ami-sekhet-f",
+      "wikipedia": "Ami-sekhet-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-sepa-f",
+      "display_name": "Ami-sepa-f",
+      "wikipedia": "Ami-sepa-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-suht-f",
+      "display_name": "Ami-suht-f",
+      "wikipedia": "Ami-suht-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-ta",
+      "display_name": "Ami-ta",
+      "wikipedia": "Ami-ta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-urt",
+      "display_name": "Ami-urt",
+      "wikipedia": "Ami-urt",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-ut",
+      "display_name": "Ami-ut",
+      "wikipedia": "Ami-ut",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ami-utchat-saakhu-atemt",
+      "display_name": "Ami-utchat-saakhu-Atemt",
+      "wikipedia": "Ami-utchat-saakhu-Atemt",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "amit-qetem",
+      "display_name": "Amit-Qetem",
+      "wikipedia": "Amit-Qetem",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "amit-she-t-urt",
+      "display_name": "Amit-she-t-urt",
+      "wikipedia": "Amit-she-t-urt",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "an-mut-f",
+      "display_name": "An-mut-f",
+      "wikipedia": "An-mut-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "an-tcher-f",
+      "display_name": "An-tcher-f",
+      "wikipedia": "An-tcher-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "anit",
+      "display_name": "Anit",
+      "wikipedia": "Anit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "anmut-fabesh",
+      "display_name": "Anmut-fabesh",
+      "wikipedia": "Anmut-fabesh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "antywy",
+      "display_name": "Antywy",
+      "wikipedia": "Antywy",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "anuke",
+      "display_name": "Anuke",
+      "wikipedia": "Anuke",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "apertra",
+      "display_name": "Apertra",
+      "wikipedia": "Apertra",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ari-amen",
+      "display_name": "Ari-Amen",
+      "wikipedia": "Ari-Amen",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ari-em-aua",
+      "display_name": "Ari-em-aua",
+      "wikipedia": "Ari-em-aua",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ari-en-ab-f",
+      "display_name": "Ari-en-ab-f",
+      "wikipedia": "Ari-en-ab-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ari-hetch-f",
+      "display_name": "Ari-hetch-f",
+      "wikipedia": "Ari-hetch-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ari-ren-f-tehesef",
+      "display_name": "Ari-ren-f-tehesef",
+      "wikipedia": "Ari-ren-f-tehesef",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ari-tchet-f",
+      "display_name": "Ari-tchet-f",
+      "wikipedia": "Ari-tchet-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "arit-aakhu",
+      "display_name": "Arit-aakhu",
+      "wikipedia": "Arit-aakhu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ariti",
+      "display_name": "Ariti",
+      "wikipedia": "Ariti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "athpi",
+      "display_name": "Athpi",
+      "wikipedia": "Athpi",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-aakhu-ha-f",
+      "display_name": "Ba-aakhu-ha-f",
+      "wikipedia": "Ba-aakhu-ha-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-em-uar-ur",
+      "display_name": "Ba-em-uar-ur",
+      "wikipedia": "Ba-em-uar-ur",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-khati",
+      "display_name": "Ba-khati",
+      "wikipedia": "Ba-khati",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-ra",
+      "display_name": "Ba-Ra",
+      "wikipedia": "Ba-Ra",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-ta",
+      "display_name": "Ba-ta",
+      "wikipedia": "Ba-ta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-tau",
+      "display_name": "Ba-tau",
+      "wikipedia": "Ba-tau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ba-utcha-hau-f",
+      "display_name": "Ba-utcha-hau-f",
+      "wikipedia": "Ba-utcha-hau-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "bairthy",
+      "display_name": "Bairthy",
+      "wikipedia": "Bairthy",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "baiut-s-amiu-heh",
+      "display_name": "Baiut-s-amiu-heh",
+      "wikipedia": "Baiut-s-amiu-heh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "beset",
+      "display_name": "Beset",
+      "wikipedia": "Beset",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "besna",
+      "display_name": "Besna",
+      "wikipedia": "Besna",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "djebuty",
+      "display_name": "Djebuty",
+      "wikipedia": "Djebuty",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "djefa",
+      "display_name": "Djefa",
+      "wikipedia": "Djefa",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "dunanwi",
+      "display_name": "Dunanwi",
+      "wikipedia": "Dunanwi",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hapi-wet",
+      "display_name": "Hapi-Wet",
+      "wikipedia": "Hapi-Wet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "har-em-akhet",
+      "display_name": "Har-em-akhet",
+      "wikipedia": "Har-em-akhet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hebit",
+      "display_name": "Hebit",
+      "wikipedia": "Hebit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heneb",
+      "display_name": "Heneb",
+      "wikipedia": "Heneb",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "henkhisesui",
+      "display_name": "Henkhisesui",
+      "wikipedia": "Henkhisesui",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heptet",
+      "display_name": "Heptet",
+      "wikipedia": "Heptet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heqaib",
+      "display_name": "Heqaib",
+      "wikipedia": "Heqaib#Legacy",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heret-kau",
+      "display_name": "Heret-Kau",
+      "wikipedia": "Heret-Kau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hert-ketit-s",
+      "display_name": "Hert-ketit-s",
+      "wikipedia": "Hert-ketit-s",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hert-nemmat-set",
+      "display_name": "Hert-Nemmat-Set",
+      "wikipedia": "Hert-Nemmat-Set",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hert-sefu-s",
+      "display_name": "Hert-sefu-s",
+      "wikipedia": "Hert-sefu-s",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heru-khu",
+      "display_name": "Heru-Khu",
+      "wikipedia": "Heru-Khu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heru-pa-kaut",
+      "display_name": "Heru-pa-kaut",
+      "wikipedia": "Heru-pa-kaut",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heru-ur",
+      "display_name": "Heru-ur",
+      "wikipedia": "Heru-ur",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hery-sha-duat",
+      "display_name": "Hery-sha-duat",
+      "wikipedia": "Hery-sha-duat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "heset",
+      "display_name": "Heset",
+      "wikipedia": "Heset",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hetepes-sekhus",
+      "display_name": "Hetepes-Sekhus",
+      "wikipedia": "Hetepes-Sekhus",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hraf-haf",
+      "display_name": "Hraf-haf",
+      "wikipedia": "Hraf-haf",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hun-sahu",
+      "display_name": "Hun-sahu",
+      "wikipedia": "Hun-sahu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hunit-pe",
+      "display_name": "Hunit Pe",
+      "wikipedia": "Hunit Pe",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hunit-urit",
+      "display_name": "Hunit urit",
+      "wikipedia": "Hunit urit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hunit",
+      "display_name": "Hunit",
+      "wikipedia": "Hunit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "huntheth",
+      "display_name": "Huntheth",
+      "wikipedia": "Huntheth",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hurit-urit",
+      "display_name": "Hurit urit",
+      "wikipedia": "Hurit urit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "hutchai",
+      "display_name": "Hutchai",
+      "wikipedia": "Hutchai",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "iaaw",
+      "display_name": "Iaaw",
+      "wikipedia": "Iaaw",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "imhotep",
+      "display_name": "Imhotep",
+      "wikipedia": "Imhotep#Deification",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ishtar",
+      "display_name": "Ishtar",
+      "wikipedia": "Ishtar",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "jupiter-ammon",
+      "display_name": "Jupiter Ammon",
+      "wikipedia": "Jupiter Ammon",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khefthernebes",
+      "display_name": "Khefthernebes",
+      "wikipedia": "Khefthernebes",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-en-sa-t",
+      "display_name": "Khenti-en-Sa-t",
+      "wikipedia": "Khenti-en-Sa-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-heh-f",
+      "display_name": "Khenti-heh-f",
+      "wikipedia": "Khenti-heh-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-henthau",
+      "display_name": "Khenti-henthau",
+      "wikipedia": "Khenti-henthau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-het-anes",
+      "display_name": "Khenti-Het Anes",
+      "wikipedia": "Khenti-Het Anes",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-kha-t-anes",
+      "display_name": "Khenti-kha-t-anes",
+      "wikipedia": "Khenti-kha-t-anes",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-khas",
+      "display_name": "Khenti-Khas",
+      "wikipedia": "Khenti-Khas",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khenti-qerer",
+      "display_name": "Khenti-qerer",
+      "wikipedia": "Khenti-qerer",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "khesfu",
+      "display_name": "Khesfu",
+      "wikipedia": "Khesfu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-a",
+      "display_name": "Maa-a",
+      "wikipedia": "Maa-a",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-ab-khenti-ah-t-f",
+      "display_name": "Maa-ab-khenti-ah-t-f",
+      "wikipedia": "Maa-ab-khenti-ah-t-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-atht-f",
+      "display_name": "Maa-atht-f",
+      "wikipedia": "Maa-atht-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-en-ra",
+      "display_name": "Maa-en-Ra",
+      "wikipedia": "Maa-en-Ra",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-f-ur",
+      "display_name": "Maa-f-ur",
+      "wikipedia": "Maa-f-ur",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-ha-f",
+      "display_name": "Maa-ha-f",
+      "wikipedia": "Maa-ha-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-mer-f",
+      "display_name": "Maa-mer-f",
+      "wikipedia": "Maa-mer-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "maa-neter-s",
+      "display_name": "Maa-neter-s",
+      "wikipedia": "Maa-neter-s",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "matit",
+      "display_name": "Matit",
+      "wikipedia": "Matit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "men-t",
+      "display_name": "Men-t",
+      "wikipedia": "Men-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "menu-nesu-heru",
+      "display_name": "Menu-nesu-Heru",
+      "wikipedia": "Menu-nesu-Heru",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "menu-qet",
+      "display_name": "Menu-qet",
+      "wikipedia": "Menu-qet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "met-en-asar",
+      "display_name": "Met-en-Asar",
+      "wikipedia": "Met-en-Asar",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "met-her",
+      "display_name": "Met-her",
+      "wikipedia": "Met-her",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "metes-ab",
+      "display_name": "Metes-ab",
+      "wikipedia": "Metes-ab",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "metes-neshen",
+      "display_name": "Metes-neshen",
+      "wikipedia": "Metes-neshen",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "metes",
+      "display_name": "Metes",
+      "wikipedia": "Metes",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "meti",
+      "display_name": "Meti",
+      "wikipedia": "Meti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "metni",
+      "display_name": "Metni",
+      "wikipedia": "Metni",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "metu-ta-f",
+      "display_name": "Metu-ta-f",
+      "wikipedia": "Metu-ta-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nakith",
+      "display_name": "Nakith",
+      "wikipedia": "Nakith",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aa-t-then",
+      "display_name": "Neb Aa-t-Then",
+      "wikipedia": "Neb Aa-t-Then",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aa-t",
+      "display_name": "Neb Aa-t",
+      "wikipedia": "Neb Aa-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aa",
+      "display_name": "Neb aa",
+      "wikipedia": "Neb aa",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aau",
+      "display_name": "Neb aau",
+      "wikipedia": "Neb aau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-akeb",
+      "display_name": "Neb akeb",
+      "wikipedia": "Neb akeb",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-amakh",
+      "display_name": "Neb amakh",
+      "wikipedia": "Neb amakh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-anit",
+      "display_name": "Neb Anit",
+      "wikipedia": "Neb Anit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-ankh",
+      "display_name": "Neb ankh",
+      "wikipedia": "Neb ankh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aq-t",
+      "display_name": "Neb aq-t",
+      "wikipedia": "Neb aq-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-ari-t-qerr-t",
+      "display_name": "Neb ari-t-qerr-t",
+      "wikipedia": "Neb ari-t-qerr-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-arit-tchetflu",
+      "display_name": "Neb arit-tchetflu",
+      "wikipedia": "Neb arit-tchetflu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-as-hatt",
+      "display_name": "Neb as-hatt",
+      "wikipedia": "Neb as-hatt",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-as-ur",
+      "display_name": "Neb as-ur",
+      "wikipedia": "Neb as-ur",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-ater-shema",
+      "display_name": "Neb ater-Shema",
+      "wikipedia": "Neb ater-Shema",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-ater",
+      "display_name": "Neb Ater",
+      "wikipedia": "Neb Ater",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-au-t-ab",
+      "display_name": "Neb au-t-ab",
+      "wikipedia": "Neb au-t-ab",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aur",
+      "display_name": "Neb aur",
+      "wikipedia": "Neb aur",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-aut",
+      "display_name": "Neb Aut",
+      "wikipedia": "Neb Aut",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-baa-t",
+      "display_name": "Neb Baa-t",
+      "wikipedia": "Neb Baa-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-hekau",
+      "display_name": "Neb hekau",
+      "wikipedia": "Neb hekau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-hetep",
+      "display_name": "Neb hetep",
+      "wikipedia": "Neb hetep",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-khasa",
+      "display_name": "Neb Khasa",
+      "wikipedia": "Neb Khasa",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-khebit",
+      "display_name": "Neb Khebit",
+      "wikipedia": "Neb Khebit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-kheper-khenti-tuat",
+      "display_name": "Neb Kheper-Khenti-Tuat",
+      "wikipedia": "Neb Kheper-Khenti-Tuat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-khert-ta",
+      "display_name": "Neb Khert-ta",
+      "wikipedia": "Neb Khert-ta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-pat",
+      "display_name": "Neb pat",
+      "wikipedia": "Neb pat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-pehti",
+      "display_name": "Neb pehti",
+      "wikipedia": "Neb pehti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-per-res",
+      "display_name": "Neb Per-res",
+      "wikipedia": "Neb Per-res",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-petti",
+      "display_name": "Neb petti",
+      "wikipedia": "Neb petti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-sa",
+      "display_name": "Neb Sa",
+      "wikipedia": "Neb Sa",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-sam",
+      "display_name": "Neb Sam",
+      "wikipedia": "Neb Sam",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-sau-ta",
+      "display_name": "Neb sau-ta",
+      "wikipedia": "Neb sau-ta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-seb-t",
+      "display_name": "Neb seb-t",
+      "wikipedia": "Neb seb-t",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-sebu",
+      "display_name": "Neb sebu",
+      "wikipedia": "Neb sebu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-septi",
+      "display_name": "Neb Septi",
+      "wikipedia": "Neb Septi",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-aakhu",
+      "display_name": "Neb-t aakhu",
+      "wikipedia": "Neb-t aakhu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-anemit",
+      "display_name": "Neb-t anemit",
+      "wikipedia": "Neb-t anemit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-ankh",
+      "display_name": "Neb-t ankh",
+      "wikipedia": "Neb-t ankh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-ankhiu",
+      "display_name": "Neb-t ankhiu",
+      "wikipedia": "Neb-t ankhiu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-atu",
+      "display_name": "Neb-t Atu",
+      "wikipedia": "Neb-t Atu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-au-t-ab",
+      "display_name": "Neb-t au-t-ab",
+      "wikipedia": "Neb-t au-t-ab",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-kheper",
+      "display_name": "Neb-t Kheper",
+      "wikipedia": "Neb-t Kheper",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-khu",
+      "display_name": "Neb-t-khu",
+      "wikipedia": "Neb-t-khu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-mat",
+      "display_name": "Neb-t-mat",
+      "wikipedia": "Neb-t-mat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-setau",
+      "display_name": "Neb-t-setau",
+      "wikipedia": "Neb-t-setau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-shat",
+      "display_name": "Neb-t-shat",
+      "wikipedia": "Neb-t-shat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-shefshefet",
+      "display_name": "Neb-t-shefshefet",
+      "wikipedia": "Neb-t-shefshefet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-t-usha",
+      "display_name": "Neb-t usha",
+      "wikipedia": "Neb-t usha",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-uast",
+      "display_name": "Neb Uast",
+      "wikipedia": "Neb Uast",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-un",
+      "display_name": "Neb Un",
+      "wikipedia": "Neb Un",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-user",
+      "display_name": "Neb user",
+      "wikipedia": "Neb user",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neb-utchat-ti",
+      "display_name": "Neb utchat-ti",
+      "wikipedia": "Neb utchat-ti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nebt-annu",
+      "display_name": "Nebt Annu",
+      "wikipedia": "Nebt Annu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nebt-au-khenti-tuat",
+      "display_name": "Nebt-Au-Khenti-Tuat",
+      "wikipedia": "Nebt-Au-Khenti-Tuat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nebti",
+      "display_name": "Nebti",
+      "wikipedia": "Nebti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nefer-hor",
+      "display_name": "Nefer Hor",
+      "wikipedia": "Nefer Hor",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neferhotep",
+      "display_name": "Neferhotep",
+      "wikipedia": "Neferhotep",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nehbet-anet",
+      "display_name": "Nehbet-Anet",
+      "wikipedia": "Nehbet-Anet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nekenher",
+      "display_name": "Nekenher",
+      "wikipedia": "Nekenher",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nekheny",
+      "display_name": "Nekheny",
+      "wikipedia": "Nekheny",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neseret",
+      "display_name": "Neseret",
+      "wikipedia": "Neseret",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neter-bah",
+      "display_name": "Neter bah",
+      "wikipedia": "Neter bah",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neter-hau",
+      "display_name": "Neter-hau",
+      "wikipedia": "Neter-hau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neter-ka-qetqet",
+      "display_name": "Neter-ka-qetqet",
+      "wikipedia": "Neter-ka-qetqet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neter-kha",
+      "display_name": "Neter-kha",
+      "wikipedia": "Neter-kha",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neter-neferu",
+      "display_name": "Neter neferu",
+      "wikipedia": "Neter neferu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neter",
+      "display_name": "Neter",
+      "wikipedia": "Neter",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neterit-nekhenit-ra",
+      "display_name": "Neterit-nekhenit-Ra",
+      "wikipedia": "Neterit-nekhenit-Ra",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "neterti",
+      "display_name": "Neterti",
+      "wikipedia": "Neterti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "netrit-fent",
+      "display_name": "Netrit fent",
+      "wikipedia": "Netrit fent",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "netrit-ta-meh",
+      "display_name": "Netrit-ta-meh",
+      "wikipedia": "Netrit-ta-meh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "netrit-then",
+      "display_name": "Netrit-Then",
+      "wikipedia": "Netrit-Then",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "nia-and-niat",
+      "display_name": "Nia and Niat",
+      "wikipedia": "Nia and Niat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "pesi",
+      "display_name": "Pesi",
+      "wikipedia": "Pesi",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "peteese",
+      "display_name": "Peteese",
+      "wikipedia": "Peteese",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "pihor",
+      "display_name": "Pihor",
+      "wikipedia": "Pihor",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "qebui",
+      "display_name": "Qebui",
+      "wikipedia": "Qebui",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "qererti",
+      "display_name": "Qererti",
+      "wikipedia": "Qererti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "qerhet",
+      "display_name": "Qerhet",
+      "wikipedia": "Qerhet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ra-ateni",
+      "display_name": "Ra-ateni",
+      "wikipedia": "Ra-ateni",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ra-horakhty",
+      "display_name": "Ra-Horakhty",
+      "wikipedia": "Ra-Horakhty",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "rekhit",
+      "display_name": "Rekhit",
+      "wikipedia": "Rekhit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "rekhyt",
+      "display_name": "Rekhyt",
+      "wikipedia": "Rekhyt#Deity",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "reret",
+      "display_name": "Reret",
+      "wikipedia": "Reret",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sahekek",
+      "display_name": "Sahekek",
+      "wikipedia": "Sahekek",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sebeg",
+      "display_name": "Sebeg",
+      "wikipedia": "Sebeg",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sed-teda-nebareq-pet",
+      "display_name": "Sed-teda-nebareq-pet",
+      "wikipedia": "Sed-teda-nebareq-pet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sehith",
+      "display_name": "Sehith",
+      "wikipedia": "Sehith",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sekhat-hor",
+      "display_name": "Sekhat-Hor",
+      "wikipedia": "Sekhat-Hor",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sekhemus",
+      "display_name": "Sekhemus",
+      "wikipedia": "Sekhemus",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sekhet-metu",
+      "display_name": "Sekhet-Metu",
+      "wikipedia": "Sekhet-Metu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sepes",
+      "display_name": "Sepes",
+      "wikipedia": "Sepes",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "septu",
+      "display_name": "Septu",
+      "wikipedia": "Septu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "sesenet-khu",
+      "display_name": "Sesenet-Khu",
+      "wikipedia": "Sesenet-Khu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "seta-ta",
+      "display_name": "Seta-Ta",
+      "wikipedia": "Seta-Ta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "setcheh",
+      "display_name": "Setcheh",
+      "wikipedia": "Setcheh",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "shehbui",
+      "display_name": "Shehbui",
+      "wikipedia": "Shehbui",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "shemat-khu",
+      "display_name": "Shemat-Khu",
+      "wikipedia": "Shemat-Khu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "shentayet",
+      "display_name": "Shentayet",
+      "wikipedia": "Shentayet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "shenty",
+      "display_name": "Shenty",
+      "wikipedia": "Shenty",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "shepet",
+      "display_name": "Shepet",
+      "wikipedia": "Shepet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "swenet",
+      "display_name": "Swenet",
+      "wikipedia": "Swenet",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "tafner",
+      "display_name": "Tafner",
+      "wikipedia": "Tafner",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "tasenetnofret",
+      "display_name": "Tasenetnofret",
+      "wikipedia": "Tasenetnofret",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "temtith",
+      "display_name": "Temtith",
+      "wikipedia": "Temtith",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "tetrads",
+      "display_name": "Tetrads",
+      "wikipedia": "Tetrads",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "themath",
+      "display_name": "Themath",
+      "wikipedia": "Themath",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "thermuthis",
+      "display_name": "Thermuthis",
+      "wikipedia": "Thermuthis",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "thmei",
+      "display_name": "Thmei",
+      "wikipedia": "Thmei",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "un-baiusit",
+      "display_name": "Un-baiusit",
+      "wikipedia": "Un-baiusit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "unnit",
+      "display_name": "Unnit",
+      "wikipedia": "Unnit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "unnti",
+      "display_name": "Unnti",
+      "wikipedia": "Unnti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "unnuit",
+      "display_name": "Unnuit",
+      "wikipedia": "Unnuit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "unta",
+      "display_name": "Unta",
+      "wikipedia": "Unta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "up-hai",
+      "display_name": "Up-hai",
+      "wikipedia": "Up-hai",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "up-shat-taui",
+      "display_name": "Up-shat-taui",
+      "wikipedia": "Up-shat-taui",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "up-uatu",
+      "display_name": "Up-uatu",
+      "wikipedia": "Up-uatu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "upast",
+      "display_name": "Upast",
+      "wikipedia": "Upast",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "upi-sekhemti",
+      "display_name": "Upi-sekhemti",
+      "wikipedia": "Upi-sekhemti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "upit",
+      "display_name": "Upit",
+      "wikipedia": "Upit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "upt-heka",
+      "display_name": "Upt-heka",
+      "wikipedia": "Upt-heka",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-a",
+      "display_name": "Ur-a",
+      "wikipedia": "Ur-a",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-ares",
+      "display_name": "Ur-ares",
+      "wikipedia": "Ur-ares",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-at",
+      "display_name": "Ur-at",
+      "wikipedia": "Ur-at",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-heka",
+      "display_name": "Ur-heka",
+      "wikipedia": "Ur-heka",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-henhenu",
+      "display_name": "Ur-henhenu",
+      "wikipedia": "Ur-henhenu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-henu",
+      "display_name": "Ur-henu",
+      "wikipedia": "Ur-henu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-khert",
+      "display_name": "Ur-khert",
+      "wikipedia": "Ur-khert",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-maati-f",
+      "display_name": "Ur-maati-f",
+      "wikipedia": "Ur-maati-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-metuu-her-aat-f",
+      "display_name": "Ur-metuu-her-aat-f",
+      "wikipedia": "Ur-metuu-her-aat-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-pehti",
+      "display_name": "Ur-pehti",
+      "wikipedia": "Ur-pehti",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "ur-pehui-f",
+      "display_name": "Ur-pehui-f",
+      "wikipedia": "Ur-pehui-f",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urit-ami-t-tuat",
+      "display_name": "Urit-ami-t-Tuat",
+      "wikipedia": "Urit-ami-t-Tuat",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urit-em-sekhemu-s",
+      "display_name": "Urit-em-sekhemu-s",
+      "wikipedia": "Urit-em-sekhemu-s",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urit-en-kru",
+      "display_name": "Urit-en-kru",
+      "wikipedia": "Urit-en-kru",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urit-hekau",
+      "display_name": "Urit-hekau",
+      "wikipedia": "Urit-hekau",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urit",
+      "display_name": "Urit",
+      "wikipedia": "Urit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urrta",
+      "display_name": "Urrta",
+      "wikipedia": "Urrta",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "urti-hethati",
+      "display_name": "Urti-hethati",
+      "wikipedia": "Urti-hethati",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "usit",
+      "display_name": "Usit",
+      "wikipedia": "Usit",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "wenenu",
+      "display_name": "Wenenu",
+      "wikipedia": "Wenenu",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "wenty",
+      "display_name": "Wenty",
+      "wikipedia": "Wenty",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "yohmum",
+      "display_name": "Yohmum",
+      "wikipedia": "Yohmum",
+      "article_bytes": 0,
+      "egypt_relevant": false,
+      "mislinked": false,
+      "snippet": "",
+      "tier": "no article — nothing to research from here"
+    },
+    {
+      "slug": "pelican",
+      "display_name": "Pelican",
+      "wikipedia": "Pelican",
+      "article_bytes": 108502,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Pelicans (genus Pelecanus) are a genus of large water birds that make up the family Pelecanidae. They are characterized by a long beak and a large throat pouch ",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "ur",
+      "display_name": "Ur",
+      "wikipedia": "Ur",
+      "article_bytes": 89657,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Ur ( or ) was a major Sumerian city-state in ancient Mesopotamia, located at the site of modern Tell el-Muqayyar (Arabic: تَلّ ٱلْمُقَيَّر, lit. 'mound of bitum",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "ani",
+      "display_name": "Ani",
+      "wikipedia": "Ani",
+      "article_bytes": 76697,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Ani (Armenian: Անի; Ancient Greek: Ἄνιον, romanized: Ánion; Latin: Abnicum) is a ruined medieval Armenian city now situated in Turkey's province of Kars, next t",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "yam",
+      "display_name": "Yam",
+      "wikipedia": "Yam (god)",
+      "article_bytes": 60969,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Yam (sometimes Yamm; Ugaritic: 𐎊𐎎, romanized: Yammu; 'sea') was a god representing the sea and other sources of water worshiped in various locations on the east",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "kothar-wa-khasis",
+      "display_name": "Kothar-wa-Khasis",
+      "wikipedia": "Kothar-wa-Khasis",
+      "article_bytes": 38293,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Kothar-wa-Khasis (Ugaritic: 𐎋𐎘𐎗𐎆𐎃𐎒𐎒, romanized: Kôṯaru-wa-Ḫasisu), also known as Kothar or Hayyānu, was an Ugaritic god regarded as a divine artisan. He could v",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "baalat-gebal",
+      "display_name": "Baalat Gebal",
+      "wikipedia": "Baalat Gebal",
+      "article_bytes": 28182,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Baalat Gebal (Phoenician: 𐤁𐤏𐤋𐤕 𐤂𐤁𐤋, BʿLT GBL; also romanized as Ba’alat Gebal or Baalat Gubal; literally \"Lady of Byblos\"), also known as Bēltu ša Gubla (Akkadi",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "menu",
+      "display_name": "Menu",
+      "wikipedia": "Menu",
+      "article_bytes": 25070,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "In a restaurant, a menu is a list of food and beverage items available for customers to order. Menus may be presented à la carte, in which individual dishes are",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "sed",
+      "display_name": "Sed",
+      "wikipedia": "Sed",
+      "article_bytes": 18887,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "sed (short for stream editor) is a utility that transforms text via a script written in a relatively simple and compact programming language. It was developed f",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "apedemak",
+      "display_name": "Apedemak",
+      "wikipedia": "Apedemak",
+      "article_bytes": 15256,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Apedemak or Apademak (originally, due to the absence of the /p/ phoneme in Meroitic, it was probably pronounced 'abademak' (Father king, Aba meaning father and ",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "ahti",
+      "display_name": "Ahti",
+      "wikipedia": "Ahti",
+      "article_bytes": 12615,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Ahti is a water god in Finnish mythology. In the Kalevala, he is referred to with the name Ahto in order to not confuse him with the separate character Ahti Saa",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "upu",
+      "display_name": "Upu",
+      "wikipedia": "Upu",
+      "article_bytes": 10284,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Upu (Apu/Aba/Apa/Apina/Ubi/Upi), was the region centered on the city of Damascus in the Late Bronze Age.",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "up",
+      "display_name": "Up",
+      "wikipedia": "Up",
+      "article_bytes": 6115,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Up most often refers to the relative direction opposed to down. Up or UP may also refer to:",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "amesemi",
+      "display_name": "Amesemi",
+      "wikipedia": "Amesemi",
+      "article_bytes": 6081,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Amesemi is a Kushite protective goddess and wife of Apedemak, the lion-god. She was represented with a crown shaped as a falcon, or with a crescent moon on her ",
+      "tier": "mislinked — census target is the wrong article"
+    },
+    {
+      "slug": "sebiumeker",
+      "display_name": "Sebiumeker",
+      "wikipedia": "Sebiumeker",
+      "article_bytes": 5263,
+      "egypt_relevant": false,
+      "mislinked": true,
+      "snippet": "Sebiumeker was a major supreme god of procreation and fertility in Nubian mythology who was primarily worshipped in Meroe, Kush, in present-day Sudan. He is som",
+      "tier": "mislinked — census target is the wrong article"
+    }
+  ]
+}

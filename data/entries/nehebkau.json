@@ -1,0 +1,97 @@
+{
+  "slug": "nehebkau",
+  "display_name": "Nehebkau",
+  "headword": "nḥb-kꜣw",
+  "epithet": "the serpent who feeds the dead",
+  "grade": "full",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Neheb-kau, Nehebu-kau (Budge-era forms)",
+    "**Neheb-nefert** stands beside the name in one list. The name is usually read \"he who harnesses the *kas*\""
+  ],
+  "domains": [
+    "provisioning the dead with *tchefau* food; protection; the forty-second bench of judges. A serpent of the fourth hour of the Tuat"
+  ],
+  "cult_centres": [
+    "**Henen-su** (Heracleopolis) — a shrine inside the temple, where the deity was worshipped in the form of a huge serpent"
+  ],
+  "iconography": "a serpent, sometimes **with human legs and arms and occasionally wings**, carrying one or two **vases of food** for the deceased. In the Tuat, a serpent with **two heads at one end of its body and one at the other**",
+  "related": [
+    "serqet",
+    "nut",
+    "osiris",
+    "maat",
+    "aati"
+  ],
+  "group": "the Assessors of Maat",
+  "sections": {
+    "Overview": "Nehebkau is a serpent who brings food, sits on the bench that judges the dead, and —\nin the fourth hour of the underworld — has three heads arranged wrong.\n\nHe is also the corpus's clearest case of a deity whose **gender Budge cannot keep\nstraight**: masculine in the Pyramid Text quotation and in the Tuat, feminine\nthroughout the Henen-su section. See below; it is not silently resolved here.",
+    "Attestation history": "**Old Kingdom.** In the text of **Unas** the king is told to see the gods unveiled\n\"as Horus seeth Isis, and that Unas may see you as **Nehebu-kau seeth Selqet**\"\n[budge-1904]. Budge cites this passage as line 597 in one place and line 599 in\nanother; the discrepancy is his.\n\n**A cult at Henen-su.** \"There existed in the temple there a shrine which was\ndedicated to the goddess **Neheb-kau**, who was worshipped there in the form of a huge\nserpent\" [budge-1904]. Heracleopolis is one of very few places where a deity of this\nkind has a recorded, sited cult rather than only a textual existence.\n\n**A festival with a date.** Budge, citing Brugsch: among the greatest festivals at\nHenen-su were those in honour of Neheb-kau, \"celebrated on the **first of Tybi**, that\nis to say, **nine days after the 'Festival of Ploughing the Earth'**, Khebs-ta, when\nmen began to plough the land after the subsidence of the waters of the Inundation\"\n[budge-1904].\n\nA feeding god, nine days after the ploughing begins.\n\n**Assessor 40.** In the Negative Confession of the Papyrus of Ani: \"Hail, **Neheb-kau,\nwho comest forth from thy city, I have not been overweeningly proud**\" [budge-1895].\nThe declaration immediately before it is addressed to **Neheb-nefert**, a name that\ndoes not recur.\n\n**Establishing the head.** In the Papyrus of Nu (ch. cxlix, l. 5) the deceased says\nthat Nehebkau \"hath **stablished his head** for him\" [budge-1904].\n\n**In the fourth hour of the Tuat.** Among the monsters that \"make their journey daily\nround about the region of the Fourth Hour, and they live upon what they find on their\nway,\" Budge lists \"the serpent **Neheb-kau**, which has **two heads at one end of its\nbody, and one head at the other**\" [budge-1904].\n\n**Identifications.** \"Elsewhere she seems to be mentioned as a form of\n[Nut](nut.md), and to be the female counterpart of the serpent god **Nau**\"\n[budge-1904].",
+    "What the texts say": "**He feeds the dead on something that is not food.** This is the substantial idea, and\nBudge states it well: Nehebkau \"provided for the dead meat and drink, **not the\nmaterial offerings of earth**, but the divine ***tchefau* food** — \"which may be\ncompared to the nectar and ambrosia on which the gods of Olympus lived\"\n[budge-1904].\n\nThe distinction matters. Egyptian mortuary religion is anxious about physical\nprovisioning — estates, offering formulas, priests delivering bread and beer to tombs\nin perpetuity. But the system also knew that the arrangement was fragile, and produced\na second answer: a divine food that does not depend on anyone remembering to bring it.\n\nNehebkau supplies that. He is the insurance policy against a lapsed endowment.\n\n**\"He who harnesses the *kas*.\"** The name is generally read from *nḥb*, to harness or\nyoke, and *kꜣw*, the plural of *ka* — the vital double. **This entry does not assert\nthat reading**, because Budge does not gloss the name at all; it is recorded in the\nopen threads. If it is right, it fits: harnessing the *kas* is close to what\nprovisioning the dead means, and the *ka* is precisely the part of a person that needs\nfeeding.\n\n**Three heads, asymmetrically.** Two at one end, one at the other. Not a symmetrical\nmonster and not an obvious design — most Egyptian composite creatures are either\nregular or expressive, and this is neither. Recorded without explanation, because none\nis offered.\n\n**Budge cannot decide his gender.** *Nehebu-kau* is the seeing subject in a masculine\nconstruction at Unas; the serpent of the fourth hour is \"which\"; and the Henen-su\npassage is consistently \"she,\" \"her,\" \"the goddess.\" Modern Egyptology treats\nNehebkau as male. The corpus records the inconsistency rather than picking a side —\nthis is the second such case after Anhefta, and both are in Budge.",
+    "Iconography": "A **serpent**. In the funerary form, \"often depicted in the form of a serpent with\nhuman legs and arms, and sometimes with wings also,\" carrying \"one or two vases\ncontaining food for the deceased\" [budge-1904].\n\nIn the fourth hour of the Tuat, the three-headed asymmetric form.",
+    "Cult and practice": "**Henen-su (Heracleopolis)** — a dedicated shrine within the temple, a serpent cult,\nand an annual festival on the first of Tybi [budge-1904]. Among the beings this\ncorpus has written up from the underworld books and judgment lists, **very few have\nthis much civic reality**, and it is worth marking.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, citing Unas l. 597 (also given as 599)",
+      "attests": "\"as Nehebu-kau seeth Selqet\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on Henen-su",
+      "attests": "a shrine in the temple; worship in the form of a huge serpent"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, citing Brugsch",
+      "attests": "the festival on the first of Tybi, nine days after Khebs-ta"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Book of the Dead ch. cxxv, Negative Confession l. 40, Papyrus of Ani",
+      "attests": "\"Hail, Neheb-kau, who comest forth from thy city, I have not been overweeningly proud\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, Papyrus of Nu ch. cxlix l. 5",
+      "attests": "\"hath stablished his head for him\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Book of the Underworld, Fourth Hour",
+      "attests": "the serpent with two heads at one end and one at the other"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on Henen-su",
+      "attests": "provides *tchefau* food, not the material offerings of earth"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, same passage",
+      "attests": "mentioned as a form of Nut; female counterpart of the serpent god Nau"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); note that he gives the Unas line as both 597 and 599 and switches the deity's gender between sections.",
+    "`[budge-1895]` — Budge, *The Book of the Dead: The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`.",
+    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Settle the Unas line number.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Settle the Unas line number** — Budge gives 597 and 599 for the same passage. Sethe decides it.",
+    "**Settle the gender.** Masculine at Unas and in the Tuat, feminine throughout the Henen-su section, masculine in modern usage. A determinative would resolve it.",
+    "Test the \"he who harnesses the *kas*\" reading against a lexicon. Not asserted above.",
+    "**Identify *tchefau* food properly.** Budge's Olympian comparison is his own; the Egyptian term and its range would be worth having, since the concept of a food independent of offerings is theologically substantial.",
+    "Identify **Neheb-nefert**, Assessor 39, whose name appears immediately before his and nowhere else here.",
+    "Identify the serpent god **Nau**, given as the counterpart.",
+    "Get the Henen-su archaeology, and a reference for the Tybi festival beyond Brugsch."
+  ],
+  "art_notes": [
+    "Historical plate: the fourth-hour register of the Book of the Underworld; a serpent-with-arms figure bearing vases.",
+    "New art: the serpent **upright, with human arms, holding out two vases** — the offering posture, performed by a snake. And the head arrangement should be the Tuat one: two at one end, one at the other, drawn without apology. It is not a symmetrical monster and should not be tidied into one."
+  ]
+}

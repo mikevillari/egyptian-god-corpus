@@ -1,0 +1,59 @@
+{
+  "slug": "neruit",
+  "display_name": "Neruit",
+  "epithet": "doorkeeper of the first pylon",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": true,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-in-roster",
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "as transliterated by Budge from the Papyrus of Ani"
+  ],
+  "domains": [
+    "keeping the first of the ten pylons in the house of Osiris"
+  ],
+  "cult_centres": [
+    "none — a being of the Duat, known from one chapter"
+  ],
+  "iconography": "not recorded — the vignette description is lost in the scan",
+  "related": [
+    "the gates of Osiris"
+  ],
+  "group": "the Gate Deities of the Underworld",
+  "sections": {
+    "Overview": "Neruit keeps the **first pylon** — one of ten gateways in the house of Osiris,\npassed after the seven Arits.",
+    "Attestation history": "**Book of the Dead, chapter CXLVI**, in the Papyrus of Ani [budge-1895].\n\n> Lo, the lady of terrors, with lofty walls, the sovereign lady, the mistress of destruction, who uttereth the words which drive back the destroyers, who delivereth from destruction him that travelleth along the way. **The name of the doorkeeper is Neruit.**\n\nThat is the whole of the speech at this gate, and note where the weight falls: the description is of **the gate**, not of the god standing in it. Neruit is named in the last clause, as an afterthought.",
+    "What the texts say": "**The gate outranks its keeper.** Every pylon in this chapter is introduced by a\ndescription of the gateway itself — and the gateway is **female**, addressed as a\nlady with attributes, powers and, at the ninth, a measurement. The doorkeeper's name\narrives at the end of the sentence, unelaborated.\n\nThat is the reverse of the seven Arits, where the three officers are named first and\nthe hall is barely described. Something changes between chapters CXLVII and CXLVI:\nthe architecture stops being scenery and becomes the thing addressed.\n\n**What this entry cannot tell you.** No cult, no epithet, no speech of his own, no\nappearance outside this chapter. He is a name at the end of a formula. The\ncomparative material is on the\n[group page](../pages/the-gate-deities-of-the-underworld.md).",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "Book of the Dead ch. CXLVI, Papyrus of Ani",
+      "attests": "Neruit as doorkeeper of the first pylon"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "same chapter",
+      "attests": "the gate itself described: \"the lady of terrors, with lofty walls, the sovereign lady, the mistress of destruction, who uttereth the words which drive back the destroyers, who delivereth from destruction him that travelleth along the way\""
+    }
+  ],
+  "sources": [
+    "`[budge-1895]` — Budge, *The Book of the Dead: The Papyrus of Ani* (1895), ch. CXLVI. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[naville]` — Naville, *Das aegyptische Todtenbuch der XVIII. bis XX. Dynastie* (1886). Public domain. **The *Einleitung* — the introduction volume, in German — is archived as `naville-1886-todtenbuch-einleitung-de.txt`; the variant spellings are in the *plate* volumes, which are not.** Checked 2026-07-30: the archived volume contains none of these names. Corrected 2026-07-30: the earlier wording declared the whole work absent, which was wrong about the book and right about the gap (C390)."
+  ],
+  "open_threads": [
+    "Establish whether Neruit appears outside chapter CXLVI. A second occurrence would raise this grade.",
+    "**Are the ten pylons and the seven Arits two stages of one journey, or two versions of one idea?** Budge prints them consecutively without comment; the vignettes put the Arits in the upper register and the pylons in the lower.",
+    "**Identify the gates.** Each is described as a lady with attributes. Whether these are named goddesses elsewhere in the corpus is not established.",
+    "**Recover what the scan lost here** (guardian_form) — flagged in `data/arits.json`."
+  ],
+  "art_notes": [
+    "Historical plate: plates XI–XII of the Papyrus of Ani, the lower register.",
+    "New art: **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis."
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "maa",
+  "display_name": "Maa",
+  "headword": "mꜣꜣ",
+  "epithet": "the god of sight",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Maa (Budge). The name is the ordinary verb *mꜣꜣ*, \"to see\""
+  ],
+  "domains": [
+    "the sense of sight"
+  ],
+  "cult_centres": [
+    "none — a personified faculty"
+  ],
+  "iconography": "a man-god with **an eye** on his head",
+  "related": [
+    "sia",
+    "hu",
+    "setem",
+    "horus",
+    "ra"
+  ],
+  "sections": {
+    "Overview": "Maa is sight, personified — the third of the four gods of the senses, and one of the\ntwo about whom almost nothing is recorded.\n\nBudge gives him in a single sentence: \"**Maa**, the god of the sense of Sight, is\ndepicted in the ordinary form of a man-god, who has upon his head an eye, which is\nboth the emblem of his chief attribute and the symbol of his name\" [budge-1904].\n\nThat is the entire attestation in the archived sources, and the grade says so.",
+    "Attestation history": "**The four gods of the senses.** Budge treats them as a set [budge-1904]:\n\n| God | Sense | Sign worn on the head |\n|---|---|---|\n| [Sia](sia.md) | touch, and intelligence | the sign of his name |\n| [Hu](hu.md) | taste, and authoritative utterance | the sign of his name |\n| [Maa](maa.md) | **sight** | **an eye** |\n| [Setem](setem.md) | **hearing** | **an ear** |\n\nEach is \"depicted in the ordinary form of a man-god\" wearing the sign that is \"both\nthe emblem of his chief attribute and the symbol of his name\" [budge-1904]. There is\nno separate iconography to learn: **the picture is the word.**\n\n**And there the symmetry breaks.** [Sia](sia.md) and [Hu](hu.md) have Pyramid Text\nloci, Book of the Dead chapters, a place in the boat of Ra, an origin story and a role\nat the judgment. Maa and [Setem](setem.md) have a sentence each.\n\nWhether that reflects Egyptian practice or only Budge's coverage is the question this\nentry cannot answer. **It is worth stating as a positive observation rather than a\ngap**: two of the four senses were developed into working deities and two apparently\nwere not, and the two that were are the two that a creator god needs — perception and\nutterance.",
+    "What the texts say": "**The eye is a crowded symbol in Egypt, and this is not it.** The Eye of Ra, the Eye\nof Horus, the *wedjat* — these are among the most freighted objects in the religion,\nand none of them is Maa. Here the eye is doing something plainer: it spells his name\nand states his function, in the same way Setem's ear does.\n\nThe distinction is worth keeping, because a search for \"eye\" in Egyptian material\nreturns almost everything except this god.",
+    "Iconography": "A man-god with **an eye** upon his head [budge-1904]. Budge illustrates the four\ngods of the senses together in one plate.",
+    "Cult and practice": "None recorded.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §IX \"The Gods of the Senses\"",
+      "attests": "Maa as the god of the sense of Sight; man-god with an eye on his head"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, plate",
+      "attests": "the four gods of the senses shown together"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XIX §IX \"The Gods of the Senses\", pp. 296–299. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Find Maa in a primary text.** Budge describes him but cites nothing. A single",
+    "Establish whether the personified Maa is distinct from *maa* in the sense of",
+    "Determine whether the four senses appear as a set anywhere other than the temple"
+  ],
+  "art_notes": [
+    "Historical plate: Budge's four gods of the senses.",
+    "New art: **hold the slot.** A man with an eye on his head is one sentence of"
+  ]
+}

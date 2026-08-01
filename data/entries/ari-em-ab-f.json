@@ -1,0 +1,42 @@
+{
+  "slug": "ari-em-ab-f",
+  "display_name": "Ari-em-ab-f",
+  "epithet": "the 36th assessor",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": true,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-name-only"
+  ],
+  "domains": [
+    "judgment of the dead"
+  ],
+  "related": [
+    "the-assessors-of-maat",
+    "maat",
+    "osiris"
+  ],
+  "sections": {
+    "Overview": "One of the forty-two assessors who hear the Negative Confession in the hall of\nthe Two Truths. The town this assessor comes forth from and the sin denied before them are not yet recovered: the 1901 anthology prints only the first twenty-five declarations, and this is not among them.\n\nThat is the whole of the attested record: a name, a position in the roster, and\n— where the text survives — a town and one sin. There is no myth, no cult, and\nno independent iconography. The entry stays this length until a further\nattestation is found.",
+    "What the texts say": "The name **Ari-em-ab-f** appears as number 36 in Budge's list of the forty-two assessors, taken from the Papyrus of Nebseni [budge-1904]. The corresponding declaration — the town and the specific sin — awaits a complete public-domain witness to the spell.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, assessor list, no. 36",
+      "attests": "the Egyptian name and position in the roster"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians*, Vol. I (1904). Public domain. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is a transcribed name list, which is where he is most dependable.",
+    "`[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain."
+  ],
+  "open_threads": [
+    "Compare against other witnesses (Papyrus of Ani, Papyrus of Nu, the Turin recension); assessor names and order vary between copies.",
+    "Confirm whether this is an independent being or an epithet of a known god."
+  ],
+  "art_notes": [
+    "No individual iconography attested. No character art. The roster diagram and the historical judgment vignette are the correct treatment."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "her-nest-f",
+  "display_name": "Her-nest-f",
+  "epithet": "a god without a description",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Her-nest-f (Budge). The name appears to contain *nest* / *nesut*, \"throne\" or \"seat,\" giving something like \"he who is upon his throne\" — unverified"
+  ],
+  "domains": [
+    "unknown"
+  ],
+  "cult_centres": [
+    "none — a being of the Tuat"
+  ],
+  "iconography": "a god **holding a sceptre**. Nothing further is recorded — no head type, no marking",
+  "related": [
+    "banti",
+    "seshsha",
+    "ka-amenti",
+    "renen-sbau"
+  ],
+  "group": "the Akhemu-seku",
+  "sections": {
+    "Overview": "Her-nest-f stands in the tenth hour of the night holding a sceptre, and that is\neverything anyone can say about him from the sources here.\n\nThis entry is ○ **name-only** and will stay that length until a further attestation\nturns up. It exists because the alternative is to leave a god out of a roster he is\ndemonstrably in.",
+    "Attestation history": "He is the ninth and last figure Budge lists in the lower register of the tenth\ndivision: \"A god called **HER-NEST-F**, holding a sceptre\" [budge-1905-gates].\n\n**The register.** In the lower register of the tenth division, Budge lists\n[budge-1905-gates]:\n\n1. Twelve male beings, each carrying a **paddle** — \"gods who never diminish\"\n2. Twelve female beings, each grasping a rope, a **star above each head** — \"the\n   hours who tow along the boat of Ra\"\n3. **[Banti](banti.md)**, cynocephalus-ape-headed, holding a sceptre\n4. **[Seshsha](seshsha.md)**, man-headed, a star above him, holding a sceptre\n5. **[Ka-Amenti](ka-amenti.md)**, bull-headed, holding a sceptre\n6. **[Renen-sbau](renen-sbau.md)**, man-headed, a star above him, holding a sceptre\n7. A monkey with a star over his head, called \"the god of Rethenu\"\n8. A bracket, on which rests the Utchat\n9. **[Her-nest-f](her-nest-f.md)**, holding a sceptre\n\n**And the source says outright that he is undescribed.** Budge, having assigned the\nfour available description-paragraphs to Banti, Seshsha, Ka-Amenti and Renen-sbau,\nconcludes: \"therefore the god of Rethenu, the Utchat, and the god **Her-nest-f remain\nwithout descriptions**\" [budge-1905-gates].\n\nThat is unusually helpful. The gap is not in Budge's reporting; it is in the\ncomposition itself. Three figures are drawn and named in this register and given no\ncaption.",
+    "What the texts say": "**Nothing, and that is the entry.** No function, no head type, no speech, no\nepithet. He holds a sceptre, which every god in the register does.\n\nWhat can be said is where he stands: last in a line of celestial gods, after the\nmonkey called the god of Rethenu and the bracket bearing the Utchat. Whether that\nposition means anything is unknown.\n\n**A note on the name.** *Nest* or *nesut* is \"throne, seat,\" and *her* is \"upon\" or\n\"face\"; a reading like \"he who is upon his throne\" is available and is **not asserted\nhere**. Budge does not translate it, and a plausible parse of an Egyptian name is not\nan attestation of anything.",
+    "Iconography": "A god holding a **sceptre** [budge-1905-gates]. No head type recorded, and no star.",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, tenth division, lower register",
+      "attests": "\"A god called Her-nest-f, holding a sceptre\""
+    },
+    {
+      "source": "[budge-1905-gates]",
+      "locus": "*Book of Gates* II, tenth division",
+      "attests": "Budge's explicit statement that Her-nest-f \"remains without a description\""
+    }
+  ],
+  "sources": [
+    "`[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* / *The Book of Gates* (1905), vol. II, tenth division of the Tuat, pp. 273–278. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); this is scene description and translated caption, his most reliable register.",
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the beings of Sekhet-Aaru. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Find the figure in a tomb version of the scene.** Budge cites Lefébure for the Ramesses VI text; the painted register would at minimum supply a head type, which is the cheapest possible promotion for this entry.",
+    "Test the \"upon his throne\" reading of the name against a lexicon.",
+    "Check whether Her-nest-f appears anywhere else in the Book of Gates or the Amduat. A second occurrence with a caption would move him off ○ name-only immediately.",
+    "Establish whether the three undescribed figures (Her-nest-f, the god of Rethenu, the Utchat bracket) form a set, or are simply the leftovers of a damaged or abbreviated text."
+  ],
+  "art_notes": [
+    "Historical plate: the tenth-division lower register — he is the last figure in the line.",
+    "New art: **hold this slot.** Nothing is recorded but a sceptre. Drawing him would mean deciding what he looks like, which is precisely what the grade says nobody knows."
+  ]
+}

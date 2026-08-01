@@ -1,0 +1,54 @@
+{
+  "about": "Unicode hieroglyphic writings of divine names.",
+  "why_this_is_defensible": [
+    "The site refuses decorative pseudo-hieroglyphs — a wrong inscription on a reference about verifiability is worse than none.",
+    "These are different: each is a real writing of the name, recorded as Unicode codepoints from the Egyptian Hieroglyphs block (U+13000–U+1342F), which is standardised against the Gardiner sign list. Every glyph below carries its Gardiner code, so the spelling can be checked sign by sign rather than taken on trust."
+  ],
+  "status": "unverified",
+  "verification_note": "These are the conventional writings as commonly published, entered here to be checked. Until each is confirmed against a printed sign list or a published grammar, the site shows them with a caveat and they are NOT treated as attestations. Confirm, then flip `status` to `verified`.",
+  "scope_note": "Deliberately partial. Only names with a well-established, frequently reproduced writing are included; the rest are absent rather than guessed. Egyptian names were also written several ways in different periods — one writing is a specimen, not the spelling.",
+  "font": "Noto Sans Egyptian Hieroglyphs (SIL Open Font License), self-hosted.",
+
+  "names": [
+    {
+      "slug": "osiris", "translit": "wsjr", "glyphs": "𓊨𓁹",
+      "signs": ["Q1 — throne", "D4 — eye"],
+      "note": "The throne sign and the eye. The commonest writing of the name."
+    },
+    {
+      "slug": "isis", "translit": "ꜣst", "glyphs": "𓊨𓏏𓆇",
+      "signs": ["Q1 — throne", "X1 — bread loaf, t", "H8 — egg"],
+      "note": "The same throne that Osiris is written with. Her name IS the word for a seat."
+    },
+    {
+      "slug": "horus", "translit": "ḥr", "glyphs": "𓅃",
+      "signs": ["G5 — falcon"],
+      "note": "A single sign: the falcon itself."
+    },
+    {
+      "slug": "hathor", "translit": "ḥwt-ḥr", "glyphs": "𓉡",
+      "signs": ["O10 — falcon within an enclosure"],
+      "note": "One sign that spells the whole name: the falcon (Horus) inside the house — 'house of Horus'."
+    },
+    {
+      "slug": "ra", "translit": "rꜥ", "glyphs": "𓂋𓂝𓇳",
+      "signs": ["D21 — mouth, r", "D36 — forearm, ꜥ", "N5 — sun disk"],
+      "note": "Spelled out, then closed with the sun disk itself."
+    },
+    {
+      "slug": "amun", "translit": "jmn", "glyphs": "𓇋𓏠𓈖",
+      "signs": ["M17 — reed, j", "Y5 — senet board, mn", "N35 — water, n"],
+      "note": "Purely phonetic — no picture of the god, which suits the hidden one."
+    },
+    {
+      "slug": "ptah", "translit": "ptḥ", "glyphs": "𓊪𓏏𓎛",
+      "signs": ["Q3 — stool, p", "X1 — bread loaf, t", "V28 — wick, ḥ"],
+      "note": "Three consonants, no determinative — the plainest kind of Egyptian spelling."
+    },
+    {
+      "slug": "thoth", "translit": "ḏḥwty", "glyphs": "𓅝𓏏𓏭",
+      "signs": ["G26 — ibis on a standard", "X1 — bread loaf, t", "Z4 — double stroke, y"],
+      "note": "The ibis on its standard, then the grammatical ending."
+    }
+  ]
+}

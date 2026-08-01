@@ -1,0 +1,72 @@
+{
+  "slug": "heru-hequi",
+  "display_name": "Heru-hequi",
+  "epithet": "the hawk with the crook",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Heru-hequi (Budge 1905)",
+    "**Her-hequi** (Budge 1904 and his index). The census names the entire group after him"
+  ],
+  "domains": [
+    "providing food in the fifth circle of the Tuat; rule"
+  ],
+  "cult_centres": [
+    "none — a being of the Tuat"
+  ],
+  "iconography": "**hawk-headed**, holding the **crook** (*heqa*)",
+  "related": [
+    "her-khu",
+    "an-hetep",
+    "ut-metu",
+    "horus",
+    "osiris",
+    "isis"
+  ],
+  "group": "the Her-Hequi",
+  "sections": {
+    "Overview": "Heru-hequi is the third of the four sovereign chiefs of the fifth hour, and he is the\nonly one whose name and appearance both say something.\n\n***Heru*** is Horus — the hawk. And he is drawn hawk-headed, so the name is\ndescriptive. ***Hequi*** relates to *heqa*, \"to rule,\" and *heqa* is also the name of\nthe **crook** — the shepherd's staff that is one of the two emblems every Egyptian\nking and Osiris himself carries.\n\nHe is hawk-headed, and he holds the crook. Name, head and object all agree.\n\n**The census names the whole group after him.** Its entry reads \"The Her-Hequi —\nfour deities in the fifth division of Duat,\" using this god's name for all four. That\nis not wrong, exactly — the group has no other collective name in the sources — but\nit means three gods are indexed under the third one's name and none of them appear on\nthe census individually.",
+    "Attestation history": "**The scene.** In the fifth hour Ra travels in his serpent boat, towed by seven gods\nand seven goddesses \"who represent the gods of fourteen days of the month,\" and\n\"before these are the divine sovereign chiefs\" [budge-1904]. The Am-Tuat text calls\nthe four \"the **great sovereign chiefs who provide food** in this Circle,\" and places\nthem \"under the guidance of **Isis of Amentet**\" [budge-1905-amtuat]:\n\n| | God | Holds |\n|---|---|---|\n| 1 | [Her-khu](her-khu.md) | a staff |\n| 2 | [An-hetep](an-hetep.md) | a sceptre |\n| 3 | [Heru-hequi](heru-hequi.md) | a crook — **hawk-headed** |\n| 4 | [Ut-metu](ut-metu.md) | **a tree**, in his left hand |\n\nTheir address from Ra is lost: \"The text containing the address of the Sun-god to the\nseven gods is broken away\" [budge-1905-amtuat].",
+    "What the texts say": "**Rule, in the catering department.** The combination is the interesting part. The\ncrook is the emblem of *authority* — it is what Osiris holds, what the pharaoh holds\nat coronation. Here it is carried by a god whose stated function is to provide food.\n\nWhich is less incongruous than it sounds. The crook is a **shepherd's** implement,\nand a shepherd's authority is exercised by feeding. Egyptian kingship used pastoral\nimagery for exactly that reason. A god who rules by provisioning is holding the right\nobject.\n\n**Not Horus.** The *Heru* element does not make him the great god\n[Horus](horus.md). Egyptian is full of compound names built on *Heru*, and the\nunderworld books in particular are full of minor gods with hawk heads. No source here\nconnects the two, and this entry does not.\n\n**Budge spells him two ways.** *Heru-hequi* in the 1905 Am-Tuat, *Her-hequi* in the\n1904 *Gods* and its index. Same god, same page reference, two books by the same\nauthor. Recorded because it is the fourth such inconsistency this corpus has found in\nhim.",
+    "Iconography": "**Hawk-headed**, holding the **crook** [budge-1905-amtuat]. The only one of the four\nwhose head type is recorded.",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Fifth Hour, p. 222",
+      "attests": "Her-hequi third of the four divine sovereign chiefs"
+    },
+    {
+      "source": "[budge-1905-amtuat]",
+      "locus": "*Book of Am-Tuat* I, fifth circle",
+      "attests": "Heru-hequi, hawk-headed, holding the crook; one of the chiefs \"who provide food in this Circle\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, index",
+      "attests": "Her-hequi, i. 222"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the Fifth Hour of the Book of the Underworld, p. 222. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[budge-1905-amtuat]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Verify the *hequi* / *heqa* connection.** The crook-and-rule reading is the whole content of this entry and rests on the standard value of the root, not on any gloss in the sources.",
+    "Settle the spelling between Budge's two books.",
+    "Establish whether the *Heru* element indicates any relationship to Horus, or is simply the common compound.",
+    "Find the broken Ra address in another Amduat witness.",
+    "**Check whether the group has a collective name in the Egyptian text.** If it does not, the census's use of this god's name for all four should be stated plainly on the group page."
+  ],
+  "art_notes": [
+    "Historical plate: the fifth-hour register from the Book of Am-Tuat.",
+    "New art: the hawk head with the **crook held out, not cradled** — offered rather than gripped. He rules by provisioning, and the object should read as something being extended to someone."
+  ]
+}

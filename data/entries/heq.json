@@ -1,0 +1,72 @@
+{
+  "slug": "heq",
+  "display_name": "Heq",
+  "epithet": "fifth hour, and the seventeenth finger",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Late Period",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Heq (Budge). The name is the root *heqa*, \"to rule\" — the same word as the royal **crook**"
+  ],
+  "domains": [
+    "the fifth hour of the day and of the night; the seventeenth finger-breadth of the royal cubit"
+  ],
+  "cult_centres": [
+    "none — a calendrical and metrological deity"
+  ],
+  "iconography": "none recorded",
+  "related": [
+    "imsety",
+    "armai",
+    "heru-hequi",
+    "osiris"
+  ],
+  "group": "the Hours of the Day and Night",
+  "sections": {
+    "Overview": "Heq is the god of the **fifth hour** — of the day and, identically, of the night.\n\nHe is also the god of the **seventeenth finger-breadth of the royal cubit**\n[budge-1904]. The same deity measures a stretch of time and a stretch of length,\nwhich is the most interesting thing about this group and is set out on the\n[group page](../pages/the-hours-of-the-day-and-night.md).\n\nHis name is *heqa*, \"to rule\" — the root behind the shepherd's crook that Osiris and\nevery pharaoh carries, and behind [Heru-hequi](heru-hequi.md) in the fifth hour of\nthe Tuat.",
+    "Attestation history": "**The twelve.** Budge's list of the gods and goddesses of the hours of the day\n[budge-1904]:\n\n| Hour | God | | Hour | God |\n|---|---|---|---|---|\n| 1 | [Imsety](imsety.md) (Amseth) | | 7 | [Maa-tef-f](maa-tef-f.md) |\n| 2 | [Hapy](hapy.md) (Hap) | | 8 | [Ar-ren-f-tchesef](ar-ren-f-tchesef.md) |\n| 3 | [Duamutef](duamutef.md) (Tua-mat-f) | | 9 | [Hentch-hentch](hentch-hentch.md) |\n| 4 | [Qebehsenuef](qebehsenuef.md) | | 10 | [Qet](qet.md) |\n| 5 | [Heq](heq.md) | | 11 | [An-erta-nef-nebat](an-erta-nef-nebat.md) |\n| 6 | [Armai](armai.md) | | 12 | [Matchet](matchet.md) |\n\n**And the night is the same twelve.** Budge: \"The deities of the hours of the night\nare **the same as those of the hours of the day**, and their names follow each other\nin the order in which they occur as gods of the hours of the day\" [budge-1904].\n\n**The rota.** Budge also prints a table of the gods who watch \"before and behind\nOsiris-Serapis\" through the twelve hours, and it is a **shift rotation**: each god\nstands *behind* Osiris for one hour, then *before* him for the next [budge-1904].\n\nThis god is **behind Osiris in hour 5** and **before Osiris in hour 6**.\n\n**The cubit.** Budge's list of \"the Gods of the Twenty-eight finger-breadths of the\nRoyal Cubit\" gives **17. Heq** [budge-1904]. Four of the twelve hour-gods appear on\nthat list — Heq at 17, [Armai](armai.md) (as Armaua) at 18,\n[Maa-tef-f](maa-tef-f.md) (as Maa-en-tef) at 19, and\n[Ar-ren-f-tchesef](ar-ren-f-tchesef.md) at 20 — **in the same order, consecutively.**",
+    "What the texts say": "**A unit of time and a unit of length, staffed by one god.** The Egyptians divided\nthe day into twelve and the royal cubit into twenty-eight, and assigned a deity to\neach division of each. Heq holds hour 5 and finger 17, and three of his colleagues\nhold fingers 18, 19 and 20 in the same sequence.\n\nMeasurement itself is populated. There is no neutral scale in this system; every\ngraduation has somebody in it.\n\n**Rule, again, in a functional role.** As with [Heru-hequi](heru-hequi.md), the\n*heqa* root turns up attached to a god whose actual job is administrative rather than\nsovereign. Recorded as a pattern, not explained.",
+    "Iconography": "**None recorded.** Budge gives the names in list form without descriptions.",
+    "Cult and practice": "None. These are gods of divisions, not of places.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §V, p. 294",
+      "attests": "Heq as god of the fifth hour of the day"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §VI, p. 294",
+      "attests": "the same twelve serve the hours of the night"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §VII, p. 295",
+      "attests": "Heq behind Osiris in hour 5, before Osiris in hour 6"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, §I, p. 291",
+      "attests": "Heq as the seventeenth finger-breadth of the royal cubit"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XIX \"Miscellaneous Gods\", §V (hours of the day, p. 294), §VI (hours of the night, p. 294) and §VII (the watch before and behind Osiris-Serapis, p. 295). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); these are name-lists and tables, which is transcription rather than interpretation.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Establish the source of Budge's hour-lists.** He prints them as bare tables with no manuscript cited. They are almost certainly Late Period or Graeco-Roman temple material; without a witness the whole group is undated.",
+    "Confirm the *heq* / *heqa* identification; Budge does not gloss the name.",
+    "**Work out why four hour-gods sit consecutively at cubit-fingers 17–20.** That is either a shared source list or a real theological link between the divisions of time and length, and it is the best question this group raises.",
+    "Check whether Heq appears anywhere outside the list literature."
+  ],
+  "art_notes": [
+    "Historical plate: a cubit rod with its divisions marked — the object itself is the best illustration this group can have.",
+    "New art: **hold the slot.** No iconography is recorded for any of the twelve, and inventing twelve faces for a name-list would be the worst kind of filling-in."
+  ]
+}

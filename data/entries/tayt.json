@@ -1,0 +1,51 @@
+{
+  "slug": "tayt",
+  "display_name": "Tayt",
+  "headword": "tꜣyt",
+  "epithet": "the goddess of linen, attested and not described",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "**Tait**, **Tatet**, **Taiti** (Budge's forms)"
+  ],
+  "domains": [
+    "weaving and linen; by association",
+    "the wrappings of the dead"
+  ],
+  "cult_centres": [
+    "none identified in the archived sources"
+  ],
+  "iconography": "not described in the archived sources",
+  "related": [
+    "isis",
+    "hathor",
+    "neith"
+  ],
+  "sections": {
+    "Overview": "This entry is **○ name-only**: the name is attested, and almost nothing else is.\nThat is a real finding rather than an absence of work — it records that the name\nwas searched across every archived source and says exactly what came back.",
+    "What the archive holds": "Three sightings, all list entries, but the earliest is genuinely early.\n\n**Old Kingdom.** Budge's Pyramid Texts god-list gives **Tait (Teta 376)**, and\nseparately **Tatet (Unas 67)** [budge-1904] — which, if they are the same\ngoddess, puts her in the Fifth Dynasty.\n\n**A cult location.** In Budge's survey of the forms a great goddess takes in\ndifferent cities, one item reads: \"with **Tatet or Tait** … in **Busiris**\"\n[budge-1904]. Busiris is an Osirian centre, which fits — linen is what the dead\nare wrapped in, and the goddess of weaving belongs where the god of the wrapped\nbody is.\n\n**Book of the Dead.** Budge's catalogue of gods of the Theban Recension lists\nboth **Taiti** and **Tait** as separate entries [budge-1904], which may be two\nspellings or two beings.\n\nNothing archived describes her, gives her an iconography, or quotes a text about\nher. The domain of weaving is the standard account and is **not** stated in the\narchived sources.\n\n\n> ### The linen context she was missing — 2026-07-30\n>\n> This entry says the weaving attribution \"is the standard account and is **not**\n> stated in the archived sources.\" That is still true of Tayt herself. But the\n> archive does contain **an entire hour of the underworld organised around\n> linen**, and nothing had connected them.\n>\n> The **Ninth Division of the Tuat** has three companies of twelve. Two of them\n> are **seated on weaving looms**; the upper twelve are addressed as \"**O ye who\n> are swathed in your holy swathings, who are arrayed in your garments, whom\n> Horus covered up when he hid his father in the Tuat**\" [budge-1905].\n>\n> *Swathings* is the ordinary word for **mummy bandages**. Horus concealed Osiris\n> by wrapping him, and these gods were covered in the same act.\n>\n> That does not attest Tayt. It does mean the corpus can now say what a linen\n> goddess would have been *for*: not clothmaking as a craft, but **the wrapping\n> of the dead**, which the Tuat treats as an hour's worth of divine work. See\n> C232.\n\n> **See also [the Ninth Division companies](../pages/the-ninth-division-companies.md)** — the lower register of that division has twelve uraei **mounted on weaving looms**, unexplained in the text and possibly relevant to a linen goddess.\n\n> **See also [the Eighth Division](../pages/the-eighth-division.md)** — the loom hour. Every occupant of its ten Circles is seated on a weaving instrument, and knowing their names makes you \"the possessor of swathings upon earth.\"\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians*, as cited above",
+      "attests": "the name, in the loci given"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived."
+  ],
+  "open_threads": [
+    "**The weaving/linen attribution is not sourced here.** It is universal in the modern literature and appears nowhere in the archived material. Either source it or remove it.",
+    "Read **Teta 376** and **Unas 67**, and determine whether *Tait* and *Tatet* are one goddess.",
+    "Establish the Busiris connection from something other than Budge's list.",
+    "Determine whether Tayt is distinct from the **linen itself** — several Egyptian \"deities\" of materials are the material personified, and the distinction matters for how she is presented.",
+    "Check for her in mummy-wrapping and Opening of the Mouth liturgies, which is where a linen goddess should appear if she is functional rather than nominal.",
+    "Searched 2026-07-29 across all 8 archived sources with generated spelling variants; the loci above are everything that returned."
+  ],
+  "art_notes": [
+    "**Hold.** Nothing archived describes this figure. An image would be invention, and the grade exists precisely to mark that line."
+  ]
+}

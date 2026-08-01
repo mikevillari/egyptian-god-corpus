@@ -1,0 +1,52 @@
+{
+  "slug": "ari-en-ab-f",
+  "display_name": "Ari-en-ab-f",
+  "epithet": "a name in Budge's list of the Gods of the Book of the Dead",
+  "grade": "name-only",
+  "status_date": "2026-07-30",
+  "generated": false,
+  "badge": "New Kingdom",
+  "domains": [
+    "not stated — the name survives here only as a list entry"
+  ],
+  "cult_centres": [
+    "none identified"
+  ],
+  "iconography": "not described in these sources",
+  "related": [
+    "osiris",
+    "maat",
+    "hra-f-ha-f",
+    "the Assessors of Maat",
+    "the Epithet Trap",
+    "master index"
+  ],
+  "sections": {
+    "What is attested, and exactly how much": "He is in **Budge's compiled list of the Gods of the Book of the Dead** (*Gods of the\nEgyptians* II, ch. XX), a run of several hundred divine names transcribed in hieroglyphs\nwith no commentary. **That is a real attestation** — Budge assembled the list *from* the Book\nof the Dead, so the name was in a papyrus before it was in his index.\n\n**It is also the whole of it.** No passage in the eighteen archived sources has been located\nin which he does, says or receives anything.\n\nBudge indexes him once — \"Ari-en-ab-f, ii. 325\" — pointing at the name-list itself.",
+    "Why this is ○ name-only and not ⚠ audit": "The distinction matters and the corpus has been sloppy about it before.\n\n**An ⚠ audit entry** is for a name that could not be traced to an acceptable source at all, or\nthat turned out to be a door, a tool, a place or a person — see\n[the Epithet Trap](../pages/the-epithet-trap.md).\n\n**This is different.** The name is in a list of Book of the Dead gods, compiled by an\nEgyptologist from the text. It is a god; what is missing is everything else. **○ name-only is\nexactly the grade for that**, and the entry stays this length until a passage turns up.\n\n> ### One letter from a different god, in the same index\n>\n> Four lines above him Budge indexes **Ari-em-ab-f, i. 419; ii. 325**. That is the\n> **thirty-sixth assessor** of Maat, who has a roster position, a home town and a sin.\n>\n> ***Ari-en-ab-f* and *Ari-em-ab-f* differ by one letter and share an index page.** They may be\n> one name miscopied or two names correctly copied, and **nothing in the archive decides it**.\n> The corpus does not merge them (C336, C379) — but anyone using this entry should know that\n> the far better-attested near-twin exists.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, \"Gods of the Book of the Dead,\" ch. XX",
+      "attests": "**Ari-en-ab-f** among the transcribed names"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*ibid.*, index",
+      "attests": "\"**Ari-en-ab-f**, ii. 325\""
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived. **The name-list is a transcription, which is where Budge is most dependable** — and it carries no context whatsoever."
+  ],
+  "open_threads": [
+    "**Read the indexed pages.** *GotE* ii. 325 — which is the name-list itself, so the index points back at the only attestation. **A numbered page in an archived book is the cheapest work in this corpus**, and it is the only thing that would move this entry.",
+    "**Which chapter of the Book of the Dead?** Budge's list does not say, and the answer would give the name a text.",
+    "**Is he Ari-em-ab-f?** The thirty-sixth assessor, one letter away. **Compare the hieroglyphs**, which Budge prints for both."
+  ],
+  "art_notes": [
+    "Historical plate: none — the source prints hieroglyphs in a column.",
+    "New art: **none.** Nothing is attested about his appearance, and a figure drawn here would illustrate the gap."
+  ]
+}

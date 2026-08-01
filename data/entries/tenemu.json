@@ -1,0 +1,19 @@
+{
+  "slug": "tenemu",
+  "display_name": "Tenemu",
+  "epithet": "see Tenem",
+  "grade": "duplicate",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "related": [
+    "tenem",
+    "provenance audit"
+  ],
+  "sections": {
+    "This is not a separate deity": "`tenem` and `tenemu` are one name. Neither has any support in the archived\nsources under any generated spelling, and both arrived by the same route: an\naggregate list whose only citation was a source this reference does not accept.\nThe audit verdict is recorded once, at **[tenem](tenem.md)**.",
+    "What the doubling tells us": "Worth keeping rather than quietly merging, because it is evidence about the\ncensus source rather than about Egypt.\n\nThe aggregate list carried **the same unsupported name twice**, in two\ntranscriptions, as two entries. That is a specific and diagnosable failure — it\nmeans the list was assembled by accumulating from other lists without\ndeduplicating, which is exactly the process that lets an error propagate and\nthen appear to be corroborated by its own copy.\n\nA name appearing twice in a source is normally weak evidence *for* it. Here it\nis evidence against the source. See finding C137."
+  },
+  "open_threads": [
+    "Check whether other contamination-audit names in `data/provenance-audit.md` are also doubled. If the aggregator duplicated one, it likely duplicated others, and the audit tier may be smaller than it looks."
+  ]
+}

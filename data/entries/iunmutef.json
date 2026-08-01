@@ -1,0 +1,53 @@
+{
+  "slug": "iunmutef",
+  "display_name": "Iunmutef",
+  "headword": "iwn-mwt=f",
+  "epithet": "\"Pillar of his Mother,\" a name the doors stand fast like",
+  "grade": "name-only",
+  "status_date": "2026-07-31",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "census forms **Iunmutef**, **Horus-Iunmutef**, **Her-iunmutef**",
+    "Mercer writes **Inmutef**",
+    "Budge-era **An-mut-f**"
+  ],
+  "domains": [
+    "not stated in these sources — the one attestation uses the name as **a byword for standing fast**"
+  ],
+  "cult_centres": [
+    "not stated"
+  ],
+  "iconography": "not described in these sources",
+  "related": [
+    "an-mut-f",
+    "horus",
+    "isis",
+    "the epithet trap",
+    "master index"
+  ],
+  "sections": {
+    "The attestation": "One formula, spoken twice for the king — Pyr. **§1593a** and **§1603a**, the same spell\nrepeated:\n\n> **1593a.** The doors **stand fast upon thee like Inmutef**; **1593b.** they open not to the\n> West; they open not to the East; **1593c.** they open not to the North; they open not to the\n> South; **1593d.** they open not to those who are in the middle of the land; **1594a.** (but)\n> **they are open to Horus.** [mercer-1952]\n\n**Two hits, one attestation** (C384, C436). And note what kind of occurrence it is: a\n**simile**. The doors are not guarded *by* Inmutef; they stand fast *like* him. The name\nexplains the comparison itself — *iwn* is \"**pillar**,\" the whole name \"Pillar of his Mother,\"\nand doors stand fast the way a pillar does. **The oldest use of this name on the shelf is the\nname working as an image of firmness**, in a spell whose doors then open to **Horus** — the\ngod the census makes Iunmutef an aspect of.",
+    "The two census rows, and what each shelf says": "The census carries this name twice: **`an-mut-f`** (Budge-era spelling) and **`iunmutef`**\n(modern spelling, glossed \"an ancient Egyptian deity and an aspect of Horus\").\n\n- **[an-mut-f](an-mut-f.md)** was audited on Budge's evidence: there, *An-mut-f* is **a\n  priestly title held by living men** — the epithet trap, form 6 (C347). That audit stands;\n  it is what Budge's books attest.\n- **This row** now holds the Old Kingdom evidence: the name in the Pyramid Texts, **a thousand\n  years before Budge's priests**, used as a byword — neither clearly a god nor clearly an\n  office.\n\n**The corpus keeps both findings and rules on neither**, because the honest reading is that the\nname is old, its referent shifted, and this shelf catches it at two moments without the moment\nin between. Whether the priestly office was named after a divine figure, or the \"god\" is a\nritual role divinized, is the standard Iunmutef question — **and a simile plus a job title\ncannot settle it.**\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[mercer-1952]",
+      "locus": "**Pyr. §1593a–1594a**, repeated at **§1603a–1604a**",
+      "attests": "\"**The doors stand fast upon thee like Inmutef**\" — the four quarters shut, open only to **Horus**; the name as a **simile of firmness**"
+    }
+  ],
+  "sources": [
+    "`[mercer-1952]` — Mercer, *The Pyramid Texts in Translation and Commentary* (1952). Public domain by verified non-renewal. **The only source on this shelf that carries the name at all.**"
+  ],
+  "open_threads": [
+    "**What stands between the Old Kingdom simile and the Late Period priests?** The New Kingdom",
+    "**Is the §1593 addressee's firmness his one attribute, or an allusion to a known figure?**",
+    "**Read Mercer's commentary volumes** on §1593 if ever archived; the translation volume alone"
+  ],
+  "art_notes": [
+    "Historical plate: the leopard-skinned Iunmutef priest is common in temple photography — but",
+    "**that is `an-mut-f`'s evidence, not this attestation's.** A plate here would need the PT",
+    "New art: **hold the slot.** A simile has no body. Drawing the familiar priest would decide"
+  ]
+}

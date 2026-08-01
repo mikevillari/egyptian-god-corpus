@@ -1,0 +1,47 @@
+{
+  "slug": "hermes-trismegistus",
+  "display_name": "Hermes Trismegistus",
+  "epithet": "a figure of the books, not of the temples",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "chips": [
+    "searched-not-found"
+  ],
+  "also_known_as": [
+    "Ἑρμῆς ὁ Τρισμέγιστος, \"thrice-greatest Hermes\"",
+    "a syncretism of **Hermes** and **[Thoth](thoth.md)**"
+  ],
+  "domains": [
+    "per the census",
+    "\"a Greco-Egyptian god and legendary author of the Hermetica\""
+  ],
+  "cult_centres": [
+    "**none** — and that is the substantive point"
+  ],
+  "iconography": "none; he is a supposed author rather than a depicted deity",
+  "related": [
+    "thoth",
+    "serapis",
+    "sia"
+  ],
+  "sections": {
+    "Overview": "Hermes Trismegistus belongs in a census of Egyptian deities, but he is a different kind\nof thing from everything around him, and the entry should say so before anything else.\n\nHe is a **literary and philosophical figure of the Roman period** — the fictitious author\ncredited with the *Hermetica*, a body of Greek philosophical and occult writing produced\nin Egypt in the first few centuries AD. He is Hermes fused with [Thoth](thoth.md), both\ngods of writing and of transmission.\n\n**He has no temple, no priesthood, no festival and no cult**, and the archive contains\nnothing on him: the single occurrence of \"Trismegistus\" is in a volume's front matter.",
+    "What was searched, and what was found": "The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*\n(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,\nPetrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.\n\nTerms tried: **Trismegistus** (1 hit, front matter only) and **Hermes** (11 hits, all in Greek-interpretation contexts such as \"Hermes, i. 402, 414\" for Thoth).\n\n**Result: nothing.** This entry records that search rather than leaving the name looking\nmerely unvisited.\n\n**The instructive contrast is [Serapis](serapis.md).** Both are Graeco-Egyptian\nconstructions. But Serapis was assembled by a government, given a temple at Alexandria\nwith a library of 300,000 volumes, a priesthood, and provinces full of worshippers —\nresting on a genuinely ancient Egyptian fusion of Osiris and Apis.\n\nHermes Trismegistus was assembled by **writers**, and lives entirely in books. One was\nbuilt to be worshipped; the other to be read.",
+    "Why this matters": "A stub can mean two different things, and the difference is worth marking. It can mean\n*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not\ncontain this*.\n\nThis is the second kind. The name is real and stands on the census; the evidence for it is\nsimply outside the material this reference has read. **What is needed is named below**, so\nthe next attempt starts from a source rather than from a search that has already failed.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+  },
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**",
+    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Get the *Hermetica*.** The *Corpus Hermeticum* and the *Asclepius* are public domain",
+    "Establish when the Hermes–Thoth identification is first attested in Egypt, as against in",
+    "Determine whether he ever received cult anywhere. The claim here is that he did not, and"
+  ],
+  "art_notes": [
+    "Historical plate: none available.",
+    "New art: **hold the slot.** He was never depicted as a god in Egypt; drawing one would invent the very thing the entry says did not exist."
+  ]
+}

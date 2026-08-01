@@ -1,0 +1,49 @@
+{
+  "slug": "hauron",
+  "display_name": "Hauron",
+  "headword": "ḥwrwn",
+  "epithet": "a Canaanite god in Egypt",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "chips": [
+    "searched-not-found"
+  ],
+  "also_known_as": [
+    "Hauron, Horon, Hawran"
+  ],
+  "domains": [
+    "per the census",
+    "\"a protector and healing god",
+    "originally a Canaanite god\""
+  ],
+  "cult_centres": [
+    "associated with Giza in the New Kingdom"
+  ],
+  "iconography": "not recovered here",
+  "related": [
+    "anat",
+    "resheph",
+    "baal",
+    "horus"
+  ],
+  "sections": {
+    "Overview": "Hauron is a Canaanite god taken into Egypt, and he is **not in any source this reference\nhas read** — including, notably, Budge's chapter on foreign gods.",
+    "What was searched, and what was found": "The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*\n(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,\nPetrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.\n\nTerms tried: **Hauron**, and the whole of Budge vol. II ch. XVIII \"Foreign Gods\" was read directly.\n\n**Result: nothing.** This entry records that search rather than leaving the name looking\nmerely unvisited.\n\n**Recorded so the search is not repeated a third time.** Hauron is absent from the one\nchapter where he would be expected. See [the Foreign Gods](../pages/the-foreign-gods.md).",
+    "Why this matters": "A stub can mean two different things, and the difference is worth marking. It can mean\n*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not\ncontain this*.\n\nThis is the second kind. The name is real and stands on the census; the evidence for it is\nsimply outside the material this reference has read. **What is needed is named below**, so\nthe next attempt starts from a source rather than from a search that has already failed.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+  },
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**",
+    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Budge's Foreign Gods chapter does not contain him**, which was checked twice",
+    "**Get the Giza material.** Hauron's best-known Egyptian association is with the Great",
+    "Establish the date of entry into Egypt and whether he was, like [Anat](anat.md), given"
+  ],
+  "art_notes": [
+    "Historical plate: none available.",
+    "New art: **hold the slot.** Nothing about his Egyptian appearance is recoverable from the archive."
+  ]
+}

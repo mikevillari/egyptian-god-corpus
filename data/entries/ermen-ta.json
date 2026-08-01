@@ -1,0 +1,62 @@
+{
+  "slug": "ermen-ta",
+  "display_name": "Ermen-ta",
+  "epithet": "one of the two in the corridor",
+  "grade": "partial",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "New Kingdom",
+  "chips": [
+    "attested-in-pair"
+  ],
+  "also_known_as": [
+    "Ermen-ta (Budge)"
+  ],
+  "domains": [
+    "guarding the corridor of the ninth division of the Tuat"
+  ],
+  "cult_centres": [
+    "none — a being of the Tuat"
+  ],
+  "iconography": "none recorded in the archived sources",
+  "related": [
+    "anhefta",
+    "ab-ta",
+    "ra"
+  ],
+  "group": "the Aai",
+  "sections": {
+    "Overview": "Ermen-ta guards a corridor.\n\nSpecifically, the corridor of the ninth division of the underworld, behind the\npylon that [Ab-ta](ab-ta.md) guards — and he does it with a partner,\n[Anhefta](anhefta.md). Budge states it in one clause and never returns to him: \"the\nguardians of the corridor are Anhefta and Ermen-ta\" [budge-1904].\n\nThat single clause is the entirety of the attestation. The grade is ◐ partial\nbecause the attestation is real and secure, and because there is nothing else.",
+    "Attestation history": "Budge, on the ninth division: \"The pylon of the Ninth Division or Ninth Hour is\ncalled Aat-shefsheft; the serpent which guards it is Ab-ta; and the guardians of\nthe corridor are **Anhefta, and Ermen-ta**. The wall is guarded by nine gods in\nmummied forms\" [budge-1904].\n\nHe is indexed in the same volume at i. 194 — one page, one mention.\n\n**He is not part of a trio.** The census groups Ab-ta, Anhefta and Ermen-ta as\n\"three guardian deities,\" which flattens what the source actually describes: a\nserpent at the gate, and two beings further in. See [the Aai](../pages/the-aai.md).",
+    "What the texts say": "**The ninth division is staffed in depth.** Read the sentence as a layout and it\ndescribes a fortified entrance: a serpent on the pylon, two guardians in the\ncorridor behind it, and nine mummiform gods along the wall. Twelve beings on one\ngate.\n\n**What this entry cannot tell you.** There is no iconography, no epithet, no\nspeech, no function beyond the post, and no indication of what Ermen-ta looked\nlike or what distinguished him from his partner. The name contains *ta*, \"earth\" or\n\"land,\" as does Ab-ta's — possibly meaningful, possibly not, and untested.\n\nNaming him is the point of him. Egyptian gate-passing works by knowing what the\nguardian is called, and a corridor guardian with no attributes and a recorded name\nis functionally complete for that purpose.",
+    "Iconography": "**None recorded.** Budge names him without describing him.",
+    "Cult and practice": "None.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, ninth division of the Tuat",
+      "attests": "Ermen-ta as one of the two guardians of the corridor, with Anhefta"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, index",
+      "attests": "Ermen-ta, i. 194"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the ninth division of the Tuat (p. 194). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
+    "`[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* / *The Book of Gates* (1905), vol. II, ninth division. Public domain, archived in `sources-texts/`.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Find him in the Book of Gates plates.** Budge's 1905 volumes illustrate the ninth division; if the corridor guardians are drawn there, this entry gains its only iconography.",
+    "Test whether the shared *-ta* element in Ab-ta and Ermen-ta is meaningful.",
+    "Establish whether Ermen-ta and Anhefta are differentiated anywhere, or are a matched pair like so many Egyptian doorkeepers.",
+    "Check the Amduat for a corresponding ninth-hour corridor guardian."
+  ],
+  "art_notes": [
+    "Historical plate: the ninth-division scene, if the corridor figures are identifiable.",
+    "New art: **hold this slot.** No iconography is recorded, and inventing an appearance for a being described only by his post would be exactly the kind of quiet invention the grades exist to prevent."
+  ]
+}

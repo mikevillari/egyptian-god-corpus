@@ -1,0 +1,3618 @@
+{
+  "deities": [
+    {
+      "name": "Aker",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A god of Earth and the horizon",
+      "wikipedia": "Aker (deity)"
+    },
+    {
+      "name": "Amun",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A creator god, Tutelary deity of the city of Thebes, and the preeminent deity in ancient Egypt during the New Kingdom",
+      "wikipedia": "Amun"
+    },
+    {
+      "name": "Anubis",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "The god of funerals, embalming and protector of the dead",
+      "wikipedia": "Anubis"
+    },
+    {
+      "name": "Apis",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A live Bull worshiped as a god at Memphis and seen as a manifestation of Ptah",
+      "wikipedia": "Apis (deity)"
+    },
+    {
+      "name": "Aten",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "Sun disk deity who became the focus of the monolatrous or monotheistic Atenist belief system in the reign of Akhenaten, was also the literal Sun disk",
+      "wikipedia": "Aten"
+    },
+    {
+      "name": "Atum",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A creator god and solar deity, first god of the Ennead",
+      "wikipedia": "Atum"
+    },
+    {
+      "name": "Bennu",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A solar and creator deity, depicted as a Heron",
+      "wikipedia": "Bennu"
+    },
+    {
+      "name": "Bes",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "Apotropaic god, represented as a dwarf, particularly important in protecting children and women in childbirth",
+      "wikipedia": "Bes"
+    },
+    {
+      "name": "Geb",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "An earth god and member of the Ennead",
+      "wikipedia": "Geb"
+    },
+    {
+      "name": "Heru-ur",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "An elder form of Horus",
+      "wikipedia": "Heru-ur"
+    },
+    {
+      "name": "Horus",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A kingship god, usually shown as a Falcon or as a human child, linked with the sky, the Sun, kingship, protection, and healing; often said to be the son of Osiris and Isis",
+      "wikipedia": "Horus"
+    },
+    {
+      "name": "Imhotep",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "Architect and Vizier to Djoser, eventually deified as a healer god",
+      "wikipedia": "Imhotep#Deification"
+    },
+    {
+      "name": "Khepri",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A solar creator god, often treated as the morning aspect of Ra and represented by a scarab beetle",
+      "wikipedia": "Khepri"
+    },
+    {
+      "name": "Khnum",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A Ram god, the Tutelary deity of Elephantine, who was said to control the Nile flood and give life to gods and humans",
+      "wikipedia": "Khnum"
+    },
+    {
+      "name": "Khonsu",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A Moon god, son of Amun and Mut",
+      "wikipedia": "Khonsu"
+    },
+    {
+      "name": "Maahes",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A Lion god, son of Bastet",
+      "wikipedia": "Maahes"
+    },
+    {
+      "name": "Montu",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A god of war and the Sun, worshiped at Thebes",
+      "wikipedia": "Montu"
+    },
+    {
+      "name": "Min",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A god of virility, as well as the cities of Akhmim and Qift and the Eastern Desert beyond them",
+      "wikipedia": "Min (god)"
+    },
+    {
+      "name": "Nefertem",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A god of the lotus blossom from which the sun god rose at the beginning of time. Son of Ptah and Sekhmet",
+      "wikipedia": "Nefertem"
+    },
+    {
+      "name": "Onuris",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A god of war and hunting",
+      "wikipedia": "Onuris"
+    },
+    {
+      "name": "Osiris",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A god of death and resurrection who rules Duat and enlivens vegetation, the sun god, and deceased souls",
+      "wikipedia": "Osiris"
+    },
+    {
+      "name": "Ptah",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A creator deity and god of craftsmen, the Tutelary deity of Memphis",
+      "wikipedia": "Ptah"
+    },
+    {
+      "name": "Ra",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "The foremost Egyptian sun god, involved in creation and the afterlife Mythological ruler of the gods, father of every Egyptian Pharaoh, and the Tutelary deity of Heliopolis",
+      "wikipedia": "Ra"
+    },
+    {
+      "name": "Set",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "An ambivalent god, characterized by violence, chaos, and strength, connected with the desert. Mythological murderer of Osiris and enemy of Horus, but also a supporter of the Pharaoh",
+      "wikipedia": "Set (deity)"
+    },
+    {
+      "name": "Shu",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "Embodiment of wind or air, a member of the Ennead",
+      "wikipedia": "Shu (god)"
+    },
+    {
+      "name": "Sobek",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A Crocodile god, worshiped in the Faiyum and at Kom Ombo",
+      "wikipedia": "Sobek"
+    },
+    {
+      "name": "Thoth",
+      "section": "Major deities",
+      "subsection": "Gods",
+      "description": "A knowledge god, and a god of writing and scribes, and Tutelary deity of Hermopolis",
+      "wikipedia": "Thoth"
+    },
+    {
+      "name": "Amunet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "Female counterpart of Amun and a member of the Ogdoad",
+      "wikipedia": "Amunet"
+    },
+    {
+      "name": "Anput",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "The goddess of funerals, embalming, and protector of the dead, female counterpart to Anubis",
+      "wikipedia": "Anput"
+    },
+    {
+      "name": "Anuket",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A feathered headdress-wearing goddess of Egypt's southern frontier regions, particularly the lower cataracts of the Nile",
+      "wikipedia": "Anuket"
+    },
+    {
+      "name": "Bastet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "Goddess represented as a cat or lioness, tutelary deity of the city of Bubastis, linked with protection from evil",
+      "wikipedia": "Bastet"
+    },
+    {
+      "name": "Bat",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A cow goddess from early in Egyptian history, eventually absorbed by Hathor",
+      "wikipedia": "Bat (goddess)"
+    },
+    {
+      "name": "Hathor",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "One of the most important goddesses, linked with the sky, the Sun, sexuality and motherhood, music and dance, foreign lands and goods, and the afterlife. One of many forms of the Eye of Ra, she is often depicted as a cow",
+      "wikipedia": "Hathor"
+    },
+    {
+      "name": "Heqet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A frog goddess said to protect women in childbirth",
+      "wikipedia": "Heqet"
+    },
+    {
+      "name": "Hesat",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A maternal cow goddess",
+      "wikipedia": "Hesat"
+    },
+    {
+      "name": "Imentet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "An afterlife goddess closely linked with Isis and Hathor",
+      "wikipedia": "Imentet"
+    },
+    {
+      "name": "Isis",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "Wife of Osiris and mother of Horus, linked with funerary rites, motherhood, protection, and magic. She became a deity in Greek and Roman religion",
+      "wikipedia": "Isis"
+    },
+    {
+      "name": "Maat",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who personified truth, justice, and order",
+      "wikipedia": "Maat"
+    },
+    {
+      "name": "Menhit",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A solar lioness goddess who personified the brow of Ra",
+      "wikipedia": "Menhit"
+    },
+    {
+      "name": "Mut",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "Consort of Amun, worshiped at Thebes",
+      "wikipedia": "Mut"
+    },
+    {
+      "name": "Neith",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A creator and hunter goddess, tutelary deity of the city of Sais in Lower Egypt",
+      "wikipedia": "Neith"
+    },
+    {
+      "name": "Nekhbet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A vulture goddess, the tutelary deity of Upper Egypt",
+      "wikipedia": "Nekhbet"
+    },
+    {
+      "name": "Nephthys",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A member of the Ennead; the consort of Set who mourned Osiris alongside Isis",
+      "wikipedia": "Nephthys"
+    },
+    {
+      "name": "Nut",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A sky goddess, a member of the Ennead",
+      "wikipedia": "Nut (goddess)"
+    },
+    {
+      "name": "Pakhet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A lioness goddess mainly worshiped in the area around Beni Hasan",
+      "wikipedia": "Pakhet"
+    },
+    {
+      "name": "Renenutet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "An agricultural goddess",
+      "wikipedia": "Renenutet"
+    },
+    {
+      "name": "Satis",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of Egypt's southern frontier regions",
+      "wikipedia": "Satis (goddess)"
+    },
+    {
+      "name": "Sekhmet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A lioness goddess, both destructive and violent and capable of warding off disease, protector of the Pharaohs who led them in war, the consort of Ptah and one of many forms of the Eye of Ra",
+      "wikipedia": "Sekhmet"
+    },
+    {
+      "name": "Serket",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A scorpion goddess, invoked for healing and protection",
+      "wikipedia": "Serket"
+    },
+    {
+      "name": "Taweret",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "Hippopotamus goddess, protector of women in childbirth",
+      "wikipedia": "Taweret"
+    },
+    {
+      "name": "Tefnut",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A lioness goddess of moisture and a member of the Ennead",
+      "wikipedia": "Tefnut"
+    },
+    {
+      "name": "Wadjet",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A cobra goddess, the tutelary deity of Lower Egypt",
+      "wikipedia": "Wadjet"
+    },
+    {
+      "name": "Wosret",
+      "section": "Major deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of Thebes",
+      "wikipedia": "Wosret"
+    },
+    {
+      "name": "Hapi",
+      "section": "Major deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "Personification of the Nile flood",
+      "wikipedia": "Hapi (Nile god)"
+    },
+    {
+      "name": "Heh and Hauhet",
+      "section": "Major deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "Personifications of infinity and members of the Ogdoad",
+      "wikipedia": "Heh (god)"
+    },
+    {
+      "name": "Kek and Kauket",
+      "section": "Major deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "The god and goddess of Chaos and Darkness, as well as being the concept of primordial darkness",
+      "wikipedia": "Kek (mythology)"
+    },
+    {
+      "name": "Neper and Nepit",
+      "section": "Major deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "A god and goddess of Grain",
+      "wikipedia": "Neper (mythology)"
+    },
+    {
+      "name": "Nun and Naunet",
+      "section": "Major deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "Personifications of the formless, watery disorder from which the world emerged at creation and members of the Ogdoad",
+      "wikipedia": "Nun (mythology)"
+    },
+    {
+      "name": "Tatenen",
+      "section": "Major deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "Personification of the first mound of earth to emerge from chaos in ancient Egyptian creation myths",
+      "wikipedia": "Tatenen"
+    },
+    {
+      "name": "Aa",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A creator god, member of the Shebtiu",
+      "wikipedia": "Aa"
+    },
+    {
+      "name": "Aani",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A protector Ape headed god",
+      "wikipedia": "Aani"
+    },
+    {
+      "name": "Aati",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "One of the Assessors of Maat",
+      "wikipedia": "Aati"
+    },
+    {
+      "name": "Abtu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A fish god that swam in front of Ra's solar barge",
+      "wikipedia": "Abtu"
+    },
+    {
+      "name": "Abu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "An early Egyptian god of Light that was likely worshiped in the city of Elephantine",
+      "wikipedia": "Abu"
+    },
+    {
+      "name": "Aby",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god in Duat",
+      "wikipedia": "Aby"
+    },
+    {
+      "name": "Akhty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A horizon god depicted as a Northern bald ibis",
+      "wikipedia": "Akhty (deity)"
+    },
+    {
+      "name": "Am-heh",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A dangerous Duat god",
+      "wikipedia": "Am-heh"
+    },
+    {
+      "name": "Amenhotep, son of Hapu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A scribe and architect in the court of Amenhotep III, later deified for his wisdom",
+      "wikipedia": "Amenhotep, son of Hapu#Legacy"
+    },
+    {
+      "name": "Amu-Aa",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god who accompanies Osiris during the second hour of the night",
+      "wikipedia": "Amu-Aa"
+    },
+    {
+      "name": "An-a-f",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "One of the Assessors of Maat",
+      "wikipedia": "An-a-f"
+    },
+    {
+      "name": "An-hetep-f",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "One of the Assessors of Maat",
+      "wikipedia": "An-hetep-f"
+    },
+    {
+      "name": "Andjety",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of the ninth nome of Upper Egypt",
+      "wikipedia": "Andjety"
+    },
+    {
+      "name": "Ani",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of festivals",
+      "wikipedia": "Ani"
+    },
+    {
+      "name": "Apedemak",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A warlike Lion god from Nubia who appears in some Egyptian-built temples in Lower Nubia",
+      "wikipedia": "Apedemak"
+    },
+    {
+      "name": "Apesh",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "An evil Turtle god",
+      "wikipedia": "Apesh"
+    },
+    {
+      "name": "Apophis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Serpent deity who personified malevolent chaos and was said to fight Ra in Duat every night",
+      "wikipedia": "Apophis"
+    },
+    {
+      "name": "Aqen",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A deity in Duat",
+      "wikipedia": "Aqen"
+    },
+    {
+      "name": "Arensnuphis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Nubian deity who appears in Egyptian temples in Lower Nubia in the Greco-Roman era",
+      "wikipedia": "Arensnuphis"
+    },
+    {
+      "name": "Ash",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of the Libyan Desert and oases west of Egypt",
+      "wikipedia": "Ash (deity)"
+    },
+    {
+      "name": "Astennu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Baboon god associated with Thoth",
+      "wikipedia": "Astennu"
+    },
+    {
+      "name": "Ba",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of fertility",
+      "wikipedia": "Ba"
+    },
+    {
+      "name": "Baal",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Sky and storm god from Syria and Canaan, worshiped in ancient Egypt during the New Kingdom",
+      "wikipedia": "Baal"
+    },
+    {
+      "name": "Babi",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Baboon god characterized by sexuality and aggression",
+      "wikipedia": "Babi (mythology)"
+    },
+    {
+      "name": "Banebdjedet",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Ram god, Tutelary deity of the city of Mendes",
+      "wikipedia": "Banebdjedet"
+    },
+    {
+      "name": "Ba-Pef",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A little-known Duat deity; Ram-headed god of the eighth hour",
+      "wikipedia": "Ba-Pef"
+    },
+    {
+      "name": "Bata",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Bull god, the brother of Anubis",
+      "wikipedia": "Bata (god)"
+    },
+    {
+      "name": "Buchis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A live Bull god worshiped in the region around Thebes and a manifestation of Montu",
+      "wikipedia": "Buchis"
+    },
+    {
+      "name": "Dedun",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Nubian god, said to provide the Ancient Egyptians with incense and other resources that came from Nubia",
+      "wikipedia": "Dedun"
+    },
+    {
+      "name": "Denwen",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Serpent and dragon god",
+      "wikipedia": "Denwen"
+    },
+    {
+      "name": "Djebuty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Tutelary deity of Edfu",
+      "wikipedia": "Djebuty"
+    },
+    {
+      "name": "Djedefhor",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Son of the Pharaoh Khufu credited with writing an important Wisdom Text who may have been deified after his death, though this is disputed",
+      "wikipedia": "Djedefhor"
+    },
+    {
+      "name": "Djefa",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of abundance",
+      "wikipedia": "Djefa"
+    },
+    {
+      "name": "Dionysus-Osiris",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Greco-Egyptian life-death-rebirth god who was a syncretism from Dionysus and Osiris",
+      "wikipedia": "Dionysus-Osiris"
+    },
+    {
+      "name": "Duamutef",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A son of Horus",
+      "wikipedia": "Duamutef"
+    },
+    {
+      "name": "Dunanwi",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A falcon god worshiped in the Eighteenth Nome of upper Egypt",
+      "wikipedia": "Dunanwi"
+    },
+    {
+      "name": "Duau",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Moon god",
+      "wikipedia": "Duau (god)"
+    },
+    {
+      "name": "Fa",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of destiny",
+      "wikipedia": "Fa"
+    },
+    {
+      "name": "Fetket",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A butler of Ra",
+      "wikipedia": "Fetket"
+    },
+    {
+      "name": "Gengen-Wer",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A celestial Goose god who guarded the celestial egg containing the life force",
+      "wikipedia": "Gengen-Wer"
+    },
+    {
+      "name": "Ha",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of the Libyan Desert and oases west of Egypt",
+      "wikipedia": "Ha (mythology)"
+    },
+    {
+      "name": "Hapi-Wet",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of the Nile in heaven",
+      "wikipedia": "Hapi-Wet"
+    },
+    {
+      "name": "Hapy",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A son of Horus",
+      "wikipedia": "Four sons of Horus"
+    },
+    {
+      "name": "Har-em-akhet",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Sphinx god, form of Horus",
+      "wikipedia": "Har-em-akhet"
+    },
+    {
+      "name": "Harpocrates",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A form of Horus depicted as a child that developed in and was worshiped in Ptolemaic Egypt",
+      "wikipedia": "Harpocrates"
+    },
+    {
+      "name": "Harsomtus",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A child god of Edfu",
+      "wikipedia": "Harsomtus"
+    },
+    {
+      "name": "Hauron",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A protector and healing god, originally a Canaanite god",
+      "wikipedia": "Hauron"
+    },
+    {
+      "name": "Heka",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of magic",
+      "wikipedia": "Heka (god)"
+    },
+    {
+      "name": "Hemen",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Falcon god",
+      "wikipedia": "Hemen"
+    },
+    {
+      "name": "Heneb",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of grain",
+      "wikipedia": "Heneb"
+    },
+    {
+      "name": "Henkhisesui",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of the east winds",
+      "wikipedia": "Henkhisesui"
+    },
+    {
+      "name": "Heqaib",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Nomarch of the first nome of Upper Egypt, deified after his death because of his military skill",
+      "wikipedia": "Heqaib#Legacy"
+    },
+    {
+      "name": "Hermanubis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Greco-Egyptian god who was a syncretism from Hermes and Anubis",
+      "wikipedia": "Hermanubis"
+    },
+    {
+      "name": "Hermes Trismegistus",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Greco-Egyptian god and legendary author of the Hermetica who was a syncretism from Hermes and Thoth",
+      "wikipedia": "Hermes Trismegistus"
+    },
+    {
+      "name": "Heru-Khu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god in the fifth division of Duat",
+      "wikipedia": "Heru-Khu"
+    },
+    {
+      "name": "Hery-Maat",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A funerary deity depicted as a seated naked man",
+      "wikipedia": "Hery-Maat"
+    },
+    {
+      "name": "Hery-sha-duat",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Duat god in charge of the fields of Duat",
+      "wikipedia": "Hery-sha-duat"
+    },
+    {
+      "name": "Heryshaf",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Ram god worshiped at Herakleopolis Magna",
+      "wikipedia": "Heryshaf"
+    },
+    {
+      "name": "Hez-Ur",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A little-known Baboon god",
+      "wikipedia": "Hez-Ur"
+    },
+    {
+      "name": "Hraf-haf",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A ferryman for the dead and one of the Assessors of Maat",
+      "wikipedia": "Hraf-haf"
+    },
+    {
+      "name": "Hu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of the authority of the spoken word",
+      "wikipedia": "Hu (mythology)"
+    },
+    {
+      "name": "Hutchai",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "The god of the west winds",
+      "wikipedia": "Hutchai"
+    },
+    {
+      "name": "Iah",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Moon god",
+      "wikipedia": "Iah"
+    },
+    {
+      "name": "Igai",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of oases and Egypt's Western Desert",
+      "wikipedia": "Igai (deity)"
+    },
+    {
+      "name": "Ihy",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A child deity born to Horus and Hathor, representing the music and joy produced by the sistrum",
+      "wikipedia": "Ihy"
+    },
+    {
+      "name": "Imsety",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A son of Horus",
+      "wikipedia": "Imsety"
+    },
+    {
+      "name": "Irer",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of sight",
+      "wikipedia": "Irer"
+    },
+    {
+      "name": "Iunmutef",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A form of Horus depicted as a priest with a Leopard skin over the torso",
+      "wikipedia": "Iunmutef"
+    },
+    {
+      "name": "Izi",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Nomarch of the second nome of Upper Egypt who may have been deified after his death",
+      "wikipedia": "Izi (nomarch)"
+    },
+    {
+      "name": "Jupiter Ammon",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Roman-influenced god who was syncretism from Jupiter and Amun worshiped at the Siwa Oasis in Egypt",
+      "wikipedia": "Jupiter Ammon"
+    },
+    {
+      "name": "Kagemni I",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Vizier credited with writing an important Wisdom Text who may have been deified after his death",
+      "wikipedia": "Kagemni I"
+    },
+    {
+      "name": "Kemwer",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A bull god",
+      "wikipedia": "Kemwer"
+    },
+    {
+      "name": "Khenti-Amentiu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A necropolis deity",
+      "wikipedia": "Khenti-Amentiu"
+    },
+    {
+      "name": "Khenti-kheti",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Crocodile or Falcon god worshiped at Athribis",
+      "wikipedia": "Khenti-kheti"
+    },
+    {
+      "name": "Kherty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Duat god, usually depicted as a ram",
+      "wikipedia": "Kherty"
+    },
+    {
+      "name": "Khesfu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god who carries a spear in the tenth division of Duat",
+      "wikipedia": "Khesfu"
+    },
+    {
+      "name": "Kneph",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Ram creator god",
+      "wikipedia": "Kneph"
+    },
+    {
+      "name": "Kolanthes",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A child god, son of Min, and Repyt",
+      "wikipedia": "Kolanthes"
+    },
+    {
+      "name": "Kothar-wa-Khasis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Ugaritic god rarely mentioned in Egyptian literature",
+      "wikipedia": "Kothar-wa-Khasis"
+    },
+    {
+      "name": "Maga",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Crocodile god",
+      "wikipedia": "Maga"
+    },
+    {
+      "name": "Mandulis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Lower Nubian Sun deity who appeared in some Egyptian temples",
+      "wikipedia": "Mandulis"
+    },
+    {
+      "name": "Mau",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A cat god and form of Ra",
+      "wikipedia": "Mau"
+    },
+    {
+      "name": "Medjed",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god from the Book of the Dead",
+      "wikipedia": "Medjed"
+    },
+    {
+      "name": "Mehen",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Serpent god who protects the barque of Ra as it travels through Duat",
+      "wikipedia": "Mehen"
+    },
+    {
+      "name": "Mnevis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A live Bull god worshiped at Heliopolis as a manifestation of Ra",
+      "wikipedia": "Mnevis"
+    },
+    {
+      "name": "Nebnerou",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A lion-headed deity with knives",
+      "wikipedia": "Nebnerou"
+    },
+    {
+      "name": "Nefer Hor",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A son of Thoth and form of Horus",
+      "wikipedia": "Nefer Hor"
+    },
+    {
+      "name": "Neferhotep",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A son of Hathor worshiped in Hu",
+      "wikipedia": "Neferhotep"
+    },
+    {
+      "name": "Nehebkau",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A protective serpent god",
+      "wikipedia": "Nehebkau"
+    },
+    {
+      "name": "Nekheny",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A predynastic Falcon god",
+      "wikipedia": "Nekheny"
+    },
+    {
+      "name": "Nemty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Falcon god, worshiped in Middle Egypt, who appears in myth as a ferryman for greater gods",
+      "wikipedia": "Nemty"
+    },
+    {
+      "name": "Panebtawy",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A child god, son of Heru-ur",
+      "wikipedia": "Panebtawy"
+    },
+    {
+      "name": "Pataikos",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A dwarf protector god",
+      "wikipedia": "Ptah-Patek"
+    },
+    {
+      "name": "Petbe",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of revenge",
+      "wikipedia": "Petbe"
+    },
+    {
+      "name": "Peteese",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Brother of Pihor who drowned in the Nile, later deified",
+      "wikipedia": "Peteese"
+    },
+    {
+      "name": "Pihor",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Brother of Peteese who drowned in the Nile, later deified",
+      "wikipedia": "Pihor"
+    },
+    {
+      "name": "Ptahhotep",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Vizier credited with writing an important Wisdom Text who may have been deified after his death though this is disputed",
+      "wikipedia": "Ptahhotep"
+    },
+    {
+      "name": "Qebehsenuef",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A son of Horus",
+      "wikipedia": "Qebehsenuef"
+    },
+    {
+      "name": "Qebui",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of the north winds",
+      "wikipedia": "Qebui"
+    },
+    {
+      "name": "Ra-Horakhty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A form of Ra in which he is joined with Horus",
+      "wikipedia": "Ra-Horakhty"
+    },
+    {
+      "name": "Rekhyt",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Sun god associated with lapwings that originated as a name for a people",
+      "wikipedia": "Rekhyt#Deity"
+    },
+    {
+      "name": "Rem",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Fish god and the personification of Ra's tears",
+      "wikipedia": "Rem (mythology)"
+    },
+    {
+      "name": "Resheph",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Syrian war god adopted into Ancient Egyptian religion in the New Kingdom, depicted with beard and the crown of Upper Egypt",
+      "wikipedia": "Resheph"
+    },
+    {
+      "name": "Ruty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god depicted as a pair of Lions who represents the horizon and guard Ra's solar barge",
+      "wikipedia": "Ruty"
+    },
+    {
+      "name": "Sah",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of the constellation Orion",
+      "wikipedia": "Sah (god)"
+    },
+    {
+      "name": "Sahekek",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god that was blamed for causing headaches",
+      "wikipedia": "Sahekek"
+    },
+    {
+      "name": "Sebeg",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of the planet Mercury",
+      "wikipedia": "Sebeg"
+    },
+    {
+      "name": "Sebiumeker",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Guardian god of procreation and fertility, he was a major god in Meroe, Nubia",
+      "wikipedia": "Sebiumeker"
+    },
+    {
+      "name": "Sed",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Jackal deity who protected kingship",
+      "wikipedia": "Sed"
+    },
+    {
+      "name": "Sedjem",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of hearing",
+      "wikipedia": "Sedjem"
+    },
+    {
+      "name": "Sekhemus",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god in the fourth hour of Duat",
+      "wikipedia": "Sekhemus"
+    },
+    {
+      "name": "Sepa",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A centipede god who protected people from snake bites",
+      "wikipedia": "Sepa (god)"
+    },
+    {
+      "name": "Sepes",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god who lived in a tree",
+      "wikipedia": "Sepes"
+    },
+    {
+      "name": "Septu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A bearded, plume-wearing god",
+      "wikipedia": "Septu"
+    },
+    {
+      "name": "Serapis",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Greco-Egyptian god from the Ptolemaic Period who fused traits of Osiris and Apis with those of several Greek gods husband of Isis who, like her, was adopted into Greek and Roman religion outside Egypt",
+      "wikipedia": "Serapis"
+    },
+    {
+      "name": "Seta-Ta",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A mummified god in the fourth division of Duat",
+      "wikipedia": "Seta-Ta"
+    },
+    {
+      "name": "Setcheh",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A serpent demon",
+      "wikipedia": "Setcheh"
+    },
+    {
+      "name": "Setem",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of healing",
+      "wikipedia": "Setem"
+    },
+    {
+      "name": "Shed",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god believed to save people from danger and misfortune",
+      "wikipedia": "Shed (deity)"
+    },
+    {
+      "name": "Shemanefer",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A crocodile God worshiped at Esna",
+      "wikipedia": "Shemanefer"
+    },
+    {
+      "name": "Shehbui",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of the south winds",
+      "wikipedia": "Shehbui"
+    },
+    {
+      "name": "Shepsy",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Local sun god in Hermopolis",
+      "wikipedia": "Shepsy"
+    },
+    {
+      "name": "Shezmu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of wine, blood, and oil presses who also slaughters condemned souls",
+      "wikipedia": "Shezmu"
+    },
+    {
+      "name": "Sia",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of perception",
+      "wikipedia": "Sia (god)"
+    },
+    {
+      "name": "Sokar",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "God of the Memphite Necropolis and of the afterlife in general",
+      "wikipedia": "Sokar"
+    },
+    {
+      "name": "Sopdu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A god of the sky and of Egypt's eastern border regions",
+      "wikipedia": "Sopdu"
+    },
+    {
+      "name": "Teka-her",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A serpent god in the fourth hour of Duat",
+      "wikipedia": "Teka-her"
+    },
+    {
+      "name": "Tenem",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A creator god, husband of Tenemu",
+      "wikipedia": "Tenem"
+    },
+    {
+      "name": "Tutu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "An apotropaic god from the Greco-Roman era",
+      "wikipedia": "Tutu (Egyptian god)"
+    },
+    {
+      "name": "Wai",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A creator god, member of the Shebtiu",
+      "wikipedia": "Wai"
+    },
+    {
+      "name": "Wadj-wer",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "Personification of the Mediterranean Sea or lakes of the Nile Delta",
+      "wikipedia": "Wadj-wer"
+    },
+    {
+      "name": "Weneg",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A plant god and son of Ra who maintains cosmic order",
+      "wikipedia": "Weneg (deity)"
+    },
+    {
+      "name": "Wenenu",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A protector god",
+      "wikipedia": "Wenenu"
+    },
+    {
+      "name": "Wenty",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A crocodile god",
+      "wikipedia": "Wenty"
+    },
+    {
+      "name": "Wepwawet",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A jackal god, the tutelary deity of Asyut, connected with warfare and the afterlife",
+      "wikipedia": "Wepwawet"
+    },
+    {
+      "name": "Yam",
+      "section": "Minor deities",
+      "subsection": "Gods",
+      "description": "A Syrian god of the sea who appears in some Ancient Egyptian literature",
+      "wikipedia": "Yam (god)"
+    },
+    {
+      "name": "Abaset",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A hedgehog goddess",
+      "wikipedia": "Abaset"
+    },
+    {
+      "name": "Ahmose-Nefertari",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "The mother of Amenhotep I, deified",
+      "wikipedia": "Ahmose-Nefertari#Death and deification"
+    },
+    {
+      "name": "Ahti",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A malevolent hippopotamus goddess",
+      "wikipedia": "Ahti"
+    },
+    {
+      "name": "Amathaunta",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "An ocean goddess",
+      "wikipedia": "Amathaunta"
+    },
+    {
+      "name": "Amesemi",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A Nubian moon goddess",
+      "wikipedia": "Amesemi"
+    },
+    {
+      "name": "Ammit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess who devoured condemned souls",
+      "wikipedia": "Ammit"
+    },
+    {
+      "name": "Amn",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who welcomed souls of the dead in Duat",
+      "wikipedia": "Amn"
+    },
+    {
+      "name": "Anat",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A war and fertility goddess, originally from Syria, who entered ancient Egyptian religion in the Middle Kingdom A daughter of Re, thus, in Egypt, a sister of Astarte",
+      "wikipedia": "Anat"
+    },
+    {
+      "name": "Anet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A fish goddess that swam in front of Ra's solar barge",
+      "wikipedia": "Anet"
+    },
+    {
+      "name": "Anhefta",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A protective spirit who guards one end of the ninth division of Duat",
+      "wikipedia": "Anhefta"
+    },
+    {
+      "name": "Anit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Wife of Andjety",
+      "wikipedia": "Anit"
+    },
+    {
+      "name": "Anuke",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A war goddess",
+      "wikipedia": "Anuke"
+    },
+    {
+      "name": "Aperet-Isis",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "One of the wives of Min",
+      "wikipedia": "Aperet-Isis"
+    },
+    {
+      "name": "Astarte",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A warrior goddess from Syria and Canaan who entered ancient Egyptian religion in the New Kingdom",
+      "wikipedia": "Astarte"
+    },
+    {
+      "name": "Ay",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who embodies the raging aspect of the returning goddess",
+      "wikipedia": "Ay"
+    },
+    {
+      "name": "Baalat Gebal",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A Canaanite goddess, tutelary deity of the city of Byblos, adopted into ancient Egyptian religion",
+      "wikipedia": "Baalat Gebal"
+    },
+    {
+      "name": "Bairthy",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A water goddess",
+      "wikipedia": "Bairthy"
+    },
+    {
+      "name": "Beset",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Guardian of women in childbirth and infants who appeared during the Middle Kingdom, the female counterpart and possibly the mother of Bes",
+      "wikipedia": "Beset"
+    },
+    {
+      "name": "Besna",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of home security",
+      "wikipedia": "Besna"
+    },
+    {
+      "name": "Esna",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A divine perch",
+      "wikipedia": "Esna"
+    },
+    {
+      "name": "Hatmehit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Fish goddess worshiped at Mendes",
+      "wikipedia": "Hatmehit"
+    },
+    {
+      "name": "Hedetet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A scorpion goddess",
+      "wikipedia": "Hedetet"
+    },
+    {
+      "name": "Heptet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A knife-holding goddess of death",
+      "wikipedia": "Heptet"
+    },
+    {
+      "name": "Henet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A pelican goddess",
+      "wikipedia": "Henet"
+    },
+    {
+      "name": "Heret-Kau",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A protector goddess who protected the souls of the dead in the afterlife",
+      "wikipedia": "Heret-Kau"
+    },
+    {
+      "name": "Hert-ketit-s",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A lioness-headed goddess in the eleventh division of Duat",
+      "wikipedia": "Hert-ketit-s"
+    },
+    {
+      "name": "Hert-Nemmat-Set",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in the eleventh division of Duat who punishes the damned",
+      "wikipedia": "Hert-Nemmat-Set"
+    },
+    {
+      "name": "Hert-sefu-s",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in the eleventh division of Duat",
+      "wikipedia": "Hert-sefu-s"
+    },
+    {
+      "name": "Heru-pa-kaut",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A mother goddess with a fish on her head",
+      "wikipedia": "Heru-pa-kaut"
+    },
+    {
+      "name": "Heset",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of food and drink",
+      "wikipedia": "Heset"
+    },
+    {
+      "name": "Hetepes-Sekhus",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A personification of the eye of Ra, also a cobra goddess",
+      "wikipedia": "Hetepes-Sekhus"
+    },
+    {
+      "name": "Iabet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of fertility and rebirth",
+      "wikipedia": "Iabet"
+    },
+    {
+      "name": "Iaret",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess that represented the Uraeus",
+      "wikipedia": "Iaret"
+    },
+    {
+      "name": "Iat",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of milk and nursing",
+      "wikipedia": "Iat"
+    },
+    {
+      "name": "Ipy",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A mother goddess depicted as a hippopotamus",
+      "wikipedia": "Ipy (goddess)"
+    },
+    {
+      "name": "Ishtar",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "The East Semitic version of Astarte, occasionally mentioned in ancient Egyptian literature",
+      "wikipedia": "Ishtar"
+    },
+    {
+      "name": "Iunit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A wife of Montu",
+      "wikipedia": "Iunit"
+    },
+    {
+      "name": "Iusaaset",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A female counterpart to Atum; a goddess worshiped at Heliopolis",
+      "wikipedia": "Iusaaset"
+    },
+    {
+      "name": "Iw",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A creation goddess",
+      "wikipedia": "Iw"
+    },
+    {
+      "name": "Kebechet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Daughter of Anubis, goddess of freshness, she helps him in mummifying dead bodies",
+      "wikipedia": "Kebechet"
+    },
+    {
+      "name": "Ken",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of love",
+      "wikipedia": "Ken"
+    },
+    {
+      "name": "Khefthernebes",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A funerary deity",
+      "wikipedia": "Khefthernebes"
+    },
+    {
+      "name": "Khensit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess from the twentieth nome of Lower Egypt",
+      "wikipedia": "Khensit"
+    },
+    {
+      "name": "Khereduankh",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Divine mother of Imhotep",
+      "wikipedia": "Khereduankh"
+    },
+    {
+      "name": "Mafdet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A predatory goddess said to destroy dangerous creatures",
+      "wikipedia": "Mafdet"
+    },
+    {
+      "name": "Matit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A funerary cat goddess who had a cult center at Thinis",
+      "wikipedia": "Matit"
+    },
+    {
+      "name": "Mehet-Weret",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A celestial cow goddess",
+      "wikipedia": "Mehet-Weret"
+    },
+    {
+      "name": "Mehit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A warrior lioness goddess originally from Nubia worshiped at Abydos, consort of Onuris",
+      "wikipedia": "Mehit"
+    },
+    {
+      "name": "Meretseger",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A cobra goddess who oversaw the Theban Necropolis",
+      "wikipedia": "Meretseger"
+    },
+    {
+      "name": "Meret",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "The goddess of music who established cosmic order",
+      "wikipedia": "Meret"
+    },
+    {
+      "name": "Meskhenet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who presided over childbirth",
+      "wikipedia": "Meskhenet"
+    },
+    {
+      "name": "Nakith",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Nakith"
+    },
+    {
+      "name": "Nebethetepet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A female counterpart to Atum",
+      "wikipedia": "Nebethetepet"
+    },
+    {
+      "name": "Nebtuwi",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A fertility goddess",
+      "wikipedia": "Nebtuwi"
+    },
+    {
+      "name": "Nehbet-Anet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who is raped by Geb in the Tebtunis manual",
+      "wikipedia": "Nehbet-Anet"
+    },
+    {
+      "name": "Nehmetawy",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess, the consort of Nehebkau or Thoth",
+      "wikipedia": "Nehmetawy"
+    },
+    {
+      "name": "Pelican",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of the dead",
+      "wikipedia": "Pelican"
+    },
+    {
+      "name": "Perit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Perit (goddess)"
+    },
+    {
+      "name": "Pesi",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Pesi"
+    },
+    {
+      "name": "Qerhet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of the eighth nome of Lower Egypt",
+      "wikipedia": "Qerhet"
+    },
+    {
+      "name": "Qed-her",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Gate goddess in Duat",
+      "wikipedia": "Qed-her"
+    },
+    {
+      "name": "Qetesh",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of sexuality and sacred ecstasy from Syria and Canaan, adopted into ancient Egyptian religion in the New Kingdom",
+      "wikipedia": "Qetesh"
+    },
+    {
+      "name": "Raet-Tawy",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A female counterpart to Ra",
+      "wikipedia": "Raet-Tawy"
+    },
+    {
+      "name": "Rekhit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Rekhit"
+    },
+    {
+      "name": "Renpet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess who personified the year",
+      "wikipedia": "Renpet"
+    },
+    {
+      "name": "Renpetneferet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Divine wife of Imhotep",
+      "wikipedia": "Renpetneferet"
+    },
+    {
+      "name": "Repyt",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A wife of Min",
+      "wikipedia": "Repyt"
+    },
+    {
+      "name": "Reret",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A protector hippopotamus goddess",
+      "wikipedia": "Reret"
+    },
+    {
+      "name": "Sait",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Sait"
+    },
+    {
+      "name": "Sehith",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Sehith"
+    },
+    {
+      "name": "Sekhat-Hor",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A cow goddess",
+      "wikipedia": "Sekhat-Hor"
+    },
+    {
+      "name": "Sekhet-Metu",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Sekhet-Metu"
+    },
+    {
+      "name": "Seret",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A lioness goddess possibly originally from Libya",
+      "wikipedia": "Seret"
+    },
+    {
+      "name": "Sesenet-Khu",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Sesenet-Khu"
+    },
+    {
+      "name": "Seshat",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of writing and record-keeping, depicted as a scribe",
+      "wikipedia": "Seshat"
+    },
+    {
+      "name": "Shemat-Khu",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Shemat-Khu"
+    },
+    {
+      "name": "Shentayet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A protective goddess, possibly of widows",
+      "wikipedia": "Shentayet"
+    },
+    {
+      "name": "Shenty",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A cow goddess",
+      "wikipedia": "Shenty"
+    },
+    {
+      "name": "Shepet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A hippopotamus Goddess",
+      "wikipedia": "Shepet"
+    },
+    {
+      "name": "Shesmetet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A lioness goddess",
+      "wikipedia": "Shesmetet"
+    },
+    {
+      "name": "Sopdet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Personification of the star Sirius, mother of Sopdu",
+      "wikipedia": "Sopdet"
+    },
+    {
+      "name": "Swenet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess related to Aswan",
+      "wikipedia": "Swenet"
+    },
+    {
+      "name": "Ta-Bitjet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A scorpion goddess",
+      "wikipedia": "Ta-Bitjet"
+    },
+    {
+      "name": "Tafner",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A vulture headdress-wearing goddess",
+      "wikipedia": "Tafner"
+    },
+    {
+      "name": "Tasenetnofret",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A wife of Heru-ur",
+      "wikipedia": "Tasenetnofret"
+    },
+    {
+      "name": "Tayt",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of weaving",
+      "wikipedia": "Tayt"
+    },
+    {
+      "name": "Temet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A female counterpart to Atum",
+      "wikipedia": "Temet"
+    },
+    {
+      "name": "Temtith",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Temtith"
+    },
+    {
+      "name": "Tenemu",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A creator goddess, wife of Tenem",
+      "wikipedia": "Tenemu"
+    },
+    {
+      "name": "Tetrads",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of completeness",
+      "wikipedia": "Tetrads"
+    },
+    {
+      "name": "Tjenenyet",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of brewing and protection",
+      "wikipedia": "Tjenenyet"
+    },
+    {
+      "name": "Themath",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Themath"
+    },
+    {
+      "name": "Thermuthis",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of fate, fertility, and harvest",
+      "wikipedia": "Thermuthis"
+    },
+    {
+      "name": "Thmei",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of truth",
+      "wikipedia": "Thmei"
+    },
+    {
+      "name": "Unut",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess represented as a serpent or a hare, worshiped in the region of Hermopolis",
+      "wikipedia": "Unut"
+    },
+    {
+      "name": "Usit",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Usit"
+    },
+    {
+      "name": "Wepset",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A protector serpent goddess",
+      "wikipedia": "Wepset"
+    },
+    {
+      "name": "Werethekau",
+      "section": "Minor deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who protected the Pharaoh",
+      "wikipedia": "Werethekau"
+    },
+    {
+      "name": "Gereh and Gerehet",
+      "section": "Minor deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "The god and goddess of Night, sometimes replaced Amun and Amunet in the Ogdoad",
+      "wikipedia": "Gereh and Gerehet"
+    },
+    {
+      "name": "Hedjhotep",
+      "section": "Minor deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "God of fabrics and clothing",
+      "wikipedia": "Hedjhotep"
+    },
+    {
+      "name": "Nia and Niat",
+      "section": "Minor deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "The god and goddess of the void, sometimes replaced Amun and Amunet in the Ogdoad",
+      "wikipedia": "Nia and Niat"
+    },
+    {
+      "name": "Shai",
+      "section": "Minor deities",
+      "subsection": "Male and Female forms or Hermaphroditic",
+      "description": "Personification of fate",
+      "wikipedia": "Shai"
+    },
+    {
+      "name": "Aakhu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Ram headed god",
+      "wikipedia": "Aakhu"
+    },
+    {
+      "name": "Aakhu-hetch-t",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the dead",
+      "wikipedia": "Aakhu-hetch-t"
+    },
+    {
+      "name": "Aakhu-ra",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A singing god of dawn",
+      "wikipedia": "Aakhu-ra"
+    },
+    {
+      "name": "Aakhu-sa-ta-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A warrior god",
+      "wikipedia": "Aakhu-sa-ta-f"
+    },
+    {
+      "name": "Aakhui",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god with two lotus scepters",
+      "wikipedia": "Aakhui"
+    },
+    {
+      "name": "Ami-beq",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the dead",
+      "wikipedia": "Ami-beq"
+    },
+    {
+      "name": "Ami-haf",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god who has a harpoon",
+      "wikipedia": "Ami-haf"
+    },
+    {
+      "name": "Ami-He-t-Serqet-Ka-hetep-t",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ami-He-t-Serqet-Ka-hetep-t"
+    },
+    {
+      "name": "Ami-kar",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A singing Ape god",
+      "wikipedia": "Ami-kar"
+    },
+    {
+      "name": "Ami-kehau",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ami-kehau"
+    },
+    {
+      "name": "Ami-naut-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Serpent god",
+      "wikipedia": "Ami-naut-f"
+    },
+    {
+      "name": "Ami-neht-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ami-neht-f"
+    },
+    {
+      "name": "Ami-neter",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A singing god",
+      "wikipedia": "Ami-neter"
+    },
+    {
+      "name": "Ami-Nu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A sky god",
+      "wikipedia": "Ami-Nu"
+    },
+    {
+      "name": "Ami-Pe",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Lion god",
+      "wikipedia": "Ami-Pe"
+    },
+    {
+      "name": "Ami-ret",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ami-ret"
+    },
+    {
+      "name": "Ami-sehseh",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ami-sehseh"
+    },
+    {
+      "name": "Ami-sekhet-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of his domain",
+      "wikipedia": "Ami-sekhet-f"
+    },
+    {
+      "name": "Ami-sepa-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ami-sepa-f"
+    },
+    {
+      "name": "Ami-suht-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the ninth Aat",
+      "wikipedia": "Ami-suht-f"
+    },
+    {
+      "name": "Ami-ta",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Serpent god",
+      "wikipedia": "Ami-ta"
+    },
+    {
+      "name": "Ami-ut",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the ninth day of the month",
+      "wikipedia": "Ami-ut"
+    },
+    {
+      "name": "An-mut-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "An-mut-f"
+    },
+    {
+      "name": "An-tcher-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "An-tcher-f"
+    },
+    {
+      "name": "Anmut-fabesh",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A star god",
+      "wikipedia": "Anmut-fabesh"
+    },
+    {
+      "name": "Antywy",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the tenth nome of Upper Egypt god of the sixth hour of night",
+      "wikipedia": "Antywy"
+    },
+    {
+      "name": "Ari",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "The creative god",
+      "wikipedia": "Ari"
+    },
+    {
+      "name": "Ari-em-aua",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the sixth hour of night",
+      "wikipedia": "Ari-em-aua"
+    },
+    {
+      "name": "Ari-en-ab-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A blue eyed god",
+      "wikipedia": "Ari-en-ab-f"
+    },
+    {
+      "name": "Ari-hetch-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A light god",
+      "wikipedia": "Ari-hetch-f"
+    },
+    {
+      "name": "Ari-ren-f-tehesef",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the tenth day of the month",
+      "wikipedia": "Ari-ren-f-tehesef"
+    },
+    {
+      "name": "Ari-tchet-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the ninth day of the month",
+      "wikipedia": "Ari-tchet-f"
+    },
+    {
+      "name": "Ari-Amen",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ari-Amen"
+    },
+    {
+      "name": "Athpi",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of dawn",
+      "wikipedia": "Athpi"
+    },
+    {
+      "name": "Baty",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Mummified Ram god",
+      "wikipedia": "Baty"
+    },
+    {
+      "name": "Ba-aakhu-ha-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Ram headed god",
+      "wikipedia": "Ba-aakhu-ha-f"
+    },
+    {
+      "name": "Ba-em-uar-ur",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ba-em-uar-ur"
+    },
+    {
+      "name": "Ba-Ra",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ba-Ra"
+    },
+    {
+      "name": "Ba-ta",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "An Ape god",
+      "wikipedia": "Ba-ta"
+    },
+    {
+      "name": "Ba-tau",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god worshiped at Cynopolis",
+      "wikipedia": "Ba-tau"
+    },
+    {
+      "name": "Ba-utcha-hau-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Ram-headed god",
+      "wikipedia": "Ba-utcha-hau-f"
+    },
+    {
+      "name": "Dua",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Dua"
+    },
+    {
+      "name": "Heb",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Heb"
+    },
+    {
+      "name": "Hun-sahu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Hun-sahu"
+    },
+    {
+      "name": "Iaaw",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "Father of Ha",
+      "wikipedia": "Iaaw"
+    },
+    {
+      "name": "Khenti-en-Sa-t",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A star god",
+      "wikipedia": "Khenti-en-Sa-t"
+    },
+    {
+      "name": "Khenti-heh-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A knife-eyed god who guarded the tomb of Osiris",
+      "wikipedia": "Khenti-heh-f"
+    },
+    {
+      "name": "Khenti-henthau",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Khenti-henthau"
+    },
+    {
+      "name": "Khenti-Het Anes",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Khenti-Het Anes"
+    },
+    {
+      "name": "Khenti-kha-t-anes",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A knife-eyed god who guarded Osiris",
+      "wikipedia": "Khenti-kha-t-anes"
+    },
+    {
+      "name": "Khenti-Khas",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god who protected noses of the dead",
+      "wikipedia": "Khenti-Khas"
+    },
+    {
+      "name": "Khenti-qerer",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Khenti-qerer"
+    },
+    {
+      "name": "Kis",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god worshiped at Cusae",
+      "wikipedia": "Kis"
+    },
+    {
+      "name": "Maa-ab-khenti-ah-t-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Maa-ab-khenti-ah-t-f"
+    },
+    {
+      "name": "Maa-atht-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the fourteenth Aat",
+      "wikipedia": "Maa-atht-f"
+    },
+    {
+      "name": "Maa-en-Ra",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "An Ape doorkeeper god",
+      "wikipedia": "Maa-en-Ra"
+    },
+    {
+      "name": "Maa-f-ur",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Maa-f-ur"
+    },
+    {
+      "name": "Maa-ha-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A ferry god",
+      "wikipedia": "Maa-ha-f"
+    },
+    {
+      "name": "Maa-mer-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the twenty-sixth day of the month",
+      "wikipedia": "Maa-mer-f"
+    },
+    {
+      "name": "Men-t",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Men-t"
+    },
+    {
+      "name": "Meni",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Meni"
+    },
+    {
+      "name": "Menu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the fifth month",
+      "wikipedia": "Menu"
+    },
+    {
+      "name": "Menu-nesu-Heru",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A warrior Bull god",
+      "wikipedia": "Menu-nesu-Heru"
+    },
+    {
+      "name": "Menu-qet",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the first Aat",
+      "wikipedia": "Menu-qet"
+    },
+    {
+      "name": "Met-en-Asar",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Serpent god",
+      "wikipedia": "Met-en-Asar"
+    },
+    {
+      "name": "Met-her",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the dead",
+      "wikipedia": "Met-her"
+    },
+    {
+      "name": "Metes",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A doorkeeper god",
+      "wikipedia": "Metes"
+    },
+    {
+      "name": "Metes-ab",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "An Ibis headed god",
+      "wikipedia": "Metes-ab"
+    },
+    {
+      "name": "Metes-neshen",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Metes-neshen"
+    },
+    {
+      "name": "Meti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Hawk headed god",
+      "wikipedia": "Meti"
+    },
+    {
+      "name": "Metni",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Hippopotamus god of evil",
+      "wikipedia": "Metni"
+    },
+    {
+      "name": "Metu-ta-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Metu-ta-f"
+    },
+    {
+      "name": "Neb",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Goose god, also a watcher of Osiris",
+      "wikipedia": "Neb"
+    },
+    {
+      "name": "Neb aa",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A singing god of dawn",
+      "wikipedia": "Neb aa"
+    },
+    {
+      "name": "Neb amakh",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god who towed the boat of Af",
+      "wikipedia": "Neb amakh"
+    },
+    {
+      "name": "Neb ankh",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A singing god of dawn",
+      "wikipedia": "Neb ankh"
+    },
+    {
+      "name": "Neb aq-t",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Jackal god",
+      "wikipedia": "Neb aq-t"
+    },
+    {
+      "name": "Neb Kheper-Khenti-Tuat",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Maat god",
+      "wikipedia": "Neb Kheper-Khenti-Tuat"
+    },
+    {
+      "name": "Neb Khert-ta",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A star god",
+      "wikipedia": "Neb Khert-ta"
+    },
+    {
+      "name": "Neb pat",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Neb pat"
+    },
+    {
+      "name": "Neb seb-t",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Neb seb-t"
+    },
+    {
+      "name": "Neb Uast",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of the boat of Pakhet",
+      "wikipedia": "Neb Uast"
+    },
+    {
+      "name": "Neb-Un",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Neb-Un"
+    },
+    {
+      "name": "Neb user",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Ram-headed god",
+      "wikipedia": "Neb user"
+    },
+    {
+      "name": "Neb utchat-ti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Serpent god with human legs",
+      "wikipedia": "Neb utchat-ti"
+    },
+    {
+      "name": "Nebti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Nebti"
+    },
+    {
+      "name": "Nekenher",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A frightening god",
+      "wikipedia": "Nekenher"
+    },
+    {
+      "name": "Neter",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Serpent god",
+      "wikipedia": "Neter"
+    },
+    {
+      "name": "Neterti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god in Duat",
+      "wikipedia": "Neterti"
+    },
+    {
+      "name": "Neter bah",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Neter bah"
+    },
+    {
+      "name": "Neter neferu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Neter neferu"
+    },
+    {
+      "name": "Neter-hau",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "Nile god",
+      "wikipedia": "Neter-hau"
+    },
+    {
+      "name": "Neter-ka-qetqet",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god who guarded Osiris",
+      "wikipedia": "Neter-ka-qetqet"
+    },
+    {
+      "name": "Neter-kha",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of one thousand years",
+      "wikipedia": "Neter-kha"
+    },
+    {
+      "name": "Netrit-ta-meh",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "An axe god",
+      "wikipedia": "Netrit-ta-meh"
+    },
+    {
+      "name": "Netrit-Then",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "An axe god",
+      "wikipedia": "Netrit-Then"
+    },
+    {
+      "name": "Ra-ateni",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ra-ateni"
+    },
+    {
+      "name": "Sak",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Crocodile god",
+      "wikipedia": "Sak"
+    },
+    {
+      "name": "Sed-teda-nebareq-pet",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A hippopotamus god. Part of ikhemu-sek",
+      "wikipedia": "Sed-teda-nebareq-pet"
+    },
+    {
+      "name": "Unnti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "The god of existence",
+      "wikipedia": "Unnti"
+    },
+    {
+      "name": "Unta",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A light god",
+      "wikipedia": "Unta"
+    },
+    {
+      "name": "Up",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "An Ape god",
+      "wikipedia": "Up"
+    },
+    {
+      "name": "Up-hai",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the dead",
+      "wikipedia": "Up-hai"
+    },
+    {
+      "name": "Up-shat-taui",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Up-shat-taui"
+    },
+    {
+      "name": "Up-uatu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A singing god",
+      "wikipedia": "Up-uatu"
+    },
+    {
+      "name": "Upi-sekhemti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Jackal-headed singing god",
+      "wikipedia": "Upi-sekhemti"
+    },
+    {
+      "name": "Upt-heka",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "Enchantment god",
+      "wikipedia": "Upt-heka"
+    },
+    {
+      "name": "Upast",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A light god",
+      "wikipedia": "Upast"
+    },
+    {
+      "name": "Upu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "God of the Serpent Shemti",
+      "wikipedia": "Upu"
+    },
+    {
+      "name": "Ur",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ur"
+    },
+    {
+      "name": "Ur-ares",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of a boat",
+      "wikipedia": "Ur-ares"
+    },
+    {
+      "name": "Ur-at",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of Kher-Aha",
+      "wikipedia": "Ur-at"
+    },
+    {
+      "name": "Ur-heka",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god of Dendera",
+      "wikipedia": "Ur-heka"
+    },
+    {
+      "name": "Ur-henhenu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A water god",
+      "wikipedia": "Ur-henhenu"
+    },
+    {
+      "name": "Ur-henu",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A water god",
+      "wikipedia": "Ur-henu"
+    },
+    {
+      "name": "Ur-khert",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A Jackal god in the second Aat",
+      "wikipedia": "Ur-khert"
+    },
+    {
+      "name": "Ur-maati-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ur-maati-f"
+    },
+    {
+      "name": "Ur-metuu-her-aat-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ur-metuu-her-aat-f"
+    },
+    {
+      "name": "Ur-pehti",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A doorkeeper god",
+      "wikipedia": "Ur-pehti"
+    },
+    {
+      "name": "Ur-pehui-f",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Ur-pehui-f"
+    },
+    {
+      "name": "Urrta",
+      "section": "Lesser-known deities",
+      "subsection": "Gods",
+      "description": "A god",
+      "wikipedia": "Urrta"
+    },
+    {
+      "name": "Ami-khent-aat",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of Edfu",
+      "wikipedia": "Ami-khent-aat"
+    },
+    {
+      "name": "Ami-pet-seshem-neterit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "One of the twelve Thoueris goddesses",
+      "wikipedia": "Ami-pet-seshem-neterit"
+    },
+    {
+      "name": "Ami-urt",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Cow goddess",
+      "wikipedia": "Ami-urt"
+    },
+    {
+      "name": "Ami-utchat-saakhu-Atemt",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "One of the twelve Thoueris goddesses",
+      "wikipedia": "Ami-utchat-saakhu-Atemt"
+    },
+    {
+      "name": "Amit-Qetem",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who assisted resurrecting Osiris",
+      "wikipedia": "Amit-Qetem"
+    },
+    {
+      "name": "Amit-she-t-urt",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Amit-she-t-urt"
+    },
+    {
+      "name": "Apertra",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A singing goddess",
+      "wikipedia": "Apertra"
+    },
+    {
+      "name": "Arit-aakhu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A star goddess",
+      "wikipedia": "Arit-aakhu"
+    },
+    {
+      "name": "Ariti",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Ariti"
+    },
+    {
+      "name": "Ba-khati",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Ba-khati"
+    },
+    {
+      "name": "Baiut-s-amiu-heh",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Baiut-s-amiu-heh"
+    },
+    {
+      "name": "Hebit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "An air goddess",
+      "wikipedia": "Hebit"
+    },
+    {
+      "name": "Hunit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of the twenty first day of the month",
+      "wikipedia": "Hunit"
+    },
+    {
+      "name": "Hunit Pe",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Tutelary deity of Buto",
+      "wikipedia": "Hunit Pe"
+    },
+    {
+      "name": "Hunit urit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Tutelary deity of Heliopolis",
+      "wikipedia": "Hunit urit"
+    },
+    {
+      "name": "Huntheth",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Lioness goddess",
+      "wikipedia": "Huntheth"
+    },
+    {
+      "name": "Hurit urit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Hurit urit"
+    },
+    {
+      "name": "Maa-a",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A singing god",
+      "wikipedia": "Maa-a"
+    },
+    {
+      "name": "Maa-neter-s",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A singing goddess",
+      "wikipedia": "Maa-neter-s"
+    },
+    {
+      "name": "Neb aau",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb aau"
+    },
+    {
+      "name": "Neb Aa-t",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Aa-t"
+    },
+    {
+      "name": "Neb Aa-t-Then",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Aa-t-Then"
+    },
+    {
+      "name": "Neb-abui",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb-abui"
+    },
+    {
+      "name": "Neb akeb",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb akeb"
+    },
+    {
+      "name": "Neb Anit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Anit"
+    },
+    {
+      "name": "Neb ari-t-qerr-t",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb ari-t-qerr-t"
+    },
+    {
+      "name": "Neb arit-tchetflu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess who created reptiles",
+      "wikipedia": "Neb arit-tchetflu"
+    },
+    {
+      "name": "Neb as-hatt",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb as-hatt"
+    },
+    {
+      "name": "Neb as-ur",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb as-ur"
+    },
+    {
+      "name": "Neb Ater",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Ater"
+    },
+    {
+      "name": "Neb ater-Shema",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb ater-Shema"
+    },
+    {
+      "name": "Neb aur",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of the river",
+      "wikipedia": "Neb aur"
+    },
+    {
+      "name": "Neb Aut",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Aut"
+    },
+    {
+      "name": "Neb Baa-t",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Baa-t"
+    },
+    {
+      "name": "Neb hekau",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "The goddess of spells",
+      "wikipedia": "Neb hekau"
+    },
+    {
+      "name": "Neb hetep",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Crocodile goddess",
+      "wikipedia": "Neb hetep"
+    },
+    {
+      "name": "Neb Khasa",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Khasa"
+    },
+    {
+      "name": "Neb Khebit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "The goddess of Chemmis",
+      "wikipedia": "Neb Khebit"
+    },
+    {
+      "name": "Neb pehti",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb pehti"
+    },
+    {
+      "name": "Neb Per-res",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Per-res"
+    },
+    {
+      "name": "Neb petti",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb petti"
+    },
+    {
+      "name": "Neb Sa",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Sa"
+    },
+    {
+      "name": "Neb Sam",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Sam"
+    },
+    {
+      "name": "Neb sau-ta",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb sau-ta"
+    },
+    {
+      "name": "Neb sebu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb sebu"
+    },
+    {
+      "name": "Neb Septi",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Septi"
+    },
+    {
+      "name": "Neb-t aakhu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Serpent goddess of dawn",
+      "wikipedia": "Neb-t aakhu"
+    },
+    {
+      "name": "Neb-t anemit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess of offerings",
+      "wikipedia": "Neb-t anemit"
+    },
+    {
+      "name": "Neb-t ankh",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "One of twelve goddesses who opened the gates of Duat to Af",
+      "wikipedia": "Neb-t ankh"
+    },
+    {
+      "name": "Neb-t ankhiu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess with two serpents",
+      "wikipedia": "Neb-t ankhiu"
+    },
+    {
+      "name": "Neb-t Atu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb-t Atu"
+    },
+    {
+      "name": "Nebt-Au-Khenti-Tuat",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Cow goddess who appears in the ninth hour of Ra's journey through Duat in the Book of Gates",
+      "wikipedia": "Nebt-Au-Khenti-Tuat"
+    },
+    {
+      "name": "Neb-t au-t-ab",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Cow goddess",
+      "wikipedia": "Neb-t au-t-ab"
+    },
+    {
+      "name": "Neb-t Kheper",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Serpent goddess",
+      "wikipedia": "Neb-t Kheper"
+    },
+    {
+      "name": "Neb-t-khu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Neb-t-khu"
+    },
+    {
+      "name": "Neb-t-mat",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Neb-t-mat"
+    },
+    {
+      "name": "Neb-t-setau",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Neb-t-setau"
+    },
+    {
+      "name": "Neb-t-shat",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Neb-t-shat"
+    },
+    {
+      "name": "Neb-t-shefshefet",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess in Duat",
+      "wikipedia": "Neb-t-shefshefet"
+    },
+    {
+      "name": "Neb-t usha",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of the eighth division of the Duat",
+      "wikipedia": "Neb-t usha"
+    },
+    {
+      "name": "Neb Un",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Neb Un"
+    },
+    {
+      "name": "Nebt Annu",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Nebt Annu"
+    },
+    {
+      "name": "Neterit-nekhenit-Ra",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A singing goddess in Duat",
+      "wikipedia": "Neterit-nekhenit-Ra"
+    },
+    {
+      "name": "Neseret",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A uraeus goddess",
+      "wikipedia": "Neseret"
+    },
+    {
+      "name": "Qererti",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Qererti"
+    },
+    {
+      "name": "Un-baiusit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Un-baiusit"
+    },
+    {
+      "name": "Unnit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Unnit"
+    },
+    {
+      "name": "Unnuit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Unnuit"
+    },
+    {
+      "name": "Upit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Serpent goddess",
+      "wikipedia": "Upit"
+    },
+    {
+      "name": "Ur-a",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Ur-a"
+    },
+    {
+      "name": "Urit",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess",
+      "wikipedia": "Urit"
+    },
+    {
+      "name": "Urit-ami-t-Tuat",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A goddess who escorted Ra",
+      "wikipedia": "Urit-ami-t-Tuat"
+    },
+    {
+      "name": "Urit-em-sekhemu-s",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of the fourth hour",
+      "wikipedia": "Urit-em-sekhemu-s"
+    },
+    {
+      "name": "Urit-en-kru",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "A Lioness headed Hippopotamus goddess",
+      "wikipedia": "Urit-en-kru"
+    },
+    {
+      "name": "Urit-hekau",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of Upper Egypt",
+      "wikipedia": "Urit-hekau"
+    },
+    {
+      "name": "Urti-hethati",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of Anu",
+      "wikipedia": "Urti-hethati"
+    },
+    {
+      "name": "Yohmum",
+      "section": "Lesser-known deities",
+      "subsection": "Goddesses",
+      "description": "Goddess of Inner Egypt",
+      "wikipedia": "Yohmum"
+    },
+    {
+      "name": "Neb au-t-ab",
+      "section": "Lesser-known deities",
+      "subsection": "Male or female",
+      "description": "A god or goddess in the Duat",
+      "wikipedia": "Neb au-t-ab"
+    },
+    {
+      "name": "Netrit fent",
+      "section": "Lesser-known deities",
+      "subsection": "Male or female",
+      "description": "An axe god or goddess",
+      "wikipedia": "Netrit fent"
+    }
+  ],
+  "groups": [
+    {
+      "name": "The Aai",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Three guardian deities in the ninth division of Duat; they are Ab-ta, Anhefta, and Ermen-ta",
+      "wikipedia": "The Aai"
+    },
+    {
+      "name": "The Assessors of Maat",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Forty-two deities, who judged the souls of the dead in the afterlife",
+      "wikipedia": "The Assessors of Maat"
+    },
+    {
+      "name": "The Cavern deities of the underworld",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Many Duat deities charged with punishing the damned souls by beheading and devouring them",
+      "wikipedia": "The Cavern deities of the underworld"
+    },
+    {
+      "name": "The Ennead",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "An extended family of nine deities produced by Atum during the creation of the world. The Ennead usually consisted of Atum, his children Shu and Tefnut, their children Geb and Nut, and their children Osiris, Isis, Set, and Nephthys",
+      "wikipedia": "The Ennead"
+    },
+    {
+      "name": "The Four sons of Horus",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Four gods who protected the mummified body, particularly the internal organs in canopic jars",
+      "wikipedia": "The Four sons of Horus"
+    },
+    {
+      "name": "The Gate deities of the underworld",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Many dangerous guardian deities at the gates of Duat (flanked by divine Doorkeepers and Heralds), to be ingratiated with spells and by knowing their names 31 of these gods, appeared in the book of the dead. Among them are deities such as Qeq-hauau-ent-pehui or “eater of his own filth”, Khesef-At or “repulser of the crocodile” and Ankh-f-em-fent or “ he who lives on worms”.",
+      "wikipedia": "The Gate deities of the underworld"
+    },
+    {
+      "name": "The Hemsut",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Protective goddesses of Fate, destiny, and of the creation sprung from the primordial abyss; daughters of Ptah, linked to the concept of ka",
+      "wikipedia": "The Hemsut"
+    },
+    {
+      "name": "The Her-Hequi",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Four deities in the fifth division of Duat",
+      "wikipedia": "The Her-Hequi"
+    },
+    {
+      "name": "The Horus of the day deities",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Twelve divine embodiments of each hour of the day: partly major deities (first: Maat and Nenit, second: Hu and Ra em-nu, third: unknown, fourth: Ashespi-kha, Fifth: Nesbit and Agrit, sixth: Ahait, seventh: Horus and Nekait or Nekai-t, eighth: Khensu and Kheprit, ninth: Neten-her-netch-her and Ast em nebt ankh, tenth: Urit-hekau or Hekau-ur, eleventh: Amanh, and partly lesser-known ones (twelfth: \"The One Who Gives Protection In The Twilight\")",
+      "wikipedia": "The Horus of the day deities"
+    },
+    {
+      "name": "The Horus of the night deities",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Twelve goddesses of each hour of the night, wearing a five-pointed star on their heads Neb-t tehen and Neb-t heru, god and goddess of the first hour of night, Apis or Hep (in reference) and Sarit-neb-s, god and goddess of the second hour of night, M'k-neb-set, goddess of the third hour of night, Aa-t-shefit or Urit-shefit, goddess of the fourth hour of the night, Heru-heri-uatch-f and Nebt ankh, god and goddess of the Fifth hour of the night, Ari-em-aua or Uba-em-tu-f and Mesperit, neb-t shekta or Neb-t tcheser, god and goddess of the sixth hour of the night, Heru-em-sau-ab and Herit-t-chatcha-ah, god and goddess of the seventh hour of the night, Ba-pefi and Ankh-em-neser-t or Merit-neser-t, god and goddess of the eighth hour of night, An-mut-f and Neb-t sent-t, god and goddess of the ninth hour of the night, Amset or Neb neteru and M'k-neb-set, god and goddess of the tenth hour of night, Uba-em-tu-f and Khesef-khemit or M'kheskhemuit, god and goddess of the eleventh hour, Khepri and Maa-neferut-Ra, god and goddess of the twelfth hour of the night",
+      "wikipedia": "The Horus of the night deities"
+    },
+    {
+      "name": "The Ikhemu-sek",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Group of Ancient Egyptian deities who were the personifications of the northern constellations",
+      "wikipedia": "The Ikhemu-sek"
+    },
+    {
+      "name": "The Khnemiu",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Four deities wearing red crowns in the eleventh division of Duat",
+      "wikipedia": "The Khnemiu"
+    },
+    {
+      "name": "The Ogdoad",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "A set of eight gods who personified the chaos that existed before creation. The Ogdoad commonly consisted of Amun – Amunet, Nu – Naunet, Heh – Hauhet, and Kek – Kauket",
+      "wikipedia": "The Ogdoad"
+    },
+    {
+      "name": "The Renniu",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Four bearded gods in the eleventh division of Duat",
+      "wikipedia": "The Renniu"
+    },
+    {
+      "name": "The Setheniu-Tep",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Four deities wearing white crowns in the eleventh division of Duat",
+      "wikipedia": "The Setheniu-Tep"
+    },
+    {
+      "name": "The Shebtiu",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "A group of creator gods worshipped at Edfu",
+      "wikipedia": "The Shebtiu"
+    },
+    {
+      "name": "The Souls of Pe and Nekhen",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "A set of gods personifying the predynastic rulers of Upper and Lower Egypt",
+      "wikipedia": "The Souls of Pe and Nekhen"
+    },
+    {
+      "name": "The Theban Triad",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "Consisted of Amun, his consort Mut and their son Khonsu",
+      "wikipedia": "The Theban Triad"
+    },
+    {
+      "name": "The Twelve Thoueris goddesses",
+      "section": "Groups of deities",
+      "subsection": "",
+      "description": "(first:Ami-pet-seshem-neterit, second:Ami-utchat-saakhu-Atemt)",
+      "wikipedia": "The Twelve Thoueris goddesses"
+    }
+  ]
+}

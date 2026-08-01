@@ -1,0 +1,50 @@
+{
+  "slug": "pakhet",
+  "display_name": "Pakhet",
+  "headword": "pḫt",
+  "epithet": "one name in a list of lionesses",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "uncertain",
+  "also_known_as": [
+    "**Pakheth**, **Pakht**, **Pakhth** (Budge's forms)",
+    "Greek **Speos Artemidos** names her cave-temple, not her"
+  ],
+  "domains": [
+    "a lioness-goddess; nothing further attested here"
+  ],
+  "cult_centres": [
+    "none identified in the archived sources"
+  ],
+  "iconography": "not described in the archived sources",
+  "related": [
+    "sekhmet",
+    "bastet",
+    "hathor"
+  ],
+  "sections": {
+    "Overview": "This entry is **○ name-only**: the name is attested, and almost nothing else is.\nThat is a real finding rather than an absence of work — it records that the name\nwas searched across every archived source and says exactly what came back.",
+    "What the archive holds": "Budge names her once, inside an enumeration.\n\nListing the lion-gods and lioness-goddesses of Egypt, he writes: \"lioness-goddesses\nwere **Pakheth**, Sekhet, Menat, Renenet, Sebqet, Uet-Herau, Asthertet, and a form\nof Hathor, and another of Nekhebet\" [budge-1904].\n\nHis index adds three page references under three spellings — **Pakheth** ii. 362,\n**Pakht** i. 517, 518, **Pakhth** i. 432 [budge-1904] — which suggests she recurs,\nthough the passages have not been read here.\n\nThat is the honest extent of it: **a name in a list of nine, and an index entry.**\n\nWhat the list does establish is a class. Egypt had a substantial population of\nlioness-goddesses, and they are not interchangeable — [sekhmet](sekhmet.md) is\nplague and royal fury, Bastet shifts from lioness to cat, and the rest are local.\nPakhet is one of the local ones, and locality is precisely what a name-only\nentry cannot recover.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians*, as cited above",
+      "attests": "the name, in the loci given"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived."
+  ],
+  "open_threads": [
+    "**Read the three indexed passages** (i. 432, i. 517–518, ii. 362). A name that recurs three times in Budge is probably doing something in at least one of them; this entry has read none of them.",
+    "Establish **Speos Artemidos**, the rock-cut temple in Middle Egypt attributed to her and to Hatshepsut. If that holds, Pakhet has a surviving building, which would move her well past name-only.",
+    "Get the etymology — the name is usually read \"she who scratches\" or \"the tearer,\" and that is not sourced here.",
+    "Determine why the Greeks identified her with **Artemis** rather than with the Sekhmet group.",
+    "Searched 2026-07-29 across all 8 archived sources with generated spelling variants; the loci above are everything that returned."
+  ],
+  "art_notes": [
+    "**Hold.** Nothing archived describes this figure. An image would be invention, and the grade exists precisely to mark that line."
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "medjed",
+  "display_name": "Medjed",
+  "headword": "mḏd",
+  "epithet": "the smiter, from a vignette",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "chips": [
+    "searched-not-found"
+  ],
+  "also_known_as": [
+    "Medjed. The name is generally read \"**the smiter**\""
+  ],
+  "domains": [
+    "per the census",
+    "\"a god from the Book of the Dead\""
+  ],
+  "cult_centres": [
+    "none — a figure in a funerary vignette"
+  ],
+  "iconography": "not recovered here",
+  "related": [
+    "osiris",
+    "thoth"
+  ],
+  "sections": {
+    "Overview": "Medjed appears in a vignette to Book of the Dead chapter 17 — a small draped figure with\ntwo eyes and protruding feet, otherwise featureless.\n\nHe is **not in any source this reference has read**, and the reason is identifiable: the\narchived Book of the Dead is the **Papyrus of Ani**, and the Medjed vignette is from the\n**Greenfield Papyrus**.",
+    "What was searched, and what was found": "The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*\n(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,\nPetrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.\n\nTerms tried: **Medjed**, **Metchet**.\n\n**Result: nothing.** This entry records that search rather than leaving the name looking\nmerely unvisited.\n\n**Why he was missed, precisely.** The corpus holds `[budge-1895]`, the Papyrus of Ani.\nMedjed is in the Greenfield Papyrus. **Two witnesses to the same composition, with\ndifferent vignettes** — which is a useful caution for every Book of the Dead claim made\nhere.",
+    "Why this matters": "A stub can mean two different things, and the difference is worth marking. It can mean\n*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not\ncontain this*.\n\nThis is the second kind. The name is real and stands on the census; the evidence for it is\nsimply outside the material this reference has read. **What is needed is named below**, so\nthe next attempt starts from a source rather than from a search that has already failed.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+  },
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**",
+    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Get the Greenfield Papyrus.** That is where the Medjed vignette is, and it is a",
+    "Establish the \"smiter\" reading, and whether the name is attached to the figure in the",
+    "Determine whether Medjed appears in any recension other than the Greenfield."
+  ],
+  "art_notes": [
+    "Historical plate: none available.",
+    "New art: **hold the slot.** The figure is famous precisely for its appearance, and reproducing it from memory rather than from the papyrus would be exactly backwards."
+  ]
+}

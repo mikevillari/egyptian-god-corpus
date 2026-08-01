@@ -1,0 +1,68 @@
+{
+  "slug": "menhit",
+  "display_name": "Menhit",
+  "headword": "mnḥyt",
+  "epithet": "the lady of Latopolis",
+  "grade": "name-only",
+  "status_date": "2026-07-29",
+  "generated": false,
+  "badge": "unplaced",
+  "chips": [
+    "not-on-census"
+  ],
+  "also_known_as": [
+    "Menhet, Menhit (Budge uses both)"
+  ],
+  "domains": [
+    "a local goddess of **Latopolis** (Esna); a form of Hathor there"
+  ],
+  "cult_centres": [
+    "**Latopolis / Esna**, in Upper Egypt"
+  ],
+  "iconography": "none recorded in the archived sources",
+  "related": [
+    "hathor",
+    "satet",
+    "mut",
+    "khnum"
+  ],
+  "sections": {
+    "Overview": "Menhit exists in this reference for one reason: **two other entries name her, and\nneither could say who she was.**\n\nShe turns up twice in the archived sources, both times as the far side of somebody\nelse's identification, and this entry is the result of searching for her properly.",
+    "Attestation history": "**As a form of Hathor at Latopolis.** Brugsch compiled a list of the names and forms\nHathor took in the large cities of Upper and Lower Egypt, which Budge reproduces. At\n**Latopolis** she was identified \"with Nit, Nebuut, and **Menhit**\" [budge-1904].\n\n**As an identification of Satet.** \"The goddess [Satet](satet.md) was identified as a\nform of the star Sept, of Elephantine, and of **Menhet, lady of Latopolis**\"\n[budge-1904].\n\n**In a composite name of Mut.** Among Mut's compound forms Budge lists\n**Mut-Sekhet-Bast-Menhit** [budge-1904] — Mut joined with the lioness of Memphis, the\ncat of Bubastis, and Menhit.",
+    "What the texts say": "**Everything known about her is somebody else's sentence.** She is a form of Hathor;\nSatet is a form of her; Mut absorbs her into a four-part compound. In none of the three\ndoes she act, speak, or receive a description.\n\n**The lioness company is the one substantive hint.** Mut-Sekhet-Bast-Menhit puts her in\na compound with two well-attested lioness goddesses. Menhit is a lioness goddess in the\nmodern literature — **and that is not in any archived source here**, so it is recorded\nin the open threads rather than in the entry.\n\n**Latopolis is Esna**, which is [Khnum](khnum.md)'s great late temple site. A local\ngoddess of that town, identified with the goddess of the neighbouring cataract\n(Satet), is a plausible regional arrangement — but the sources give the identification\nwithout the geography, and the connection is inference.\n\n**Why the entry exists at all.** She was one of six names dangling inside other\nentries' prose with nothing behind them. Searching them properly produced one full\nentry ([Iusaaset](iusaaset.md)), this short one, one correction (*Aat* is probably not\na place), and three genuine negatives. **A dangling name is worth resolving even when\nthe answer is \"very little\"** — otherwise it sits in someone else's text implying a\npage that does not exist.",
+    "Iconography": "**None recorded.** Budge names her three times and describes her never.",
+    "Cult and practice": "Latopolis (Esna), by implication of the epithet. Nothing further recorded here.\n\n---"
+  },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* I, Brugsch's list of Hathor's local forms",
+      "attests": "Hathor identified with Nit, Nebuut and Menhit at Latopolis"
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, on the Elephantine triad",
+      "attests": "Satet identified as a form of \"Menhet, lady of Latopolis\""
+    },
+    {
+      "source": "[budge-1904]",
+      "locus": "*Gods of the Egyptians* II, forms of Mut",
+      "attests": "the composite Mut-Sekhet-Bast-Menhit"
+    }
+  ],
+  "sources": [
+    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); note he spells her both Menhit and Menhet.",
+    "`[brugsch-religion]` — Brugsch, cited by Budge for the list of Hathor's local forms. Public domain; not archived here.",
+    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+  ],
+  "open_threads": [
+    "**Confirm the lioness form.** Standard in modern accounts, absent from every archived source, and supported here only by the company she keeps in Mut-Sekhet-Bast-Menhit.",
+    "**Get the Esna temple inscriptions.** Latopolis is Khnum's great late site and its texts are the obvious place for a local goddess; they are not archived and are also wanted for `khnum.md`.",
+    "Find Menhit acting independently in any text.",
+    "Establish whether Menhit and Menhet are one goddess — Budge uses both spellings without comment, and this corpus has already found him giving one god two names (Ut-metu / Hetch-met)."
+  ],
+  "art_notes": [
+    "Historical plate: none listed by Budge.",
+    "New art: **hold the slot.** Three mentions, no description, and a form that would have to be borrowed from the modern literature to draw at all."
+  ]
+}
