@@ -41,7 +41,7 @@ not the same offence at all** — one is a moral category, the other a calendric
 
 The entry names the disagreement rather than picking a reading. This is the same
 translator, working on the negative confession twice, six years apart. **The variation is a
-fact about the sources, not about the god** — and it is exactly why the corpus quotes
+fact about the sources, not about the god** — and it is exactly why this reference quotes
 witnesses separately instead of merging them.
 
 ## Why this stays ○ name-only
@@ -59,7 +59,7 @@ The stub audit flagged this entry as **under-graded against six hits**. The six 
 count measures how often a name was printed, not how much is known about the being — and
 the grading rule is that a grade rises on **a new attestation**, not on more copies of the
 old one, and never on better prose. **The grade is correct and the audit's heuristic is
-what needs the caveat** (C384).
+what needs the caveat**.
 
 ## A name that is not his
 

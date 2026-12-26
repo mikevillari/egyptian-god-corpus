@@ -23,7 +23,7 @@ Source grading in that list: **Minor deities / Goddesses**.
 > Themath** [budge-1904]. Their function is stated once: they are "the goddesses
 > who make the **reckoning of his Eye for Horus**."
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the
+> Under the **companies rule** this is a pointer rather than an entry: the
 > source names the member and describes only the set she belongs to. See
 > [the Tenth Division](../pages/the-tenth-division.md).
 
@@ -31,7 +31,7 @@ Source grading in that list: **Minor deities / Goddesses**.
 and useless, and the name is **never printed except inside the list of eight**. A
 name-by-name search could not reach her; reading the division whole did, in one
 pass, for both her and her counterpart. This is the case for working **by set, not
-by name** (C362, C317).
+by name**.
 
 ---
 

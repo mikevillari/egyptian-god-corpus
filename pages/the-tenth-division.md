@@ -67,7 +67,7 @@ the act means. Beings who purify others and then consume their own souls is not 
 motif this corpus has met elsewhere. **Left open.**
 
 Two goddesses coming out of a **double serpent** and two out of **an axe** is
-itself worth noting: the fabrication category (C230, C280) again, with an
+itself worth noting: the fabrication category again, with an
 implement as a source of gods.
 
 ## The eight goddesses who do the arithmetic
@@ -103,12 +103,12 @@ one hour before dawn.
 > ### Two names, two spellings, one roster
 >
 > [usit](../entries/usit.md) and [themath](../entries/themath.md) sat in the census
-> as bare "a goddess in Duat" stubs for many batches (C317). **They are fourth in
+> as bare "a goddess in Duat" stubs for many batches. **They are fourth in
 > each rank of this eight.** The Am-Tuat writes **Usrit** and **Themath-ermen (?)**;
 > *Gods of the Egyptians* writes **Usit** and **Themath**. Neither stub could be
-> found by name, because the corpus was searching for one spelling of a name that
+> found by name, because this reference was searching for one spelling of a name that
 > is only ever printed as part of a list — the case for reading **by set, not by
-> name** (C362).
+> name**.
 
 ## The C267 test — CONFIRMED, a sixth time
 
@@ -144,7 +144,7 @@ Ninth, Eleventh — written before the test existed). No refutation anywhere.**
 
 Four present, five absent, three unexamined (Eighth, Ninth, Eleventh — written
 before the question was asked). **The book is complete and the distribution still
-has no explanation.** One hypothesis was tried and refuted (C299); none has been
+has no explanation.** One hypothesis was tried and refuted; none has been
 fitted since, on the grounds that a pattern built on six points would have lasted
 about as long as the one built on five.
 

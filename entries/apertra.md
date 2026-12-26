@@ -21,7 +21,7 @@ Am-Tuat does this repeatedly and it is worth noticing: a roster is not a list of
 figures, and membership in one says nothing about a deity's standing elsewhere. *Apert-re is
 in the same rank as Isis.*
 
-**And they are described by their posture**: arms hanging by their sides. The corpus now has
+**And they are described by their posture**: arms hanging by their sides. This reference now has
 three registers characterised by a stated bodily attitude — these twelve with arms down, the
 Sixth Division's four "seated, but without a throne" ([sehith](sehith.md)), and the Twelfth's
 twelve "with both hands raised in adoration" ([neb-aa](neb-aa.md)). **Budge records the
@@ -30,13 +30,13 @@ posture every time, and it differs every time.**
 Immediately before them stand **the nine praisers of Ra** — Ka-Tuat, Hetem-ab, Aka, Aau,
 Hemhem, Ka-neteru, Tuati, Hekennu-Ra, Aa-ater. **Nine praising, then twelve singing.**
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 > ### The name is also an Osiris shrine-name
 >
 > **"Asar Em Apert"** is **no. 63** in the Saite recension of
 > [the Names of Osiris](../pages/the-names-of-osiris.md) — *Osiris in Apert* — where *Apert*
-> is a place. **Same element, different thing** (C403/C406). The two are not connected here.
+> is a place. **Same element, different thing**. The two are not connected here.
 
 ---
 

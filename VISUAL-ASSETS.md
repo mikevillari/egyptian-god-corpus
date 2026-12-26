@@ -1,11 +1,28 @@
 # Visual Assets — the design language and every slot
 
-**Status:** complete — all 48 assets delivered and live (2026-07-29)
+**2026-12-25** · All 213 expected files are present at the specified dimensions.
+Of the 153 entries graded full or partial, 97 have a portrait and a card.
+The other 56 have no current illustration brief. The site keeps those slots
+empty even if older art remains on disk. Historical plates have their own
+catalogue and captions.
 
-**All 48 slots are filled and no placeholders remain.** The system below stays
-in place for any future art: drop a correctly named file into
-`site/static/img/`, run `python3 scripts/check-assets.py` to confirm the name
-and dimensions, then `python3 site/build.py`. Nothing else needs editing.
+### December additions
+
+The seven pairs below are modern illustrations made with the built-in image
+generator. The [prompt set](ARTWORK-2026-12-25.md) documents the drawing process.
+The linked evidence guides the choice of subject and pose. Color,
+line, framing and simplified details are editorial choices. The entry pages
+include alt text and a short explanation from [the illustration notes](data/illustrations.json).
+
+| Entry | Files | Evidence and limits |
+|---|---|---|
+| [Am-heh](entries/am-heh.md) | [Portrait](site/static/img/art-am-heh.jpg) · [Card](site/static/img/card-am-heh.jpg) | [Coffin Text 335, IV 311c–316a](https://www.sbl-site.org/wp-content/uploads/2024/11/9781628375602_OA.pdf#page=96) describes a dog’s face, human skin and a bend in a fiery lake. The folded ear is an artist’s choice. |
+| [Hauron](entries/hauron.md) | [Portrait](site/static/img/art-hauron.jpg) · [Card](site/static/img/card-hauron.jpg) | The falcon shelters the child Ramesses II. The composition takes the upper part of Cairo JE 64735, illustrated in [Zivie-Coche, figure 3](https://escholarship.org/uc/item/7tr1814c). |
+| [Imentet](entries/imentet.md) | [Portrait](site/static/img/art-imentet.jpg) · [Card](site/static/img/card-imentet.jpg) | Two ankhs and two human-headed birds from the inside of [Henettawy’s mummy board, Met 25.3.6](https://www.metmuseum.org/art/collection/search/551138). The emblem is simplified. |
+| [Medjed](entries/medjed.md) | [Portrait](site/static/img/art-medjed.jpg) · [Card](site/static/img/card-medjed.jpg) | The covered figure and two birds follow [Greenfield Papyrus, sheet 12](https://www.mdpi.com/2076-0752/14/4/87#fig_body_display_arts-14-00087-f005). The identification with Medjed remains a proposal. |
+| [Meret](entries/meret.md) | [Portrait](site/static/img/art-meret.jpg) · [Card](site/static/img/card-meret.jpg) | The figure extends both hands at the royal jubilee. The damaged headdress in [Met 09.180.18](https://www.metmuseum.org/art/collection/search/543994) is left out. |
+| [Meretseger](entries/meretseger.md) | [Portrait](site/static/img/art-meretseger.jpg) · [Card](site/static/img/card-meretseger.jpg) | The woman-headed serpent, disk, plumes and three smaller snakes follow [Louvre E 16366](https://collections.louvre.fr/ark:/53355/cl010024549). The mountain is omitted. |
+| [Sah](entries/sah.md) | [Portrait](site/static/img/art-sah.jpg) · [Card](site/static/img/card-sah.jpg) | A figure with a *was* sceptre and an *ankh* follows the description of diagonal star tables in the [Ancient Egyptian Astronomy glossary](https://aea.physics.mcmaster.ca/index.php/en/reference/glossary2). |
 
 ---
 
@@ -88,7 +105,7 @@ A frieze, read left to right, in the register format of a tomb wall. This is
 literally a row of seated judges — the composition is doing what the ancient
 composition did.
 
-### Per-entry — 2 files each, 15 entries currently
+### Per-entry images
 
 | Pattern | Ratio | Size | Track | Where |
 |---|---|---|---|---|
@@ -96,24 +113,15 @@ composition did.
 | `card-<slug>.jpg` | 1:1 | 800×800 | **new art** | Square tile in the home page grid |
 | `plate-<slug>.*` | varies | ~900px wide | **historical** | Sourced, not commissioned — see `data/plates.json` |
 
-**14 historical plates are now sourced** by `scripts/fetch-plates.py` from
-Wikimedia Commons, public domain only, each with its licence and source link.
-Never generate art into a `plate-` filename.
+[The plate catalogue](data/plates.json) records 31 historical images and
+their thumbnails, with sources and licenses. Reserve `plate-` filenames for
+historical images. The site labels commissioned illustrations **New art**
+and separately credits each **Historical plate**.
 
-**The two tracks are separate files with separate captions rendered on the page.**
-`art-*` publishes under "New art — drawn for this reference from the attested
-iconography. Not an ancient image." `plate-*` publishes under "Historical plate
-— public domain." Generated images must never be given a `plate-` filename.
-
-Slugs needing art now (grade ● full and ◐ partial):
-
-`ammit` · `amun` · `anubis` · `apophis` · `hathor` · `horus` · `isis` · `maat` ·
-`nephthys` · `osiris` · `ptah` · `ra` · `sekhmet` · `set` · `thoth`
-
-Per-god iconography is specified in `CODEX-ASSET-PROMPT.md`, generated directly
-from each entry's attested `iconography` field. **Use it exactly.** The whole
-point of this corpus is that its claims are traceable; the art has to hold the
-same line.
+[The illustration brief](CODEX-ASSET-PROMPT.md) lists the file names and
+the entries held back. Its source is the entry’s iconography and art notes.
+Check the cited object or passage before drawing. Record qualifications in
+the caption when the identification or appearance is uncertain.
 
 ### The Twelve Hours — 12 files
 
@@ -127,7 +135,7 @@ and Hour 12 read clearly, Hours 6–7 are barely texture. That is deliberate: th
 descent must always win over the art. Brief: `CODEX-HOURS-PROMPT.md`, generated
 by `scripts/make-hours-prompt.py` from `data/hour-glances.json`.
 
-**Total: 48 files** (1 mark + 4 home + 1 frieze + 30 per-entry + 12 hours).
+**213 expected files** include 194 entry images, 12 hour backgrounds, the mark, the favicon, four home images and the bench frieze.
 
 ---
 
@@ -142,32 +150,20 @@ Salvaged from the retired `pages/the-assessors-of-maat.md`:
 Historical plate for the same page: **the judgment vignette**, Papyrus of Ani facsimile
 `[budge-1895]`.
 
-## 3. Priority order
-
-If assets arrive in batches, this is the order that improves the site fastest:
-
-1. **`mark-feather.svg`** — appears on all 543 pages.
-2. **`hero-horizon.jpg`** — the front door.
-3. **The three `gate-*.jpg`** — the home page is mostly empty without them.
-4. **`card-*.jpg` for the 15** — fills the featured grid.
-5. **`bench-hall.jpg`** — the Bench page's one image.
-6. **`art-*.jpg` for the 15** — nice, not load-bearing.
-
----
-
-## 4. After assets land
+## 3. After an entry or illustration changes
 
 ```bash
-python3 site/build.py     # placeholders swap for real files automatically
-python3 site/serve.py     # preview at http://127.0.0.1:8765/
+python3 scripts/build-json.py
+python3 scripts/make-asset-prompt.py
+python3 scripts/check-assets.py
+python3 site/build.py
 ```
 
-`build.py` prints which slots are still empty at the end of every run, so the
-remaining work is always visible.
+The brief, the file audit and the site share the same [eligibility rule](scripts/art_eligibility.py).
+A hold applies to the modern portrait, grid tile and sharing image. Historical
+plates remain independent.
 
----
-
-## 5. Where the design already does the work
+## 4. Where the design already does the work
 
 Worth knowing so the art supports rather than fights it:
 

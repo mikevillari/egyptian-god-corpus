@@ -13,21 +13,21 @@
 > Herakleopolis, **Renpet in Crocodilopolis**, Neb-tept in Arsinoe, That or Tchetut in
 > Aphroditopolis, and Shetat in Bubastis."
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 ## She appears twice in the same list
 
 **Renpet is given for Memphis and again for Crocodilopolis** — the only name repeated in
 sixteen cities. Budge does not remark on it.
 
-Two readings are available and the corpus picks neither. Either the same local name was in
+Two readings are available and this reference picks neither. Either the same local name was in
 use in two towns, or the list has absorbed a duplicate. **The hieroglyphs differ slightly
 between the two entries in Budge's transcription**, which is a reason to be careful rather
 than a reason to decide.
 
 ## The list is the finding, not the name
 
-This is the **third** city-by-city identification list the corpus has met — Hathor's (which
+This is the **third** city-by-city identification list this reference has met — Hathor's (which
 closed [repyt](repyt.md)), the goddesses-by-city survey, and now Isis'. They work the same
 way: a great goddess is declared to *be* the local goddess of town after town, and the
 local name survives only as an entry in the list.

@@ -43,17 +43,17 @@ belong in a reference about gods at all.
 Batch 98 searched **both archived scans of the Book of Am-Tuat**, at every chapter boundary,
 and found the formula in **seven** divisions. The conclusion recorded was that the First,
 Third, Fourth, Fifth and Sixth "carry none — that is the structure of the text as Budge
-presents it, **not OCR loss**" (C400). The reading was exhaustive and the inference was
+presents it, **not OCR loss**". The reading was exhaustive and the inference was
 wrong.
 
 Batch 105 found the **Fourth** in a third book — *Gods of the Egyptians* vol. I names it
 **Sekhemus** — and corrected the count to eight, noting that the earlier claim had been
-"stated as though it bounded the text" when it bounded two books (C414).
+"stated as though it bounded the text" when it bounded two books.
 
 **Batch 106 searched all eighteen sources and found all twelve.** They are in the **Book of
 Gates, vol. II**, in a *Summary* section that lists them **consecutively, one per hour**, in
-the standard formula. Not scattered. Not damaged. **In a list, in a book the corpus had held
-all along** (C417).
+the standard formula. Not scattered. Not damaged. **In a list, in a book this reference had held
+all along**.
 
 > ### What actually went wrong
 >
@@ -69,9 +69,9 @@ all along** (C417).
 
 ## The seventh hour's name, settled
 
-The corpus has carried an open question since batch 98: the Seventh Hour reads
+This reference has carried an open question since batch 98: the Seventh Hour reads
 **Kheftes-*hau*-hesqet** on one page and **Kheftes-*nau*-hesqet** in the scan, and neither
-could be confirmed (C401).
+could be confirmed.
 
 **Neither is right.** The Book of Gates gives it as **Khesef-hai-heseq-Neha-hra** — and
 *Khesef* is an ordinary Egyptian word meaning **to repel, drive back**. The name is a clause

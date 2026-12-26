@@ -114,7 +114,7 @@ No temple or festival recorded in the archived sources. Her sphere is the delive
 
 - `[petrie-1895]` — Petrie, *Egyptian Tales* first series (1895), the Westcar Papyrus. Public domain, archived in `sources-texts/`. **A literary tale, not a ritual text** — evidence of what the gods were imagined doing, which is a different thing from cult practice.
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, cited by Budge for the lamp. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, cited by Budge for the lamp. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

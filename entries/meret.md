@@ -1,57 +1,25 @@
-# Meret (mrt) — Mert, "the lover of silence"
+# Meret (mrt) — the voice at the royal jubilee
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** New Kingdom
-**Also known as:** Budge writes **Mert**, and gives the fuller form **Mer-sekert**
-**Domains:** **the underworld** — a name borne by **Isis or Hathor** in that capacity
-**Cult centres:** not stated
-**Iconography:** **a woman with a disk and horns upon her head**
-**Related:** [isis](isis.md) · [hathor](hathor.md) · [osiris](osiris.md) · [nephthys](nephthys.md) · [serqet](serqet.md) · [taweret](taweret.md) · [the epithet trap](../pages/the-epithet-trap.md)
-
-> ### Recovered by a spelling rule
->
-> `meret` sat unresearched while the archive named her **thirty-one times** as **Mert**. Found
-> by `scripts/spell-variants.py`, which generates 1900-era spellings and tests them — the same
-> tool's sweep that flagged nine other stubs. **The `-et`/`-t` ending swap is the single
-> commonest** in this corpus and now has a rule of its own.
+**Status:** ◐ partial (2026-12-25) · **Badge:** Old Kingdom
+**Domains:** ceremonial song, royal jubilee, acclamation
+**Iconography:** shown beside the royal procession and on the sides of a sistrum
+**Related:** [meretseger](meretseger.md) · [hathor](hathor.md) · [sobek](sobek.md) · [the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md)
 
 ## Overview
 
-Budge glosses her in a footnote, and the gloss carries a translation, an identification and a
-description in one sentence:
+On a painted limestone block from the Old Kingdom, **Meret** chants to a running king. The stone breaks off where the king would have been. His standard-bearer survives, along with the courtiers, their titles and the words of the goddess [met-jubilee].
 
-> **Mert**, or **Mer-sekert**, "**the lover of silence**," is **a name of Isis or Hathor as
-> goddess of the underworld**. She is depicted **in the form of a woman, having a disk and horns
-> upon her head**. [budge-1895]
+The block turned up in the pyramid complex of Amenemhat I at Lisht. It had already seen centuries of use by then. The Metropolitan Museum assigns the carving to Dynasty 4, probably the reign of Snefru, on stylistic grounds. The king’s name does not survive [met-jubilee].
 
-**"The lover of silence."** Egyptian names for the dead world are usually about darkness, depth
-or hiddenness. This one is about **quiet** — and it is affectionate rather than fearful. Not the
-mistress of silence, or its guardian. Its **lover**.
+## Iconography
 
-## Isis *or* Hathor — and the "or" is the point
+Meret appears twice on an instrument belonging to Tapenu, a chantress of [Sobek](sobek.md). Her images sit just above the joins between the handle and the curved metal frame of the sistrum. The handle itself carries an emblem associated with [Hathor](hathor.md) [met-tapenu].
 
-Budge does not choose, and the corpus does not choose for him.
+On the base of a statuette of Amenopet, Meret faces the falcon-headed Souls of Pe on one side and the jackal-headed Souls of Nekhen on the other. Here her company joins the acclamation [met-amenopet].
 
-That hesitation is itself informative. **Isis and Hathor are the two goddesses this archive most
-often finds interchangeable** — both wear the disk and horns, both are given the underworld, and
-both absorb smaller goddesses continuously. Compare [mehet-weret](mehet-weret.md), identified
-with Isis *and* Hathor *and* Nut *and* Neith in one paragraph.
+## A difficult spelling
 
-**So Mert may be a third goddess, or a mode the other two enter.** The name behaves like an
-office: *the one who loves silence*, a role either could occupy in the underworld.
-
-## Where she is not
-
-The census calls her "**the goddess of music who established cosmic order**." That is the
-standard modern account of Meret — a goddess of song, usually doubled as Meret of the South and
-Meret of the North, clapping and singing at the king's appearance.
-
-**Nothing here supports it, and the sense runs the opposite way.** Budge's Mert loves **silence**
-and belongs to the **underworld**; the census's Meret makes **music** and orders the cosmos.
-**Those may be two different goddesses under one transliteration** — which would make this a
-collision rather than a rescue.
-
-**The corpus records both and merges neither.** This is the shape of trap form 4: a variant
-collision inside a search (C336).
+Budge’s introductory glossary connects *Mert* with *Mer-sekert* and silence. His own caption to plate XXXII describes a Mert with her hands extended, wearing plants and standing on a sign for gold [budge-1895]. The jubilee relief supplies direct evidence for Meret’s chant. The workmen of Deir el-Medina left separate testimony to [Meretseger](meretseger.md). The glossary alone cannot transfer one goddess’s titles to the other.
 
 ---
 
@@ -59,31 +27,22 @@ collision inside a search (C336).
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[budge-1895]` | *Papyrus of Ani*, glossary footnote | **Mert**, or **Mer-sekert**, "**the lover of silence**"; **a name of Isis or Hathor as goddess of the underworld**; **a woman with disk and horns** |
-| `[budge-1895]` | *ibid.*, the members-deification list | "**of Mert**" — the name in a run of place-and-goddess formulae beside **Uatchit** and **the lady of Sais** |
+| `[met-jubilee]` | Met 09.180.18, main register, Dynasty 4, reused at Lisht | Meret chants during the royal jubilee. Attribution to Snefru is tentative. |
+| `[met-tapenu]` | Met 68.44, both sides of the arc, ca. 1200–600 BCE | Images of Meret on the sistrum of Tapenu. |
+| `[met-amenopet]` | Met 10.184.2, sides of the base, ca. 800–595 BCE | Meret facing the two companies in acclamation. |
+| `[budge-1895]` | Ani, plate XXXII, p. 354, vignette at item 10 | Budge captions the figure Mert. This is separate from his introductory gloss on Mer-sekert. |
 
 ## Sources
 
-- `[budge-1895]` — Budge, *The Papyrus of Ani*. Public domain, archived. **The footnote is his own gloss**, offered without a text reference; the second occurrence is in the body.
+- `[met-jubilee]` — The Metropolitan Museum of Art, [Scenes from a King’s Thirty-Year Jubilee, 09.180.18](https://www.metmuseum.org/art/collection/search/543994), Dynasty 4.
+- `[met-tapenu]` — The Metropolitan Museum of Art, [arc sistrum of Tapenu, 68.44](https://www.metmuseum.org/art/collection/search/553814), ca. 1200–600 BCE.
+- `[met-amenopet]` — The Metropolitan Museum of Art, [statuette of Amenopet naming Amenirdis, 10.184.2](https://www.metmuseum.org/art/collection/search/570693), sides of the base, ca. 800–595 BCE.
+- `[budge-1895]` — Budge, *The Papyrus of Ani* (1895), plate XXXII and the introductory Mert entry after Astennu. The proposed equivalence is his commentary.
 
 ## Open threads
 
-- **Is Budge's Mert the census's Meret?** Silence against music, underworld against cosmic
-  order. **The single question this entry turns on**, and a lexicon would settle it in one look.
-- **What is *Mer-sekert*?** Budge gives it as the fuller form. If *sekert* is **Seker**, the
-  Memphite funerary god, the name may be "lover of Seker" rather than "lover of silence" —
-  **which would change the entry completely.** Test it.
-- **Read the members-deification passage.** She appears there beside **Uatchit** and **the lady
-  of Sais**, which is a run of *local* goddesses — evidence she is a place-name goddess rather
-  than an epithet.
-- **Meret of the South and Meret of the North.** The standard account doubles her. **No archived
-  source here knows of a pair.**
-- **Disk and horns is the least diagnostic headdress in Egypt** — Isis, Hathor, Mehet-Weret and
-  Serqet all wear it in this archive alone. It identifies a register, not a goddess.
+- Compare the signs in Ani with the jubilee relief. Seek a separate Egyptian source for the broader claim that Meret established cosmic order.
 
 ## Art notes
 
-- Historical plate: none identified. The disk-and-horns woman is too generic to source safely —
-  **a plate captioned "Mert" would be needed**, not a plate of the type.
-- New art: **not yet.** Until the silence/music question is settled, any image would take a side.
-  If made: **a seated woman, disk and horns, and nothing happening** — the name is about quiet.
+- Follow the labelled jubilee scene. The missing king and the silent, horned figure in the older gloss are not visual evidence for this portrait.

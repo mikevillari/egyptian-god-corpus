@@ -1,30 +1,22 @@
 # Harpocrates (ḥr-pꜣ-ẖrd) — Horus the Child
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Late Period
+**Status:** ◐ partial (2026-12-25) · **Badge:** Late & Ptolemaic
 **Also known as:** **Heru-pa-khart**, "Horus the Babe" (Budge). Paired with **Heru-Hunnu**, "Horus the Youth". Greek Ἁρποκράτης
 **Domains:** the child form of Horus; the newborn sun; renewal. At Mendes, the son of Hat-Mehit
-**Cult centres:** **Mendes**, as "Harpocrates, the dweller in Mendes"; and wherever a child-god was needed to complete a triad
+**Cult centres:** **Mendes**, as "Harpocrates, the dweller in Mendes" in Budge’s account
 **Iconography:** a naked child with the **side-lock of youth**, one **finger raised to the mouth**; often seated on a lotus, or standing on a tablet held up by Nut
 **Related:** [horus](horus.md) · [isis](isis.md) · [bes](bes.md) · [khonsu](khonsu.md) · [nut](nut.md) · [hatmehit](hatmehit.md)
 
 ## Overview
 
-Harpocrates is not a separate god. He is **Horus at a particular age**, and Egyptian
-religion built a whole class of deities on that principle.
+Harpocrates is [Horus](horus.md) as a child. His age can be read in a gesture. A little figure wearing the double crown raises a finger to his mouth [met-harpokrates]. Plutarch later offered his readers a lesson about speech in that same gesture [plutarch-babbitt].
 
-Budge sets out the pattern using Khonsu as the example: **Khensu-pa-khart**, "Khensu the
+Budge compares the names given to two young gods. **Khensu-pa-khart**, "Khensu the
 Babe," and **Khensu-Hunnu**, "Khensu the Child," "bore the same relation to him that
 **Heru-pa-khart (Harpocrates)** and **Heru-Hunnu** bore to Horus the Great or to Ra"
 [budge-1904].
 
-Babe, Youth, and the god himself — three ages, three names, one deity. Any major god
-could be inflected this way.
-
 ## Attestation history
-
-**The child-form principle.** Budge's parallel above establishes it: *pa-khart* ("the
-babe") and *hunnu* ("the child/youth") are **suffixes applied to gods**, not names of
-independent figures [budge-1904].
 
 **At Mendes.** When [Hat-Mehit](hatmehit.md) was "wholly identified with Isis" in late
 dynastic times, her son "**Harpocrates, the dweller in Mendes**, became to all intents
@@ -51,61 +43,13 @@ became **identified with Horus the Child, or Harpocrates**"; as Horus he wears "
 of hair, which is symbolic of youth, on the right side of his head" [budge-1904]. See
 [Bes](bes.md).
 
-**Plutarch's version.** In the Greek account, Isis "is said to have accompanied Osiris
-after his death, and in consequence hereof to have brought forth Harpocrates, **who came
-into the world before his time, and lame in his lower limbs**" [classical].
-
 ## What the texts say
 
-**A grammar, not a genealogy.** The most useful thing here is structural. *Pa-khart* is
-a modifier: attach it to Horus and you get Harpocrates; attach it to Khonsu and you get
-Khensu-pa-khart. Egyptian theology could conjugate a god by age the way a language
-conjugates a verb.
+**A birth after a death.** In chapter 19 of *Isis and Osiris*, Plutarch tells of Isis conceiving a child by Osiris after his death. He describes Harpocrates as born early and weak in the legs. The sequence of events in this account leaves the cause of that weakness open [plutarch-babbitt].
 
-Which explains why child-gods proliferate. **Every triad wants a son**, and a triad
-without one can generate a son from the father by inflection.
+**When to speak.** Plutarch returns to Harpocrates in chapter 68. This time the question is how much anyone should venture to say about the gods. He interprets the finger at the lips as a reminder to speak with restraint or keep silent [plutarch-babbitt]. One writer can tell a birth story and offer a philosophical reading of the same figure.
 
-**The finger, and the misreading.** His standard gesture is one finger raised to the
-mouth — an Egyptian convention for *a child*, the sucked finger of infancy.
-
-Greeks and Romans read it as a **sign for silence**, and made Harpocrates the god of
-secrecy and hush. That reading is not Egyptian, and **it is not in the archived sources
-either** — Budge refers only to "his usual attitude." Recorded here as a caution, because
-the silence-god is what most readers will arrive expecting.
-
-**Premature and lame.** Plutarch's detail is startling in a corpus where divine children
-are usually perfect: born early, and damaged in the legs.
-
-Budge repeats it without comment. Whether it reflects an Egyptian tradition or a Greek
-elaboration is not established here, and it is the entry's best open question.
-
-**He is the argument for renewal made small.** The Khonsu passage gives the theology
-plainly: the child-form is "the symbol of the renewed light of the sun and moon, and the
-source of generation and reproduction" [budge-1904]. Not a junior god — **the same god
-at the moment of starting again**, which in a religion organised around daily and annual
-renewal is the load-bearing moment.
-
-## Plutarch, at first hand — and the thread it closes
-
-This entry asked whether "premature and lame" was **Egyptian or Greek**, and noted that
-Budge repeats the claim without assessing it. Plutarch was in `sources-texts/` the whole
-time (C388, C391). He says it once, and the context settles the question:
-
-> Osiris consorted with Isis **after his death**, and she became the mother of
-> **Harpocrates, untimely born and weak in his lower limbs**. [plutarch]
-
-**The answer is: Greek, and Budge quoted it accurately.** It is Plutarch's own phrasing in
-his summary of the Osiris legend, and the entry can now attribute it precisely instead of
-repeating it.
-
-More useful is the **position in the sentence**. The prematurity is not a stray detail — it
-is the consequence of the clause before it. Osiris is **already dead** when the child is
-conceived. A god begotten by a corpse is born early and cannot use his legs.
-
-Whether any Egyptian text says this remains open, and the distinction matters: a Greek
-priest of Delphi tidying an Egyptian legend into a causal story is exactly the kind of
-source that produces a memorable detail no Egyptian would recognise. **What is now certain
-is whose sentence it is.**
+**How a child is recognised.** On a statuette in New York the gesture belongs with a sidelock, an amulet and the unclothed body of a child. The crown gives the little figure royal standing. The museum dates the object broadly between 664 and 30 BCE [met-harpokrates]. The statue and the essay give us two contexts for the gesture. Neither establishes what every viewer made of it.
 
 ## Iconography
 
@@ -130,22 +74,22 @@ dangerous animals.
 | `[budge-1904]` | *Gods of the Egyptians* II, on Nut | Nut holding up a tablet on which stands a youthful figure, "probably… Harpocrates"; the Sky-mother who has produced her son |
 | `[budge-1904]` | *Gods of the Egyptians* I, citing Lanzone | Harpocrates supported at hand and foot by Hehut and Hehu, beetle and disk above his head |
 | `[budge-1904]` | *Gods of the Egyptians* II, on Bes | Bes identified with Horus the Child / Harpocrates; the youth-lock |
-| `[classical]` | Plutarch, via Budge | Harpocrates "came into the world before his time, and lame in his lower limbs" |
+| `[met-harpokrates]` | Met 10.130.1317, Late Period–Ptolemaic Period | Finger at mouth, sidelock, amulet and double crown. |
+| `[plutarch-babbitt]` | *Isis and Osiris* §19, 358E | Posthumous conception, early birth and weak lower limbs. |
+| `[plutarch-babbitt]` | *Isis and Osiris* §68, 378C | Restraint in speaking of the gods as an interpretation of the gesture. |
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). **He has no dedicated treatment of Harpocrates** — every attestation above is incidental to a discussion of some other god, which is why this entry is ◐ partial despite the volume of material.
-- `[plutarch]` — Plutarch, *De Iside et Osiride*, trans. Babbitt (Loeb). Public domain, archived as `plutarch-de-iside-et-osiride-babbitt-loeb.txt`. **Corrected 2026-07-30**: this line called the text unavailable and cited it through Budge while the archive held it. A foreign observer: good on procedure, unreliable on meaning — and he mentions Harpocrates **exactly once**, which is itself worth knowing.
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, cited by Budge for the Heh scene. Public domain; not archived here.
+- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
+- `[plutarch-babbitt]` — Plutarch, *Isis and Osiris*, trans. F. C. Babbitt, §19 in the local extract and [§68, 378C](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris%2A/E.html#68) in part 5 of the online edition.
+- `[met-harpokrates]` — The Metropolitan Museum of Art, [Harpokrates in double crown, 10.130.1317](https://www.metmuseum.org/art/collection/search/570690), Late Period–Ptolemaic Period, 664–30 BCE.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, cited by Budge for the Heh scene. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads
 
-- **The finger-to-mouth gesture is not discussed in any archived source.** Budge says only "his usual attitude." The Egyptian sense (a child) and the Graeco-Roman misreading (silence) are both standard in modern accounts and neither can be cited here. **Getting this is the single most useful improvement to the entry**, because the silence-god is what most readers will expect to find.
-- ~~**Establish whether "premature and lame" is Egyptian or Greek.**~~ **Half-closed 2026-07-30.** It is **Plutarch's**, quoted above, and Budge repeated it accurately. Still open: **whether any Egyptian text says it.** Plutarch names Harpocrates once in the whole work, so the Graeco-Roman side is now exhausted and the Egyptian side is untouched.
-- Get the *cippi* of Horus properly — Budge devotes a chapter to them (vol. II ch. XVII) and this entry has not worked through it. They are Harpocrates's most numerous surviving objects.
-- **Write [Hat-Mehit](hatmehit.md)** — she is in the substantial tier, she is his mother at Mendes, and she is currently a dangling reference from this entry.
-- Find a dated locus. Everything above is undated; the Late Period badge is inferred from the Greek name and the Mendes material.
+- Look for an Egyptian parallel to the early birth in chapter 19 and compare the images of the child on the [Metternich Stele](../pages/the-metternich-stele.md).
+- Verify the attribution of the Mendes material to a dated monument.
 
 ## Art notes
 

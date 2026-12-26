@@ -9,9 +9,9 @@
 
 > ### This entry was a redirect to a name-only assessor stub
 >
-> The corpus held `nefertem` as a ⧉ pointer to `nefer-tem`, graded **○ name-only** and
+> This reference held `nefertem` as a ⧉ pointer to `nefer-tem`, graded **○ name-only** and
 > titled "the 34th assessor." **He is the lotus god of the Memphite triad**, and the merge
-> had kept the footnote and lost the god (C346). Reversed 2026-07-30 after eleven batches
+> had kept the footnote and lost the god. Reversed 2026-07-30 after eleven batches
 > outstanding. `nefer-tem` is now the pointer.
 
 ## Overview
@@ -71,7 +71,7 @@ almost everything. **The assessor and the lotus god are the same being**; see
 
 BD 17 glosses a passage "**Nefer-Tmu it is, [or] Septu**, thwarting the business of the
 enemies of Neb-er-tcher" [budge-1895] — the alternative-reading formula the chapter uses
-throughout. That is the passage which has been holding up the `sopdu`/`septu` merge (C347),
+throughout. That is the passage which has been holding up the `sopdu`/`septu` merge,
 and it is recorded here so the two questions stay connected.
 
 ---

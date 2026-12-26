@@ -16,6 +16,8 @@ import re
 import struct
 from pathlib import Path
 
+from art_eligibility import hold_reason
+
 ROOT = Path(__file__).resolve().parent.parent
 IMG = ROOT / "site" / "static" / "img"
 
@@ -88,39 +90,6 @@ def dimensions(path):
     return None
 
 
-# Grade says a god is well enough attested to have an entry. It does NOT say the god has
-# an attested APPEARANCE, and 47 of them do not — `mandulis` has two temples and no image,
-# `baal` a cult and no image. Their entries say so in `## Art notes` under `New art:`, and
-# CODEX-ASSET-PROMPT.md holds those slots rather than asking Codex to invent a face (C442).
-# Expecting art for them here would park 47 files in STILL MISSING forever and bury the
-# ones that are genuinely outstanding. Same rule, same source of truth, both directions.
-REFUSES = re.compile(r"^\**\s*(hold|none|not recommended|not yet|no\b)", re.I)
-
-
-def drawable(entry):
-    """Must stay identical to the held-slot rule in make-asset-prompt.py.
-
-    If the two drift, a god is held out of the brief (so no art is ever commissioned)
-    while still being expected here — and sits in STILL MISSING forever, which is how a
-    permanent false backlog gets built. Both conditions matter: an entry can carry a
-    drawable-sounding art note and still have no iconography line to transcribe.
-    """
-    slug = entry["slug"]
-    icon = re.sub(r"\*", "", entry.get("iconography", "")).strip()
-    if not icon or re.match(r"not (described|stated|recorded)", icon, re.I):
-        return False
-    f = ROOT / "entries" / f"{slug}.md"
-    if not f.exists():
-        return True
-    m = re.search(r"##\s*Art notes(.*)$", f.read_text(), re.S)
-    if not m:
-        return True
-    na = re.search(r"New art:\s*(.+?)(?:\n- |\n##|\Z)", m.group(1), re.S)
-    if not na:
-        return True
-    return not REFUSES.match(re.sub(r"\s+", " ", na.group(1)).strip())
-
-
 # The failure modes that actually arrive from an image generator: a .jpeg extension, a
 # capitalised slug, underscores for hyphens, and a duplicate marker the tool appended
 # itself. Normalising all four lets a stray file be matched to the slot it was meant for,
@@ -137,7 +106,7 @@ def norm(name):
 def main():
     entries = json.loads((ROOT / "data" / "entries.json").read_text())["entries"]
     cand = [e for e in entries if e.get("grade") in ("full", "partial")]
-    slugs = [e["slug"] for e in cand if drawable(e)]
+    slugs = [e["slug"] for e in cand if not hold_reason(e)]
     held = len(cand) - len(slugs)
 
     expected = dict(GLOBAL_SLOTS)
@@ -164,12 +133,17 @@ def main():
             missing.append(name)
             continue
         got = dimensions(IMG / name)
-        if got and want and got != want:
+        if want and got != want:
             wrong.append((name, want, got))
         else:
             present.append(name)
 
-    extra = sorted(on_disk - set(expected) - set(optional))
+    # Keep old portraits on disk when a revised entry withdraws its brief.
+    withheld = {pattern.format(e["slug"]) for e in cand if hold_reason(e)
+                for pattern in PER_GOD} & on_disk
+    browser_icons = {"apple-touch-icon.png", "favicon-96.png", "favicon.ico",
+                     "icon-192.png", "icon-512.png", "icon-tile.svg"}
+    extra = sorted(on_disk - set(expected) - set(optional) - withheld - browser_icons)
     opt_present = sorted(on_disk & set(optional))
 
     print(f"expected slots : {len(expected)}")
@@ -190,7 +164,8 @@ def main():
     if wrong:
         print("\nWRONG DIMENSIONS — the layout expects these exactly:")
         for name, want, got in wrong:
-            print(f"  {name:26s} want {want[0]}×{want[1]}, got {got[0]}×{got[1]}")
+            size = f"{got[0]}×{got[1]}" if got else "unreadable"
+            print(f"  {name:26s} want {want[0]}×{want[1]}, got {size}")
 
     if renames:
         print(f"\nMISNAMED ({len(renames)}) — right image, wrong filename. "
@@ -214,8 +189,10 @@ def main():
         for name in still:
             print(f"  {name}")
 
+    if withheld:
+        print("  retained on disk but withheld from display: " + ", ".join(sorted(withheld)))
     if held:
-        print(f"\n{held} slot(s) deliberately held — gods with no attested appearance. "
+        print(f"\n{held} slot(s) deliberately held — entries without a current illustration brief. "
               "Not counted as missing; see the held table in CODEX-ASSET-PROMPT.md.")
 
     if not still and not wrong and not extra:

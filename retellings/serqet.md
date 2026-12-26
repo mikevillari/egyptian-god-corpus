@@ -1,113 +1,86 @@
 :eyebrow: The figure, plainly
-:heading: The scorpion who lets you breathe
+:heading: The goddess who told Isis to stop the sun
 
-Her name means, as far as anyone can tell, **"she who causes to breathe."**
+A mother is walking up and down with a sick child in her arms. The neighbours
+are there. Her sister has come running. The child is still ill.
 
-She is a scorpion goddess.
+Then a scorpion goddess tells the mother to take it up with the sun.
 
-Those two facts sit next to each other and explain each other, but it takes a moment.
-A scorpion sting, in the Egyptian medical texts, is a breathing emergency — the throat
-closes, the chest labours, and the danger is suffocation rather than the wound. So the
-goddess named after the animal is named after **the thing you desperately want to
-happen next.**
+You can read the story around the base of a stone in New York. It's called
+the Metternich Stele, and it was carved in Egypt in the fourth century BCE.
+The mother is Isis. The baby is Horus. And the part I would hate for you to
+miss, because it's over in a few lines, belongs to Serqet.
 
-Not the sting. The breath afterwards.
+### What happened to the child?
 
-### Called to the scene
+Isis has hidden her son in the marshes. She's afraid of Set, the brother
+who killed her husband. When she comes back to the place where she left the
+baby, the ground is wet with his tears and the saliva from his mouth. He
+has gone limp.
 
-There is a story on a black stone slab in New York, and Serqet walks into the middle
-of it.
+The neighbours come when they hear her. Everybody is ready to grieve with
+her. She needs somebody who can tell her what's wrong.
 
-Isis has hidden the infant Horus in the papyrus swamps of the Delta, where Set cannot
-reach him. She has taken every precaution. But she has not hidden the people who look
-after him, and they are followed, and while she is away the child is stung.
+A woman from the district has an idea. Set can't get in here, she says.
+Look for something else. Could it have been a scorpion? Could a snake have
+bitten him?
 
-Isis comes back to find him motionless.
+Isis puts her nose to his mouth. There's venom in him.
 
-What she does next is the most human moment in Egyptian literature. She **puts her
-nose to his mouth** to find out whether he is breathing. Then she opens the wound and
-finds poison in it. And then, in Budge's translation, she embraces him and *"leaped
-about with him like a fish when it is placed over a hot fire"* — which is not the
-language of ritual. It is what panic looks like.
+She takes him in her arms and moves about with him. The comparison on the
+stone is to a fish on hot coals. She calls out again and again, and every
+time she does, she tells us who this child is. The boy who has no father.
+The one she waited to see. The one she worried about before he was born.
 
-She begins to shout. *Horus is stung. O Ra, thy son is stung.*
+Her sister Nephthys comes in tears. And Serqet asks what's happened.
 
-Nephthys arrives first, in tears, going up and down the marshes crying.
+### A boat that has to wait
 
-And then:
+Who speaks next makes a difference to this story. In an older English
+telling by E. A. Wallis Budge, Nephthys gives Isis the advice that changes
+everything. In Peter Dils's reading of the inscription, Serqet is still
+speaking.
 
-> the goddess Serqet said, "What is it? What is it? What hath happened to the child?"
+She's telling Isis to call up to the sky. There are crews up there taking
+the sun across the heavens in a boat. Make them stop. How can they carry
+on while the child lies like this?
 
-A scorpion goddess, arriving at a scorpion sting, asking what happened. She is the
-specialist. Somebody has called for her.
+Isis cries out to the boat, and **the sun stands still**.
 
-I find that a very recognisable scene. The mother has already tried everything she
-knows. The sister is crying and not helping. And the one who actually understands the
-poison arrives last and asks the only useful question in the room.
+Thoth comes down to find out what's happened. When he speaks, there's a
+detail that makes the scale of the delay suddenly clear. The sun is still
+where it was yesterday.
 
-### Four goddesses, four theories of protection
+He begins to recite all the powers that protect Horus. It's a long list.
+He tells the child to wake up. He orders the venom out. By the time he's
+ready to go back to the boat, he has good news for the crew.
 
-Serqet has a second job, and it is quieter.
+### Who else is listening?
 
-When an Egyptian was mummified, four organs were removed and placed in four jars. Each
-jar had a god — the four sons of Horus — and each of those gods had a goddess standing
-over him. And each goddess says a line.
+There's somebody else in this scene, and you can go quite a way into the
+story before you realise they're there.
 
-> **Isis:** I conquer the foe.
-> **Nephthys:** I hide the hidden thing.
-> **Neith:** I pass the morning and I pass the night of each day.
-> **Serqet:** I employ each day.
+As Thoth names one protection after another, the words keep bringing in
+the person who has suffered a bite or a sting. Whatever protects Horus
+protects that person too.
 
-Read them together. Isis fights. Nephthys conceals. Neith keeps a round-the-clock
-watch. And Serqet — the one whose animal can kill you — simply **puts in the hours.**
+Someone who came to the stone for help could hear the story and find a
+place already made for them in it. And at the end, when Horus is given
+back alive to his mother, the words make room for **their mother** too.
 
-Hers is the least dramatic sentence of the four and I think it is the best one. She
-does not promise to destroy anything. She turns up every day and does the work.
+### Two names on a jar
 
-Each of them ends the same way: *for the one who is in me.* Not beside her, not under
-her care. **In** her. The goddess is the jar.
+There's a quieter place to find Serqet. In the Louvre there are four
+stone jars from the burial equipment of a woman named Taremetenbastet.
+Each one carries her name and the name of her mother, Ptahirdis.
 
-### The same four, much earlier
+Find the one with the head of a falcon. The two divine names there are
+Qebehsenuef, one of the four sons of Horus, and Serqet. In this arrangement
+they look after the intestines.
 
-There is a line that puts this arrangement in a longer perspective.
+An old translation of Serqet's promise to Qebehsenuef gives her an
+extraordinarily plain way of putting it. She spends each day protecting
+him.
 
-These four goddesses — Isis, Nephthys, Neith, Serqet — are recorded as having "shot
-forth flame and worked protection on behalf of the god Nu when he was seated on his
-throne."
-
-Nu is the primeval water. Before the world.
-
-So the team that guards a dead man's liver is the same team that guarded the first
-thing that ever existed. The Egyptians did not think of the small job and the vast one
-as different in kind. Protection is protection; you send the people who are good at
-it.
-
-### Why a scorpion, and why the liver
-
-The first question answers itself once you have seen enough of these gods. The cobra
-sits on the pharaoh's forehead because cobras kill. Taweret guards the birth chamber
-because a hippopotamus will not be moved. Sobek is a crocodile.
-
-Egypt's consistent instinct was that the way to survive a dangerous thing is to
-**recruit it**. Serqet is the clearest case of all, because the recruitment is written
-into her name. The animal is the venom; the goddess is the breath.
-
-The second question I cannot answer. Nothing in the sources says why the scorpion
-goddess was assigned the liver and the gall bladder rather than any other organ. It is
-recorded as unexplained, which is the honest thing to do with it.
-
-### She was missing
-
-One last note, and it is about this reference rather than about her.
-
-Serqet had no page here until today, and she is not on the list of 497 names this
-corpus was built from. She is a canopic goddess, she speaks in the Book of the Dead,
-and she has a named part in the most famous magical text Egypt produced — and the
-aggregate list simply does not have her.
-
-She turned up because a *different* page needed her. Writing up Qebehsenuef meant
-naming the goddess who stands over him, and the name led nowhere, because there was
-nowhere for it to lead.
-
-That is how most of the real gaps here have been found: not by auditing the list, but
-by writing something and discovering it points at an empty space.
+It takes a moment to appreciate what a promise that is on an object made
+to go into a tomb. How many days could she possibly mean?

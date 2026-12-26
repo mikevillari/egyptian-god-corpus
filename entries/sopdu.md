@@ -53,7 +53,7 @@ readings are recorded; the archive supports the first and does not contradict th
 
 **The sky. The eastern border.** The standard account makes Sopdu the falcon-god of the eastern
 desert and the Sinai, guardian of the frontier, and pairs him with the star Sopdet (Sirius).
-**None of that is in these eighteen books.** The corpus records it as the census's claim and
+**None of that is in these eighteen books.** This reference records it as the census's claim and
 leaves it unsupported rather than repeating it.
 
 ---

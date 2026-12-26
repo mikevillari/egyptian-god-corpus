@@ -77,7 +77,7 @@ Ernutet, Thermuthis), a **cobra goddess** of harvest, suckling and the swaddling
 bands — a substantial figure with a festival and a temple at Medinet Madi.
 
 Whether Budge's Renenet and the modern Renenutet are one goddess is **not established
-in the archived sources**, and nothing here describes a cobra. The corpus has used the
+in the archived sources**, and nothing here describes a cobra. This reference has used the
 modern slug because the domains align closely — fortune, plenty, nursing — but the
 identification is an assumption, and it is flagged in the open threads rather than
 asserted.

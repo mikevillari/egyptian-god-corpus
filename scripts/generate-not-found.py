@@ -20,6 +20,7 @@ entry says plainly that no specific source has been identified and puts it on th
 threads. An honest blank beats a fluent guess.
 
     python3 scripts/generate-not-found.py [--write] [--limit N]
+    python3 scripts/generate-not-found.py --refresh-notices [--write]
 """
 import json
 import re
@@ -38,7 +39,7 @@ TODAY = date.today().isoformat()
 ROUTES = [
     (r"\bBook of Gates\b", "the full **Book of Gates**, in a modern edition. Budge's 1905 volumes are archived but abridged, and the gate and division rosters are exactly what they omit"),
     (r"\bAm-?Duat\b|\bAmduat\b", "the complete **Amduat** roster. Budge's *Book of Am-Tuat* is archived; a modern edition with the full hour-by-hour name lists would settle this"),
-    (r"\bBook of the Dead\b", "a **collated Book of the Dead** — Naville's *Das aegyptische Todtenbuch*, which sets multiple papyri side by side. The archive holds only the Papyrus of Ani, a single witness"),
+    (r"\bBook of the Dead\b", "a **collated Book of the Dead** — Naville's *Das aegyptische Todtenbuch*, which sets multiple papyri side by side"),
     (r"\bPyramid Texts?\b", "**Sethe, *Die altägyptischen Pyramidentexte***, the standard edition. Budge's god-list cites Pyramid Text loci but does not reproduce them"),
     (r"\bCoffin Texts?\b", "**de Buck, *The Egyptian Coffin Texts***. No Coffin Text material is archived here at all, and it is the largest single gap in this reference"),
     (r"\bEsna\b", "the **Esna temple inscriptions**, already the highest-value outstanding fetch — they would close several entries at once"),
@@ -81,8 +82,51 @@ def route(snippet):
     return FALLBACK, False
 
 
+MARKER = "<!-- generated: do not hand-edit; see scripts/generate-not-found.py -->"
+SEARCH_LIMITS = """**Result.** This search did not establish a divine identity under the spellings tested.
+
+## Limits of the search
+
+The date and list above describe this particular search. Other spellings, readings of
+the original signs or sources added later may change the result."""
+RECHECK = "Repeat the search when a new source or a better spelling becomes available."
+NO_ATTESTATION = "No attestation confirmed by this search."
+
+
+def refresh_notices(write):
+    """Repair only the obsolete template phrases. Keep dates, leads and later notes."""
+    updated = 0
+    for path in sorted(ENTRIES.glob("*.md")):
+        original = path.read_text()
+        if not original.startswith(MARKER) or "**Status:** ☐ stub" not in original[:500]:
+            continue
+        text = original.replace("""**Result: no occurrence in any archived source.**
+
+## Why this is recorded rather than left blank
+
+A stub can mean *nobody has looked yet*, or *somebody looked properly and the
+sources do not contain this*. This is the second kind, and the difference matters:
+one is a gap in the work, the other is a gap in the library.
+
+Nothing here says this deity is unattested. It says the material is **not in the
+eight books this reference has read**, and names what to read next.""", SEARCH_LIMITS)
+        text = text.replace(
+            "Re-run `scripts/triage-stubs.py` after any new source is archived; "
+            "this verdict is only as good as the eight books behind it.", RECHECK)
+        text = text.replace("**None.** No attestation was found in any archived source.",
+                            NO_ATTESTATION)
+        if text != original:
+            if write:
+                path.write_text(text)
+            updated += 1
+    print(f"{'Updated' if write else 'Would update'} {updated} generated search notices")
+    return 0
+
+
 def main():
     write = "--write" in sys.argv
+    if "--refresh-notices" in sys.argv:
+        return refresh_notices(write)
     limit = None
     if "--limit" in sys.argv:
         limit = int(sys.argv[sys.argv.index("--limit") + 1])
@@ -104,13 +148,9 @@ def main():
         # human has touched. Only the generated stub template is replaceable.
         if path.exists():
             head = path.read_text()[:500]
-            # Replaceable if it is a generated stub, or output this script wrote itself.
-            # The chip test matters because early runs predate the marker line, and
-            # without it a corrected template can never be reapplied to its own output.
-            regenerable = ("generated: do not hand-edit" in head
-                           or "searched-not-found" in head
-                           or "census-category-error" in head)
-            if not regenerable:
+            # A search chip alone does not establish provenance. Handwritten
+            # cases and other generators may also carry it.
+            if not head.startswith(MARKER) or "**Status:** ☐ stub" not in head:
                 skipped += 1
                 continue
 
@@ -196,7 +236,7 @@ establish a cult.
         body = f"""<!-- generated: do not hand-edit; see scripts/generate-not-found.py -->
 # {name} — searched, not found
 
-**Status:** ☐ stub (2026-07-29) · **Chips:** searched-not-found
+**Status:** ☐ stub ({TODAY}) · **Chips:** searched-not-found
 **Related:** [master index](../01-MASTER-INDEX.md)
 
 ## What the census claims
@@ -213,16 +253,7 @@ Terms tried: {term_line}, together with generated Budge-era spelling variants
 hyphen-insensitive pass, since Budge writes names like *Ap-uat* and *Khenti-Amenti*
 that a plain word match would miss.
 
-**Result: no occurrence in any archived source.**
-
-## Why this is recorded rather than left blank
-
-A stub can mean *nobody has looked yet*, or *somebody looked properly and the
-sources do not contain this*. This is the second kind, and the difference matters:
-one is a gap in the work, the other is a gap in the library.
-
-Nothing here says this deity is unattested. It says the material is **not in the
-eight books this reference has read**, and names what to read next.
+{SEARCH_LIMITS}
 
 ## What would recover it
 
@@ -232,7 +263,7 @@ eight books this reference has read**, and names what to read next.
 
 ## Primary attestations
 
-**None.** No attestation was found in any archived source.
+{NO_ATTESTATION}
 
 ## Sources
 
@@ -244,7 +275,7 @@ eight books this reference has read**, and names what to read next.
 - Obtain the source named above and search it directly.
 - Establish the Egyptological transliteration and the earliest attested period.
 - Determine whether this is an independent deity, an epithet, or a title — a large fraction of thin census names turn out to be one of the latter two.
-- Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the eight books behind it.
+- {RECHECK}
 
 ## Art notes
 

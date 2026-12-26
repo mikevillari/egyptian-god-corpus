@@ -6,7 +6,7 @@
 ## This is not a separate goddess
 
 **Anuket** and **Anqet** are the same deity under two transliterations of the
-same Egyptian name, *ꜥnqt*. The census carried both, so the corpus generated two
+same Egyptian name, *ꜥnqt*. The census carried both, so this reference generated two
 stubs.
 
 The researched entry is **[anqet](anqet.md)**, where she is written as the third

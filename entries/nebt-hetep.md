@@ -70,7 +70,7 @@ None recorded independently of Iusaaset.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on Tem. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pl. 51, cited by Budge for the cow scene. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pl. 51, cited by Budge for the cow scene. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

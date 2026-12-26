@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Companies of the Eleventh Division](../pages/the-companies-of-the-eleventh-division.md) — she is "**she who is over**" the pit **Hat-sefus**, in which **the heads** are consumed. Every such goddess in that register "holds in her hands a large knife, and **pours fire into it from her mouth**" [budge-1905].
 >
-> Under the **companies rule** (C246) she gets this pointer rather than an individual entry: the sources describe all the pit-goddesses identically and distinguish them only by **which fire they stand over**. That distinction is on the group page, where it can be seen alongside the others.
+> Under the **companies rule** she gets this pointer rather than an individual entry: the sources describe all the pit-goddesses identically and distinguish them only by **which fire they stand over**. That distinction is on the group page, where it can be seen alongside the others.
 ---
 
 ## Primary attestations

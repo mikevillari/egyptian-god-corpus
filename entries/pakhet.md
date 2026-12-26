@@ -1,6 +1,6 @@
 # Pakhet (pḫt) — one name in a list of lionesses
 
-**Status:** ○ name-only (2026-07-29) · **Badge:** uncertain
+**Status:** ○ name-only (2026-07-29)
 **Also known as:** **Pakheth**, **Pakht**, **Pakhth** (Budge's forms); Greek **Speos Artemidos** names her cave-temple, not her
 **Domains:** a lioness-goddess; nothing further attested here
 **Cult centres:** none identified in the archived sources

@@ -2,21 +2,22 @@
   "slug": "serqet",
   "display_name": "Serqet",
   "headword": "srqt",
-  "epithet": "the scorpion who lets you breathe",
+  "epithet": "the scorpion goddess who tells Isis to call to the sky",
   "grade": "full",
-  "status_date": "2026-07-29",
+  "status_date": "2026-12-25",
   "generated": false,
   "badge": "Old Kingdom",
   "also_known_as": [
-    "Selqet, Selkis, Serqet-hetu (Budge-era forms). The name is usually read from *srq*, \"to breathe\" or \"to cause to breathe\""
+    "Serket",
+    "Selqet",
+    "Selkis",
+    "Serqet-hetu"
   ],
   "domains": [
-    "scorpions and their venom; breathing; protection of the intestines; guardianship with the other three canopic goddesses"
+    "protection against venom",
+    "funerary protection with Qebehsenuef"
   ],
-  "cult_centres": [
-    "none of her own recorded here — a funerary and magical goddess rather than a civic one"
-  ],
-  "iconography": "a woman with **a scorpion on her head**, tail raised; also as a scorpion holding the *shen* and *ankh*; occasionally a scorpion with a woman's head wearing disk and horns",
+  "iconography": "a woman with a scorpion on her head · a scorpion holding the *shen* and *ankh* · a scorpion with a woman's head",
   "related": [
     "qebehsenuef",
     "isis",
@@ -24,24 +25,55 @@
     "neith",
     "horus",
     "nu",
+    "thoth",
     "the Metternich Stele"
   ],
   "group": "the Four Sons of Horus",
   "sections": {
-    "Overview": "Serqet is a scorpion goddess whose name appears to mean **\"she who causes to\nbreathe.\"**\n\nThat is the whole of her, in one contradiction. The scorpion's sting closes the\nthroat — Egyptian medical texts treat scorpion envenomation as a breathing emergency —\nand the goddess named for the animal is named for the remedy. She is the sting and the\nrelease from it.\n\nShe is one of the four goddesses of the canopic jars, she speaks in the Book of the\nDead, and she is a named character in the Metternich Stele.\n\n> **Correction, 2026-07-29.** An earlier version of this entry claimed Serqet was\n> **absent from the 497-name census** and carried a `census-omission` chip. That was\n> wrong. She is on the census — under the spelling **Serket**, in the moderate tier —\n> and the corpus consequently generated a *second* stub, which was researched into a\n> full entry before the collision was noticed. The two have now been merged here, and\n> [serket](serket.md) is a pointer to this page. Chip removed. See finding C130.",
-    "Attestation history": "**Old Kingdom.** Budge quotes a passage from the text of **Unas** in which a series of\ngods are told to uncover themselves: \"…that Unas may see you as Horus seeth Isis, as\n**Nehebu-kau seeth Serqet**, as Sebek seeth Net (Neith), and as Set seeth Netetthab\"\n[budge-1904].\n\nTwo cautions on that citation. First, Budge gives the line as **599** in one place and\n**597** in another, quoting the same passage — the discrepancy is his. Second, and more\nimportantly, **Serqet appears here only as the object of somebody else's seeing.** The\npassage is cited by Budge in his treatment of [Nehebkau](nehebkau.md), not of Serqet.\nIt establishes that her name was current in the Pyramid Texts and pairs her with a\nserpent deity; it does not tell us anything she does.\n\n**The canopic four.** Budge sets out the protection formulas of the four goddesses who\nguard the Four Sons of Horus and the organs in their jars. Serqet's is the plainest of\nthem: \"**I employ each day in making protection for Qebhsennuf who is in me**\"\n[budge-1904].\n\nNote the construction, as on the other three: *who is in me*. The goddess is the jar.\n\nHe also records that these same four \"shot forth flame and worked protection on behalf\nof the god [Nu](nu.md) when he was seated on his throne\" [budge-1904] — so the team\nthat guards a dead man's liver had previously guarded the primeval water.\n\n**The Metternich Stele.** Serqet is a speaking character in the great magical\nnarrative of Isis and the stung Horus. Isis has hidden her son in the papyrus swamps;\nhe is found and stung; she puts her nose to his mouth to see whether he is breathing,\nfinds poison in the wound, and cries out. Then:\n\n> Then came Nephthys shedding tears, and she went about the Papyrus Swamps uttering\n> cries of grief, and **the goddess Serqet said, \"What is it? What is it? What hath\n> happened to th[e child]?\"** [budge-1904]\n\nA scorpion goddess arriving at the scene of a scorpion sting, asking what has happened.\nThe narrative uses her as the specialist called to the emergency.\n\n**Iconography.** Budge reproduces a coloured plate, \"The goddess Serqet\"\n[budge-1904].\n\n**A correction, made 2026-07-29.** An earlier version of this entry attributed to\nSerqet a form \"in the shape of a serpent with human legs and arms, and sometimes with\nwings also,\" carrying \"vases containing food for the deceased.\" **That description is\n[Nehebkau](nehebkau.md)'s, not hers** — it sits a few lines above the Unas quotation in\nBudge's text, in a passage about the food-providing serpent goddess of Henen-su. The\ntwo were conflated because the Unas passage names them in the same breath. Removed.",
-    "What the texts say": "**The name is the argument.** *Srq* is \"to breathe, to cause to breathe.\" A scorpion\nsting is, in Egyptian medical terms, an interruption of breath — the Metternich Stele\nnarrative turns on exactly that, with Isis checking her son's mouth for air.\n\nSo the goddess is not named for the poison. She is named for **what she can undo**.\nThis is the dangerous-animal-recruited pattern the corpus keeps meeting — the cobra of\n[Wadjet](wadjet.md) on the royal brow, the hippopotamus of\n[Taweret](taweret.md) in the birth chamber, the crocodile of [Sobek](sobek.md) — but\nSerqet is the most explicit case, because the recruitment is written into the name.\n\n**She works, where the others fight, hide and watch.** Set the four canopic formulas\nside by side and each goddess has a different theory of protection: Isis conquers the\nfoe, Nephthys hides the hidden thing, Neith keeps watch by day and night, and Serqet\n**employs each day**. Hers is the least dramatic and the most administrative — she\nsimply puts in the hours.\n\n**Why the liver, though?** Nothing in the archived sources explains why the scorpion\ngoddess is assigned the liver and gall bladder rather than any other organ. Recorded\nas unexplained rather than rationalised.\n\n**She binds Apep with her body.** The strangest image of her is in the Book of Gates\nmaterial. Apep is held by a chain gripped by four beings and \"a mighty hand called the\n'hidden body'\" — and \"on the chain, near Apep's head, is **stretched out the\nscorpion-goddess Serqet**\" [budge-1904]. Budge repeats it: Apep is \"fastened by the neck\nwith a chain (along which is stretched the scorpion goddess Serqet)\" [budge-1904].\n\nShe is not holding the chain. She is lying **along** it. Elsewhere in the same material\nthe monster Neha-hra \"is seized by Serqet and Her-tesu-f, and held in bonds, and is\ntransfixed to the ground by six knives\" [budge-1904].\n\n**The teeth.** The Papyrus of Ani assigns each part of the deceased's body to a god, and\nSerqet gets the biting ones: \"The teeth of Osiris Ani, triumphant, are **the teeth of\nSerqet**\" [budge-1895]. Budge places her also in **Book of the Dead chapter xxxii**,\nwhere \"she appears as a friend of the deceased\" [budge-1904].\n\n**The swallow.** In a Book of the Dead formula the deceased says \"I am a swallow, I am a\nswallow, **I am the Scorpion, the daughter of Ra**,\" which Budge takes to show \"that the\nswallow was connected with the Scorpion-goddess Serqet\" [budge-1904]. The filiation to\nRa is not otherwise prominent in her file.\n\n**Absorbed into Isis.** Budge's 1895 glossary goes further than his 1904 text and calls\nSerq \"**a form of the goddess Isis**\" [budge-1895]. That is a Late Period flattening\nrather than a description of her origin, and it is not adopted here — but it explains\nwhy Isis is sometimes shown with a scorpion on her head.\n\nShe is also listed at **Dendera** — \"The goddess Serqet, in the form of a woman\"\n[budge-1904] — and appears as no. 127 in Budge's **Names of Osiris** list [budge-1904].",
-    "Iconography": "A woman with **a scorpion on her head**, the tail raised over her. Occasionally the\ninverse — \"a scorpion with a woman's head surmounted by disk and horns\" [budge-1895].\n\nIn the Papyrus of Ani she is drawn as **a scorpion holding the *shen* ring and the\n*ankh*** [budge-1895] — eternity and life, carried by the animal that takes both.\n\n> The serpent-with-human-arms form once given here was **Nehebkau's** and has been\n> removed; see the correction note above. It survived two earlier passes in this\n> section and in the attestations table after the note declaring it removed had already\n> been written. **A correction is not made until every copy of the error is gone** —\n> logged as finding C131.\n\nIn the canopic arrangement she stands at the **west** side with\n[Qebehsenuef](qebehsenuef.md), the hawk-headed son.",
-    "Cult and practice": "No temple or festival is recorded in the archived sources. Her practice is\n**funerary** — the canopic shrine, where she stands with Isis, Nephthys and Neith at\nthe four corners — and **magical**, in the healing spells against venom for which the\nMetternich Stele is the great surviving monument.\n\n---"
+    "Overview": "When the child Horus is ill in the marshes, Nephthys comes weeping.\n**Serqet asks what has happened.** Then she tells Isis to call up to\nthe sky. The sun boat must stop until the child is well. The scene is\ncut around the base of the Metternich Stele, made in the reign of\nNectanebo II, 360–343 BCE [dils-2024] [met-metternich].\n\nThe scorpion goddess already has a place in a much earlier group of\nprotectors. The Old Kingdom Pyramid Texts name her with Isis, Nephthys\nand Neith [mercer-1952]. In the Late Period the same four names occur\non a set of jars in the Louvre, each goddess paired with a son of\nHorus [louvre-taremetenbastet].",
+    "Attestation history": "**Old Kingdom.** In Utterance 308, §489b, [Nehebkau](nehebkau.md)\nlooks upon Serqet as Horus looks upon Isis. Mercer gives the longer\nform *Śrḳ.t-ḥtw*. In Utterance 362, §606b–d, four goddesses protect a\nthrone. In Utterance 555, §1375c, the king has Neith behind him and\nSerqet in front [mercer-1952].\n\nBudge reads the passage about the throne as the four protecting\n[Nu](nu.md) with fire [budge-1904]. In Mercer's version Nun protects\nthe four goddesses on the day they guard the throne [mercer-1952].\nThe four names are clear even where the translators differ about\nthe direction of protection.\n\n**New Kingdom.** The Book of the Dead of Ani matches parts of the body\nto divine counterparts. Serqet supplies the teeth [budge-1895].\n\n**Late Period.** The Louvre dates Taremetenbastet's set of four\ncanopic jars by style to 664–332 BCE. The falcon-headed jar names\n*Selkis* and *Qébehsenouf* [louvre-taremetenbastet]. In the usual\narrangement [Qebehsenuef](qebehsenuef.md) guards the **intestines**.\nThe liver belongs to Imsety [met-ankhshepenwepet]. The two names on\nthe jar establish the divine pairing. They do not identify its contents.",
+    "What the texts say": "**The call to the sky.** In spell 14 on the\n[Metternich Stele](../pages/the-metternich-stele.md), a woman in the\nmarshes suggests that a scorpion or a snake may have hurt Horus. Isis\nputs her nose to his mouth and detects the venom. She holds him and\ncries out for help. Nephthys arrives in tears [dils-2024].\n\nIn Budge's 1914 account Nephthys advises her sister to call out to the\nsun boat [budge-1914]. Peter Dils gives that advice to Serqet, whom\nhe calls Selkis. In his translation her questions and her instructions\nto Isis are one speech. Isis calls up, the sun stops and\n[Thoth](thoth.md) comes from the boat. He recites the protections of\nHorus and orders the venom to retreat [dils-2024].\n\n**The watch over Qebehsenuef.** In the canopic formulas printed by\nBudge, Isis overcomes an enemy, Nephthys conceals and Neith stands\nwatch through the day and night. Serqet promises to spend each day\nprotecting Qebehsenuef. The phrase he translates as “who is in me”\nrecurs in the speeches of all four [budge-1904]. The speaker is a\ngoddess. Her precise relation to the vessel is a question of\ninterpretation.\n\n**She binds Apep with her body.** The strangest image of her is in the Book of Gates\nmaterial. Apep is held by a chain gripped by four beings and \"a mighty hand called the\n'hidden body'\" — and \"on the chain, near Apep's head, is **stretched out the\nscorpion-goddess Serqet**\" [budge-1904]. Budge repeats it: Apep is \"fastened by the neck\nwith a chain (along which is stretched the scorpion goddess Serqet)\" [budge-1904].\n\nShe is not holding the chain. She is lying **along** it. Elsewhere in the same material\nthe monster Neha-hra \"is seized by Serqet and Her-tesu-f, and held in bonds, and is\ntransfixed to the ground by six knives\" [budge-1904].\n\nIn his discussion of chapter 32 of the Book of the Dead Budge also\ncounts Serqet as a friend of the deceased [budge-1904].\n\n**The swallow.** Budge cites a formula in which the speaker identifies\nas both a swallow and a scorpion, daughter of Ra. He links the scorpion\nto Serqet [budge-1904]. The identification is his reading of the\npassage.\n\nIn his glossary to the Papyrus of Ani, Budge describes Serq as a form\nof [Isis](isis.md) [budge-1895]. The separate speeches on the\nMetternich Stele and the distinct names on Taremetenbastet's jars\nshow how much depends on the particular text and place\n[dils-2024] [louvre-taremetenbastet].\n\nShe is also listed at **Dendera** — \"The goddess Serqet, in the form of a woman\"\n[budge-1904] — and appears as no. 127 in Budge's **Names of Osiris** list [budge-1904].",
+    "Iconography": "A woman with **a scorpion on her head**, the tail raised over her. Occasionally the\ninverse — \"a scorpion with a woman's head surmounted by disk and horns\" [budge-1895].\n\nIn the Papyrus of Ani she is drawn as **a scorpion holding the *shen* ring and the\n*ankh*** [budge-1895] — eternity and life, carried by the animal that takes both.",
+    "Cult and practice": "A visitor to the stone now in the Met could recite the spells or drink\nwater that had flowed over the carved images and words. The story has\na place for that visitor. Again and again, as Thoth names a power\nguarding Horus, the protection extends to the human sufferer too\n[met-metternich] [dils-2024].\n\n---"
   },
   "retelling": {
     "eyebrow": "The figure, plainly",
-    "heading": "The scorpion who lets you breathe",
+    "heading": "The goddess who told Isis to stop the sun",
     "note_override": "",
-    "body": "Her name means, as far as anyone can tell, **\"she who causes to breathe.\"**\n\nShe is a scorpion goddess.\n\nThose two facts sit next to each other and explain each other, but it takes a moment.\nA scorpion sting, in the Egyptian medical texts, is a breathing emergency — the throat\ncloses, the chest labours, and the danger is suffocation rather than the wound. So the\ngoddess named after the animal is named after **the thing you desperately want to\nhappen next.**\n\nNot the sting. The breath afterwards.\n\n### Called to the scene\n\nThere is a story on a black stone slab in New York, and Serqet walks into the middle\nof it.\n\nIsis has hidden the infant Horus in the papyrus swamps of the Delta, where Set cannot\nreach him. She has taken every precaution. But she has not hidden the people who look\nafter him, and they are followed, and while she is away the child is stung.\n\nIsis comes back to find him motionless.\n\nWhat she does next is the most human moment in Egyptian literature. She **puts her\nnose to his mouth** to find out whether he is breathing. Then she opens the wound and\nfinds poison in it. And then, in Budge's translation, she embraces him and *\"leaped\nabout with him like a fish when it is placed over a hot fire\"* — which is not the\nlanguage of ritual. It is what panic looks like.\n\nShe begins to shout. *Horus is stung. O Ra, thy son is stung.*\n\nNephthys arrives first, in tears, going up and down the marshes crying.\n\nAnd then:\n\n> the goddess Serqet said, \"What is it? What is it? What hath happened to the child?\"\n\nA scorpion goddess, arriving at a scorpion sting, asking what happened. She is the\nspecialist. Somebody has called for her.\n\nI find that a very recognisable scene. The mother has already tried everything she\nknows. The sister is crying and not helping. And the one who actually understands the\npoison arrives last and asks the only useful question in the room.\n\n### Four goddesses, four theories of protection\n\nSerqet has a second job, and it is quieter.\n\nWhen an Egyptian was mummified, four organs were removed and placed in four jars. Each\njar had a god — the four sons of Horus — and each of those gods had a goddess standing\nover him. And each goddess says a line.\n\n> **Isis:** I conquer the foe.\n> **Nephthys:** I hide the hidden thing.\n> **Neith:** I pass the morning and I pass the night of each day.\n> **Serqet:** I employ each day.\n\nRead them together. Isis fights. Nephthys conceals. Neith keeps a round-the-clock\nwatch. And Serqet — the one whose animal can kill you — simply **puts in the hours.**\n\nHers is the least dramatic sentence of the four and I think it is the best one. She\ndoes not promise to destroy anything. She turns up every day and does the work.\n\nEach of them ends the same way: *for the one who is in me.* Not beside her, not under\nher care. **In** her. The goddess is the jar.\n\n### The same four, much earlier\n\nThere is a line that puts this arrangement in a longer perspective.\n\nThese four goddesses — Isis, Nephthys, Neith, Serqet — are recorded as having \"shot\nforth flame and worked protection on behalf of the god Nu when he was seated on his\nthrone.\"\n\nNu is the primeval water. Before the world.\n\nSo the team that guards a dead man's liver is the same team that guarded the first\nthing that ever existed. The Egyptians did not think of the small job and the vast one\nas different in kind. Protection is protection; you send the people who are good at\nit.\n\n### Why a scorpion, and why the liver\n\nThe first question answers itself once you have seen enough of these gods. The cobra\nsits on the pharaoh's forehead because cobras kill. Taweret guards the birth chamber\nbecause a hippopotamus will not be moved. Sobek is a crocodile.\n\nEgypt's consistent instinct was that the way to survive a dangerous thing is to\n**recruit it**. Serqet is the clearest case of all, because the recruitment is written\ninto her name. The animal is the venom; the goddess is the breath.\n\nThe second question I cannot answer. Nothing in the sources says why the scorpion\ngoddess was assigned the liver and the gall bladder rather than any other organ. It is\nrecorded as unexplained, which is the honest thing to do with it.\n\n### She was missing\n\nOne last note, and it is about this reference rather than about her.\n\nSerqet had no page here until today, and she is not on the list of 497 names this\ncorpus was built from. She is a canopic goddess, she speaks in the Book of the Dead,\nand she has a named part in the most famous magical text Egypt produced — and the\naggregate list simply does not have her.\n\nShe turned up because a *different* page needed her. Writing up Qebehsenuef meant\nnaming the goddess who stands over him, and the name led nowhere, because there was\nnowhere for it to lead.\n\nThat is how most of the real gaps here have been found: not by auditing the list, but\nby writing something and discovering it points at an empty space.",
-    "words": 903
+    "body": "A mother is walking up and down with a sick child in her arms. The neighbours\nare there. Her sister has come running. The child is still ill.\n\nThen a scorpion goddess tells the mother to take it up with the sun.\n\nYou can read the story around the base of a stone in New York. It's called\nthe Metternich Stele, and it was carved in Egypt in the fourth century BCE.\nThe mother is Isis. The baby is Horus. And the part I would hate for you to\nmiss, because it's over in a few lines, belongs to Serqet.\n\n### What happened to the child?\n\nIsis has hidden her son in the marshes. She's afraid of Set, the brother\nwho killed her husband. When she comes back to the place where she left the\nbaby, the ground is wet with his tears and the saliva from his mouth. He\nhas gone limp.\n\nThe neighbours come when they hear her. Everybody is ready to grieve with\nher. She needs somebody who can tell her what's wrong.\n\nA woman from the district has an idea. Set can't get in here, she says.\nLook for something else. Could it have been a scorpion? Could a snake have\nbitten him?\n\nIsis puts her nose to his mouth. There's venom in him.\n\nShe takes him in her arms and moves about with him. The comparison on the\nstone is to a fish on hot coals. She calls out again and again, and every\ntime she does, she tells us who this child is. The boy who has no father.\nThe one she waited to see. The one she worried about before he was born.\n\nHer sister Nephthys comes in tears. And Serqet asks what's happened.\n\n### A boat that has to wait\n\nWho speaks next makes a difference to this story. In an older English\ntelling by E. A. Wallis Budge, Nephthys gives Isis the advice that changes\neverything. In Peter Dils's reading of the inscription, Serqet is still\nspeaking.\n\nShe's telling Isis to call up to the sky. There are crews up there taking\nthe sun across the heavens in a boat. Make them stop. How can they carry\non while the child lies like this?\n\nIsis cries out to the boat, and **the sun stands still**.\n\nThoth comes down to find out what's happened. When he speaks, there's a\ndetail that makes the scale of the delay suddenly clear. The sun is still\nwhere it was yesterday.\n\nHe begins to recite all the powers that protect Horus. It's a long list.\nHe tells the child to wake up. He orders the venom out. By the time he's\nready to go back to the boat, he has good news for the crew.\n\n### Who else is listening?\n\nThere's somebody else in this scene, and you can go quite a way into the\nstory before you realise they're there.\n\nAs Thoth names one protection after another, the words keep bringing in\nthe person who has suffered a bite or a sting. Whatever protects Horus\nprotects that person too.\n\nSomeone who came to the stone for help could hear the story and find a\nplace already made for them in it. And at the end, when Horus is given\nback alive to his mother, the words make room for **their mother** too.\n\n### Two names on a jar\n\nThere's a quieter place to find Serqet. In the Louvre there are four\nstone jars from the burial equipment of a woman named Taremetenbastet.\nEach one carries her name and the name of her mother, Ptahirdis.\n\nFind the one with the head of a falcon. The two divine names there are\nQebehsenuef, one of the four sons of Horus, and Serqet. In this arrangement\nthey look after the intestines.\n\nAn old translation of Serqet's promise to Qebehsenuef gives her an\nextraordinarily plain way of putting it. She spends each day protecting\nhim.\n\nIt takes a moment to appreciate what a promise that is on an object made\nto go into a tomb. How many days could she possibly mean?",
+    "words": 682
   },
   "attestations": [
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 308, §489a–b",
+      "attests": "Nehebkau looks upon Serqet in a comparison with Horus and Isis"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 362, §606b–d",
+      "attests": "Serqet among the four goddesses at the throne"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 555, §1375c",
+      "attests": "Serqet before the king, Neith behind"
+    },
+    {
+      "source": "[louvre-taremetenbastet]",
+      "locus": "Louvre E 18869, Late Period, 664–332 BCE",
+      "attests": "inscription on falcon-headed jar names Selkis and Qébehsenouf"
+    },
+    {
+      "source": "[dils-2024]",
+      "locus": "Metternich Stele, Met 50.85, spell 14, lines 185–210",
+      "attests": "Selkis advises Isis to appeal to the sky, then the solar disc stops and Thoth arrives"
+    },
+    {
+      "source": "[met-metternich]",
+      "locus": "Met 50.85, reign of Nectanebo II, 360–343 BCE",
+      "attests": "royal figure and date of the monument bearing spell 14"
+    },
     {
       "source": "[budge-1904]",
       "locus": "*Gods of the Egyptians* II, citing Unas l. 599",
@@ -55,12 +87,12 @@
     {
       "source": "[budge-1904]",
       "locus": "*Gods of the Egyptians* I, same passage",
-      "attests": "the four goddesses who shot forth flame and worked protection for Nu on his throne"
+      "attests": "Budge’s reading of the guardians of the throne, compare PT 362 §606"
     },
     {
       "source": "[budge-1904]",
       "locus": "*Gods of the Egyptians* II, Metternich Stele",
-      "attests": "Serqet as a speaking character at the stinging of Horus: \"What is it? What hath happened?\""
+      "attests": "Serqet asks what has happened to Horus"
     },
     {
       "source": "[budge-1904]",
@@ -74,8 +106,8 @@
     },
     {
       "source": "[budge-1895]",
-      "locus": "*Papyrus of Ani*, body-parts chapter",
-      "attests": "vignette of the scorpion Serqet with *shen* and *ankh*; \"the teeth of Osiris Ani are the teeth of Serqet\""
+      "locus": "*Papyrus of Ani*, chapter XLII, line 6 and vignette, pl. XXXII, p. 353",
+      "attests": "Ani's teeth identified with Serqet's, the scorpion pictured with *shen* and *ankh*"
     },
     {
       "source": "[budge-1895]",
@@ -99,21 +131,25 @@
     }
   ],
   "sources": [
+    "`[mercer-1952]` — S. A. B. Mercer, *The Pyramid Texts* (1952), cited by utterance and paragraph. The line numbers in older editions follow a different system.",
+    "`[dils-2024]` — Peter Dils, [Metternichstele](https://sae.saw-leipzig.de/de/dokumente/metternichstele?version=63), *Science in Ancient Egypt*, version 63 (2024), Met 50.85, especially spell 14.",
+    "`[met-metternich]` — Metropolitan Museum of Art, [Magical Stela with Horus the Child, 50.85](https://www.metmuseum.org/art/collection/search/546037), 360–343 BCE, object record and photographs.",
+    "`[met-ankhshepenwepet]` — Metropolitan Museum of Art, [25.3.205c, Dummy Canopic Jar with the Head of Imseti](https://www.metmuseum.org/art/collection/search/576909), including the catalogue’s associations for all four sons.",
+    "`[louvre-taremetenbastet]` — Musée du Louvre, Taremetenbastet’s canopic jars, [E 18868](https://collections.louvre.fr/en/ark:/53355/cl010003976), [E 18869](https://collections.louvre.fr/ark:/53355/cl010003975), [E 18870](https://collections.louvre.fr/ark:/53355/cl010004068) and [E 18871](https://collections.louvre.fr/ark:/53355/cl010004278). The dates are stylistic.",
+    "`[budge-1914]` — Budge, *The Literature of the Ancient Egyptians* (1914), p. 91, for the older attribution to Nephthys.",
     "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
-    "`[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani* (1895). Public domain, archived. The Ani vignette is the strongest single item here, being a description of an object rather than a translation.",
+    "`[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani* (1895), especially chapter XLII and the glossary.",
     "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify Unas 599.",
     "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
   ],
   "open_threads": [
-    "**Verify the \"she who causes to breathe\" etymology.** It is the entry's central claim and is not glossed by Budge; it rests on the standard value of *srq*.",
-    "Verify Unas 599 against Sethe.",
-    "**Get the Metternich Stele text properly.** Budge summarises and quotes it at length in vol. II but the stele itself is not archived; Serqet's full role in the narrative — and whether she supplies the cure — is not recoverable from the summary.",
-    "Explain the scorpion–liver assignment if any source can. Unexplained here, and flagged the same way on [Qebehsenuef](qebehsenuef.md).",
+    "Check the proposed derivation of her name from *srq*, “cause to breathe”, against a lexicon of divine names before treating it as certain.",
+    "Collate Budge's Unas 597/599 references with PT 308 §489b. The older attribution of Nehebkau's winged serpent form to Serqet was withdrawn in 2026-07.",
     "**Establish her relationship to the scorpion-goddess Ta-Bitjet and to the \"seven scorpions of Isis\"** (Budge indexes the latter at i. 488). Whether these are forms of Serqet or separate figures is not settled here.",
     "Get a museum reference for a canopic shrine showing all four goddesses in position — the gilded shrine of Tutankhamun is the famous one and is not cited in the archived sources.",
-    "~~Record the census omission~~ — **withdrawn 2026-07-29**: there was no omission. See the correction above and finding C130.",
+    "The earlier report of a census omission was withdrawn on 2026-07-29. The spelling [Serket](serket.md) is a pointer to this entry (C130).",
     "Establish the *ḫrp srqt*, the priest-title usually translated \"controller of Serket\". The occupational cult is standard in the literature and does not appear in the archived sources.",
-    "Determine when Serqet is first absorbed into Isis, and whether Budge's flat \"a form of Isis\" [budge-1895] reflects only the Late Period.",
+    "Find a dated text for Budge's glossary identification with Isis.",
     "Chase the **swallow** identification — which chapter, and is \"daughter of Ra\" attested elsewhere?"
   ],
   "art_notes": [

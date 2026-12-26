@@ -17,7 +17,7 @@ This name sat in the **`common-word` tier** — the class where a search score i
 meaningless because the name is also an ordinary word. `tetrads` scored hits in
 the archive, but every one is the English or Egyptian common noun, not a god.
 
-That tier was created (C143) precisely because counting could not triage it, and
+That tier was created precisely because counting could not triage it, and
 it required reading. It was then deferred for eight batches while
 better-scoring work kept appearing. **This is what was sitting in it.**
 

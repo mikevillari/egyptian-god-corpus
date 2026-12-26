@@ -14,13 +14,13 @@ so any inflection or suffix would have matched, and case-insensitively across ev
 volume including all the indexes.
 
 **Not one hit.** Not in an index, not in a name-list, not in a plate caption. This is a
-stronger negative than most in the corpus, because the searches that usually rescue a name —
+stronger negative than most in this reference, because the searches that usually rescue a name —
 the de-hyphenated index, the alternates table, the loosened tail — were all applied and all
 returned empty.
 
 ## Why it was read together with Apert-re
 
-The census pairs *Upast* and *Apertra* as a possible spelling collision (C257) — *p-s-t*
+The census pairs *Upast* and *Apertra* as a possible spelling collision — *p-s-t*
 against *p-r-t*, the kind of pair that OCR and nineteenth-century romanisation confuse
 routinely. **They were resolved in the same pass, and the pairing turned out to be wrong.**
 

@@ -62,13 +62,9 @@ four thousand years apart.)*
 
 ### The child with his finger to his lips
 
-There is another Horus entirely: **Harpocrates**, Horus the Child. Naked,
-sidelock of hair, one finger raised to his mouth.
+Horus appears as a child under the name **Harpocrates**. On a little figure with the double crown, the sidelock of hair and the finger raised to the mouth help you recognise a child.
 
-That gesture is just how Egyptian art drew "child." It meant youth, nothing
-more. But Greeks and Romans saw a finger over the lips and read it as *hush* —
-and so a toddler hiding from his uncle in the marshes was promoted to god of
-silence and secrets, on the strength of a misunderstanding.
+The Greek writer Plutarch saw a lesson in that raised finger. When you’re talking about the gods, he thought, there’s something to be said for choosing your words carefully. Sometimes you might do best to keep quiet.
 
 The child Horus had a practical afterlife too. Small stone stelae called *cippi*
 show him standing on crocodiles, gripping snakes and scorpions in his fists, and

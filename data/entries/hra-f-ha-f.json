@@ -4,80 +4,95 @@
   "headword": "ḥr=f-ḥꜣ=f",
   "epithet": "he whose face is behind him",
   "grade": "partial",
-  "status_date": "2026-07-30",
+  "status_date": "2026-12-25",
   "generated": false,
   "badge": "Old Kingdom",
   "also_known_as": [
-    "**Hraf-haf** (unhyphenated",
-    "the census form)"
+    "Hraf-haf"
   ],
   "domains": [
-    "the ferryman of the underworld; the **27th** assessor of Maat"
+    "ferry to the Marsh of Reeds",
+    "judgment of the dead"
   ],
-  "cult_centres": [
-    "none — a funerary-text figure, not a cult god"
-  ],
-  "iconography": "none attested here; the name describes a **posture**, not an animal or emblem",
   "related": [
+    "maa-ha-f",
     "maat",
     "osiris",
     "wepwawet",
     "shu",
+    "nut",
     "the Assessors of Maat",
-    "the Third Division"
+    "the Four Sons of Horus"
   ],
   "sections": {
-    "Overview": "His name is a description of how he is standing: **\"he whose face is behind him.\"**\n\nEvery reader of the Book of the Dead meets him as the surly ferryman who will not carry the\ndead across until they answer him correctly. What the archived sources give is older and\nplainer — **a name in the Pyramid Texts, an address in a royal spell, and a seat among the\nforty-two judges.**",
-    "Attestation": "**Pyramid Texts, Pepi I.** Budge lists him among the **Gods of the Pyramid Texts** as\n\"**Hra-f-ha-f (Pepi I.)**\" [budge-1904], beside Heka, Heqet, Hesat and Khent-Amenti.\n\nAnd he is **addressed directly** in the spell that carries the dead king westward:\n\n> …**Apuat openeth a way for him**, and **Shu beareth him up**, and the Souls of Annu make\n> him to mount the steps that they may present him to **Nut**, who stretcheth out her hands\n> to him, even as they did for Osiris when he arrived in the other world. **O Hra-f-ha-f**,\n> Pepi hath journeyed on to **Sekhet-Aar**, he hath come forth from **Uart**… [budge-1904]\n\nNote the company: [wepwawet](wepwawet.md) opens the road, [shu](shu.md) lifts him, Nut\nreceives him — and Hra-f-ha-f is the one **spoken to**. The others act; he is addressed.\nThat is consistent with a ferryman who must be persuaded.\n\n**Book of the Dead.** He is the **twenty-seventh** of the forty-two assessors\n[budge-1901], and appears in Budge's lists of the gods of the Book of the Dead\n[budge-1904, ii. 337].",
-    "The name is a posture, and this corpus has been tracking it": "**\"He whose face is behind him\"** is the reversed-head position — and the corpus has followed\nthat posture across the Am-Tuat for a dozen batches without connecting it to the god whose\n*name* is the posture.\n\nIt appears in the [First](../pages/the-first-division.md),\n[Third](../pages/the-third-division.md) and\n[Twelfth](../pages/the-twelfth-division.md) divisions, and is absent from the Second, Fourth,\nSixth, Seventh and Tenth — a distribution recorded and **still unexplained** (C299, C318).\nThe Third's **Seh and Ahau** grasp a sceptre \"with their heads turned behind them\"; the\nTwelfth's twenty-four towers all look back at the boat they are hauling.\n\n**This is a thread, not a conclusion.** Whether the ferryman's name and the divisions'\nposture are the same idea is exactly the sort of connection the corpus refuses to assert on\nresemblance alone — and it is the best lead the reversed-head question has had.\n\n---"
+    "Overview": "In the Old Kingdom Pyramid Texts the traveller calls to **the one\nwhose face is behind him** to take him across to the Marsh of Reeds. A\nquestion comes back. Where has the traveller come from? [mercer-1952]\n\nIn New Kingdom copies of the Book of the Dead, the same description\nappears among the names of the [assessors of Maat](../pages/the-assessors-of-maat.md).\nThere the person who approaches him makes a declaration of innocence\n[ucl-bd125b]. The chapter gives no account of his work at the ferry.",
+    "Attestation history": "**Old Kingdom.** Budge lists *Hra-f-ha-f* under Pepi I and prints\nthe address to him in a passage beginning at Pepi I, line 255. His\nfootnote translates the name. Part of the next line is garbled in\nthe digitised text, but the name, the journey from Pe and the four\nspirits are legible [budge-1904]. Compare Mercer’s first-person\nversion in Utterance 505 [mercer-1952].\n\n**New Kingdom.** The number **27** belongs to particular lists.\nBudge gives the order of the papyrus of Nebseni. The name between\nBasti and Ta-ret appears as *Hra-f-lia-f* in the optical transcription\nof p. 419. His index refers to the page under *Hra-f-ha-f*, the\nspelling also found in his separate catalogue [budge-1904].\n\nIn the papyrus of Maiherperi the corresponding name, *Hr.f-HA.f*,\nis sixth in the lower register, twenty-seventh overall. The speaker\ndenies defilement. In Papyrus Cairo 2512 the name comes **thirty-first\nof thirty-two** and the denial reads *n ir.i isft*. Both copies\nbelong to Dynasty 18 [ucl-bd125b].",
+    "What the texts say": "**Two greetings.** In Utterance 270, §383a, the greeting to the\none whose face is behind him is followed by another, to the one\nwho sees behind him, [Maa-ha-f](maa-ha-f.md). One ferryman is asked\nto bring the boat the gods use. If he fails to take the king over,\nThoth can carry him on his wing [mercer-1952].\n\n**Two directions.** In Utterance 310 the paired expressions concern\nthe face alone, first in front and then behind. When a voice asks\nwhich boat to bring, the answer describes one that flies up and comes\nto rest [mercer-1952].\n\n**Two on each side.** In Utterance 505, [Wepwawet](wepwawet.md)\nopens the road, [Shu](shu.md) lifts the traveller and [Nut](nut.md)\noffers her arm. Asked where he has come from, the traveller answers\n*ȝwȝr.t* in Mercer’s transcription and identifies his serpent companion.\nHe repeats his request to cross. The four spirits with him are Hapy,\nDuamutef, Imsety and Qebehsenuef. He himself will be the rudder\n[mercer-1952].\n\nOnly the first of these three spells adds the phrase about seeing\nbehind. Neither dialogue assigns a temper to the ferryman.\n\n---"
   },
   "retelling": {
     "eyebrow": "The figure, plainly",
-    "heading": "He whose face is behind him",
+    "heading": "The question at the water",
     "note_override": "",
-    "body": "His name is not a name. It is a description of how he is standing.\n\n**\"He whose face is behind him.\"** A figure facing one way with the head turned\nfully back — looking at where he has come from, or at whoever is behind him, and\nin either case not at where he is going.\n\nYou do not need a picture. The name is the picture.\n\n### The ferryman who will not just take you\n\nIf you have run into this god before, you met him as the boatman.\n\nThe scene is a standing feature of Egyptian funerary literature: the dead person\narrives at water, needs to cross, and finds a ferryman who is under no obligation\nto help. He is surly. He asks questions. He will not push off until the dead\nperson can name things correctly — the parts of the boat, the ropes, the\nmooring-post, himself.\n\nIt is one of the most human moments in the whole tradition. Not a monster, not a\njudgment, not a devouring. A guy with a boat who wants you to prove you know what\nyou are talking about.\n\nI should say plainly that **that dialogue is not in the books read here.** It is\nreal, it is well known, and it is somewhere in the Book of the Dead — chapter 99\nis the likely place — but it is not in the material this entry was built from. So\nit sits here as context rather than as evidence, which is a distinction worth\nkeeping.\n\n### What is here is older and plainer\n\nHe turns up in the Pyramid Texts, which puts him in the Old Kingdom, and the\npassage he appears in is worth quoting because of the company he keeps.\n\nThe dead king is being taken west. **Wepwawet opens a way for him.** **Shu bears\nhim up.** The souls of Heliopolis make him climb the steps so they can present\nhim to **Nut**, who stretches out her hands to him, just as they did for Osiris\nwhen he arrived.\n\nAnd then: *O Hra-f-ha-f, Pepi hath journeyed on to Sekhet-Aar, he hath come\nforth from Uart.*\n\nLook at the grammar. Everyone else in that passage is doing something — opening,\nbearing, presenting, reaching. He is the one being **spoken to**.\n\nThat is exactly right for a ferryman. The others are the machinery of the\njourney. He is the person you have to talk to.\n\n### He is also one of the forty-two\n\nHe sits in the hall of judgment as the **twenty-seventh** of the forty-two\nassessors — the row of gods the dead address one at a time, denying a specific\nsin to each.\n\nWhich means he does two quite different jobs. He is the awkward crossing you have\nto negotiate, and he is one of the faces in the row you have to answer to. If\nthose are the same idea, it is a good one: the god named for looking backwards\nsits among the judges who ask you what you have done.\n\n### A posture with a distribution\n\nHere is the thread I cannot close, and it is the most interesting thing on this\npage.\n\nThe reversed-head position — face turned fully back — turns up all over the\nEgyptian underworld books. Two gods in the third hour of the night grasp a\nsceptre with their heads turned behind them. In the twelfth hour, twenty-four\nfigures haul the sun's boat through a serpent, and every one of them is looking\nback at it.\n\nAnd it is *absent* from other hours. Not rare — absent. The second, fourth,\nsixth, seventh and tenth divisions do not use it at all.\n\nSo the posture means something specific, and the pattern of where it appears has\nbeen sitting in the working notes for this reference for a long time with no\nexplanation attached.\n\nThen there is a god whose actual name is that posture.\n\nI want to be careful here, because this is precisely the kind of connection that\nfeels conclusive and proves nothing. A resemblance is a lead, not an answer. It\nis entirely possible that the ferryman's backward face and the hauling gods'\nbackward faces are two unrelated uses of one obvious idea.\n\nBut it is the best lead the question has had, and it took a long time to notice —\nwhich is what happens when you have been tracking a *picture* across a dozen\nscenes without checking whether anyone was carrying that picture as a *name*.",
-    "words": 749
+    "body": "A traveller has come to a crossing with an impressive escort. Isis\ngoes in front of him. Nephthys follows behind. He’s wearing the\nfinery of Horus and the clothes of Thoth.\n\nHe can tell the ferryman exactly where he wants to go. The ferryman\nhas a question about the other end of the journey.\n\n**Where did you come from?**\n\n### Two on either side\n\nWe know a little about the road already. This is a royal journey\nin the Pyramid Texts, the Old Kingdom spells for a dead king. The\ntraveller begins by saying that he’s come out of Buto, a city in\nthe north of Egypt.\n\nWepwawet, the opener of ways, clears a path for him. Shu lifts him.\nThe spirits of Heliopolis build him a staircase. When the sky goddess\nNut offers him her arm, the traveller remembers another arrival.\nShe once did as much for Osiris.\n\nNow he’s ready to call out to the one whose face is behind him.\nThat’s what the name Hra-f-ha-f means. The traveller asks him for a\ncrossing to the Marsh of Reeds.\n\nIn answer to the question about where he’s come from, the traveller\ngives another place name, the one Wallis Budge wrote as Uart. He\nadds that his companion is a cobra that comes from the sun god.\nThen he asks once more for the crossing, and we learn that there\nare four more spirits with him.\n\nTheir names are Hapy, Duamutef, Imsety and Qebehsenuef. You may have\nmet these four as the heads on the lids of jars in a museum. Here they’re travelling\nwith a king, two on either side of him. He has a job in the boat\nhimself. He says he’ll be the rudder.\n\n### Which boat?\n\nAnother spell begins with a warning for anyone who gets in the\nking’s way. Whatever happens to the king will happen\nto the god Atum too. If someone holds the king up on the road, they’ll\nbe holding up Atum.\n\nIt’s in this spell that we get a second detail about the face of the\nperson who’s to bring the boat. His face is in front of him. His face\nis behind him. Both descriptions come in the same line.\n\nWhich boat shall he bring? The one that flies up and alights, comes\nthe answer. That’s the entire exchange. The words leave plenty of\nroom for a reader to imagine how the boatman sounds when he asks his\nquestion.\n\n### One ferryman, two greetings\n\nA third prayer gives the boatman a long and courteous greeting.\nWhoever is speaking wants him to wake in peace. Along with the now\nfamiliar words about the face behind, there’s a second description.\nHe can **see** behind him.\n\nYou’ll sometimes find those last words on their own as a name,\nMaa-ha-f. In this prayer they go to the same ferryman. All those\ngreetings lead to one request for passage in the boat he uses for\nthe gods. There’s even a provision for the king to get across on\nthe wing of Thoth if the ferry lets him down.\n\n### A place among the judges\n\nBy the New Kingdom we can hear the name Hra-f-ha-f in a very\ndifferent conversation. Someone who has died is addressing a company\nof judges, one at a time. For each judge there’s a particular wrong\nthe speaker says he hasn’t done.\n\nIn the papyrus made for a man called Maiherperi, there are forty-two\nof these declarations. Count along the first row and then six names\ninto the second and you’ll meet the one whose face is behind him.\nHere he comes from a hollow, and Maiherperi denies defilement.\n\nThat makes him judge number twenty-seven. You’d find him in the same\nplace in the list copied for Nebseni. But if you tried to locate him\nby counting to twenty-seven in another papyrus of the same dynasty,\nnow in Cairo, you’d stop four names too soon. There are only\nthirty-two declarations in that copy and his comes next to last.\n\nThe old way of calling to him still works. You can find him by his\nface.",
+    "words": 685
   },
   "attestations": [
     {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, Gods of the Pyramid Texts",
-      "attests": "\"**Hra-f-ha-f (Pepi I.)**\" — dated Old Kingdom"
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 270, §§383a–387c",
+      "attests": "the two descriptions in §383a, request for the gods’ ferry and alternative crossing with Thoth"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 310, §§492a–494b",
+      "attests": "face before and behind, question about which boat to bring"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 505, §§1089a–1092d",
+      "attests": "address to the ferryman in §1091a, origin of the traveller, serpent and four spirits"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 505, §1093a",
+      "attests": "the traveller will be the rudder"
     },
     {
       "source": "[budge-1904]",
-      "locus": "*ibid.*, quoting the Pepi spell",
-      "attests": "\"**O Hra-f-ha-f**, Pepi hath journeyed on to **Sekhet-Aar**\"; Apuat opening the way, Shu bearing him up, Nut receiving"
+      "locus": "*Gods of the Egyptians* I, p. 81 and II, p. 121, citing Pepi I, l. 255",
+      "attests": "Hra-f-ha-f listed under Pepi I, named in the address and glossed in note 1"
     },
     {
       "source": "[budge-1904]",
-      "locus": "*ibid.* II, gods of the Book of the Dead, p. 337",
-      "attests": "listed among the BD gods"
-    },
-    {
-      "source": "[budge-1901]",
-      "locus": "BD 125, declaration 27",
-      "attests": "the twenty-seventh assessor"
+      "locus": "I, pp. 418–419, Nebseni, British Museum 9900, sheet 30",
+      "attests": "assessor 27 between Basti and Ta-ret, spelling corrupted in the digitised text"
     },
     {
       "source": "[budge-1904]",
-      "locus": "index, i. 81, 419; ii. 121, 337",
-      "attests": "four further loci, unread"
+      "locus": "II, p. 337, Book of the Dead catalogue",
+      "attests": "Hra-f-ha-f among the names"
+    },
+    {
+      "source": "[ucl-bd125b]",
+      "locus": "Book of the Dead 125B, Maiherperi, Dynasty 18, lower register, sixth declaration",
+      "attests": "Hr.f-HA.f at position 27 of 42"
+    },
+    {
+      "source": "[ucl-bd125b]",
+      "locus": "Book of the Dead 125B, Papyrus Cairo 2512, Dynasty 18, penultimate declaration",
+      "attests": "Hr.f-HA.f at position 31 of 32"
     }
   ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived.",
-    "`[budge-1901]` — Budge, BD 125. Public domain, archived."
+    "`[mercer-1952]` — Samuel A. B. Mercer, *The Pyramid Texts in Translation and Commentary* (1952), Utterances 270, 310 and 505.",
+    "`[budge-1904]` — E. A. Wallis Budge, *The Gods of the Egyptians* (1904), I, pp. 81, 418–419 and II, pp. 121, 337 and index under Hra-f-ha-f.",
+    "`[ucl-bd125b]` — UCL, *Digital Egypt for Universities* (2002), [Book of the Dead 125B](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd125b.html), Maiherperi and Cairo 2512."
   ],
   "open_threads": [
-    "**Read the four indexed loci** — i. 81, 419; ii. 121, 337. Budge indexes him five times and this entry uses one.",
-    "**The ferryman dialogue.** The famous exchange, in which he refuses passage until named correctly, is **not in the passages read here**. Find it — BD 99 is the likely chapter.",
-    "**Does the name explain the reversed-head posture** of the First, Third and Twelfth Divisions (C299, C318)? Or is it a separate idea that happens to share a description?",
-    "**Sekhet-Aar** and **Uart** — named in the Pepi spell and not glossed.",
-    "Establish whether he has any iconography at all. A god named for a posture ought to be drawn in it."
+    "Check Nebseni’s individual declaration against a facsimile. Keep it distinct from the wording in Maiherperi.",
+    "Compare the ferryman’s names across dated copies of Book of the Dead 99."
   ],
   "art_notes": [
-    "Historical plate: none identified in these sources.",
-    "New art: **the posture, drawn straight** — a figure facing one way with the head turned fully back. Nothing else is attested, and nothing else is needed; the name is the picture."
+    "A turned head alone cannot identify Hra-f-ha-f in an underworld scene. Look for an accompanying name or address."
   ]
 }

@@ -29,7 +29,7 @@ men**, one of a pair with *Sa-mer-f*. It also appears in a Pyramid Text name lis
 Ab-em-tu-f, Neb-neteru, Bapi-f and Seker [budge-1904] — which is how an office comes to
 sit in a roster of deities and then in a census of them.
 
-**Recorded as the sixth form of the epithet trap** (C347): *a priestly office read as a
+**Recorded as the sixth form of the epithet trap**: *a priestly office read as a
 deity*. Whether a god of this name existed independently is not settled by these sources;
 what is settled is that the hits here are the office.
 

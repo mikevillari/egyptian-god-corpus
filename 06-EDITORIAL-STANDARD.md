@@ -92,6 +92,15 @@ subject** (which Egyptians, when, where — see rule 9).
 
 Cross-entry markdown links (`[isis](isis.md)`) are fine — they become site links.
 
+**Two permitted uses, recorded 2026-09-11 because practice had settled on them:**
+*the census* may be used as a noun for the source list this reference audits —
+it is named and explained on the method page and on every audit and stub entry,
+so a reader meets it defined. *This reference* is the self-designation where an
+entry must speak of its own findings ("this reference records both and merges
+neither"); *the corpus* and *this project* were swept out of display prose on
+that date and must not come back. Internal finding codes (`C340`) live in the
+research logs and in apparatus sections only, never in display prose.
+
 ## What the pass does per file
 
 1. Read the whole file.

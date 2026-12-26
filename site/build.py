@@ -26,6 +26,9 @@ from pathlib import Path
 import md
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from art_eligibility import hold_reason
+
 SITE = ROOT / "site"
 DATA = ROOT / "data"
 # ".nosync" keeps this out of iCloud Drive. dist/ is disposable generated
@@ -47,17 +50,23 @@ TAGLINE = "A verifiable reference to the gods, demons, and named dead of ancient
 NOINDEX = False
 BASE_URL = "https://netjeru.org"          # e.g. "https://example.org" — no trailing slash
 
+
 # ---------------------------------------------------------------- grades
 
 GRADES = {
     "full":      ("●", "full",       "Multiple attestations across periods."),
     "partial":   ("◐", "partial",    "Genuinely attested, but the record is thin or single-period."),
-    "name-only": ("○", "name-only",  "A name and a function in a spell list. That is all that survives."),
+    "name-only": ("○", "name-only",  "The evidence supports only a name or a limited role."),
     "audit":     ("⚠", "audit",      "Attestation could not be verified. This entry is the audit."),
-    "stub":      ("☐", "stub",       "Not yet researched. Do not cite."),
+    "stub":      ("☐", "stub",       "Unverified. Do not cite."),
+    # Pointer entries carry this grade and it was never declared here, so their
+    # "Cite this entry" box rendered as "Research grade:  — " with an empty
+    # pill and a dangling dash.
+    "duplicate": ("⇄", "duplicate",  "A second spelling or roster listing of a "
+                                     "name entered elsewhere."),
 }
 
-BADGE_ORDER = ["Old Kingdom", "Middle Kingdom", "New Kingdom",
+BADGE_ORDER = ["Early Dynastic", "Old Kingdom", "Middle Kingdom", "New Kingdom",
                "Late & Ptolemaic", "Greco-Roman", "Modern reception"]
 
 # Rendered above every retelling unless the file overrides it. The retelling is
@@ -93,6 +102,7 @@ VERDICT_GLOSS = {v["verdict"]: v for v in _GLOSS.get("verdicts", [])}
 
 # Historical plates — genuine period images with their provenance. The other
 # half of the two-track rule; never mixed with the generated art.
+ILLUSTRATIONS = load("illustrations.json") or {}
 _PLATES = load("plates.json") or {"plates": []}
 PLATE_BY_SLUG = {p["slug"]: p for p in _PLATES.get("plates", [])}
 
@@ -265,45 +275,306 @@ def search_description(e):
         return (f"{name} could not be traced to a source this reference accepts. "
                 f"What the name rests on, and what would settle it.")
     if grade == "name-only":
-        return (f"{name} — {epithet}. A name, a place, and one sin: that is the whole "
-                f"of what survives, and this entry says so.")
+        label = f"{name} — {epithet}" if epithet else name
+        return f"{label}. Limited evidence. See the dated source and its context."
     if grade == "stub":
-        claimed = ""
-        sec = e.get("sections", {}).get("What is claimed", "")
-        m = re.search(r"^>\s*(.+)$", sec, re.M)
-        if m:
-            claimed = re.sub(r"[*_`]", "", m.group(1)).strip().rstrip(".")
-        return (f"{name}: recorded in the census as “{claimed}”. Not yet researched — "
-                f"the claim and its source, nothing more." if claimed
-                else f"{name}: a name on the census, not yet researched.")
+        if "searched-not-found" in (e.get("chips") or []):
+            return f"{name} remains unverified. See the sources searched and the open questions."
+        return f"{name} awaits review. The census claim is unverified."
     return f"{name} — {epithet}." if epithet else name
 
 
-def structured_data(e=None, path="/"):
-    """Minimal JSON-LD. Search engines use it for the result card; nothing on
-    the page depends on it."""
-    if e:
-        payload = {
-            "@context": "https://schema.org", "@type": "Article",
-            "headline": e["display_name"],
-            "description": search_description(e),
-            "isPartOf": {"@type": "WebSite", "name": SITE_TITLE},
-            "inLanguage": "en",
-            "dateModified": date.today().isoformat(),
-            "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "about": {"@type": "Thing", "name": e["display_name"]},
-        }
-        if BASE_URL:
-            payload["url"] = f"{BASE_URL}{path}"
-    else:
-        payload = {
-            "@context": "https://schema.org", "@type": "WebSite",
-            "name": SITE_TITLE, "description": TAGLINE,
-        }
-        if BASE_URL:
-            payload["url"] = BASE_URL
+# Spelling-variant entries ("Satis — see Satet") mapped to the entry they
+# defer to, and the reverse: every variant spelling a real entry answers to.
+# Filled in main(); see resolve_variants().
+VARIANT_OF: dict[str, str] = {}
+VARIANT_NAMES: dict[str, list[str]] = {}
+
+
+def resolve_variants(entries):
+    """Match each 'see X' entry to the entry it points at.
+
+    Some entries exist only to say that a spelling is really another
+    god — Satis is Satet, Anuket is Anqet. They are the
+    spellings a reader is most likely to arrive with, so the pages earn their
+    place; but as far as a search engine is concerned they are near-empty
+    duplicates of the real entry, competing with it for the same name. Linking
+    them in both directions fixes both halves: the variant page defers by
+    canonical URL, and the real entry claims the spelling as its own.
+    """
+    by_slug = {e["slug"]: e for e in entries}
+    VARIANT_OF.clear()
+    VARIANT_NAMES.clear()
+    for e in entries:
+        epithet = str(e.get("epithet") or "").strip()
+        match = re.match(r"^see\s+(.+?)\.?$", epithet, re.I)
+        if not match:
+            continue
+        target_slug = re.sub(r"[^a-z0-9]+", "-", match.group(1).lower()).strip("-")
+        if target_slug not in by_slug or target_slug == e["slug"]:
+            continue
+        VARIANT_OF[e["slug"]] = target_slug
+        VARIANT_NAMES.setdefault(target_slug, []).append(e["display_name"])
+
+
+# `also_known_as` is prose, not a list: "Naville, **Mehurt**. **Methyer**
+# (Μεθυερ) in **Plutarch**. Budge translates the name..." — spellings,
+# commentary, and the scholars who wrote them down, in one string. These are
+# the things that come out of it looking like a name but are not one.
+_NAME_STOPWORDS = {
+    "a", "an", "and", "as", "at", "beside", "by", "counterpart", "element",
+    "entirely", "even", "extended", "feminine", "for", "form", "forms",
+    "fuller", "gives", "he", "her", "him", "his", "in", "is", "it", "list",
+    "masculine", "name", "names", "of", "one", "or", "other", "paired",
+    "reads", "root", "same", "second", "see", "she", "spelling", "spellings",
+    "stands", "substitute", "text", "texts", "that", "the", "this", "to",
+    "translates", "transliterates", "usually", "varies", "vary", "was",
+    "were", "which", "who", "whom", "with", "writes",
+}
+# Scholars and classical authors get named beside the spellings they recorded.
+_SOURCE_AUTHORS = {
+    "breasted", "budge", "erman", "griffith", "herodotus", "mariette",
+    "maspero", "naville", "petrie", "plutarch",
+}
+_LANGUAGE_LABEL = re.compile(
+    r"^(coptic|greek|latin|demotic|hebrew|akkadian|hieratic|arabic|ptolemaic)\s+",
+    re.I,
+)
+_NOT_IN_A_NAME = re.compile(r'["“”«»?!:;]|\.(\s|$)')
+
+
+def _is_non_latin(token):
+    """True if the token is written in Greek or Coptic.
+
+    Deliberately not "has a diacritic": transliterations like sṯt and ꜣst are
+    Latin script with Egyptological marks, and pairing one of those with a
+    plain spelling is normal rather than a sign of two names run together.
+    """
+    return any(
+        0x370 <= ord(ch) <= 0x3FF or 0x2C80 <= ord(ch) <= 0x2CFF
+        for ch in token
+    )
+
+
+def _as_name(token):
+    """Return `token` if it reads as a name, else None."""
+    token = _LANGUAGE_LABEL.sub("", str(token)).strip(" *_—–-·,")
+    # The sentence's own full stop is not part of the last name in it.
+    token = token.rstrip(".").strip()
+    if not token or _NOT_IN_A_NAME.search(token):
+        return None
+    words = token.split()
+    if len(words) > 3:
+        return None
+    if any(w.strip(",.").lower() in _NAME_STOPWORDS | _SOURCE_AUTHORS for w in words):
+        return None
+    # Names are capitalised. The exception is a single-token transliteration
+    # or non-Latin spelling — ꜣst, sṯt, ⲛⲟⲩⲛ — which carries marks no English
+    # word does, and is exactly the form a citation-minded reader searches.
+    if not token[0].isupper() and not (
+        len(words) == 1 and re.search(r"[^\Wa-z]", token, re.UNICODE)
+    ):
+        return None
+    return token
+
+
+def alternate_names(e):
+    """Every spelling this god is findable under.
+
+    Egyptian names reach a reader through several centuries of competing
+    transliteration — wsjr, Asar, Ausar, Usir, Wesir, Ὄσιρις — and which one
+    someone types says more about which book they read than about the god.
+    The entry answers to exactly one of them unless the rest are declared.
+    """
+    names, seen = [], {str(e["display_name"]).casefold()}
+
+    def add(value):
+        value = str(value).strip(" *_—-·")
+        if value and value.casefold() not in seen:
+            seen.add(value.casefold())
+            names.append(value)
+
+    # The transliterated headword ("wsjr") — how the name is actually written
+    # in Egyptological citation, and unsearchable anywhere else on the page.
+    add(e.get("headword") or "")
+
+    for raw in e.get("also_known_as") or []:
+        text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", str(raw))
+        text = re.sub(r"\s*\([^)]*\)", "", text)
+        # Commentary runs on past the first sentence, so each sentence is read
+        # on its own terms rather than as one long list of candidates.
+        for sentence in re.split(r"(?<=\.)\s+", text):
+            # Bolding is how the corpus marks a spelling inside prose. Where
+            # it is used, those tokens are the names; the comma-separated
+            # fragments are still read too, since a sentence often mixes
+            # "**Saa**, Sa" — one marked, one not.
+            for bold in re.findall(r"\*\*([^*]+)\*\*", sentence):
+                for piece in re.split(r"[;,]", bold):
+                    if name := _as_name(piece):
+                        add(name)
+            plain = re.sub(r"[*_]", "", sentence)
+            for piece in re.split(r"[;,]", plain):
+                if name := _as_name(piece):
+                    # "Ⲟⲩⲥⲓⲣⲉ Usire" is one Coptic spelling and its
+                    # romanization sitting side by side, not a two-word name.
+                    # Anything that changes script mid-token is really two.
+                    parts = name.split()
+                    if len(parts) == 2 and _is_non_latin(parts[0]) != _is_non_latin(parts[1]):
+                        for part in parts:
+                            add(part)
+                    else:
+                        add(name)
+
+    for variant in VARIANT_NAMES.get(e["slug"], []):
+        add(variant)
+
+    return names
+
+
+def website_node():
+    node = {
+        "@type": "WebSite",
+        "@id": f"{BASE_URL}/#website",
+        "name": SITE_TITLE,
+        "description": TAGLINE,
+        "inLanguage": "en",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    }
+    if BASE_URL:
+        node["url"] = f"{BASE_URL}/"
+    return node
+
+
+def breadcrumb_node(trail):
+    """A BreadcrumbList from [(name, path), …], root first."""
+    return {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": name,
+             "item": f"{BASE_URL}{path}"}
+            for i, (name, path) in enumerate(trail, start=1)
+        ],
+    }
+
+
+def json_ld(graph):
+    payload = json.dumps({"@context": "https://schema.org", "@graph": graph},
+                         ensure_ascii=False, separators=(",", ":"))
+    # A literal </script> in a name would close the tag early and take the
+    # whole graph down with it.
     return ('<script type="application/ld+json">'
-            + json.dumps(payload, ensure_ascii=False) + "</script>")
+            + payload.replace("</", "<\\/") + "</script>")
+
+
+# Where a non-entry page sits, for its breadcrumb. Longest prefix wins.
+SECTION_PARENTS = [
+    ("/source/", ("Sources", "/sources/")),
+    ("/god/", ("All entries", "/gods/")),
+]
+
+
+def page_structured_data(path, full_title, description, short_title):
+    """WebPage + breadcrumb graph for any page that has no richer one."""
+    if path == "/":
+        return json_ld([website_node()])
+
+    trail = [("Home", "/")]
+    for prefix, parent in SECTION_PARENTS:
+        if path.startswith(prefix) and path != prefix:
+            trail.append(parent)
+            break
+    trail.append((short_title, path))
+
+    return json_ld([
+        website_node(),
+        breadcrumb_node(trail),
+        {
+            "@type": "WebPage",
+            "@id": f"{BASE_URL}{path}#page",
+            "url": f"{BASE_URL}{path}",
+            "name": full_title,
+            "description": description,
+            "inLanguage": "en",
+            "isPartOf": {"@id": f"{BASE_URL}/#website"},
+            "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        },
+    ])
+
+
+def structured_data(e=None, path="/", trail=None):
+    """JSON-LD for a page. Search engines use it for the result card and to
+    work out which real-world thing the page is about; nothing on the page
+    depends on it.
+
+    For an entry the graph carries two nodes that matter. The Article is the
+    page. The DefinedTerm is the *god* — it declares that this URL is where
+    this name is defined, and it holds every alternate spelling, which is how
+    a search for a transliteration or a Greek form arrives at the right entry.
+    """
+    if not e:
+        graph = [website_node()]
+        if trail:
+            graph.append(breadcrumb_node(trail))
+        return json_ld(graph)
+
+    url = f"{BASE_URL}{path}"
+    canonical_slug = VARIANT_OF.get(e["slug"], e["slug"])
+    canonical_url = f"{BASE_URL}/god/{canonical_slug}/"
+    article_id, term_id = f"{url}#article", f"{canonical_url}#god"
+    description = search_description(e)
+    card = STATIC / "img" / f"card-{e['slug']}.jpg"
+    image = f"{BASE_URL}/static/img/card-{e['slug']}.jpg" if card.exists() and not hold_reason(e) else None
+
+    article = {
+        "@type": "Article",
+        "@id": article_id,
+        "url": url,
+        "headline": e["display_name"],
+        "description": description,
+        "inLanguage": "en",
+        "isPartOf": {"@id": f"{BASE_URL}/#website"},
+        "mainEntity": {"@id": term_id},
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "isAccessibleForFree": True,
+    }
+    # The real drafting date, not today's. Stamping every page with the build
+    # date claims the whole corpus was rewritten this morning, every morning.
+    if e.get("status_date"):
+        article["dateModified"] = e["status_date"]
+    if image:
+        article["image"] = image
+
+    graph = [website_node()]
+    if trail:
+        graph.append(breadcrumb_node(trail))
+    graph.append(article)
+
+    # A variant spelling defers to the real entry rather than declaring a
+    # rival definition of the same god.
+    if e["slug"] not in VARIANT_OF:
+        term = {
+            "@type": "DefinedTerm",
+            "@id": term_id,
+            "name": e["display_name"],
+            "url": canonical_url,
+            "inDefinedTermSet": {
+                "@type": "DefinedTermSet",
+                "@id": f"{BASE_URL}/gods/#set",
+                "name": SITE_TITLE,
+                "url": f"{BASE_URL}/gods/",
+            },
+            "subjectOf": {"@id": article_id},
+        }
+        if e.get("epithet"):
+            term["description"] = e["epithet"]
+        alternates = alternate_names(e)
+        if alternates:
+            term["alternateName"] = alternates
+        if image:
+            term["image"] = image
+        graph.append(term)
+
+    return json_ld(graph)
 
 
 # Distinct meta descriptions for the section pages. Without these, nine pages
@@ -315,7 +586,7 @@ PAGE_DESCRIPTIONS = {
     "/names-of-osiris/": "Two lists, 60 names and 158, thirteen centuries apart — and the point about two-thirds down where they stop being Osiris.",
     "/harper/": "A poem cut into a royal tomb wall, in front of the harper, saying that the tombs of the wise men have fallen down and nobody has ever come back.",
     "/epithet-trap/": "Seven ways a name that is not a god gets into a list of gods: a title, a truncated compound, a place, a verb, a tool, a door.",
-    "/metternich/": "Isis and the Seven Scorpions, told from a dated stone: the seven named escorts, the door that was shut, and the night Ra stopped the sun to heal a child.",
+    "/metternich/": "Isis and the Seven Scorpions on the Metternich Stele. Two accounts of a child in danger and the spells for relief.",
     "/hall-door/": "After the forty-two judges, the door itself refuses to open: twelve parts of a doorway, each demanding to be told its own name.",
     "/qererts/": "Book of the Dead chapter 168: offerings to the gods of the caverns, sixty-three vignettes, and about twenty named beings the census never had.",
     "/first-division/": "The first hour of the night: nine apes who open gates, twelve goddesses who unfold portals, and the only place in the Amduat where Ra and the gods speak to each other.",
@@ -337,7 +608,7 @@ PAGE_DESCRIPTIONS = {
                "the Amduat, their gates, and what waits in each one.",
     "/assessors/": "The forty-two judges of the Egyptian dead \u2014 each named, each from a real "
                    "town, each owning exactly one sin. A moral code delivered as a roll-call.",
-    "/method/": "How this reference works: the five research grades, the period badges, the "
+    "/method/": "How this reference works: the six research grades, the period badges, the "
                 "sourcing tiers, and why public-domain Egyptology is a problem.",
     "/audit/": "Seventeen names that could not be traced to a source we accept \u2014 kept, "
                "investigated and given a verdict rather than quietly deleted.",
@@ -350,10 +621,8 @@ PAGE_DESCRIPTIONS = {
     "/ogdoad/": "The other Egyptian creation \u2014 eight primeval gods at Hermopolis: water, "
                 "boundlessness, darkness and rest, and the argument over whether they were "
                 "ever real.",
-    "/four-sons/": "The four gods of the canopic jars \u2014 a direction, an organ, a head "
-                   "and a goddess each. The tidiest system in Egyptian religion.",
-    "/pe-and-nekhen/": "The deified predynastic rulers of Egypt\u2019s two first capitals \u2014 "
-                       "and the surprise that they are the Four Sons of Horus in another role.",
+    "/four-sons/": "The Four Sons of Horus in funerary spells and on canopic jars. Compare their names, heads and protective roles across periods.",
+    "/pe-and-nekhen/": "The Souls of Pe and Nekhen in funeral texts and royal ceremonies. Compare the divine names, places and figures in each source.",
     "/tenth-division/": "The tenth hour of the night: five lakes of the drowned, and a promise that their flesh will not decay.",
     "/eleventh-division/": "Four companies of four gods in the eleventh hour of the night \u2014 "
                            "crowned, uncrowned, and serving an indefinite sentence.",
@@ -380,8 +649,7 @@ PAGE_DESCRIPTIONS = {
                          "They cannot all be right \u2014 and the competition is the system.",
     "/maintenance/": "Egypt has no finished creation. The sun is rowed and towed, order is "
                      "propped up nightly, and time is made by the crew that hauls the boat.",
-    "/foreign-gods/": "The gods Egypt imported \u2014 armed Syrian war deities, a goddess who "
-                      "arrived with the chariot, and one with a temple and no known image.",
+    "/foreign-gods/": "Eight divinities in Egyptian settings, from a royal letter about Shaushka of Nineveh to Astarte in the tale of the Sea.",
     "/domestic-pantheon/": "Four gods with no temple, no priesthood and no festival \u2014 who "
                            "between them staffed the most dangerous hour of an ordinary life.",
     "/plates/": "Genuine period images of the Egyptian gods \u2014 papyri, statues, temple "
@@ -394,7 +662,7 @@ PAGE_DESCRIPTIONS = {
 # ---------------------------------------------------------------- shell
 
 def shell(title, body, *, desc="", cls="", active="", path="/", image="",
-          search=True, jsonld=""):
+          search=True, jsonld="", canonical_path=None):
     nav = [("/", "Home"), ("/gods/", "All entries"),
            ("/hours/", "The Twelve Hours"), ("/assessors/", "The Forty-Two"),
            ("/plates/", "Plates"), ("/method/", "Method")]
@@ -402,11 +670,22 @@ def shell(title, body, *, desc="", cls="", active="", path="/", image="",
         f'<a href="{href}"{" class=\'is-active\'" if active == href else ""}>{label}</a>'
         for href, label in nav
     )
-    description = html.escape(desc or PAGE_DESCRIPTIONS.get(path) or TAGLINE)
+    description_text = desc or PAGE_DESCRIPTIONS.get(path) or TAGLINE
+    description = html.escape(description_text)
     full_title = f"{title} — {SITE_TITLE}" if title != "Home" else SITE_TITLE
 
+    # Entry pages pass their own graph in. Everything else — the home page,
+    # the thematic essays, the source pages — had no structured data at all,
+    # so nothing told a crawler how the site fits together or where a given
+    # essay sits inside it.
+    if not jsonld:
+        jsonld = page_structured_data(path, full_title, description_text, title)
+
     robots = '<meta name="robots" content="noindex">\n' if NOINDEX else ""
-    canonical = f'<link rel="canonical" href="{BASE_URL}{path}">\n' if BASE_URL else ""
+    # A spelling-variant page points its canonical at the entry it defers to,
+    # so the two do not compete for the same name in search results.
+    canonical = (f'<link rel="canonical" href="{BASE_URL}{canonical_path or path}">\n'
+                 if BASE_URL else "")
     og_url = f'<meta property="og:url" content="{BASE_URL}{path}">' if BASE_URL else ""
     og_image = ""
     if image and BASE_URL:
@@ -641,17 +920,18 @@ def render_entry(e):
 
     banner = ""
     if grade == "stub":
-        banner = ('<div class="banner banner--stub"><strong>Not yet researched.</strong> '
-                  'This page records a name and the description it arrived with. Nothing on '
-                  'it has been checked against a primary source, and it should not be cited.</div>')
+        reason = ("The sources searched did not establish the claimed identity."
+                  if "searched-not-found" in (e.get("chips") or [])
+                  else "This census claim awaits its first review.")
+        banner = ('<div class="banner banner--stub"><strong>Unverified.</strong> '
+                  f'{reason} Do not cite this entry as evidence for a deity.</div>')
     elif grade == "audit":
         banner = ('<div class="banner banner--audit"><strong>This is an audit record, not a '
                   'god page.</strong> The name could not be traced to a source this reference '
                   'accepts. What follows is the investigation.</div>')
     elif grade == "name-only":
-        banner = ('<div class="banner banner--brief"><strong>This entry is short because the '
-                  'evidence is short.</strong> A name, and a function. It will stay this length '
-                  'until a further attestation is found.</div>')
+        banner = ('<div class="banner banner--brief"><strong>Limited evidence.</strong> '
+                  'The record below identifies what each source establishes.</div>')
 
     def joined(key, sep):
         return sep.join(md.inline(v) for v in e.get(key, []))
@@ -701,7 +981,8 @@ def render_entry(e):
     att_block = ""
     if att:
         rows = "".join(
-            f'<tr><td><code>{html.escape(a["source"])}</code></td>'
+            f'<tr><td><a href="/source/{html.escape(a["source"].strip("[]`"))}/">'
+            f'<code>{html.escape(a["source"])}</code></a></td>'
             f'<td>{html.escape(a["locus"])}</td><td>{html.escape(a["attests"])}</td></tr>'
             for a in att
         )
@@ -717,7 +998,7 @@ def render_entry(e):
 </section>"""
     elif grade in ("audit", "stub"):
         att_block = ('<section class="record record--empty"><h2>The record</h2>'
-                     '<p>Nothing. That is the finding.</p></section>')
+                     '<p>No confirmed attestation recorded for this claim.</p></section>')
 
     def bullets(key, title, cls):
         items = e.get(key) or []
@@ -793,13 +1074,16 @@ def render_entry(e):
     arts = ""
     if grade in ("full", "partial"):
         slug = e["slug"]
-        new_art = asset(f"art-{slug}.jpg", f"{e['display_name']} — new art", "", "plate")
-        arts = f"""<figure class="entry__art">
+        if not hold_reason(e) and (STATIC / "img" / f"art-{slug}.jpg").is_file():
+            art = ILLUSTRATIONS.get(slug, {})
+            alt = art.get("alt", f"{e['display_name']} — new art")
+            caption = art.get("caption", "Modern illustration created for this reference.")
+            new_art = asset(f"art-{slug}.jpg", alt, "", "plate")
+            arts = f"""<figure class="entry__art">
       {new_art}
       <figcaption class="entry__art-cap">
         <span class="tracktag tracktag--new">New art</span>
-        Drawn for this reference from the attested iconography above.
-        Not an ancient image.
+        {html.escape(caption)}
       </figcaption>
     </figure>"""
         pl = PLATE_BY_SLUG.get(slug)
@@ -869,11 +1153,15 @@ def render_entry(e):
   </section>
 </article>"""
     card = f"/static/img/card-{e['slug']}.jpg"
-    has_card = (STATIC / "img" / f"card-{e['slug']}.jpg").exists()
+    has_card = not hold_reason(e) and (STATIC / "img" / f"card-{e['slug']}.jpg").exists()
     path = f"/god/{e['slug']}/"
+    variant_target = VARIANT_OF.get(e["slug"])
+    trail = [("Home", "/"), ("All entries", "/gods/"),
+             (e["display_name"], path)]
     return shell(e["display_name"], body, desc=search_description(e), cls="page-entry",
                  path=path, image=card if has_card else "",
-                 jsonld=structured_data(e, path))
+                 canonical_path=f"/god/{variant_target}/" if variant_target else None,
+                 jsonld=structured_data(e, path, trail))
 
 
 # ---------------------------------------------------------------- home
@@ -892,7 +1180,7 @@ def render_home(entries, grades):
     # They lose nothing: every one stays in /gods/, in search, and in its own entry.
     _has_art = {f.stem[5:] for f in (STATIC / "img").glob("card-*")}
     featured = [e for e in entries
-                if e.get("grade") in ("full", "partial") and e["slug"] in _has_art]
+                if e["slug"] in _has_art and not hold_reason(e)]
     featured.sort(key=lambda e: (e.get("grade") != "full", e["display_name"]))
 
     cards = "".join(f"""
@@ -909,7 +1197,7 @@ def render_home(entries, grades):
         f'<li class="tally__item"><span class="tally__n">{grades.get(g, 0)}</span>'
         f'{grade_pill(g)}'
         f'<span class="tally__why">{html.escape(GRADE_GLOSS.get(g, ""))}</span></li>'
-        for g in ["full", "partial", "name-only", "audit", "stub"]
+        for g in GRADES
     )
 
     body = f"""
@@ -1218,7 +1506,7 @@ def render_method(grades):
         f'<tr><td>{grade_pill(g)}</td>'
         f'<td>{html.escape(GRADE_GLOSS.get(g, GRADES[g][2]))}</td>'
         f'<td class="num">{grades.get(g, 0)}</td></tr>'
-        for g in ["full", "partial", "name-only", "audit", "stub"]
+        for g in GRADES
     )
     body = f"""
 <section class="pagehead">
@@ -1237,10 +1525,10 @@ def render_method(grades):
      writing more</strong>. That single rule is what stops a reference like this drifting into
      invention.</p>
 
-  <h2>Every entry also declares a period</h2>
-  <p>The badge says <em>when this god first turns up in the written record</em> — not how
-     important it was. A god badged Old Kingdom has been worshipped for four thousand years;
-     one badged Greco-Roman may be just as real and simply younger.</p>
+  <h2>How to read a period badge</h2>
+  <p>A badge dates the earliest evidence established here for the figure or role in question.
+     An earlier source may yet come to light. A single dated text gives no guarantee of
+     continuous worship in later periods.</p>
   <div class="table-scroll"><table><thead><tr><th>Badge</th><th>Dates</th><th>What it means</th></tr></thead>
   <tbody>{badge_rows}</tbody></table></div>
   <p class="chrono-note">{chrono_note}</p>
@@ -1372,18 +1660,19 @@ def render_index(entries):
 <section class="pagehead">
   <div class="pagehead__inner">
     <h1>All entries</h1>
-    <p class="lede">{len(entries)} names. Most are stubs — marked as such, and not to be cited.
-       That is what an honest reference to this material looks like at this stage.</p>
+    <p class="lede">{len(entries)} records, including alternate spellings.
+       Stubs are unverified and should not be cited.</p>
     <nav class="jump">{jump}</nav>
     <div class="filter" role="group" aria-label="Filter by research grade">
       <span class="filter__label">Show</span>
       <button class="filter__btn is-on" data-grade="all">All {len(entries)}</button>
-      <button class="filter__btn" data-grade="researched">Researched only</button>
+      <button class="filter__btn" data-grade="researched">Hide stubs</button>
       <button class="filter__btn" data-grade="full">● full</button>
       <button class="filter__btn" data-grade="partial">◐ partial</button>
       <button class="filter__btn" data-grade="name-only">○ name-only</button>
       <button class="filter__btn" data-grade="audit">⚠ audit</button>
       <button class="filter__btn" data-grade="stub">☐ stub</button>
+      <button class="filter__btn" data-grade="duplicate">⇄ duplicate</button>
     </div>
     <p class="filter__count" id="filter-count" aria-live="polite"></p>
   </div>
@@ -1476,10 +1765,15 @@ def render_sources(entries):
     idx = source_index(entries)
     total = sum(len(r["rows"]) for r in idx.values())
 
+    def card_note(note):
+        # The whole card links to a source. Keep the external links on that
+        # detail page and in the bibliography, outside this anchor.
+        return md.inline(md.LINK.sub(lambda m: m.group(1), note)) if note else "—"
+
     cards = "".join(f"""
 <a class="srccard" href="/source/{r['key']}/">
   <code class="srckey">{html.escape(r['key'])}</code>
-  <p class="srccard__note">{md.inline(r['note']) if r['note'] else '—'}</p>
+  <p class="srccard__note">{card_note(r['note'])}</p>
   <p class="srccard__count"><strong>{len(r['rows'])}</strong> attestations ·
      {len(r['entries'])} entries</p>
   <div class="srcbar"><span style="width:{len(r['rows']) / max(total,1):.1%}"></span></div>
@@ -1488,7 +1782,7 @@ def render_sources(entries):
     seen = {}
     for e in entries:
         for s in e.get("sources", []):
-            key = re.sub(r"\s+", " ", s)[:400]
+            key = re.sub(r"\s+", " ", s)
             seen.setdefault(key, 0)
             seen[key] += 1
     items = "".join(f"<li>{md.inline(s)}</li>" for s in sorted(seen))
@@ -1595,9 +1889,7 @@ def render_404():
   <div class="pagehead__inner">
     <p class="eyebrow">404</p>
     <h1>That page isn't here</h1>
-    <p class="lede">Which may mean the name you want is spelled differently here, or has not
-       been researched yet. Both are likely: this reference holds 536 names and most of them
-       are still stubs.</p>
+    <p class="lede">Try another spelling, or browse the alphabetical list of entries.</p>
     <form class="search" role="search" onsubmit="return false">
       <label class="visually-hidden" for="q">Search the corpus</label>
       <input id="q" type="search" autocomplete="off" placeholder="Search any name — Osiris, Auset, wsjr…">
@@ -1609,7 +1901,7 @@ def render_404():
 <div class="prose-page">
   <h2>Or start somewhere</h2>
   <ul>
-    <li><a href="/gods/">All 536 entries</a>, filterable by how well researched they are</li>
+    <li><a href="/gods/">All entries</a>, filterable by how well researched they are</li>
     <li><a href="/hours/">The Twelve Hours</a> — the sun's night journey</li>
     <li><a href="/assessors/">The Bench of Forty-Two</a> — the judges of the dead</li>
     <li><a href="/plates/">The Plates</a> — public-domain historical images</li>
@@ -1630,7 +1922,7 @@ def render_changelog():
         g = snap["grades"]
         prev = snaps[len(snaps) - i - 2]["grades"] if i < len(snaps) - 1 else None
         cells = ""
-        for key in ["full", "partial", "name-only", "audit", "stub"]:
+        for key in GRADES:
             now = g.get(key, 0)
             delta = ""
             if prev is not None:
@@ -1652,13 +1944,13 @@ def render_changelog():
     <p class="lede">A grade in this corpus rises only when a new attestation is found — never
        by writing more prose. So this table is not a record of the reference getting
        <em>bigger</em>. It is a record of it getting <strong>better evidenced</strong>.</p>
-    <p class="lede">Watch the stub column fall and the others rise. That movement is the
-       whole project.</p>
+    <p class="lede">Each total includes alternate spellings. A stub may have been searched
+       without yielding a confirmed identification.</p>
   </div>
 </section>
 <div class="prose-page prose-page--wide">
   {'<div class="table-scroll"><table><thead><tr><th>Date</th><th>● full</th><th>◐ partial</th>'
-   '<th>○ name-only</th><th>⚠ audit</th><th>☐ stub</th><th>Total</th><th>Note</th></tr></thead>'
+   '<th>○ name-only</th><th>⚠ audit</th><th>☐ stub</th><th>⇄ duplicate</th><th>Total</th><th>Note</th></tr></thead>'
    f'<tbody>{rows}</tbody></table></div>' if rows else empty}
 </div>"""
     return shell("Changelog", body, cls="page-changelog", path="/changelog/")
@@ -1733,6 +2025,8 @@ def main():
     grades = payload["grades"]
     ENTRY_SLUGS.update(e["slug"] for e in entries)
 
+    resolve_variants(entries)
+
     # Invert the Related graph once, so every entry can show "linked from".
     by_slug = {e["slug"]: e for e in entries}
     for e in entries:
@@ -1748,6 +2042,7 @@ def main():
         dst.parent.mkdir(parents=True, exist_ok=True)
         if not dst.exists() or dst.stat().st_size != src.stat().st_size:
             shutil.copy2(src, dst)
+
 
     write([], render_home(entries, grades))
     write(["gods"], render_index(entries))
@@ -1806,16 +2101,34 @@ def main():
         "/" + str(p.parent.relative_to(DIST)).replace(".", "").lstrip("/") + "/"
         for p in DIST.rglob("index.html")
     )
-    urls = sorted({u.replace("//", "/") for u in urls})
+    # Variant pages stay reachable for readers. Their canonical URL is the
+    # main entry, which already has its own sitemap record.
+    aliases = {f"/god/{slug}/" for slug in VARIANT_OF}
+    urls = sorted({u.replace("//", "/") for u in urls} - aliases)
     today = date.today().isoformat()
 
     # A sitemap needs absolute URLs; the spec requires them and Google rejects the file
     # without them. With BASE_URL unset every <loc> came out as "/god/isis/", which is
     # not a URL. Writing an invalid sitemap is worse than writing none, so pre-launch
     # builds now skip it and say so.
+    # lastmod is read back out of each page's structured data rather than set
+    # to the build date. Telling a crawler that all 675 URLs changed today,
+    # every time the site is rebuilt, is both untrue and — after it has been
+    # untrue a few times — ignored. Entries carry their real drafting date;
+    # the index and thematic pages, which genuinely are regenerated each
+    # build, keep the build date.
+    def lastmod(url_path):
+        page = DIST / url_path.strip("/") / "index.html"
+        try:
+            found = re.search(r'"dateModified":"(\d{4}-\d{2}-\d{2})"',
+                              page.read_text(encoding="utf-8"))
+        except OSError:
+            return today
+        return found.group(1) if found else today
+
     if BASE_URL:
         entries_xml = "".join(
-            f"  <url><loc>{BASE_URL}{u}</loc><lastmod>{today}</lastmod></url>\n"
+            f"  <url><loc>{BASE_URL}{u}</loc><lastmod>{lastmod(u)}</lastmod></url>\n"
             for u in urls)
         (DIST / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1848,12 +2161,12 @@ def main():
     wanted = ["mark-feather.svg", "hero-horizon.jpg", "gate-hours.jpg",
               "gate-bench.jpg", "gate-audit.jpg", "bench-hall.jpg"]
     for e in entries:
-        if e.get("grade") in ("full", "partial"):
+        if not hold_reason(e):
             wanted += [f"card-{e['slug']}.jpg", f"art-{e['slug']}.jpg"]
     missing = [n for n in wanted if not (STATIC / "img" / n).exists()]
     if missing:
-        print(f"  art slots awaiting assets: {len(missing)} of {len(wanted)}"
-              f" — run scripts/check-assets.py for the list")
+        print(f"  missing commissioned art files: {len(missing)} of {len(wanted)}"
+              f" — run scripts/check-assets.py for expected files")
     print(f"  source pages {len(src_idx)} | backlinks on {len(BACKLINKS)} entries")
     if NOINDEX:
         print("  NOINDEX is ON — the site is withheld from search engines. "

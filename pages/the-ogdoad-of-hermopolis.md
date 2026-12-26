@@ -86,7 +86,7 @@ theology and the agriculture agreed about what that was.
 
 ## The frogs and the snakes
 
-The Ogdoad has the most consistent visual signature of any group in the corpus,
+The Ogdoad has the most consistent visual signature of any group in this reference,
 and it is not a flattering one.
 
 The **male** gods are given the heads of **frogs** or **serpents**. The
@@ -214,7 +214,7 @@ the three collide.
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on Thoth and his *paut*, and the treatment of the four pairs. Public domain, archived in `sources-texts/`. On this material Budge is unusually good: he presents the opposing scholarly positions fairly, states his own with reasons, and concedes where the evidence runs out.
 - `[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, pp. 129–142, cited by Budge. Public domain; not archived here.
 - `[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here.
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge. Public domain; not archived here.
 
 ## Open threads
 

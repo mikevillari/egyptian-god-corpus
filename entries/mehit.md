@@ -24,7 +24,7 @@ of Ba-neb-Tettu and mother of Heru-pa-khart [budge-1904] — who has **her own c
 at [hatmehit](hatmehit.md).
 
 The word index splits on hyphens, so every *Hat-Mehit* donates a *mehit* token. This is
-**compound-token bleed** (C342), and it is invisible to the collision check because the
+**compound-token bleed**, and it is invisible to the collision check because the
 winning term genuinely *is* "Mehit."
 
 **One occurrence is arguably independent**: a nome-and-goddess list pairing

@@ -80,10 +80,10 @@ And the hymn's opening address:
 > the gods**, thou Disk of heaven! [budge-1904]
 
 Two things worth keeping. Creation here is **gathering inert things together**,
-not conjuring them — the same maintenance-shaped logic the corpus keeps meeting.
+not conjuring them — the same maintenance-shaped logic this reference keeps meeting.
 And "**which thy mouth begot and which thy hands fashioned**" puts speech and
 manufacture side by side, which is the Memphite theology in miniature and belongs
-with the **fabrication** dossier (C230, C280).
+with the **fabrication** dossier.
 
 **Tanen is also named in the Book of the Dead**, Chapter 183, line 15
 [budge-1904].

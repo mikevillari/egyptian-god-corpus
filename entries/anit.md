@@ -1,6 +1,6 @@
 # Anit (ꜥnt) — the goddess of the city An
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** uncertain
+**Status:** ◐ partial (2026-07-30)
 **Also known as:** none recorded; the name is **the city name An with a feminine ending**
 **Domains:** the city of An personified; consort and mother in the Coptos and Heru-Shu triads
 **Cult centres:** **Coptos**, paired with Isis; named in Budge's nome-deity list

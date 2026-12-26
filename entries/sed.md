@@ -24,7 +24,7 @@ each to its Wikipedia article. Where a name is ambiguous, that resolution lands
 silently on the wrong page, and the pipeline records the result as though it
 described a god.
 
-The corpus already tracked these as a **`mislinked`** tier. Auditing that tier
+This reference already tracked these as a **`mislinked`** tier. Auditing that tier
 (finding C178) showed it conflates **three different failures**, which need
 different handling:
 

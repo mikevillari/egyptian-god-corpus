@@ -1,6 +1,6 @@
 # The Fourth Division — the hour with no water
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** New Kingdom
+**Status:** ◐ partial (2026-12-25) · **Badge:** New Kingdom
 **Source section:** the **Fourth Division of the Tuat**, called **Ankhet-kheperu**, in the Book of Am-Tuat
 **Related:** [the Tenth Division](the-tenth-division.md) · [the Sixth Division](the-sixth-division.md) · [the Fifth Division](the-fifth-division.md) · [sokar](../entries/sokar.md) · [osiris](../entries/osiris.md) · [anubis](../entries/anubis.md) · [neith](../entries/neith.md) · [ra](../entries/ra.md) · [metes](../entries/metes.md) · [the First Division](the-first-division.md) · [the Second Division](the-second-division.md) · [the Third Division](the-third-division.md) · [the Seventh Division](the-seventh-division.md) · [the Eighth Division](the-eighth-division.md) · [the Ninth Division](the-ninth-division-companies.md) · [the Eleventh Division](the-companies-of-the-eleventh-division.md) · [the Twelfth Division](the-twelfth-division.md)
 
@@ -76,7 +76,7 @@ terrain:
   legs**; three more moving side by side "upon their bellies" [budge-1905].
 - **Em-ankhti**, a form of Osiris, in front of those towing the boat.
 - **The crook of Osiris**, listed as an object among the gods — a second case of
-  the **fabrication** category after the Third's Ur-hekau (C230, C280).
+  the **fabrication** category after the Third's Ur-hekau.
 - A goddess in the Crown of the North, "apparently a form of **Neith**."
 - **Anubis**, who tows: the guardians "keep ward over **Anpu** in his forms as he
   tows them along, when he entereth in by them in the holy land."
@@ -92,7 +92,7 @@ knives, no destruction. It does carry the integration formula, and in a striking
 form: those in the picture are there **"in their forms of their bodies"**
 [budge-1905].
 
-But as with the First (C279), there is no punitive register here to supply the
+But as with the First, there is no punitive register here to supply the
 contrasting half. **A case that cannot refute a claim is not evidence for it.**
 
 **Recorded as consistent.** C267 remains at three confirmations (Second, Seventh,
@@ -121,24 +121,11 @@ No "whosoever knoweth" clause in the Fourth, and nothing about the living. The
 expectation that the Sokar approach would carry one was wrong. Recorded as a
 silence.
 
-## Metes is a door, not a god
+## A name shared with a guardian
 
-The [metes](../entries/metes.md) entry is graded ○ name-only on a single line in
-Budge's index (i. 200), with a note that its index neighbours — *Metes-mauat*,
-*Metes-neheh*, *Metes-sen* — "suggest Metes belongs to that class, but suggestion
-is not attestation."
+Two doors on this road are called **Metes-mau-at** and **Metes-en-neheh** [budge-1905]. Their names raise a question about a much shorter entry in Budge’s index.
 
-**Two of those neighbours are doors in this division.** *Metes-mau-at* and
-*Metes-en-neheh* are the second and third doors of the Re-stau corridor, and the
-first door, *Mates-sma-ta*, is the same element under a vowel variant
-[budge-1905].
-
-That does not close C251 — Budge i. 200 is still unread and may hold something
-else. But it establishes that **the *Metes-* element is a door-name formula in the
-Am-Tuat**, which makes "Metes" as a standalone deity considerably less likely. It
-is the **epithet trap** (C290) in a new form: not a title crossed with a roster of
-gods, but **a compound name whose first element has been indexed as if it were a
-name in its own right**. The entry has been updated.
+Following that reference to volume I, page 200 takes us into a different work, the *Book of Gates*. At the eleventh division Budge names [Metes](../entries/metes.md) and Shetau as the two guardians of a corridor [budge-1904]. The shorter name stands on its own there. The doors along the road of Re-stau belong here in the *Amduat*.
 
 ---
 
@@ -156,6 +143,7 @@ name in its own right**. The entry has been updated.
 
 ## Sources
 
+- `[budge-1904]` — *The Gods of the Egyptians* I, p. 200, opening of the Eleventh Division in the *Book of Gates*.
 - `[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I, pp. 63–71. Public domain, archived in `sources-texts/`. OCR. Budge notes one passage where "the words over which a line is printed are repeated inadvertently by the scribe" — a scribal dittography visible in the original, not a scan artefact.
 
 ## Open threads
@@ -164,7 +152,6 @@ name in its own right**. The entry has been updated.
 - **The doors hear his voice.** Is this formula used elsewhere, or only here?
 - **Seker "on his sand"** — the Third Division has a dog-headed ape called **Her-sha-f**, "He who is on his sand." Same epithet, two very different figures. Establish whether the phrase is a fixed formula for something.
 - **A serpent with two pairs of human legs.** Find a parallel or a plate.
-- Read **Budge, *Gods of the Egyptians* i. 200** and finish C251.
 - **The crook of Osiris**, listed among gods — add to the fabrication dossier with Ur-hekau (C230/C280).
 - The **C295 distribution** now has no explanation. Three divisions remain.
 

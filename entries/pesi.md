@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Companies of the Eleventh Division](../pages/the-companies-of-the-eleventh-division.md) — the first of four goddesses each wearing the sign for **eastern desert** on her head [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the member and describe only the company.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the member and describe only the company.
 ---
 
 ## Primary attestations

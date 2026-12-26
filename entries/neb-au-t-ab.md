@@ -46,10 +46,10 @@ Brugsch, setting out the great triads city by city:
 **The third member of the Theban triad, given three alternative names**, and Neb-aut-ab is
 the third of them.
 
-**Whether this is the same being as the Gates figure, the corpus does not say.** A "lord of
+**Whether this is the same being as the Gates figure, this reference does not say.** A "lord of
 joy of heart" is a plausible epithet for a young god, and [khonsu](khonsu.md) is the Theban
 child — but two occurrences in two books, one a grain-speech and one a triad-slot, is exactly
-the distance at which this reference has been wrong before (C336, C381). **Both are recorded;
+the distance at which this reference has been wrong before. **Both are recorded;
 neither is collapsed into the other.**
 
 ---

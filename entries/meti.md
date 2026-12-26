@@ -21,10 +21,10 @@ whole country is present.**
 
 And Meti holds **a serpent in his left hand** — the same posture Budge gives to
 [heka](heka.md) in the Osiris assembly at Henen-Su, who "holds a serpent in each hand" (see
-[heptet](heptet.md)). **A serpent carried, not fought**, which the corpus has now met three
+[heptet](heptet.md)). **A serpent carried, not fought**, which this reference has now met three
 times.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 ---
 

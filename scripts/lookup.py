@@ -61,11 +61,19 @@ def skeleton(name: str) -> str:
 def variants(name: str):
     """OCR-tolerant patterns for a name, most exact first."""
     base = name.strip()
-    loose = re.sub(r"[\s\-\.]+", "[\\\\s\\\\-\\\\.]*", re.escape(base))
-    return [
-        (r"\b" + re.escape(base) + r"\b", "exact"),
-        (r"\b" + loose + r"\b", "loose (hyphen/space tolerant)"),
-    ]
+    if not base:
+        return []
+    exact = re.escape(base)
+    loose = r"[\s.-]*".join(re.escape(t) for t in re.split(r"[\s.-]+", base) if t)
+    patterns = [(r"\b" + exact + r"\b", "exact")]
+    if loose and loose != exact:
+        patterns.append((r"\b" + loose + r"\b", "loose (hyphen/space tolerant)"))
+    # Edition-specific readings. A match still needs its surrounding words:
+    # Mercer's ’iȝ.t occurs in two very different settings (§§131 and 1537).
+    alias = {"iat": "iȝ.t", "sopdet": "Sothis", "sah": "Śȝḥ"}.get(base.casefold())
+    if alias:
+        patterns.append((r"\b" + re.escape(alias) + r"\b", "edition spelling"))
+    return patterns
 
 
 def search_skeleton(name: str, limit: int = 4):
@@ -117,7 +125,7 @@ def search(name: str, limit: int = 4):
                     break
     if not hits:
         hits = search_skeleton(name, limit)
-    order = {"exact": 0, "loose (hyphen/space tolerant)": 1}
+    order = {"exact": 0, "loose (hyphen/space tolerant)": 1, "edition spelling": -1}
     hits.sort(key=lambda h: order.get(h["match_kind"], 2))
     return hits[:limit]
 

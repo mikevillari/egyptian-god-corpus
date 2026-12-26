@@ -1,57 +1,87 @@
-Most of the gods in this reference you cannot go and look at.
+:eyebrow: The figure, plainly
+:heading: The king’s companion in the sky
 
-Sah you can. He is up most winter nights, and you already know him by a different
-name.
+There are three travellers by the end of the spell. See if you can
+tell who’ll lead them from the way it starts.
 
-### Orion
+A great one has fallen. He’s lying on his side. The sun god Ra takes
+hold of his arm, and two whole companies of gods help lift his head.
+Someone calls out that he’s come. Then the voice says it again, this
+time giving him a name. **Osiris has come as Sah.**
 
-Sah is the constellation. Not a god who lives there, not a god who governs it —
-Budge, translating a Pyramid Text, simply writes the name and then puts the
-identification in brackets: *"through **Sah (Orion)**."*
+Sah is a constellation. If you know where to look for Orion, you
+know roughly where to look for Sah.
 
-The three stars of the belt, the bright shoulders, the sword. That is the god.
+### The third traveller
 
-### And Osiris is Orion too
+This is an Old Kingdom prayer for a dead king, one of the spells known
+as the Pyramid Texts. For a moment, with the gods crowding around the
+fallen figure, you could almost forget about the king. Now the voice
+turns to him.
 
-Here is the part worth sitting with.
+Heaven has conceived him along with Sah. The place called the Duat
+has given birth to him along with Sah. What the gods can do for one
+of them, they can do for the other.
 
-There is a list, from around 1600 BC, of the names under which Osiris was
-addressed in his shrines — Osiris the Perfect Being, Osiris Lord of Life, Osiris
-Lord of All. Sixth on that list is **Asar Sah**.
+Then the two begin to move. Up the eastern side of the sky they go
+together. Down the western side they come together. You can follow
+the whole journey in two lines, each almost exactly like the other,
+except for the change of direction.
 
-**Osiris-Orion.**
+Only now do we hear that someone else has come along. The third
+traveller is Sopdet, the star we call Sirius. **She knows the way.**
+She takes the lead along the paths of heaven, in a place with the
+unexpectedly down-to-earth name of the Marsh of Reeds.
 
-So the god who is murdered, dismembered, mourned, reassembled and restored is
-also a pattern of stars that anyone in Egypt could point at.
+### How many stars does a king need?
 
-### Why that pairing, probably
+A second spell gives the king a place of his own among the stars.
+He’s a great star himself, a companion to Sah. The two of them cross
+the sky. In the next breath the king is sailing through the Duat with
+Osiris.
 
-I want to flag clearly that what follows is my inference and appears in none of
-the sources here.
+Listen to how the names alternate. Sah goes with the sky, Osiris with
+the Duat. Nut, the sky goddess, has given birth to the king along with
+Sah. The year has dressed him up along with Osiris.
 
-Orion is not visible all year. For roughly seventy days it is too close to the
-sun to see — it vanishes entirely from the night sky. Then, on a predictable
-morning, it reappears just before dawn.
+It’s worth keeping both names even when you know that Osiris can come
+as Sah. Otherwise you lose the pleasure of hearing one line answer the
+other. You also lose a small detail about the promise being made to
+the king. When he comes up in the east he’ll be young again, at his
+own appointed hour.
 
-Gone, absent for a fixed period, back on schedule.
+### In the pyramid of Unas
 
-If you were looking for something in the physical world that behaves like a god
-who dies and returns, you would struggle to find a better candidate, and it is
-overhead for free.
+The company Sah keeps in another royal spell is alarming. The king,
+Unas, has been hunting gods. He eats their magic and takes their
+hearts. Some of the oldest gods have ended up as fuel under his
+cooking pots.
 
-The Egyptians did this repeatedly, and it is one of the things I have come to
-admire about them. The scarab rolls a ball and beetles come out of the ground, so
-the sun is a beetle. A heron stands at the waterline at dawn, so the sunrise is a
-heron. **The doctrine keeps turning out to be downstream of something you could
-actually watch.**
+In the middle of all that, Sah has a surprising responsibility.
+Samuel Mercer, an early translator of the Pyramid Texts into English,
+understood the line to mean that Sah gives the king a certificate
+of his strength. Sah has some authority to confer that honour. The
+spell calls him father of the gods.
 
-### One line I liked
+An older translator, Wallis Budge, understood the king to be showing
+his strength through Sah. In his English there’s no certificate.
+Read one line further and the two translators are back in agreement.
+The king has risen in heaven **again**.
 
-The Pyramid Text has the dead king outdoing the constellation — *"Unas repeateth
-his rising in heaven."*
+### A name on a ceiling
 
-*Repeateth.* Not rises once, gloriously, and is done. **Rises again.** The thing
-being promised to the dead king is not a single ascent but a recurrence — the
-property that makes a constellation a constellation rather than a meteor.
+Centuries later, in the New Kingdom, someone painted an astronomical
+diagram on the ceiling of a burial chamber at Deir el-Bahri. The
+tomb belonged to a man called Senenmut. Among the groups of stars
+on his ceiling you can trace several entries that include the name
+of Sah.
 
-Even in a boast about surpassing the gods, the model of survival is a schedule.
+Next to one of them is Osiris. Beside two others are the Children of
+Horus. Further along, Sopdet has a divine name alongside hers too.
+It’s Isis.
+
+The ceiling lets you do something the old spell makes quite hard.
+You can stand still and look at the names together for as long as
+you like. In the spell you hardly have time to take in the news
+that Osiris has come as a constellation before he’s on the move,
+the dead king beside him and a bright star out ahead.

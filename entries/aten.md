@@ -65,7 +65,7 @@ presence proves nothing about the earlier god.
 ## What the texts say
 
 **The revolution was a category promotion.** This is the finding, and it falls out of
-Budge's own evidence rather than from anything the corpus has added.
+Budge's own evidence rather than from anything this reference has added.
 
 For most of Egyptian history the sun god was a **person** — Ra, who sails, who is towed,
 who is rowed, who fights Apophis nightly, who is Khepri at dawn and Atum at dusk. The
@@ -78,7 +78,7 @@ and kept the object**, then gave the object all the person's titles.
 rays ending in **hands**. Every other deity in this reference has a form you could meet.
 Aten has a shape you can point at in the sky.
 
-Set against the corpus's other findings, that is genuinely radical. Egypt's method was
+Set against this reference's other findings, that is genuinely radical. Egypt's method was
 always to **accumulate**: five creation stories, all kept; Khonsu the butcher becoming
 Khonsu the healer without the butcher being deleted; the Ogdoad running beside the
 Ennead. Nothing was ever retracted.
@@ -100,7 +100,7 @@ persisted; replacement did not.**
 A **disk**, with rays descending, each ray ending in a small **hand** — often holding an
 *ankh* to the nostrils of the royal family.
 
-No head, no body, no animal, no gender. The corpus contains one other god with no
+No head, no body, no animal, no gender. This reference contains one other god with no
 recorded image ([Baal](baal.md)), but that is an absence of evidence. Aten's
 facelessness is **deliberate**.
 

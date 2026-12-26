@@ -1,66 +1,67 @@
 # Sah (sꜣḥ) — Orion, and a name of Osiris
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** Old Kingdom
-**Also known as:** the constellation **Orion**; **Asar Sah**, "Osiris-Sah," in the Theban name-list
-**Domains:** the constellation Orion; the stellar form of the dead king, and of Osiris
-**Cult centres:** none — a sky god, not a temple god
-**Iconography:** not described in the archived sources
+**Status:** ◐ partial (2026-12-25) · **Badge:** Old Kingdom
+**Also known as:** Sahu · Orion · Asar Sah (Osiris-Sah)
+**Domains:** stars, the king’s passage across the sky, renewal
+**Iconography:** a god with a *was* sceptre and an *ankh* on diagonal star tables
 **Related:** [osiris](osiris.md) · [sopdet](sopdet.md) · [nut](nut.md) · [ra](ra.md) · [the Names of Osiris](../pages/the-names-of-osiris.md)
 
 ## Overview
 
-Sah is Orion. Not a god associated with the constellation — **the constellation
-itself**, treated as a divine being, and identified with Osiris.
+**Osiris comes as Sah. The king travels with Sah.** Both statements
+belong to the same Old Kingdom spell. At the end of the journey a
+third traveller takes the lead. She is [Sopdet](sopdet.md), Sirius
+[mercer-1952] [aea-glossary].
 
-That last identification is what makes him more than a star-name. In the Theban
-list of the names of Osiris, item 6 is **Asar Sah** [budge-1904]: Osiris-Orion.
-The god who dies and returns is the constellation that disappears below the
-horizon and comes back.
+Sah is the Egyptian constellation usually identified with Orion.
+The exact stars included in the two figures may differ [aea-glossary].
+
+## Attestation history
+
+**Old Kingdom.** In the Pyramid Texts of Unas, lines 516–517, Budge
+translates the king’s display of power as taking place “through Sah
+(Orion)”. The parenthesis is Budge’s gloss. His next line has Unas
+rising in heaven again [budge-1895].
+
+Mercer reads the corresponding passage differently. In §408c Sah,
+called father of the gods, gives the king a certificate of his might.
+The king dawns again in §409a [mercer-1952]. Neither rendering says
+that Unas has surpassed Orion.
+
+**New Kingdom.** On the painted ceiling of Senenmut’s tomb at Deir
+el-Bahri, the astronomical list pairs decan 35, *sꜣḥ*, with Osiris.
+The editors mark two extra words before *sꜣḥ* as an error. Other
+entries containing Sah’s name, numbers 32 and 33, have the Children
+of Horus beside them. Number 36 pairs Sopdet with Isis [aea-senenmut].
+
+**Shrine names.** Budge prints **Asar Sah** in both versions of the
+[Names of Osiris](../pages/the-names-of-osiris.md). It comes sixth
+in the list he calls Theban and eighth in the one he calls Saite
+[budge-1904].
 
 ## What the texts say
 
-**Unas becomes greater than Orion.** The Pyramid Text of Unas, at ll. 516–517,
-has the dead king surpassing the constellation:
+**To rise and to descend.** In Pyramid Texts 442, a great figure
+lies on his side. Ra takes his arm and the two companies of gods
+lift his head. Then comes the announcement that [Osiris](osiris.md)
+has come as Sah. The spell goes on to describe the king’s conception
+in heaven and birth in the Duat with Sah. They ascend in the east
+and descend in the west. Sopdet guides them along the paths of
+heaven in the Marsh of Reeds [mercer-1952].
 
-> Unas hath gone round thousands and he hath offered oblations unto hundreds; he
-> hath manifested his might as the Great Form through **Sah (Orion)** [who is
-> greater] than the gods. Unas repeateth his rising in heaven and he is the crown
-> of the lord of the horizon [budge-1895]
+**A companion star.** In Utterance 466 the king is himself a great
+star. He crosses the sky with Sah and travels through the Duat with
+Osiris. [Nut](nut.md) gives birth to him with Sah. The year adorns
+him with Osiris [mercer-1952]. Here the two names occupy corresponding
+places in successive lines.
 
-Two things worth catching. Budge glosses the name **"(Orion)"** in his own
-translation, so the identification is not modern inference — it is how he read
-the Egyptian.
+## Iconography
 
-And the verb is *"Unas repeateth his rising in heaven."* A constellation's
-defining behaviour is that it sets and rises again on a schedule. The dead king
-is being assigned that property.
-
-**Osiris-Sah.** Budge's chapter "The Names of Osiris in Every Shrine Wherein He
-Dwelleth" (Theban recension, c. 1600 BC) lists **Asar Sah** as the sixth of a
-long series that also includes Asar Un-nefer, Asar Ankhti, Asar Neb-ankh and Asar
-Nebertcher [budge-1904].
-
-So by the New Kingdom, Orion is one of the standard names under which Osiris is
-addressed in his shrines.
-
-**Why Orion.** The archived sources do not explain the pairing, and the obvious
-reading should be marked as inference: Orion vanishes from the night sky for
-roughly seventy days each year and then reappears at dawn. A god who dies, is
-absent, and returns has an exact match in the sky, visible to anyone.
-
-That is not stated in anything archived here. It is, however, the same
-observational logic the corpus keeps meeting — [khepri](khepri.md)'s beetle, the
-[bennu](bennu.md)'s heron — where the doctrine follows something you could
-actually watch.
-
-## Why the grade is ◐ partial
-
-Two solid attestations from two periods, one of them quoted with the
-identification made explicit by the translator. That is more than name-only.
-
-But there is no iconography, no cult, no myth, and no statement of *why* Orion —
-and the relationship to **Sopdet** (Sirius), Orion's inseparable companion in
-Egyptian astronomy, is not covered by anything archived.
+On diagonal star tables, Sah appears in the vertical band of figures,
+holding a *was* sceptre and the sign of life, the *ankh* [aea-glossary].
+At Senenmut’s tomb the catalogue distinguishes the figure of the
+constellation from the names of gods beside individual entries
+[aea-senenmut].
 
 ---
 
@@ -68,23 +69,26 @@ Egyptian astronomy, is not covered by anything archived.
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[budge-1895]` | *Papyrus of Ani*, quoting Unas ll. 516–517 | Unas manifests his might "through **Sah (Orion)**"; "Unas repeateth his rising in heaven" |
-| `[budge-1904]` | *Gods of the Egyptians* II, Names of Osiris, no. 6 | **Asar Sah** — Osiris-Orion, among the names under which Osiris is addressed |
+| `[budge-1895]` | *Papyrus of Ani*, introduction, p. lxxx, quoting Unas ll. 516–517 | Budge’s Orion gloss and the renewed rising of Unas |
+| `[mercer-1952]` | Pyramid Texts 273–274, §§408b–409a | Sah as father of the gods, giving the king a certificate of might in Mercer’s reading |
+| `[mercer-1952]` | Pyramid Texts 442, §§819a–822c | Osiris comes as Sah, the king rises and descends with Sah, Sothis leads |
+| `[mercer-1952]` | Pyramid Texts 466, §§882a–883d | king as a companion star, birth with Sah and renewal with Osiris |
+| `[aea-senenmut]` | Dynasty 18, TT 353, astronomical ceiling, decan list 32, 33, 35 and 36 | Sah names with the Children of Horus and Osiris, Sopdet with Isis |
+| `[budge-1904]` | *Gods of the Egyptians* II, ch. X, p. 176 no. 6 and p. 179 no. 8 | Asar Sah in two lists of Osiris’s names |
 
 ## Sources
 
-- `[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived. Supplies the Unas passage **and** the "(Orion)" gloss.
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* vol. II. Public domain, archived.
+- `[mercer-1952]` — Samuel A. B. Mercer, *The Pyramid Texts in Translation and Commentary* (1952), cited by utterance and paragraph.
+- `[budge-1895]` — E. A. Wallis Budge, *The Book of the Dead: Papyrus of Ani* (1895), introduction, “The Doctrine of Eternal Life”, pp. lxxix–lxxxi. The passage from Unas is quoted in the introduction.
+- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), II, pp. 176, 179.
+- `[aea-senenmut]` — Ancient Egyptian Astronomy, [tomb of Senenmut](https://aea.physics.mcmaster.ca/index.php/en/database/ars/ar1-type-menu/tomb-of-senenmut), TT 353, Dynasty 18, decan list and editorial signs.
+- `[aea-glossary]` — Ancient Egyptian Astronomy, [glossary](https://aea.physics.mcmaster.ca/index.php/en/reference/glossary2), entries “Orion”, “Sah or Sahu” and “Sirius”.
 
 ## Open threads
 
-- **Establish the Orion/Sopdet pairing.** Sah and Sopdet (Sirius) travel together throughout Egyptian astronomy and neither entry can currently source the other. `sopdet` remains a stub.
-- **Source the seventy-day disappearance**, if it is attested. The reading offered above — Orion vanishing and returning as the model for Osiris — is this project's inference and appears nowhere archived.
-- Verify **Unas 516–517** independently. Maspero cannot help (C220).
-- Find whether Sah has any **iconography** — the striding figure with a star is standard in the literature and is not archived here.
-- Determine whether Osiris-Sah is early or a New Kingdom development; the two attestations are a thousand years apart and the entry cannot bridge them.
+- Compare the Egyptian of §408c with the diverging translations of the king’s power.
+- Identify a particular diagonal star table with a securely labelled figure and record its date and provenance.
 
 ## Art notes
 
-- Historical plate: none identified.
-- New art: **the constellation, drawn as a constellation.** Sah is one of very few Egyptian gods whose actual appearance is still visible every winter, and the honest image is the stars rather than an invented figure.
+- Use the New Kingdom ceiling at TT 353 for the arrangement of the names. Keep the diagonal star table figure separate from this scene.

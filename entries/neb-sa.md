@@ -18,16 +18,12 @@ Terms tried: **Neb Sa**, together with generated Budge-era spelling variants
 hyphen-insensitive pass, since Budge writes names like *Ap-uat* and *Khenti-Amenti*
 that a plain word match would miss.
 
-**Result: no occurrence in any archived source.**
+**Result.** This search did not establish a divine identity under the spellings tested.
 
-## Why this is recorded rather than left blank
+## Limits of the search
 
-A stub can mean *nobody has looked yet*, or *somebody looked properly and the
-sources do not contain this*. This is the second kind, and the difference matters:
-one is a gap in the work, the other is a gap in the library.
-
-Nothing here says this deity is unattested. It says the material is **not in the
-eight books this reference has read**, and names what to read next.
+The date and list above describe this particular search. Other spellings, readings of
+the original signs or sources added later may change the result.
 
 > ### ⚠ What this search did NOT cover
 >
@@ -52,7 +48,7 @@ eight books this reference has read**, and names what to read next.
 
 ## Primary attestations
 
-**None.** No attestation was found in any archived source.
+No attestation confirmed by this search.
 
 ## Sources
 
@@ -64,7 +60,7 @@ eight books this reference has read**, and names what to read next.
 - Obtain the source named above and search it directly.
 - Establish the Egyptological transliteration and the earliest attested period.
 - Determine whether this is an independent deity, an epithet, or a title — a large fraction of thin census names turn out to be one of the latter two.
-- Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the eight books behind it.
+- Repeat the search when a new source or a better spelling becomes available.
 
 ## Art notes
 

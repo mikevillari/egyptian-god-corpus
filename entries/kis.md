@@ -8,13 +8,13 @@
 
 The census link resolves to *"**Kis or KIS may refer to:**"* — a Wikipedia
 disambiguation page, not an article about a deity. This is the tenth such case
-(C174, C222).
+.
 
 **A note on how it nearly slipped through.** A scripted classifier flagged `kis`
 as *roster-like* because its single archive hit sits beside a numbered list of
 thirty items. That was a coincidence of layout — the hit is not a roster entry
 and not a god. **A structural heuristic is a way of ordering reading, not a
-substitute for it** (C118, C206).
+substitute for it**.
 
 ---
 

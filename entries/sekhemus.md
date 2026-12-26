@@ -16,7 +16,7 @@
 *conducts* the boat — the same active sense as [Nebt-usha](neb-t-usha.md), the Eighth Hour,
 who "guideth this great god."
 
-The region she conducts him into is the one the corpus already knows as the strangest in the
+The region she conducts him into is the one this reference already knows as the strangest in the
 book: the descriptive text names the Circle **Ankhet-kheperu** and its pylon **Ament-sthau**,
 and the god "performeth the designs of the gods who are therein **by means of his voice
 without seeing them**" [budge-1904]. See [the Fourth Division](../pages/the-fourth-division.md),
@@ -26,15 +26,15 @@ where the river stops and the boat crosses Seker's sand.
 >
 > Batch 98 established that the Am-Tuat's gate/city/**hour** formula appears in **seven of the
 > twelve divisions** and that the First, Third, Fourth, Fifth and Sixth carry none — checked
-> at every chapter boundary in **both archived scans of the Am-Tuat** (C400).
+> at every chapter boundary in **both archived scans of the Am-Tuat**.
 >
 > **That check was sound and the conclusion was stated too broadly.** It was true of the two
 > books tested. **This sentence is in a third book** — *The Gods of the Egyptians*, vol. I —
-> and it names the Fourth Hour (C414).
+> and it names the Fourth Hour.
 >
 > **And the correction was itself too cautious.** Batch 106 searched all eighteen sources:
 > **all twelve hours are named**, consecutively, in the *Book of Gates* summary, where the
-> Fourth is **Urt-em-sekhemu-set** (C417). See [the Names of the Hours](../pages/the-names-of-the-hours.md).
+> Fourth is **Urt-em-sekhemu-set**. See [the Names of the Hours](../pages/the-names-of-the-hours.md).
 
 ## Two names for one hour
 

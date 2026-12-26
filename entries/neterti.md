@@ -1,58 +1,42 @@
-<!-- generated: do not hand-edit; see scripts/generate-entries.py -->
-# Neterti — unresearched
+# Neterti — a word in the measuring scene, identity unresolved
 
-**Status:** ☐ stub (2026-07-29) · **Chips:** unresearched
-**Related:** [master index](../01-MASTER-INDEX.md)
+**Status:** ☐ stub (2026-12-25) · **Chips:** searched-not-found
+**Related:** [the fifth division](../pages/the-fifth-division.md) · [master index](../01-MASTER-INDEX.md)
 
-## What is claimed
+## What the census claims
 
-The census carries this name with the following description, taken verbatim
-from the aggregate list it was extracted from:
+The aggregate list calls Neterti a god of the Duat [wp-list-egyptian-deities]. An individual god of that name remains unconfirmed.
 
-> A god in Duat
+## What was searched, and what was found
 
-Source grading in that list: **Lesser-known deities / Gods**.
+The archive was searched on **2026-12-25** across 20 texts.
 
-## Research status
+`breasted-1912-development-of-religion-and-thought`, `budge-1895-book-of-the-dead-ani-ocr`, `budge-1901-bd125-negative-confession`, `budge-1901-book-of-the-dead-vol3-english`, `budge-1904-gods-of-the-egyptians-vol1-ocr`, `budge-1904-gods-of-the-egyptians-vol2-ocr`, `budge-1905-am-tuat-vol1-ocr`, `budge-1905-book-of-gates-vol2-ocr`, `budge-1906-egyptian-heaven-and-hell-vol1-alt-scan`, `budge-1914-literature-of-the-ancient-egyptians`, `herodotus-book2-account-of-egypt-macaulay`, `herodotus-book3-history-macaulay`, `mariette-1882-serapeum-de-memphis-fr-ocr`, `maspero-1894-inscriptions-pyramides-saqqarah-fr`, `maspero-1912-hymne-au-nil-fr`, `mercer-1952-pyramid-texts`, `naville-1886-todtenbuch-einleitung-de`, `petrie-1895-egyptian-tales-second-series-griffith`, `petrie-1895-egyptian-tales-westcar-ocr`, `plutarch-de-iside-et-osiride-babbitt-loeb`
 
-**Not yet researched.** Nothing above has been checked against a primary text.
-No claim on this page should be cited. The description is recorded so the
-roster is complete and so the starting point is visible — not because it is
-established.
+Terms tried: **Neterti**, **Neterty**, **Neter-ti** and **Neter-ty**, with spaces and hyphens allowed. The shorter **Netert** was examined separately as a possible collision.
 
-Per `00-README.md` rule 4, an aggregate list is sufficient to show a name is in
-circulation and never sufficient to show it is attested. This entry becomes a
-real one when someone finds it in a primary source and fills in the format from
-`ENTRY-FORMAT.md`.
+Two passages contain the exact string. In the interlinear text of the *Papyrus of Ani* it comes between references to Horus and Set. The accompanying English does not identify a third figure [budge-1895].
 
-## Investigated claims
+The closer lead is the *Book of Gates*. In the fifth division, twelve gods stretch a measuring cord. Budge prints **NETERTI** in a phrase about spirits in the Field of Peace. His wording leaves the relationship unclear. The passage gives no separate speech, label or action that identifies Neterti as one of the twelve [budge-1905-gates].
 
-> **Working material — not established fact.** This section records claims and
-> working hypotheses that have not yet been confirmed against a dated primary
-> source or peer-reviewed scholarship. It is provided to show the current state
-> of an open investigation, and it is expected to change: statements here may be
-> revised, reattributed, or withdrawn entirely as research proceeds. Nothing in
-> this section should be cited as established, and it carries none of the
-> authority of the attested sections above. Where a claim is later confirmed, it
-> moves out of this section and into the entry proper with its citation.
-
-**Classification lead.** The description supplied by the aggregate list would make this an underworld being. If that is right, the place to look is the Amduat and the Book of Gates name lists [budge-1905], `data/amduat-hours.json`.
-
-*What would settle any of the above:* the Amduat and Book of Gates rosters [budge-1905], the Book of the Dead spell list [budge-1901], and — decisively — a search of Leitz's *Lexikon der ägyptischen Götter und Götterbezeichnungen* [lgg], which indexes divine names and epithets on a scale nothing else approaches.
+The word is present. Its use as the name of a single god has yet to be established.
 
 ---
 
 ## Primary attestations
 
-None checked.
+None confirmed for an individual deity.
 
 ## Sources
 
-- `[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*, retrieved 2026-07-28. Aggregate list; census use only.
+- `[wp-list-egyptian-deities]` — Aggregate list, used only for the original claim.
+- `[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell* II, ch. VI, pp. 149–150, measuring-cord group. Candidate passage only.
+- `[budge-1895]` — Budge, *The Papyrus of Ani*, plate X, interlinear passage on Horus and Set. Spelling match only.
 
 ## Open threads
 
-- Search the Amduat and Book of Gates rosters [budge-1905] for this name.
-- Search the Book of the Dead spell list [budge-1901].
-- Establish the Egyptological transliteration and the earliest attested period.
-- Determine whether this is an independent deity or an epithet.
+- Compare the signs and grammatical number in the cord inscription with Erik Hornung’s *Das Buch von den Pforten des Jenseits*, fifth hour, then check the lemma in the LGG. Identify a named subject before assigning a role.
+
+## Art notes
+
+- No individual figure identified.

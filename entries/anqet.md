@@ -22,7 +22,7 @@ no description at all.
 ## Two further attestations, found 2026-07-30
 
 The line above was accurate when written and is no longer the whole record. A pointer
-audit flagged this entry as **○ name-only against 19 archive hits** (C380), and reading
+audit flagged this entry as **○ name-only against 19 archive hits**, and reading
 them produced two more.
 
 **She is one of Hathor's local forms.** From Brugsch's list of the names and forms Hathor
@@ -93,7 +93,7 @@ The First Cataract, with Khnum and Satet, from the earliest dynasties [budge-190
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. III "The Triad of Elephantine". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]`, `[brugsch-religion]` — cited by Budge at second hand for the Khnum titles. Public domain; not archived here.
+- `[lanzone-1881]`, `[brugsch-religion]` — cited by Budge at second hand for the Khnum titles. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

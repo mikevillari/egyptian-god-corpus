@@ -1,6 +1,6 @@
 # Mandulis — the Nubian god the Greeks renamed, and Augustus rebuilt for
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** Ptolemaic → Roman
+**Status:** ◐ partial (2026-07-30) · **Badge:** Greco-Roman
 **Also known as:** **Merul** (Budge's Egyptian form); variants **Menruil**, **Menlil**, **Mer-uter**. **Mandulis is the classical name**, formed from the first two
 **Domains:** not stated in these sources — Budge places him by origin and cult, not by function
 **Cult centres:** **Telmes** (Talmis, Kalabsha) and **Philae**
@@ -24,7 +24,7 @@ below Egypt, in Nubia or beyond.
 > The variant forms of his name are… ***Menruil*, *Menlil*, and *Mer-uter*; from the first
 > two of these was formed the classical name of the god — Mandulis.** [budge-1904]
 
-**Three Egyptian spellings, one Greek outcome.** The corpus has watched this happen in the
+**Three Egyptian spellings, one Greek outcome.** This reference has watched this happen in the
 other direction — *Ba-neb-Tettu* worn down into **Mendes**, *Bakha* into **Bouchis** — and
 here it is again, with the Greek form now the one everybody uses. **The name in every modern
 handbook is the one the Greeks made.**

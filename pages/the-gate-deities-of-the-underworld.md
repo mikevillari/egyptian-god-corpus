@@ -153,7 +153,7 @@ and it is now documented as method.
 ## Sources
 
 - `[budge-1895]` — Budge, *The Book of the Dead: The Papyrus of Ani* (1895), chs. CXLVII (the seven Arits) and CXLVI (the ten pylons). Public domain, archived in `sources-texts/budge-1895-book-of-the-dead-ani-ocr.txt`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); the name-lists are transliteration and the glosses are his translation, so the names are firmer than the meanings.
-- `[naville]` — Naville, *Todtenbuch*, cited by Budge for variants and for the supplied title of ch. CXLVII. Public domain; not archived here.
+- `[naville-1886]` — Naville, *Todtenbuch*, cited by Budge for variants and for the supplied title of ch. CXLVII. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

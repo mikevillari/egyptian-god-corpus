@@ -91,7 +91,7 @@ material, in which Sokar appears overwhelmingly *inside* the compound. From
 inside that corpus, "Sokar is a function of Ptah" is a reasonable inference. It
 fails on evidence from outside it.
 
-That is a hazard this project is structurally exposed to. Reading a god out of
+That is a hazard this reference is structurally exposed to. Reading a god out of
 one archive produces exactly this class of confident, local, wrong conclusion —
 see [C109 and the triage false positives](../08-RETELLING-FINDINGS.md). The
 defence is not cleverness; it is **more sources**.

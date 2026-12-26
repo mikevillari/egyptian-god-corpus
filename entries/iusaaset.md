@@ -25,7 +25,7 @@ counterparts** called respectively **Iusaaset** and **Nebt-Hetep**, and they for
 members of the company of the gods of Heliopolis, being mentioned with Tem, lord of the
 two lands of Annu, Ra, and Heru-khuti" [budge-1904].
 
-Two consorts, not one — and the corpus has no entry for the second. See open threads.
+Two consorts, not one — and this reference has no entry for the second. See open threads.
 
 **Her titles.** "Mistress of Annu," and "**the Eye of Ra**" [budge-1904]. The second is
 substantial: the Eye is the sun sent out as an independent and dangerous female agent,
@@ -77,7 +77,7 @@ suggests the fix was applied more than once, by more than one hand.
 ## Saosis, checked — and it is not what it looks like
 
 Budge cites Plutarch "**for Saosis**," the Greek form of her name, and this entry carried
-that at second hand while Plutarch sat in `sources-texts/` (C388, C391). Read at first
+that at second hand while Plutarch sat in `sources-texts/`. Read at first
 hand, the citation needs a warning attached.
 
 **Plutarch's Saosis is a mortal queen, in a different story.** The name occurs once, in the
@@ -86,7 +86,7 @@ household:
 
 > They say that the king's name was **Malcander**; **the queen's name some say was Astartê,
 > others Saosis, and still others Nemanûs**, which the Greeks would call Athenaïs.
-> [plutarch]
+> [plutarch-babbitt]
 
 Three alternative names for **the queen of Byblos** — a Phoenician, not a Heliopolitan
 goddess, and not Atum's consort. Plutarch does not connect her to Atum, to Heliopolis, or
@@ -97,7 +97,7 @@ for the form attaches it to the wrong one. That does not make the equation
 *Iusaaset = Saosis* false — it is standard, and Budge may have had it from elsewhere — but
 **this corpus cannot support it from the passage Budge points at.**
 
-This is the epithet trap's shape once more (C290, C336, C343): a name that is a real name
+This is the epithet trap's shape once more: a name that is a real name
 in two places, and a citation chain that quietly moves between them. Recorded as a caution,
 not as a correction to Budge, because what Budge actually meant by "cited for Saosis" is
 not recoverable from his sentence.
@@ -136,7 +136,7 @@ sources.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[plutarch]` — Plutarch, *De Iside et Osiride*, trans. Babbitt (Loeb). Public domain, archived as `plutarch-de-iside-et-osiride-babbitt-loeb.txt`. **Checked 2026-07-30** — the line previously called it unavailable while the archive held it. **His only *Saosis* is the queen of Byblos**, not this goddess; see the caution above (C391).
+- `[plutarch-babbitt]` — Plutarch, *De Iside et Osiride*, trans. Babbitt (Loeb). Public domain, archived as `plutarch-de-iside-et-osiride-babbitt-loeb.txt`. **Checked 2026-07-30** — the line previously called it unavailable while the archive held it. **His only *Saosis* is the queen of Byblos**, not this goddess; see the caution above (C391).
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

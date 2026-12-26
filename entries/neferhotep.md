@@ -23,10 +23,10 @@ written** [breasted-1912].
 
 *Nefer-hotep* means something like "beautiful in peace" or "perfect in contentment." It is a
 **common personal name** — kings, queens and commoners bore it — and this is the trap in a
-form the corpus had not yet recorded: **not a title, an object or a place, but simply
+form this reference had not yet recorded: **not a title, an object or a place, but simply
 somebody's name.**
 
-**As always, this rules out the hits, not the god** (C396). A deified Neferhotep is known
+**As always, this rules out the hits, not the god**. A deified Neferhotep is known
 from elsewhere in Egyptology; **the eighteen books read here contain a queen and a priest.**
 
 ## What the search found instead, which is better

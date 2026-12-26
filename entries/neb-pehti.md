@@ -51,11 +51,9 @@ names out of these chapters will contain furniture.
 identification is secure — the source describes the door, draws it, and names both leaves in
 one sentence.
 
-**This is the epithet trap in a new form** — see [the Epithet Trap](../pages/the-epithet-trap.md), which sets out all seven with worked examples. The corpus has tracked six: title × roster (C290);
-compound first element indexed as a name (C300); an element used both ways (C310); variant
-collision in search (C336); toponym + feminine ending (C343); priestly office read as a deity
-(C347). **This is the seventh — a named object or piece of architecture read as a deity**
-(C394). See also [ur-heka](ur-heka.md), found the same batch and the same way.
+**This is the epithet trap in a new form** — see [the Epithet Trap](../pages/the-epithet-trap.md), which sets out all seven with worked examples. This reference has tracked six: title × roster;
+compound first element indexed as a name; an element used both ways; variant
+collision in search; toponym + feminine ending; priestly office read as a deity. **This is the seventh — a named object or piece of architecture read as a deity**. See also [ur-heka](ur-heka.md), found the same batch and the same way.
 
 ---
 

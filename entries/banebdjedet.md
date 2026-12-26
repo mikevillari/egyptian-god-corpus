@@ -11,7 +11,7 @@
 >
 > It was graded **absent** — zero hits — while appearing **nine times** in the archive as
 > **Ba-neb-Tettu**. The stub triage generated vowel-shifted variants of the modern spelling
-> and could not produce Budge's hyphenated compound. **The corpus had read the sentences
+> and could not produce Budge's hyphenated compound. **This reference had read the sentences
 > that name him and still called him unreachable.** See C365, C366, C369.
 
 ## Overview
@@ -52,7 +52,7 @@ Arabic form preserves the same root.
 
 ## The four rams — and there are three sets of them
 
-This is the corpus's most tangled small problem, and reading the two Khnemu pages whole
+This is this reference's most tangled small problem, and reading the two Khnemu pages whole
 finally separates it. **Budge describes four-ram sets three times, and they are not the
 same set.**
 
@@ -93,7 +93,7 @@ Lanzone reproduced. The names are stable; what the rams *are* is not.
 
 > ### C242 is now resolved
 >
-> The corpus carried **C242** — "the four ram-forms of **Tathenen** are not on ptah" — for
+> This reference carried **C242** — "the four ram-forms of **Tathenen** are not on ptah" — for
 > many batches, then **C375** proposed two distinct sets, then this entry flagged a possible
 > mis-attribution. Reading both Khnemu pages settles it: **there are three four-ram sets in
 > Budge, all of them Khnemu's or Banebdjedet's, and none of them Tathenen's.** The Tathenen
@@ -102,7 +102,7 @@ Lanzone reproduced. The names are stable; what the rams *are* is not.
 
 Also worth marking: "the Soul of **Shu, lord of Anit**." *Anit* is a **place** in this
 formula — which bears on [anit](anit.md), where the open question is which *An* the goddess
-belongs to. **A lead, not an answer** (C381).
+belongs to. **A lead, not an answer**.
 
 ## The family at Mendes
 
@@ -115,7 +115,7 @@ Budge gives him a household, and then gives it away:
 
 A local triad — ram, fish-goddess, child — **absorbed into the Osirian one** by
 identification rather than replacement. See [hatmehit](hatmehit.md), whose name incidentally
-caused the compound-bleed problem that mis-scored `mehit` (C342): the two findings come from
+caused the compound-bleed problem that mis-scored `mehit`: the two findings come from
 the same sentence.
 
 ---

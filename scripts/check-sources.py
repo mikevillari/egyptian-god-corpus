@@ -10,21 +10,15 @@ a source page named `budge-1901v3]`, `[budge-1914`, for a source that has never 
 The site reported 0 broken and 0 orphaned throughout, because the entry linked to it.
 **A link to a wrong page is still a link.**
 
-The first version of this script tried to validate keys against the ones declared in
-04-BIBLIOGRAPHY.md and reported 15 of 26 real sources as bogus: the bibliography names
-works in its own namespace (`faulkner-1969`, `lgg`, `hornung`) and the entries cite in
-another (`budge-1901v3`, `herodotus-bk2`). C391 applies — a checker whose first run is
-mostly noise has a matching rule that was not thought through — so the rule was replaced
-rather than tuned.
-
-What actually distinguishes the phantom is **shape**. A citation key is a slug. The
-phantom contained a bracket, a backtick, a comma and a space, because it was two keys
-and a separator. Checking the shape is non-circular (it does not need a list of valid
-sources, which is the thing that kept drifting) and it catches the whole class: any
-attestation cell the builder failed to parse leaves punctuation in the directory name.
+Also verify the entry behind each page. Full, partial and name-only records
+need at least one attestation. Each row must identify a single declared source,
+a locus and a claim. A key is registered in 04-BIBLIOGRAPHY.md as [key] and
+must have a corresponding source bullet in the entry. These are structural
+checks only. They cannot tell whether an author interpreted a text correctly.
 
     python3 scripts/check-sources.py
 """
+import json
 import re
 import sys
 from pathlib import Path
@@ -38,12 +32,42 @@ DIST = ROOT / "site" / "dist.nosync" / "source"
 SLUG = re.compile(r"^[a-z0-9][a-z0-9.-]*$")
 
 
+def check_evidence(entries, bibliography):
+    errors, cited = [], set()
+    for entry in entries:
+        slug = entry["slug"]
+        rows = entry.get("attestations", [])
+        if entry.get("grade") in {"full", "partial", "name-only"} and not rows:
+            errors.append(f"{slug}: {entry['grade']} without an attestation")
+        sources = set(re.findall(r"\[([a-z0-9.-]+)\]", "\n".join(entry.get("sources", []))))
+        for row in rows:
+            key = row["source"].strip("[]")
+            if not SLUG.fullmatch(key) or row["source"] != f"[{key}]":
+                errors.append(f"{slug}: malformed source {row['source']}")
+                continue
+            cited.add(key)
+            if not row["locus"].strip() or not row["attests"].strip():
+                errors.append(f"{slug}: incomplete row for {key}")
+            if key not in sources:
+                errors.append(f"{slug}: missing source bullet for {key}")
+            if f"[{key}]" not in bibliography:
+                errors.append(f"{slug}: missing bibliography entry for {key}")
+    return cited, errors
+
+
 def main():
     if not DIST.exists():
         sys.exit("run site/build.py first")
 
     built = sorted(d.name for d in DIST.iterdir() if d.is_dir())
     malformed = [n for n in built if not SLUG.match(n)]
+
+    entries = json.loads((ROOT / "data/entries.json").read_text())["entries"]
+    cited, errors = check_evidence(entries, (ROOT / "04-BIBLIOGRAPHY.md").read_text())
+    errors.extend(f"Missing source page: {key}" for key in sorted(cited - set(built)))
+    errors.extend(f"Stale source page: {key}" for key in sorted(set(built) - cited))
+    for error in errors:
+        print(f"  {error}")
 
     for name in malformed:
         print(f"  MALFORMED  /source/{name}/")
@@ -52,13 +76,15 @@ def main():
         print("             two citation keys, or stray punctuation inside the brackets.")
 
     print(f"\n{len(built)} source pages | {len(malformed)} malformed")
+    rows = sum(len(e.get("attestations", [])) for e in entries)
+    print(f"{len(entries)} entries | {rows} attestation rows | {len(errors)} evidence issues")
     if malformed:
         print("Fix the citation, rebuild, then remove the stale directory —")
         print("the builder does not clean dist between runs, so the page persists")
         print("and will keep reporting as orphaned until it is deleted.")
-    else:
+    if not (malformed or errors):
         print("clean")
-    return 1 if malformed else 0
+    return 1 if malformed or errors else 0
 
 
 if __name__ == "__main__":

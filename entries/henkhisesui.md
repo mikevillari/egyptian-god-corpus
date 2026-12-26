@@ -28,7 +28,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** **the Gods of the Four Winds** — the **East Wind**, beside Qebui (north), Shehbui (south) and Hutchaiui (west) [budge-1904].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
 
 ---
 

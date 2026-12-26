@@ -12,9 +12,9 @@
 >
 > The alternates table once mapped `kherty` → ***Khenti***, and the mapping was **removed as
 > invented** — *Khenti* means "foremost" and occurs some ninety times as an ordinary word
-> (C368). That removal was correct. **It is also not the end of the story**, because
+>. That removal was correct. **It is also not the end of the story**, because
 > ***Kherti*** — with the *r* — is a genuinely different word, and it is attested once, in a
-> Pyramid Text quotation. The same shape as [buchis](buchis.md) (C385): reading the passage
+> Pyramid Text quotation. The same shape as [buchis](buchis.md): reading the passage
 > vindicated the caution *and* found the god. See [the Epithet Trap](../pages/the-epithet-trap.md),
 > form 4.
 

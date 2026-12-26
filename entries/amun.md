@@ -114,7 +114,7 @@ considerable and outlasted Egyptian political independence.
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904). Public domain. Budge caveat applies.
 - `[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain.
-- `[herodotus-ii]` — Herodotus, *Histories* II, trans. Rawlinson (1858). Public domain.
+- `[herodotus-ii]` — Herodotus, *An Account of Egypt* (*Histories* II), trans. G. C. Macaulay. Public domain, archived.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

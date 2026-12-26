@@ -36,6 +36,19 @@
       },
       "total": 601,
       "note": ""
+    },
+    {
+      "date": "2026-12-25",
+      "grades": {
+        "full": 55,
+        "partial": 98,
+        "name-only": 86,
+        "audit": 51,
+        "stub": 240,
+        "duplicate": 71
+      },
+      "total": 601,
+      "note": "All first reviews recorded. Twelve former stubs now have evidence. Ishtar has a separate entry. Duplicate and roster pointers are included in the totals."
     }
   ]
 }

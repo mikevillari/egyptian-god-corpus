@@ -1,6 +1,6 @@
 # Anat (ꜥnt) — the war goddess who conceives but does not bear
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** New Kingdom · **Chips:** foreign-god
+**Status:** ◐ partial (2026-12-25) · **Badge:** New Kingdom · **Chips:** foreign-god
 **Also known as:** **Anthat** (Budge); Anath, Anatu. A Semitic goddess taken into the Egyptian pantheon
 **Domains:** war. Titles: "**lady of heaven**" and "**mistress of the gods**"
 **Cult centres:** not recorded in the archived sources; Budge says her cult "seems to have extended" widely
@@ -112,7 +112,7 @@ extended" widely. No temple, festival or priesthood is named.
 - **Get the Ugaritic material.** Anat is a major figure in the Ras Shamra texts, where the conceive-without-bearing motif and her violence are far better attested. That is where this entry would actually be settled, and none of it is archived here.
 - Establish when she enters Egypt. The Set parentage is described as later than her arrival, which implies a datable sequence.
 - Check whether the "conceives but does not bear" claim is Egyptian or a Semitic import.
-- **Expand the Foreign Gods chapter as a group** — Qetesh, Resheph and Hauron are all in the same chapter and all in the substantial tier. See open threads on the queue.
+- Compare the descriptions of Anat and Astarte in Egyptian texts with the distinct roles assigned to them at Ugarit.
 
 ## Art notes
 

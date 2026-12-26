@@ -14,7 +14,7 @@ gods.
 the names he answers to, shrine by shrine — and Budge prints **two versions of it, thirteen
 centuries apart**.
 
-This page sets both out, and reports what the corpus found when it checked its own census
+This page sets both out, and reports what this reference found when it checked its own census
 against them.
 
 ## The two recensions
@@ -86,7 +86,7 @@ first section is very probably an epithet. **A census name matching the tail is 
 a real and independent god** — and treating the whole list as Osiris-epithets would be its own
 error.
 
-## What the corpus found when it checked itself
+## What this reference found when it checked itself
 
 Both sections were cross-checked against all 601 entries.
 
@@ -105,7 +105,7 @@ and none of them is there because of this list.**
 >
 > This was a deliberate check expected to turn up several contaminated entries. **It turned up
 > one that had already been caught and one that was never wrong.** That is worth as much as a
-> haul would have been: it converts an open worry into a bounded one (C398), and it means the
+> haul would have been: it converts an open worry into a bounded one, and it means the
 > corpus's Osiris-epithet problem is closed rather than merely known about.
 >
 > One near-miss was corrected on the way: **[sia](../entries/sia.md)** is ● full, knows *Saa*

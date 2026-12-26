@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Twelfth Division of the Tuat](../pages/the-twelfth-division.md) — **the ninth of twelve gods** who tow the sun-boat into the tail of the serpent Ankh-neteru, each with his head turned backwards to watch the boat [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the member and describe only the team.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the member and describe only the team.
 
 ---
 

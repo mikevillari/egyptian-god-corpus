@@ -1,6 +1,6 @@
-# Serapis (Σάραπις) — the god a king invented for two audiences
+# Serapis (Σάραπις) — Osiris, Apis and an Alexandrian cult
 
-**Status:** ● full (2026-07-29) · **Badge:** Ptolemaic
+**Status:** ● full (2026-12-25) · **Badge:** Greco-Roman
 **Also known as:** **Asar-Hapi** (Egyptian: Osiris + Apis); Sarapis. Equated by Plutarch with **Pluto**
 **Domains:** the dead; the underworld; healing. In Egyptian terms, **the form Apis takes after death**
 **Cult centres:** the **Serapeum at Alexandria**, near Raqetit (Rhakotis) — and, in Roman times, provinces across the empire
@@ -9,16 +9,15 @@
 
 ## Overview
 
-Serapis is the one god in this reference whose creation can be dated, attributed and
-explained as **policy**.
+Plutarch tells a story about a king bringing a statue to Alexandria. The association of Osiris with the Apis bull at Memphis has a much longer history [plutarch-babbitt] [budge-1904].
 
-The name is Egyptian: **Asar-Hapi**, Osiris joined to the [Apis](apis.md) bull. Budge:
+Budge traces the name to Egyptian **Asar-Hapi**, Osiris joined to the [Apis](apis.md) bull. Budge:
 "the Greeks fused the names of the two deities together under the form **Σάραπις**, and…
 it seems tolerably certain that they regarded Serapis as **the form which Apis took after
 death**" [budge-1904].
 
 Under the Ptolemies his cult "was widespread in Egypt… and in many provinces of the Roman
-Empire" [budge-1904]. He is the furthest an Egyptian god ever travelled.
+Empire" [budge-1904].
 
 ## Attestation history
 
@@ -28,11 +27,7 @@ Serapeum stelae: Apis is "the life of Osiris," and Apis-Osiris is "the great god
 Amentet, the lord of life for ever," by which time "he was… recognized as **a god of the
 Underworld**" [budge-1904].
 
-So the fusion Serapis rests on was not a Greek invention. It was a Memphite one, and it
-was already ancient.
-
-**What Ptolemy did.** Budge's assessment is worth quoting in full, because it is unusually
-clear-eyed:
+**A political interpretation.** Budge explains Ptolemy’s support for the cult as a way of appealing to different groups of worshippers. This is the historian’s reading of royal policy.
 
 > all must admire the **astute action of Ptolemy**, who succeeded in making the Greeks
 > think that in worshipping this god they were adoring **one of their own native
@@ -40,80 +35,33 @@ clear-eyed:
 > of Osiris-Apis** in spite of the fact that the Macedonians were the rulers and masters
 > of the country. [budge-1904]
 
-One god, two audiences, each told what it needed to hear — and both, in a real sense,
-correctly.
-
-**The Sinope story.** Plutarch records the god being brought to Egypt from **Sinope**, and
-explains the theology in Greek terms: "**Osiris is none other than Pluto**"
-[classical]. Budge notes that the identification of that Sinope with Sinope of Pontus has
-been doubted "with insufficient reason."
+**The Sinope story.** In Plutarch’s account the statue leaves Sinope and takes the name Serapis at Alexandria. Plutarch also records disagreements over the origin of the name [plutarch-babbitt].
 
 **The Alexandrian Serapeum.** "Probably near **Raqetit**… a very remarkable building; its
 main plan seems to have resembled that of the famous Serapeum at Memphis, but parts of it
 were richly **painted and gilded**, and it possessed a fine library which was said to
 contain some **300,000 volumes**" [budge-1904].
 
-## The scale of the site
+## The Memphite evidence
 
-Mariette's excavation gives a figure that says more about Serapis's reach than any
-theological argument.
+Auguste Mariette drew a distinction between two sanctuaries at Memphis. He associated the older establishment with the burial of the Apis bulls and the later one with the Alexandrian form of Serapis. His report uses the name Serapis for material of very different dates [mariette-1882].
 
-Of roughly **seven thousand catalogue numbers** in the general inventory of the Serapeum
-dig, **Serapis accounts for about three thousand objects** [mariette-1882] — and the
-most numerous of those came from the single Apis tomb Mariette had just described.
+Mariette counted about seven thousand objects in the excavation inventory. He considered about three thousand relevant to his study of Serapis. Almost all of those came from the Apis burial place. The figures describe the contents of an excavation, with a strong bias towards funerary objects. They give no measure of how many worshippers preferred one form of the god [mariette-1882].
 
-The vaults themselves ran "from the foundation of the tomb under **Amenophis III** until
-its destruction under **Theodosius**" [mariette-1882]: from the fourteenth century BC to
-the fourth century AD, at one site.
+## Plutarch’s story of the statue
 
-**Ptolemy did not start this.** He inherited a functioning cult with a thousand years of
-burials already in the ground, and gave it a Greek face and an Alexandrian address.
-
-## What the texts say
-
-**A synthetic god that is not a fake.** It would be easy to file Serapis as a piece of
-Ptolemaic propaganda, and Budge nearly does. But the Egyptian element was genuine and
-already a millennium old: Osiris-Apis existed, was worshipped at Memphis, and *did* mean
-what the Egyptians were told it meant.
-
-What Ptolemy supplied was **a Greek body and a Greek name**. The theology underneath was
-imported from Memphis, not invented in Alexandria.
-
-**The dead bull becomes the god of the dead.** The logic is exact and worth spelling out.
-[Apis](apis.md) is a living animal, replaced when he dies. Osiris is the god who *is*
-death, and who rules the dead. So the Apis bull, at the moment of his death, becomes
-Osiris — and that composite is Serapis.
-
-The living god and the dead god are the same god at two moments. Which is also, precisely,
-the relationship between a pharaoh and Osiris.
-
-**He is the only Egyptian god who fully emigrated.** Isis travelled widely too, but Serapis
-was designed for export from the start: a Hellenistic-looking deity with an Egyptian
-theology, deployable in any province where Greeks and Egyptians had to share a city.
-
-**And the library is the tell.** A temple with 300,000 volumes attached is not a shrine —
-it is an institution of a Greek kind, built for a god of an Egyptian kind. The building
-does the same double work the god does.
-
-## Plutarch, at first hand
-
-This entry carried an open thread reading "**Get Plutarch's Sinope passage at first hand**"
-while Plutarch sat in `sources-texts/` with the fullest ancient account of the cult in it.
-Recovered 2026-07-30 (C388, C391). **What follows replaces a second-hand summary with the
-witness.**
-
-### The statue was stolen
+### The removal from Sinope
 
 > **Ptolemy Soter saw in a dream the colossal statue of Pluto in Sinopê**, not knowing nor
 > having ever seen how it looked, and in his dream **the statue bade him convey it with all
 > speed to Alexandria**. He had no information and no means of knowing where the statue was
 > situated, but as he related the vision to his friends there was discovered for him a much
 > travelled man by the name of **Sosibius**, who said that he had [seen such a statue]…
-> [plutarch]
+> [plutarch-babbitt]
 
 > Ptolemy, therefore, sent **Soteles and Dionysius**, who, after a considerable time and
 > with great difficulty, and not without the help of divine providence, **succeeded in
-> stealing the statue and bringing it away**. [plutarch]
+> stealing the statue and bringing it away**. [plutarch-babbitt]
 
 **Succeeded in stealing it.** Plutarch does not soften this and neither should the entry.
 The founding object of the Ptolemaic state cult was removed from a Black Sea city without
@@ -127,7 +75,7 @@ its consent, on the authority of a dream.
 > and they convinced Ptolemy that it was the statue of none other of the gods but Serapis.
 > **It certainly did not bear this name when it came from Sinope**, but, after it had been
 > conveyed to Alexandria, **it took to itself the name which Pluto bears among the
-> Egyptians**, that of Serapis. [plutarch]
+> Egyptians**, that of Serapis. [plutarch-babbitt]
 
 Read that sequence in order, because it is the whole argument of this page in one paragraph:
 
@@ -137,9 +85,7 @@ Read that sequence in order, because it is the whole argument of this page in on
 3. They tell the king, and the king is convinced.
 4. **The statue then acquires the name.**
 
-The god was not discovered. He was **identified by committee, after delivery**. And the
-committee had one Greek and one Egyptian on it, which is exactly the constituency the god
-had to serve.
+Plutarch names Timotheus, Manetho and their associates. His account leaves room for more participants than the two men he singles out [plutarch-babbitt].
 
 ### Nobody could agree what the name meant
 
@@ -158,32 +104,27 @@ That last is worth keeping, because it is the sceptical reading and it did not c
 nowhere. It travels with a piece of Memphite detail: bronze gates at Memphis called **the
 Gates of Oblivion and Lamentation**, opened when the Apis is buried, which "**give out a
 deep and harsh sound**" — and Plutarch adds that this is why people lay a hand on ringing
-bronze [plutarch].
+bronze [plutarch-babbitt].
 
-**Four etymologies, no agreement, in the best-informed ancient source.** A god assembled
-in living memory, and within three centuries nobody knew what he was called.
+The alternatives show the range of explanations circulating in Plutarch’s day. They leave the history of the name open.
 
 ### The Egyptian theology, from the priests
 
-The single most important sentence for this entry is Plutarch reporting what the Egyptian
-clergy actually said:
+Plutarch reports what he takes to be the prevailing view among the priests.
 
 > **Most of the priests say that Osiris and Apis are conjoined into one**, thus explaining
 > to us and informing us that **we must regard Apis as the bodily image of the soul of
-> Osiris**. [plutarch]
+> Osiris**. [plutarch-babbitt]
 
-That is the Osiris-Apis theology stated by its own practitioners, and it confirms from the
-Egyptian side what the rest of this page argues: **the composite was not invented in
-Alexandria.** The bull is the body; Osiris is the soul; Serapis is the pair named together.
+The formulation comes through a Greek author reporting priestly teaching. For the earlier Egyptian association, compare the Memphite evidence above.
 
 He also records the Greek equation directly — "**men assert that Pluto is none other than
 Serapis and that Persephonê is Isis**," on the authority of **Archemachus of Euboea**, with
 **Heracleides Ponticus** holding the oracle at **Canopus** to be an oracle of Pluto — and
 concludes that "**Serapis is a god of all peoples in common, even as Osiris is**"
-[plutarch].
+[plutarch-babbitt].
 
-**A god of all peoples in common.** That is the design brief, written down by an outsider,
-three hundred years after the design.
+That conclusion belongs to Plutarch. It cannot establish Ptolemy’s intentions centuries earlier.
 
 ## Iconography
 
@@ -214,26 +155,23 @@ Under Rome the cult spread across the provinces.
 | `[budge-1904]` | Serapeum stelae, XVIIIth Dynasty | Apis-Osiris already joined at Memphis a millennium before the Ptolemies; "a god of the Underworld" |
 | `[budge-1904]` | same chapter | "the astute action of Ptolemy" — Greeks told they worshipped their own god, Egyptians told they upheld Osiris-Apis |
 | `[budge-1904]` | same chapter | the Alexandrian Serapeum near Raqetit; painted and gilded; a library of some 300,000 volumes |
-| `[classical]` | Plutarch, via Budge | the god brought from Sinope; "Osiris is none other than Pluto" |
+| `[plutarch-babbitt]` | *Isis and Osiris* §§28–29 | Ptolemy’s dream, removal of the statue from Sinope, its recognition in Alexandria and rival names and derivations. |
+| `[plutarch-babbitt]` | *Isis and Osiris* §29 | The relationship of Apis to Osiris as reported by Plutarch. |
+| `[mariette-1882]` | *Le Sérapéum de Memphis*, summary of conclusions, points 1–4 | Mariette’s distinction between sanctuaries and the composition of the excavation inventory. |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XII. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[plutarch]` — Plutarch, *De Iside et Osiride*, trans. Babbitt (Loeb). Public domain, archived as `plutarch-de-iside-et-osiride-babbitt-loeb.txt`. **Corrected 2026-07-30**: this line previously called the text unavailable and cited it through Budge, while the archive held it. Plutarch is a Greek priest of Delphi writing c. AD 100 for a Greek readership — **first-rate on what the Alexandrian cult said about itself, and a foreigner reporting Egyptian religion at second hand.** His etymologies are Greek guesswork and are recorded as such.
-- `[mariette]` — Mariette, *Le Sérapéum de Memphis* (1882). Public domain, archived as `mariette-1882-serapeum-de-memphis-fr-ocr.txt`. **Corrected 2026-07-30**: the open thread below recorded this as archived on 2026-07-29 and **the source line was never updated to match** — the entry contradicted itself for a batch and nothing checked (C391).
+- `[plutarch-babbitt]` — Plutarch, *Isis and Osiris*, §§28–29, trans. F. C. Babbitt. Account of the Alexandrian statue and comparison with the Memphite cult.
+- `[mariette-1882]` — Auguste Mariette, *Le Sérapéum de Memphis* (1882), discussion of the objects in the Louvre.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads
 
-- **Date the foundation precisely, and to which Ptolemy.** Budge says "Ptolemy" without a numeral; the tradition usually names Ptolemy I Soter. A dated inscription would turn a well-known story into an attested one.
-- ~~**Get Plutarch's Sinope passage at first hand**~~ **Closed 2026-07-30.** Quoted above. The doubt Budge dismisses is real and Plutarch reports it: some held **Serapis was not a god but the name of the coffin of Apis**. He rejects it, and the Memphite bronze-gate detail it travels with is concrete enough to be worth chasing.
-- **The Gates of Oblivion and Lamentation.** Bronze gates at Memphis, opened at the Apis burial, giving "a deep and harsh sound." Is there any Egyptian or archaeological trace of these? Mariette dug the Serapeum; check whether he found a gate.
-- **Sinope.** Establish whether the Black Sea city has any independent record of losing a colossal statue to Egypt. The theft is reported only from the receiving end.
-- **Manetho on the committee.** Plutarch names him identifying the statue. Manetho's own surviving fragments are not archived here; whether he wrote about Serapis elsewhere would bear on how much of this is Ptolemaic public relations.
-- **Establish who designed the Greek image.** The tradition names sculptors and priests; none of that is in the archived sources, and the deliberate design of a god's appearance would be a remarkable thing to document.
-- ~~Get Mariette for the Memphite Serapeum stelae~~ — **closed 2026-07-29**, archived as `[mariette-1882]`. It supplies the site's scale and span; the *theological* Egyptian-side evidence for Osiris-Apis is still thin here and is the remaining gap.
-- Trace the spread across Roman provinces with actual sites; Budge asserts it generally.
-- **Check whether the Egyptians really were persuaded.** Budge's account of Ptolemy's success is a nineteenth-century historian's judgement, not evidence. Egyptian-language material on Serapis would test it.
+- Compare the story that names Ptolemy Soter in §28 with contemporary evidence for the foundation of the Alexandrian cult.
+- Look for independent evidence from Sinope for the removal of a colossal statue.
+- Check the bronze gates in §29 against the excavation plans of the Memphite Serapeum.
+- Test Budge’s account of the reception of Serapis against dated dedications in Greek and Egyptian.
 
 ## Art notes
 

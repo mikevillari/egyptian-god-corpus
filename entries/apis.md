@@ -147,7 +147,7 @@ ritual drowning is not supported**, and the burden now sits with it.
 according to Pliny. After a set term the priests
 killed him, and mourned.
 
-That fits the corpus's recurring theme exactly: nothing in Egyptian religion is finished
+That fits this reference's recurring theme exactly: nothing in Egyptian religion is finished
 and left alone. The sun is rowed nightly, Maat is propped up nightly, Apophis is defeated
 nightly — and the living god is **replaced on schedule**.
 
@@ -156,7 +156,7 @@ nightly — and the living god is **replaced on schedule**.
 ## Plutarch, at first hand
 
 The classical material on this page was held at second hand through Budge while Plutarch sat
-in `sources-texts/` (C388, C391). Three passages are worth having in his own words.
+in `sources-texts/`. Three passages are worth having in his own words.
 
 **They kept him off the Nile.**
 
@@ -164,7 +164,7 @@ in `sources-texts/` (C388, C391). Three passages are worth having in his own wor
 > the Nile altogether**, not that they think the water unclean because of the crocodile, as
 > some believe; for **there is nothing which the Egyptians hold in such honour as the
 > Nile**. But the drinking of the Nile water is reputed to be **fattening and to cause
-> obesity**. **They do not want Apis to be in this condition** [plutarch]
+> obesity**. **They do not want Apis to be in this condition** [plutarch-babbitt]
 
 A dedicated well, and a diet. This is husbandry, not theology, and it is the most concrete
 thing in the archive about the daily management of a living god — a priesthood keeping the
@@ -175,7 +175,7 @@ sacred bull off the country's own water supply so he would not put on weight.
 > So also **Ochus**, the most cruel and terrible of the Persian kings, who put many to death
 > and finally **slaughtered the Apis and ate him for dinner in the company of his friends**,
 > the Egyptians called **the "Sword"**; and **they call him by that name even to this day in
-> their list of kings**. [plutarch]
+> their list of kings**. [plutarch-babbitt]
 
 **In their list of kings.** The insult was not a story told about Artaxerxes III — it was
 entered in the official record and was still there four hundred years later when Plutarch
@@ -187,20 +187,20 @@ document.
 
 > **Most of the priests say that Osiris and Apis are conjoined into one**, thus explaining
 > to us and informing us that **we must regard Apis as the bodily image of the soul of
-> Osiris**. [plutarch]
+> Osiris**. [plutarch-babbitt]
 
 That is the Osiris-Apis doctrine stated by Egyptian clergy rather than reconstructed from
 the name, and it is the hinge of [serapis](serapis.md). **The bull is the body; Osiris is
 the soul.**
 
 Plutarch also records, in order to dismiss it, **Phylarchus**'s claim that Dionysus brought
-two bulls from India, one named **Apis** and the other **Osiris** [plutarch] — a reminder
+two bulls from India, one named **Apis** and the other **Osiris** [plutarch-babbitt] — a reminder
 that the ancient sources on this cult include plain nonsense, and that Plutarch could tell.
 
 ## Herodotus, at first hand — and the book that is not here
 
 This entry's classical group named Herodotus, and Herodotus is archived. Read at first hand
-the result is **two real gains and one important limit** (C392).
+the result is **two real gains and one important limit**.
 
 ### The gap, and its closing
 
@@ -278,7 +278,7 @@ And the consequence, given as Egyptian testimony rather than as Herodotus's own 
 
 **"As the Egyptians say" — and then Herodotus immediately undercuts it**: *not having been really
 in his right senses even before that time.* He reports the causal claim and declines it in the
-same sentence. The corpus keeps both halves.
+same sentence. This reference keeps both halves.
 
 ### The court that Psammetichos built
 
@@ -328,7 +328,7 @@ regime with an inspector, a document, a seal and a criminal sanction.**
 > does not merge them. Budge cites Herodotus for "the markings" of the Apis; what Book II
 > actually contains is a purity test for ordinary sacrificial cattle, whose disqualifying
 > sign (**one black hair**) is the *opposite* of the Apis criteria, which require specific
-> black markings. **A resemblance is a lead, not an answer** (C381).
+> black markings. **A resemblance is a lead, not an answer**.
 
 ### And a name that is not the bull
 
@@ -373,11 +373,11 @@ where the mummified bulls were buried in succession.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XII "Asar-Hapi or Serapis" and the sacred-animals chapter. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[plutarch]` — Plutarch, *De Iside et Osiride*, trans. Babbitt (Loeb). Public domain, archived as `plutarch-de-iside-et-osiride-babbitt-loeb.txt`. **Corrected 2026-07-30** — previously cited through Budge and described as unavailable while the archive held it (C391).
+- `[plutarch-babbitt]` — Plutarch, *De Iside et Osiride*, trans. Babbitt (Loeb). Public domain, archived as `plutarch-de-iside-et-osiride-babbitt-loeb.txt`. **Corrected 2026-07-30** — previously cited through Budge and described as unavailable while the archive held it (C391).
 - `[classical]` — Aelian (*De Natura Animalium* xi. 10), Pliny (*Nat. Hist.* viii. 72), Strabo (xvii. 31) and Diodorus (i. 85), cited by Budge at second hand and **genuinely not archived here**. **Greek and Roman observers of a foreign cult — good on procedure, unreliable on meaning.** The two members of the old `[classical]` group that are on disk now have bullets of their own, above.
 - `[herodotus-ii]` — Herodotus, *An Account of Egypt* (**Book II only**), trans. Macaulay. Public domain, archived. Supplies the Psammetichos court, the Greek equation with **Epaphos**, and the sacrificial-bull inspection. **Defers the signs to "another part of the history"** — which is Book III, now archived below.
 - `[herodotus-iii]` — Herodotus, *The History*, **Book III (Thaleia)**, trans. G. C. Macaulay. Public domain, **archived 2026-07-30**, closing C392. Extracted from the Gutenberg volume **without Books I–II**, because Book II is already held separately and archiving it twice would double every hit drawn from it (C384). Supplies **the markings, the conception, the oracle interval, and the Cambyses episode entire**.
-- `[mariette]` — Mariette, *Le Sérapéum de Memphis* (1882). Public domain, archived as `mariette-1882-serapeum-de-memphis-fr-ocr.txt`. **Corrected 2026-07-30**: the open thread below recorded this closed on 2026-07-29 and the source line still called it unavailable — the entry contradicted itself and nothing checked (C391).
+- `[mariette-1882]` — Mariette, *Le Sérapéum de Memphis* (1882). Public domain, archived as `mariette-1882-serapeum-de-memphis-fr-ocr.txt`. **Corrected 2026-07-30**: the open thread below recorded this closed on 2026-07-29 and the source line still called it unavailable — the entry contradicted itself and nothing checked (C391).
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

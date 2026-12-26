@@ -111,7 +111,7 @@ much interpretatio graeca throws away.
 > If that is right, "Hathor" behaves less like a personal name than like a heading
 > under which local goddesses were filed — which also explains why there can be
 > **seven** of them without anyone finding it odd. Compare
-> [horus](horus.md), where the same structure was found independently (C151):
+> [horus](horus.md), where the same structure was found independently:
 > Heru-ur, Heru-merti, Heru-khuti and the rest are a family of forms, not one god
 > with nicknames.
 >
@@ -119,7 +119,7 @@ much interpretatio graeca throws away.
 > asserted as settled — Petrie's Punt and Sinai examples are not in the archive, and
 > a lexicon would decide it properly.
 
-> **See also [the Seven Hathors](../pages/the-seven-hathors.md)** — seven goddesses who pronounce fate at a birth, and whose existence turns on whether "Hathor" is a personal name or a category (C199).
+> **See also [the Seven Hathors](../pages/the-seven-hathors.md)** — seven goddesses who pronounce fate at a birth, and whose existence turns on whether "Hathor" is a personal name or a category.
 ---
 
 ## Primary attestations
@@ -135,7 +135,7 @@ much interpretatio graeca throws away.
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904). Public domain. Budge caveat applies; used here for the Hathor lists, which are transcription. Extracted to `data/seven-hathors.json`.
 - `[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain.
-- `[herodotus-ii]` — Herodotus, *Histories* II, trans. Rawlinson (1858). Public domain.
+- `[herodotus-ii]` — Herodotus, *An Account of Egypt* (*Histories* II), trans. G. C. Macaulay. Public domain, archived.
 - `[plutarch-iside]` — Plutarch, *De Iside et Osiride*, trans. King (1908). Public domain.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 

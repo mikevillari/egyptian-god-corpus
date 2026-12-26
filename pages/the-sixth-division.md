@@ -51,9 +51,9 @@ to him upon earth.** The reward runs in both directions: provisioning in the Tua
 *and* a claim on the funerary offerings his family owes him. This is a living man
 arranging his own supply line.
 
-This is the **third efficacy clause** in the corpus, after the
-[Seventh](the-seventh-division.md)'s promise of a place in the boat (C293) and the
-[Fifth](the-fifth-division.md)'s safe passage past the goddess (C306) — and it is
+This is the **third efficacy clause** in this reference, after the
+[Seventh](the-seventh-division.md)'s promise of a place in the boat and the
+[Fifth](the-fifth-division.md)'s safe passage past the goddess — and it is
 much the most explicit. See the C294 test below.
 
 ## What is in the hour
@@ -117,7 +117,7 @@ Khepera, hack in pieces**…" [budge-1905].
 Souls that **live and rise** for the blessed; **hacking in pieces** for the
 enemies. And note the detail that the blessed are themselves "provided with
 knives" while "no violence shall be done to them" — the same asymmetry the
-[Fifth](the-fifth-division.md) states of the executioners (C305): the knives point
+[Fifth](the-fifth-division.md) states of the executioners: the knives point
 outward from the protected.
 
 **C267: five confirmations (Second, Fifth, Sixth, Seventh, Twelfth), one proposal

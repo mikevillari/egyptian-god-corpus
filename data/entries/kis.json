@@ -12,7 +12,7 @@
     "master index"
   ],
   "sections": {
-    "Why this entry exists": "The census link resolves to *\"**Kis or KIS may refer to:**\"* — a Wikipedia\ndisambiguation page, not an article about a deity. This is the tenth such case\n(C174, C222).\n\n**A note on how it nearly slipped through.** A scripted classifier flagged `kis`\nas *roster-like* because its single archive hit sits beside a numbered list of\nthirty items. That was a coincidence of layout — the hit is not a roster entry\nand not a god. **A structural heuristic is a way of ordering reading, not a\nsubstitute for it** (C118, C206).\n\n---"
+    "Why this entry exists": "The census link resolves to *\"**Kis or KIS may refer to:**\"* — a Wikipedia\ndisambiguation page, not an article about a deity. This is the tenth such case\n.\n\n**A note on how it nearly slipped through.** A scripted classifier flagged `kis`\nas *roster-like* because its single archive hit sits beside a numbered list of\nthirty items. That was a coincidence of layout — the hit is not a roster entry\nand not a god. **A structural heuristic is a way of ordering reading, not a\nsubstitute for it**.\n\n---"
   },
   "sources": [
     "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; **the origin of this error.**"

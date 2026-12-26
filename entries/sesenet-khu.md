@@ -22,10 +22,9 @@ Accurate as far as it goes, and the archive adds the one thing that matters: **s
 > goddesses** — Mest-tcheses, Amam-mitu, Her-tuaiu, Sekhet of Thebes, Amet-tcheru,
 > Ament-nefert, Nit-tep-Ament — and on the far side of the boat some twenty more gods.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry: the source
+Under the **companies rule** this is a pointer rather than an entry: the source
 names the member and describes only the set it belongs to. **Found by reading the scene
-whole rather than searching the name** — none of these names is printed outside its list
-(C362).
+whole rather than searching the name** — none of these names is printed outside its list.
 
 ---
 

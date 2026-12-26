@@ -24,7 +24,7 @@ The **consonant skeleton** could not see it: *satis* reduces to `sts`, *satet* t
 transliteration difference that the skeleton treats as a different name.
 
 The **census snippet** could not see it either, because `satet` **is not in the
-census at all** — she entered the corpus through the Triad group expansion, so
+census at all** — she entered this reference through the Triad group expansion, so
 there was no snippet to compare against.
 
 What caught it was the third detector added this batch: **`satet.md` names

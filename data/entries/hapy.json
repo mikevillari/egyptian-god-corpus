@@ -2,91 +2,106 @@
   "slug": "hapy",
   "display_name": "Hapy",
   "headword": "ḥpj",
-  "epithet": "the ape-headed one, north",
+  "epithet": "the baboon-headed guardian of the lungs",
   "grade": "full",
-  "status_date": "2026-07-29",
+  "status_date": "2026-12-25",
   "generated": false,
   "badge": "Old Kingdom",
   "chips": [
     "name-collision"
   ],
   "also_known_as": [
-    "Hapi (Budge-era). **Not to be confused with Hapi the Nile-god** — Budge's own index separates \"Hapi (Nile)\" from \"Hapi (son of Horus)\""
+    "Hapi",
+    "Hap"
   ],
   "domains": [
-    "protection of the small viscera; the north; one of the Four Sons of Horus"
+    "funerary protection",
+    "guardianship of the lungs in the usual canopic arrangement"
   ],
-  "cult_centres": [
-    "none of his own — a funerary god"
+  "iconography": "a baboon head on a mummiform figure or on a jar in a set with four different heads",
+  "family": [
+    "one of the four sons of Horus and Isis in Book of the Dead 112"
   ],
-  "iconography": "a mummiform figure with the head of an **ape** (baboon); the canopic jar lid bearing that head",
   "related": [
     "horus",
     "imsety",
     "duamutef",
     "qebehsenuef",
     "nephthys",
+    "osiris",
+    "hapi",
     "thoth"
   ],
   "group": "the Four Sons of Horus",
   "sections": {
-    "Overview": "Hapy is the baboon of the four, and he takes the **north**.\n\nHe protects what Budge calls \"the small viscerae of the body\" [budge-1904] — the\nvaguest of the four assignments, and the vagueness appears to be in the source\ntradition rather than in the reporting.\n\n**A warning before anything else.** There are two unrelated gods called Hapi in\nEgyptian religion: this one, a son of Horus, and **Hapi the Nile-god**, the\npersonification of the inundation. Budge's index lists them as separate headings —\n\"Hapi (Nile)\" and \"Hapi (son of Horus)\" — and the corpus keeps them apart as\n[hapy](hapy.md) and [hapi](hapi.md). Any search of Budge for \"Hapi\" returns both,\nmostly the river.",
-    "Attestation history": "**Old Kingdom.** Hapi is one of the four \"children of Horus\" who, Budge writes,\n\"played a prominent part in connexion with the deceased in the Pyramid Texts\"\n[budge-1904]. At **Pepi I l. 672** the deceased is said to become one of the four.\n\nUnlike his three brothers, **Hapi is not separately listed with a line reference\nin Budge's Pyramid Text god-roster** — Amset appears at Teta 60 and 197,\nTuamutef and Qebhsennuf at Teta 60. Whether that is a real absence or an omission\nin Budge's selection is an open thread, and this entry does not assume either.\n\n**Book of the Dead.** He stands with his brothers on the lotus before Osiris in\nthe judgment scene, where Budge describes him plainly: \"the second, Hapi, the\nhead of an ape\" [budge-1904]. Twenty-nine funerary boats were dedicated to a list\nof gods beginning \"Mestha, Hapi, Tuamutef, Qebh-sennuf\" [budge-1904].\n\n**With Nephthys.** His protecting goddess speaks in the first person: \"**I hide\nthe hidden thing, and I make protection for Hapi who is in me**\" [budge-1904].\n\n**The Souls of Pe.** \"The Souls of the city of Pe were Horus, Mestha, and Hapi\"\n(Book of the Dead ch. cxii) [budge-1904] — pairing him with Imsety in the Delta\nhalf of that scheme. See\n[the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md).",
-    "What the texts say": "**The four are one system, and it is unusually tidy.** Each son takes a cardinal\npoint, a set of organs, a head, and a protecting goddess:\n\n| Son | Direction | Organs | Head | Goddess |\n|---|---|---|---|---|\n| Imsety (Mestha) | south | stomach, large intestines | man | Isis |\n| Hapy | north | small viscera | ape | Nephthys |\n| Duamutef (Tuamutef) | east | heart and lungs | jackal | Neith |\n| Qebehsenuef | west | liver, gall bladder | hawk | Serqet |\n\nBudge gives the directions and organs in vol. I and the heads from the judgment\nscene of the Papyrus of Ani in vol. II [budge-1904].\n\n**Nephthys hides things.** The four protection formulas are each characteristic of\nthe goddess speaking, and Nephthys's is the most in keeping with her: *I hide the\nhidden thing*. She is elsewhere the sister who conceals and mourns; here\nconcealment is the protective act, and the organ is protected by being hidden\nrather than defended.\n\n**An arm.** Budge: \"the two arms of the deceased were identified with Hapi and\nTuamutef\" [budge-1904]. The dead person's arms are these two gods.",
-    "Iconography": "A **mummiform figure with the head of an ape** — a baboon, in the Egyptian\nrepertoire the animal of [thoth](thoth.md) and of the dawn chorus. Best known as\na canopic jar lid [budge-1904].\n\nThe ape head raises a question the sources do not answer: the baboon is elsewhere\nstrongly associated with Thoth and with wisdom, and there is no evident reason for\nit to guard the smaller organs of a corpse. Recorded as unexplained.",
-    "Cult and practice": "No temple. His practice is the **canopic jar**, one of a set of four, and boats\ndedicated in funerary ceremony [budge-1904].\n\n---"
+    "Overview": "In one of the Old Kingdom prayers against thirst the first god called\nby name in a group of four is Hapy. The names that follow settle which\nHapy is meant. They are Duamutef, Qebehsenuef and Imsety [mercer-1952].\n\nThis is the **son of Horus**. In the familiar group of four canopic jars,\nhis is the baboon's head, and the organs in his care are the **lungs**\n[met-ankhshepenwepet]. The same spelling, *Hapi*, can also bring a reader\nto the god of the [Nile flood](hapi.md) or to the [Apis bull](apis.md)\nof Memphis. A list of brothers is a better guide here than the last\nvowel of an English name.",
+    "Attestation history": "**Old Kingdom.** In Utterance 338, §552b–d, Hapy and the other three\nkeep hunger from the king's body and thirst from his lips. Mercer prints\nthe name as *Ḥpi*. In Utterance 541, §1333a–d, he prints *Ḥȝpi*. This\ntime the recitation begins by addressing the children of Horus, then\ncalls each one by name. Hapy comes first again. The four are to preserve\nthe life of their father, the king identified with Osiris [mercer-1952].\n\nIn Utterance 545 the instructions get more specific. They must carry\ntheir father and lead him. Immediately after that, Osiris himself is told\nto open his mouth and stand up (§§1339b–1340b) [mercer-1952].\n\n**New Kingdom.** In the funerary papyrus of Hepres, about 1400 BCE,\nchapter 112 names all four brothers and gives them Horus as father and\nIsis as mother. The closing list narrows to three names. Hapy and\n[Imsety](imsety.md) join Horus as the powers of Pe [ucl-hepres].\nIn chapter 113 the other two brothers join him at Nekhen.",
+    "What the texts say": "**An arm for the ascent.** In the Pyramid Texts the king can make his\nway to the sky because his arms are gods. Hapy and\n[Duamutef](duamutef.md) form that pair. The other two brothers are\nthe legs for the descent (Utterance 215, §149a–b) [mercer-1952].\n\nBy the time the four take their places around the bier in New Kingdom\ncopies of the Book of the Dead, Hapy can speak about limbs himself.\nIn chapter 151 he binds the head and limbs of the dead, subdues their\nenemies and promises them lasting possession of their head. Earlier in\nthe same scene [Nephthys](nephthys.md) gives her own assurance that\nthe head will remain with its owner [ucl-bd151].\n\nCenturies later, Hapy and Nephthys appear together again on funerary\nequipment, this time on a jar now in Paris [louvre-taremetenbastet].",
+    "Iconography": "On the lotus before Osiris in the Papyrus of Ani, the second of the\nfour brothers has the head of an ape. A human face precedes him, a\njackal and a falcon follow [budge-1895]. The same animal belongs to\nother divine figures, among them [Thoth](thoth.md). Here the company\nHapy keeps identifies him.\n\nOn Taremetenbastet's jar, the Louvre describes the animal head and\nlists the names in the hieroglyphic formula separately. Its catalogue\ncalls the god **Hapi**. The goddess named on the same vessel is\nNephthys, the owner is Taremetenbastet and her mother is Ptahirdis.\nThe museum dates the workmanship to 664–332 BCE [louvre-taremetenbastet].",
+    "Cult and practice": "The familiar four distinct heads on jar lids date to Dynasty 19 and\nlater in UCL's account [ucl-canopic]. Budge places Hapy in the north\nand describes the organs in his care only as the “small viscerae”\n[budge-1904]. That wording is his. The Met gives the specific\nassociation with the lungs [met-ankhshepenwepet].\n\nThe four also occur together in Budge's account of the Ptolemaic\nceremonies at Dendera. Of thirty-four papyrus boats, five are assigned\nfirst. The list for the remaining twenty-nine opens with the names of\nthe four brothers, Hapy between Mestha and Tuamutef [budge-1904].\n\n---"
   },
   "attestations": [
     {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, on the followers of Horus",
-      "attests": "Hapi as god of the northern cardinal point, one of the four children of Horus in the Pyramid Texts"
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 215, §149a–b",
+      "attests": "Hapy with Duamutef as the arms of the king"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 338, §552b–d",
+      "attests": "Ḥpi first in the group that expels hunger and thirst"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 541, §1333a–d",
+      "attests": "Ḥȝpi first in an explicit list of the children of Horus"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 545, §§1339b–1340b",
+      "attests": "all four named and called to carry their father"
+    },
+    {
+      "source": "[ucl-hepres]",
+      "locus": "Book of the Dead 112, UC 71000, final list",
+      "attests": "Hapy with Horus and Imsety at Pe"
+    },
+    {
+      "source": "[ucl-bd151]",
+      "locus": "Book of the Dead 151, New Kingdom manuscripts, speeches of Nephthys and Hapy",
+      "attests": "preservation of the head and Hapy's work on the limbs"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Papyrus of Ani, plate IV, p. 259",
+      "attests": "second figure on the lotus, ape-headed"
     },
     {
       "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, citing Pepi I l. 672",
-      "attests": "the deceased becoming one of the four"
+      "locus": "Gods of the Egyptians II, p. 129, Dendera ritual as reported by Budge",
+      "attests": "Hapi second in the list for the remaining twenty-nine boats"
     },
     {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, on the Four Children",
-      "attests": "Hapi protects the small viscera; represents the north"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, on the four protecting goddesses",
-      "attests": "Nephthys: \"I hide the hidden thing, and I make protection for Hapi who is in me\""
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, Book of the Dead ch. cxii",
-      "attests": "the Souls of Pe: Horus, Mestha and Hapi"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* II, judgment scene, Papyrus of Ani",
-      "attests": "\"the second, Hapi, the head of an ape\""
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* II, on funerary boats",
-      "attests": "twenty-nine boats dedicated to a list beginning Mestha, Hapi, Tuamutef, Qebh-sennuf"
+      "source": "[louvre-taremetenbastet]",
+      "locus": "Louvre E 18871, Late Period (664–332 BCE), canopic formula and lid",
+      "attests": "Hapy with Nephthys and a baboon head"
     }
   ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The Pyramid Text line numbers, Book of the Dead chapters and the organ assignments are transcription and reporting, which is where Budge is most reliable.",
-    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify the Teta and Pepi I loci.",
-    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+    "`[mercer-1952]` — S. A. B. Mercer, *The Pyramid Texts* (1952), cited by utterance and paragraph. The line numbers in older editions follow a different system.",
+    "`[budge-1895]` — E. A. Wallis Budge, *The Papyrus of Ani* (1895), plate IV, p. 259, and chapter XVII, lines 89–92. Used for the scene and the roster.",
+    "`[budge-1904]` — E. A. Wallis Budge, *The Gods of the Egyptians* (1904), I, pp. 456, 491–492. His compass points are given for comparison. His organ assignments differ from the Met’s. For the boats, see II, p. 129.",
+    "`[ucl-hepres]` — UCL, *Digital Egypt for Universities* (2002), [Hepres, UC 71000](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs1.html), [chapter 112](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs112.html) and [chapter 113](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd113.html).",
+    "`[ucl-bd151]` — UCL, [Book of the Dead, chapter 151](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hpres151.html) (2002), speeches of the four children after Barbara Lüscher’s comparison of New Kingdom manuscripts.",
+    "`[louvre-taremetenbastet]` — Musée du Louvre, [canopic jar of Taremetenbastet, E 18871](https://collections.louvre.fr/ark:/53355/cl010004278), inscription, head and stylistic date.",
+    "`[met-ankhshepenwepet]` — Metropolitan Museum of Art, [25.3.205c, Dummy Canopic Jar with the Head of Imseti](https://www.metmuseum.org/art/collection/search/576909), including the catalogue’s associations for all four sons.",
+    "`[ucl-canopic]` — UCL, *Digital Egypt for Universities*, [Canopic jars](https://www.ucl.ac.uk/museums-static/digitalegypt/burialcustoms/canopic.html), forms of lids by period."
   ],
   "open_threads": [
-    "**Establish whether Hapy has a Pyramid Text line reference.** His three brothers do; he does not appear separately in Budge's roster. Check Sethe — a genuine absence would be a real asymmetry in a scheme that is otherwise rigidly symmetrical.",
-    "**Two gods, one name.** Confirm that the funerary Hapy and the Nile-god Hapi are etymologically unrelated, and record the finding in `05-TRANSLITERATION.md`. Every automated search of Budge conflates them.",
-    "Explain the ape head if a source can be found; the baboon's association with Thoth makes it the least obvious of the four choices.",
-    "Pin down \"the small viscerae\" — the phrase is imprecise and may be Budge rather than the tradition.",
-    "Get a museum reference for an ape-headed canopic lid with a secure date."
+    "Compare the original spellings at §§149a, 552b and 1333b with the inundation name. The contexts distinguish the figures without settling the etymology.",
+    "Test the form Hep in Budge's Teti roster against the relevant hieroglyphic lines before assigning isolated hits to either god."
   ],
   "art_notes": [
-    "Historical plate: an ape-headed canopic jar lid; the four sons on the lotus.",
-    "New art: the baboon head in **profile, mouth closed**, deliberately calm. Egyptian baboons in art are usually shown barking at the sunrise; this one is on guard duty at night, and the stillness is the difference."
+    "Use the closed mouth and profile of the baboon on Louvre E 18871. On the lotus, keep the human-headed figure immediately before him."
   ]
 }

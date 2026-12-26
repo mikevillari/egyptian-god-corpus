@@ -41,7 +41,7 @@ both hands raised, in the hour of the sunrise.
 **So this entry's identification was correct and incomplete.** *Asar Neb-ankh* is Osiris under
 a shrine-name, in both recensions of the name-lists — and *Neb-ankh* on its own is also the
 name of a distinct figure in the Am-Tuat. The census slug could be either. **Recorded rather
-than resolved** (C336, C379), and note that the feminine **Nebt-ankh** is a third thing again
+than resolved**, and note that the feminine **Nebt-ankh** is a third thing again
 (see [neb-t-ankh](neb-t-ankh.md)).
 
 > ### Trap form 2, with the pieces the other way round

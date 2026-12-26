@@ -12,8 +12,8 @@
 > `unnuit` carried a **searched-not-found** entry — a formal record that the archive did not
 > contain her. **It does, sixteen times**, as **Nebt-Unnut**, including a full sentence in the
 > hymn that opens the Papyrus of Ani and an index line of its own. Found by
-> `check-negatives.py`, which re-tests disproofs against sources they never searched (C472).
-> **The first negative the corpus has formally retracted.**
+> `check-negatives.py`, which re-tests disproofs against sources they never searched.
+> **The first negative this reference has formally retracted.**
 
 ## Overview
 
@@ -46,7 +46,7 @@ to be divided the same way, these sources do not say.**
 *Nebt-Unnut* is "**Lady of Unnut**" — and *Unnut* is a place-name element: the hare-nome, whose
 capital the Greeks called **Hermopolis**, home of [thoth](thoth.md) and the Ogdoad.
 
-**So the name is trap form 5** — a toponym with a feminine ending (C343), the same formation as
+**So the name is trap form 5** — a toponym with a feminine ending, the same formation as
 [anit](anit.md) from An and Apit from Apt. **Lady of Unnut tells you where and not who**, and
 what she does — sit on the sun-god's head — comes from the sentence, not the name.
 

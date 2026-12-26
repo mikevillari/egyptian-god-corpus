@@ -1,6 +1,6 @@
 # Kneph (Χνήφ / Κνήφ) — the god the Thebans said had no beginning
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Graeco-Roman attestation
+**Status:** ◐ partial (2026-07-29) · **Badge:** Greco-Roman
 **Also known as:** Chnouphis, Chnoumis; usually taken as the Greek rendering of Egyptian **Kematef** or of **Khnum** — see the audit below
 **Domains:** eternity without beginning or end; the god of the Thebaid, in Plutarch's report
 **Cult centres:** the **Theban territory**, per Plutarch
@@ -25,7 +25,7 @@ Plutarch, having just explained that the gods' souls became stars, continues:
 > entombment of the animals held in honour, but that **the inhabitants of the
 > Theban territory only do not contribute because they believe in no mortal
 > god, but only in the god whom they call Kneph, whose existence had no
-> beginning and shall have no end.** [plutarch-de-iside]
+> beginning and shall have no end.** [plutarch-babbitt]
 
 Three things are packed into that sentence.
 
@@ -42,7 +42,7 @@ difference being **argued about** rather than simply catalogued.
 no end" is a strong formulation, and Plutarch uses the same words a few lines
 earlier to mark off a class: the priests say the gods' bodies were entombed and
 their souls became stars, "**save only those whose existence had no beginning and
-shall have no end**" [plutarch-de-iside].
+shall have no end**" [plutarch-babbitt].
 
 So Kneph belongs to a named category — the gods who are exempt from having a
 biography. Most Egyptian gods are born, act, and in several cases die and are
@@ -82,12 +82,12 @@ not recoverable from anything archived here.
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[plutarch-de-iside]` | *De Iside* § 21 | the Thebans alone do not pay the sacred-animal burial levy, "because they believe in no mortal god, but only in the god whom they call **Kneph**, whose existence had no beginning and shall have no end" |
-| `[plutarch-de-iside]` | *De Iside* § 21, immediately preceding | the class of gods "whose existence had no beginning and shall have no end", set against those whose bodies were entombed and whose souls became stars |
+| `[plutarch-babbitt]` | *De Iside* § 21 | the Thebans alone do not pay the sacred-animal burial levy, "because they believe in no mortal god, but only in the god whom they call **Kneph**, whose existence had no beginning and shall have no end" |
+| `[plutarch-babbitt]` | *De Iside* § 21, immediately preceding | the class of gods "whose existence had no beginning and shall have no end", set against those whose bodies were entombed and whose souls became stars |
 
 ## Sources
 
-- `[plutarch-de-iside]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb). Public domain, archived 2026-07-29. **The only source for this entry.**
+- `[plutarch-babbitt]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb). Public domain, archived 2026-07-29. **The only source for this entry.**
 - `[budge-1904]`, `[budge-1895]`, `[budge-1905]` — **searched 2026-07-29; no occurrence of Kneph under any spelling.**
 
 ## Open threads

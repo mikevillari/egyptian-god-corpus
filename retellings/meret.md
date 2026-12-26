@@ -1,100 +1,39 @@
 :eyebrow: The figure, plainly
-:heading: "The lover of silence" — and a name that may belong to two different goddesses
+:heading: The king is missing. His singer is still here.
+> A reading of a jubilee relief and two later objects. The words of Meret survive on the relief. The running king is a reconstruction.
 
-Buried in a footnote to a hundred-year-old translation is one of the better
-names in Egyptian religion.
+The easiest way to find Meret on a broken piece of limestone in New York is to look for the man carrying a standard. He had a job to do in a royal procession. He went in front of the king. Follow him back along the line and you run out of stone.
 
-**Mert. "The lover of silence."**
+The largest person in the picture is gone. You can still work out what he was doing, in part because the woman who was singing to him has survived.
 
-She is described as a name borne by **Isis, or by Hathor**, when either of them
-is acting as goddess of the underworld. She is drawn as a woman with a sun disk
-between a pair of cow's horns.
+### Three words for a runner
 
-That is the entire file, and it is worth stopping on for two separate reasons.
+The scene belongs to a royal jubilee. Thirty years into a reign, a king could celebrate a festival intended to renew his powers. The man who had already held office for a generation had to show what he could do with his legs.
 
-### First: the name itself
+On the museum’s reconstruction, a large figure of the king would have been running just beyond the broken edge on the left. The standard-bearer is there. So are a number of courtiers, conveniently supplied with their titles. And there is the goddess Meret, in the act of chanting.
 
-Egypt had a lot of vocabulary for the world of the dead, and most of it is about
-what you would expect — darkness, depth, the West, the hidden place, the land
-where nothing grows.
+The museum gives her words in English as *Come and bring*.
 
-This name is about **quiet**. And not fearfully. She is not the mistress of
-silence, or its keeper, or its guardian. She is its **lover** — the one who is
-fond of it.
+Try saying them with a runner in mind. There’s a direction to the first word. The person she’s calling to has ground to cover. The last word leaves you waiting to find out what he’ll bring. The little bit of the ceremony that survives has the peculiar quality of a performance interrupted while it’s still going on.
 
-There is a whole attitude toward death compressed in that, and it is not the
-attitude the funerary texts usually show. Most of the Book of the Dead is
-frightened: doors that must be talked past, monsters with knives, a heart that
-might weigh wrong. This is somebody who likes the silence.
+### An older king inside a younger king’s pyramid
 
-### Second: the "or"
+There’s a trap in trying to put a name to the runner. We know whose pyramid complex the stone came from. It belonged to Amenemhat I, a king of the Middle Kingdom, at Lisht.
 
-Look again at the description — *a name of **Isis or Hathor** as goddess of the
-underworld.*
+The builders had put a piece of an older royal monument to use inside the structure. To date the carving, you have to look closely at the edges the sculptor cut around the figures and at how high the figures stand out from the background. Those details suggest a workshop of the Fourth Dynasty, centuries before Amenemhat.
 
-The scholar writing that footnote did not know which. And rather than picking,
-he wrote down that he did not know.
+The museum suggests Snefru. It’s a good name to keep in mind as you look at the scene. Of the two principal people in this exchange, though, the one we can identify with confidence is the singer.
 
-That hesitation turns out to be informative rather than sloppy. Isis and Hathor
-are the two goddesses this shelf finds hardest to keep apart. They wear the same
-headdress — disk and horns. They both get given the underworld. They both absorb
-smaller goddesses continuously; there is a sky goddess elsewhere in this
-reference who gets identified with Isis *and* Hathor *and* two others inside a
-single paragraph.
+### Where the instrument joins the handle
 
-So Mert may be a third goddess in her own right. Or she may be a **mode** — a
-role either of the big two could step into, the way a person can be a parent and
-a doctor without being two people. *The one who loves silence* reads more like a
-job than a name.
+Much later, a woman called Tapenu owned a sistrum, the kind of percussion instrument you sound by shaking it. The words on the handle give her occupation. She was a chantress of Sobek at Kheny in Upper Egypt, in a region where the crocodile god had many local forms.
 
-### And now the problem
+There’s a whole company on this instrument. The handle has an emblem associated with Hathor, patron of music. A vulture spreads her wings along the curved frame. Go down either side to the point where the frame fits into the handle. Just above the join, you’ll find Meret.
 
-The modern list this reference is checking describes Meret quite differently. It
-calls her **a goddess of music who established cosmic order** — and that is the
-standard account: a singing, clapping goddess, usually doubled into a Meret of
-the South and a Meret of the North, who performs at the king's appearance.
+That puts a picture of the divine singer very close to the hand of a woman who sang for a living.
 
-Music. Not silence.
+### An answer from both sides
 
-Those are not variations on a theme. They are close to opposites, and they are
-attached to what looks like the same name.
+On a little statue of the god Amenopet, look down at the base. On one side Meret faces a group of figures with falcon heads. Turn it round to the other side and she faces a group with jackal heads. These are the Souls of Pe and the Souls of Nekhen. They join her in acclaim.
 
-So one of three things is true. The Victorian footnote is wrong. The modern
-account is wrong. Or — most likely, and most annoying — **there are two
-different goddesses whose names collapse into the same string once you write
-Egyptian in Latin letters**, and everybody since has been merging them.
-
-This page does not pick. It writes down both and says which source each came
-from, because that is the only useful thing to do with a contradiction you cannot
-yet resolve.
-
-### One more thread worth pulling
-
-The fuller form of her name is given as **Mer-sekert**.
-
-If that second element is *sekert*, meaning silence, then "lover of silence"
-stands.
-
-But **Seker** is also a god — the hawk-headed funerary god of Memphis, one of
-the oldest in Egypt, who eventually merges with Osiris and Ptah into a
-three-part deity.
-
-Which would make her name "**lover of Seker**." Not a temperament at all. A
-relationship.
-
-Nobody here has checked. And the difference between those two readings is the
-difference between a goddess characterised by how she feels and one characterised
-by whom she belongs to — which, for a goddess we otherwise know almost nothing
-about, is most of what there is to know.
-
-### How she was found
-
-Worth saying, because it is the reason this page exists at all.
-
-She had been sitting in the "cannot be found" pile. The books here name her
-thirty-one times — as **Mert**, not *Meret*, because the final syllable was
-spelled differently in 1895 than it is now.
-
-She was recovered by a script that generates old spellings from modern ones and
-tests them. The `-et` to `-t` swap is the commonest such difference in this whole
-collection, and it had been hiding her in plain sight.
+It takes a bit of turning to see everyone involved. The remarkable thing about that first broken relief is how little survives and how much we still have of the sound of it. We’ve lost the man the whole festival was for. We can still say the words with which Meret called him towards her.

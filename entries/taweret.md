@@ -1,6 +1,6 @@
 # Taweret (tꜣ-wrt) — the great one, in the shape of a hippopotamus
 
-**Status:** ● full (2026-07-29) · **Badge:** Predynastic
+**Status:** ● full (2026-07-29) · **Badge:** Early Dynastic
 **Also known as:** **Ta-urt**, Ta-ubt, Ta-ukt (Budge's transcriptions vary); **Rert**, **Rertu**; **Apet**, **Api**, **Sheput**. Greek **Thoueris**. The name reads "the great one"
 **Domains:** childbirth and the lying-in room; protection of mother and child; guardianship of the dead
 **Cult centres:** no great temple of her own; **Ombos** as the birth-house of Apet. Present in the birth chambers of queens

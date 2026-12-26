@@ -58,7 +58,7 @@ wholly identified with Thoth" [budge-1904].
 ## What the texts say
 
 **A butcher became the moon, and nobody smoothed it over.** This is the sharpest
-arc in the corpus so far. At Unas 510 Khonsu cuts throats and draws out intestines
+arc in this reference so far. At Unas 510 Khonsu cuts throats and draws out intestines
 for a king who eats gods. Two thousand years later he is a gentle youth in Thebes
 surnamed *Nefer-hetep* — "beautiful in peace" or "perfect in rest" — a god of
 healing whom people petitioned for cures.

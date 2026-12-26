@@ -1,6 +1,6 @@
 # Horus (ḥr) — the falcon, the living king
 
-**Status:** ● full (2026-07-28) · **Badge:** Old Kingdom
+**Status:** ● full (2026-12-25) · **Badge:** Old Kingdom
 **Also known as:** Heru, Hor, Har (Budge-era and revival forms); Ὧρος (Greek). Distinct forms: Haroeris (Horus the Elder), Harsiese (Horus son of Isis), Harpocrates (Horus the Child), Horus of Behdet, Ra-Horakhty
 **Domains:** kingship, the sky, the sun and moon as his eyes, protection, vengeance for his father
 **Cult centres:** Edfu / Behdet (Upper Egypt, nome 2) · Hierakonpolis (Nekhen) · Kom Ombo (shared with Sobek) · Letopolis
@@ -70,9 +70,7 @@ threshold. The image is on more Egyptian buildings than almost any other.
 A **falcon**, or a **falcon-headed man**, usually wearing the **double crown** —
 the union of Upper and Lower Egypt, the specifically royal claim. As
 **Harpocrates** he is a naked child with a **sidelock of youth** and a finger
-raised to his lips (a gesture of childhood that later Greek and Roman viewers
-misread as a call for silence, giving Harpocrates his career as the god of
-secrets). As **Ra-Horakhty** he is falcon-headed with a sun disk, fused with
+raised to his lips, a mark of childhood [met-harpokrates]. As **Ra-Horakhty** he is falcon-headed with a sun disk, fused with
 [Ra](ra.md).
 
 Distinguishing him from other falcon gods — Montu, Sokar — depends on crown and
@@ -93,8 +91,8 @@ Egyptian religious pluralism as exists.
 The *wedjat* eye is among the most recognisable ancient symbols in modern
 circulation, widely reproduced in jewellery and design, and frequently confused
 in popular usage with the unrelated Eye of Providence on the US dollar bill.
-Harpocrates entered Greek and Roman practice as a god of silence on the strength
-of a misread gesture.
+In *Isis and Osiris* §68 Plutarch reads the gesture of [Harpocrates](harpocrates.md)
+as advice to be cautious in speaking about the gods [plutarch-babbitt].
 
 ---
 
@@ -105,9 +103,13 @@ of a misread gesture.
 | `[sethe-1908]` | Pyramid Texts | living king as Horus, dead king as Osiris |
 | `[budge-1901]` | Book of the Dead | protective role; the eye as amulet |
 | `[plutarch-iside]` | *De Iside et Osiride* | the conflict with Set in connected narrative |
+| `[met-harpokrates]` | Met 10.130.1317, 664–30 BCE | Horus as a child with a sidelock, double crown and finger at the mouth. |
+| `[plutarch-babbitt]` | *Isis and Osiris* §68, 378C | Plutarch’s interpretation of the gesture as restraint in speech. |
 
 ## Sources
 
+- `[met-harpokrates]` — The Metropolitan Museum of Art, [Harpokrates in double crown, 10.130.1317](https://www.metmuseum.org/art/collection/search/570690), Late Period–Ptolemaic Period, 664–30 BCE.
+- `[plutarch-babbitt]` — Plutarch, *Isis and Osiris*, trans. F. C. Babbitt, §19 in the local extract and [§68, 378C](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris%2A/E.html#68) in part 5 of the online edition.
 - `[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain.
 - `[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain. Budge caveat applies.
 - `[plutarch-iside]` — Plutarch, *De Iside et Osiride*, trans. King (1908). Public domain.

@@ -1,48 +1,44 @@
 {
   "slug": "metes",
   "display_name": "Metes",
-  "epithet": "a name in Budge's index and nowhere else",
+  "epithet": "one of two corridor guardians",
   "grade": "name-only",
-  "status_date": "2026-07-30",
+  "status_date": "2026-12-25",
   "generated": false,
-  "badge": "uncertain",
-  "also_known_as": [
-    "none recorded"
+  "chips": [
+    "attested-name-only"
   ],
   "domains": [
-    "unknown"
+    "passage through the underworld"
   ],
-  "cult_centres": [
-    "none identified"
-  ],
-  "iconography": "not described",
   "related": [
-    "master index"
+    "the Eleventh Division",
+    "the Fourth Division",
+    "Seta-ta"
   ],
   "sections": {
-    "What the archive holds": "**Metes** appears in Budge's index at **i. 200**, between *Meteni* and *Methra*\n[budge-1904]. The indexed page has not been read.\n\n**2026-07-30 — two of the index neighbours have been found in a primary text, and\nthey are doors.** *Metes-mau-at* and *Metes-en-neheh* are the second and third\ndoors of the **Re-stau** corridor in the **Fourth Division** of the Am-Tuat, and\nthe first door of that corridor, *Mates-sma-ta*, is the same element under a vowel\nvariant [budge-1905]. See [the Fourth Division](../pages/the-fourth-division.md).\n\nThis does not settle what stands at i. 200, which is still unread. What it does\nestablish is that ***Metes-* is a door-name formula in the Am-Tuat**, which makes\na standalone deity called Metes substantially less likely. The likeliest reading\nis that the index has caught **the first element of a compound door name** and\nlisted it as though it were a name in its own right — the epithet trap (C290) in a\nnew form.\n\nThat is the entire holding: **one index line**. Not a passage, not a list entry —\na pointer to a page.\n\nThe surrounding index neighbourhood is dense with Tuat beings of similar\ncharacter — *Metchet-at*, *Metchet-nebt-Tuatiu*, *Metes-mauat*, *Metes-neheh*,\n*Metes-sen* — which suggests Metes belongs to that class, but suggestion is not\nattestation and the entry does not grade on it.",
-    "Why the grade is ○ name-only": "An index entry establishes that Budge encountered the name and thought it worth\nindexing. It establishes nothing else.\n\n**The one thing worth doing here is cheap and has not been done**: read page 200\nof *Gods of the Egyptians* vol. I. That would either promote this entry or turn\nit into a searched-not-found.\n\n---"
+    "Overview": "At the entrance to the eleventh division of the *Book of Gates*, Budge gives different duties to the serpent at the pylon and the pair guarding the corridor. The two corridor guardians are **Metes** and **Shetau** [budge-1904].\n\nThe fourth division of the *Amduat* has a corridor too. Two doors along that route have longer names beginning with *Metes-* [budge-1905]. Here the shared letters can mislead. The printed description of the eleventh division gives Metes a companion and a task of his own.\n\n---"
   },
   "attestations": [
     {
       "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, index",
-      "attests": "**Metes, i. 200** — the name, indexed"
+      "locus": "*The Gods of the Egyptians* I, p. 200, opening of the Eleventh Division",
+      "attests": "Metes and Shetau are the two guardians of the corridor."
     },
     {
       "source": "[budge-1905]",
       "locus": "*Book of Am-Tuat* I, Fourth Division, pp. 64–65",
-      "attests": "**Metes-mau-at** and **Metes-en-neheh** as doors on the Re-stau corridor; *Mates-sma-ta* as a variant of the same element"
+      "attests": "Comparison only. Metes-mau-at and Metes-en-neheh name doors."
     }
   ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived."
+    "`[budge-1904]` — *The Gods of the Egyptians* I (1904), p. 200.",
+    "`[budge-1905]` — *The Egyptian Heaven and Hell* I (1905), the road of Re-stau."
   ],
   "open_threads": [
-    "**Read p. 200.** The single cheapest open thread on any page in this reference.",
-    "Establish whether Metes belongs with **Metes-mauat** and **Metes-neheh**, indexed nearby, or is unrelated."
+    "Identify the wall and individual caption behind the description of the two guardians before assigning a period or an appearance."
   ],
   "art_notes": [
-    "**Hold.** Nothing is known."
+    "Keep the two guardians separate from the doors."
   ]
 }

@@ -9,15 +9,15 @@
 All **16 archived sources**, on 2026-07-30, with generated Budge-era spelling
 variants and a hyphen-insensitive pass.
 
-**The hits are false positives.** No occurrence as a deity. Every hit is the English verb — "shed a great deal of light" and similar (C109).
+**The hits are false positives.** No occurrence as a deity. Every hit is the English verb — "shed a great deal of light" and similar.
 
 ## Why this took so long to establish
 
 `shed` sat in the **`common-word` tier** — names where a search score is
 meaningless because the name is also an ordinary word, or collides with one
-(C143). The tier was created because counting could not triage it, then deferred
+. The tier was created because counting could not triage it, then deferred
 for nine batches. Reading it out has so far produced **nine census mislinks**
-(C222) and this set of false positives.
+ and this set of false positives.
 
 **A hit count told us nothing here. Reading told us in a minute.**
 

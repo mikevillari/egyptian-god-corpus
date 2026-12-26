@@ -37,8 +37,8 @@ The scene sits beside the passage in which **Neha-hra** blocks the boat's advanc
 monster is seized by [serqet](serqet.md) and Her-tesu-f, bound, and **pinned to the ground
 with six knives**.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-reading the scene whole rather than searching the name** (C362).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+reading the scene whole rather than searching the name**.
 
 ---
 

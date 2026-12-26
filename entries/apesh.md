@@ -52,7 +52,7 @@ The rubric assigns them, and it is the most useful thing in the chapter:
 > Nephthys.** **Each one of these winds shall breathe into his nostrils** as he entereth in
 > his daily course. [budge-1901v3]
 
-Set that beside the corpus's other four-winds material — the **gods** of the winds are
+Set that beside this reference's other four-winds material — the **gods** of the winds are
 [Qebui](qebui.md) north, [Shehbui](shehbui.md) south, [Henkhisesui](henkhisesui.md) east,
 Hutchaiui west. **Here the same four quarters are assigned to Osiris, Ra, Isis and Nephthys
 instead.** Two systems, four directions, different owners. **Neither passage mentions the
@@ -81,9 +81,9 @@ side entirely. The dead man is speaking:
 Budge names this one **Sheta** in his summary [budge-1904] — and *sheta* is the ordinary word
 for "secret, hidden," which fits the sentence exactly.
 
-**Whether Apesh and Sheta are one tortoise is not settled here** (C379). What is now clear is
+**Whether Apesh and Sheta are one tortoise is not settled here**. What is now clear is
 that the Book of the Dead uses the animal **both ways**, in two chapters, without apparent
-embarrassment — the same double-facing the corpus has recorded for serpents.
+embarrassment — the same double-facing this reference has recorded for serpents.
 
 ---
 

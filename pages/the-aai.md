@@ -86,7 +86,7 @@ Ra passes through his gate, "this gate closeth after this god hath passed throug
 and the souls who are on the other side of it wail when they hear this door closing
 upon them" [budge-1905-gates].
 
-**Because the corpus's method is to investigate rather than delete.** Seventeen names
+**Because this reference's method is to investigate rather than delete.** Seventeen names
 already sit in the [provenance audit](/audit/) for the same reason: they could not be
 traced to a source this reference accepts, and the investigation is the content. This
 is that, applied to a group rather than a name.

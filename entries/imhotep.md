@@ -1,6 +1,6 @@
 # Imhotep (jj-m-ḥtp) — the man who finished the climb
 
-**Status:** ● full (2026-07-30) · **Badge:** Old Kingdom man; Late Period god
+**Status:** ● full (2026-07-30) · **Badge:** Late & Ptolemaic
 **Also known as:** **Iemhetep** (Budge's form); **Imouthes** (Ἰμούθης, Greek); the name reads "he who comes in peace"
 **Domains:** as a god — medicine, wisdom, scribes; third member of the Memphite triad
 **Cult centres:** **Memphis**, with Ptah and Sekhet; later Saqqara and Philae
@@ -16,7 +16,7 @@ Dynasty. A thousand years later he is a **proverbial sage**, quoted in a song
 about death. A thousand years after that he is a **god in a temple triad**, son
 of Ptah, invoked by kings in emergencies.
 
-The corpus has three other names parked in an audit tier because they are
+This reference has three other names parked in an audit tier because they are
 mortals rather than deities — [ptahhotep](ptahhotep.md),
 [djedefhor](djedefhor.md), [kagemni-i](kagemni-i.md). Imhotep is the same kind
 of figure who **went all the way**, and having him written settles what to do
@@ -105,7 +105,7 @@ to land.
 > fixed.
 >
 > So excluding venerated mortals would impose a boundary the source culture did
-> not keep — and including them silently would be worse. **The corpus carries
+> not keep — and including them silently would be worse. **This reference carries
 > them, marked for where on the gradient they stopped:**
 >
 > | Stage | Marker | Examples |

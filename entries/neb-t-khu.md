@@ -35,9 +35,9 @@ from the aggregate list it was extracted from:
 the land of the living, half in the Tuat — and the sun-god's voice reaches them *inside their
 own bodies* and makes them cry out.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-locating the name and reading the scene** (C393); the same name also appears in Budge's
-alphabetical index, where its neighbours mean nothing (C395).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+locating the name and reading the scene**; the same name also appears in Budge's
+alphabetical index, where its neighbours mean nothing.
 
 ---
 

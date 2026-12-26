@@ -45,7 +45,7 @@ their dozens, so that the god will hear the petitioner — the "hearing ear" cha
 Memphis and elsewhere are built on exactly that idea.
 
 **None of which is in the archived sources for this god.** The ear-stelae practice is
-well documented in Egyptology and is not something the corpus can cite yet, so it sits
+well documented in Egyptology and is not something this reference can cite yet, so it sits
 in the open threads rather than in the entry. But it makes the gap conspicuous: the
 faculty with the largest devotional apparatus in Egypt has a deity attested in a single
 descriptive sentence.

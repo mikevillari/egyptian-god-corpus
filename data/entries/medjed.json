@@ -2,45 +2,60 @@
   "slug": "medjed",
   "display_name": "Medjed",
   "headword": "mḏd",
-  "epithet": "the smiter, from a vignette",
-  "grade": "name-only",
-  "status_date": "2026-07-29",
+  "epithet": "the unseen one in the house of Osiris",
+  "grade": "partial",
+  "status_date": "2026-12-25",
   "generated": false,
-  "chips": [
-    "searched-not-found"
-  ],
+  "badge": "New Kingdom",
   "also_known_as": [
-    "Medjed. The name is generally read \"**the smiter**\""
+    "the Smiter (a proposed translation)"
   ],
   "domains": [
-    "per the census",
-    "\"a god from the Book of the Dead\""
+    "funerary protection and danger"
   ],
-  "cult_centres": [
-    "none — a figure in a funerary vignette"
-  ],
-  "iconography": "not recovered here",
+  "iconography": "scholars associate the name with a covered figure with eyes and human legs",
   "related": [
     "osiris",
-    "thoth"
+    "am-heh",
+    "hapi"
   ],
   "sections": {
-    "Overview": "Medjed appears in a vignette to Book of the Dead chapter 17 — a small draped figure with\ntwo eyes and protruding feet, otherwise featureless.\n\nHe is **not in any source this reference has read**, and the reason is identifiable: the\narchived Book of the Dead is the **Papyrus of Ani**, and the Medjed vignette is from the\n**Greenfield Papyrus**.",
-    "What was searched, and what was found": "The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*\n(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,\nPetrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.\n\nTerms tried: **Medjed**, **Metchet**.\n\n**Result: nothing.** This entry records that search rather than leaving the name looking\nmerely unvisited.\n\n**Why he was missed, precisely.** The corpus holds `[budge-1895]`, the Papyrus of Ani.\nMedjed is in the Greenfield Papyrus. **Two witnesses to the same composition, with\ndifferent vignettes** — which is a useful caution for every Book of the Dead claim made\nhere.",
-    "Why this matters": "A stub can mean two different things, and the difference is worth marking. It can mean\n*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not\ncontain this*.\n\nThis is the second kind. The name is real and stands on the census; the evidence for it is\nsimply outside the material this reference has read. **What is needed is named below**, so\nthe next attempt starts from a source rather than from a search that has already failed.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+    "Overview": "The speaker of *Book of the Dead* spell 17 knows the name of a being in the house of Osiris who can shoot from his eye while remaining unseen. The verse follows him across the sky and connects him with the announcement of the Nile flood. Ilaria Cariddi reads the name as **Medjed**, with “the Smiter” as a possible translation [cariddi-2018].\n\nThe verse and the famous figure with eyes and feet have different histories. Budge prints the passage in the portion of chapter 17 supplied from Nebseni’s papyrus. His English calls the being an oppressor [budge-1895]. The distinctive drawings belong to a much smaller group of illustrated manuscripts of the Third Intermediate Period [cariddi-2018].",
+    "Iconography": "The Greenfield Papyrus has two such figures. One stands with feet apart, facing the reader. The other adopts the pose more usual in this group. A goose, a bird with spread wings and two deities accompany each figure. In the second scene the owner of the roll kneels before the figure. Tarasenko reports an earlier disagreement within Budge’s own edition of the roll. Budge called the first figure Medjed and the second the Devourer of Millions, another being in the same spell [tarasenko-2025].\n\nThe drawing can travel independently of the words. On sheet 12 the scene accompanies spells 23–26. On sheet 76 it accompanies a hymn to Re and Osiris [cariddi-2018] [tarasenko-2025].\n\nCariddi treats the identification as probable. Mykola Tarasenko sees the concealed body as an artist’s answer to the problem of showing invisibility. Both readings connect a picture to a passage. The words of spell 17 need not be written beside either picture [tarasenko-2025].\n\n---"
   },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "How do you draw someone nobody can see?",
+    "note_override": "A comparison of a spell with drawings from later papyri. The identification of the covered figure as Medjed remains a scholarly proposal.",
+    "body": "Start with the eyes. They’re looking straight out at you. Follow the outline down to the bottom and you’ll find a pair of very human feet. In between there’s an expanse of what looks like a covering, with no sign of the body you’d expect to find underneath it.\n\nNow look at the people to either side of this figure. You can tell a good deal about most of them from their heads alone. One has the head of a jackal. With the little person in the middle, you’d be hard pressed to say where the head ends.\n\n### A shot from an eye\n\nThere’s a passage in a funerary spell that might explain why someone chose to draw a person this way. It takes us into the house of Osiris. The speaker knows the name of a being there with an alarming talent. He can shoot from his eye and remain invisible himself.\n\nThe speaker goes on to describe a much wider range of activity than you might expect of someone you first meet inside a house. This being makes a circuit of the sky. He has something to do with announcing the arrival of the Nile flood.\n\nHis name is usually given as Medjed. One suggestion for what it means is *the Smiter*. In an older English translation, you could read right through the passage looking for the name and miss him. He appears there as an oppressor.\n\nIt sounds like a very good idea to know something about a being who can see you when you can’t see him. As an artist given the job of illustrating the spell, though, what would you put on the page?\n\n### Two chances to look\n\nA woman from a family of high priests at Thebes owned a particularly long illustrated roll. Laid out end to end, the Greenfield Papyrus measures a little over forty metres. Somewhere along that considerable length an artist had two opportunities to tackle the problem.\n\nOn the sheet now numbered twelve, look for a goose and a bird with open wings above it. In their company you’ll find the covered figure. One foot points one way and one foot the other. Try standing like that and you’ll find yourself looking squarely out of the picture at the reader.\n\nOn sheet seventy-six you’ll recognise some old acquaintances. There’s the goose again. There’s the other bird. The feet of the little figure have changed direction, and the woman for whom the roll was made kneels in front of him.\n\n### Read the words next door\n\nHere’s where the identification gets tricky. The passage about shooting from the eye belongs to a long spell conventionally numbered seventeen. Turn to the writing that goes with the first picture and you’re in the company of spells twenty-three through twenty-six.\n\nTry the second picture. This time you’re in the middle of a hymn to Re and Osiris.\n\nBoth scenes draw on a set of illustrations associated with spell seventeen. The pictures could move to a new part of a roll without taking the words with them. That leaves quite a bit of room for disagreement about who’s under the covering.\n\n### Two names for two pictures\n\nOne early editor, Wallis Budge, went for Medjed in the first scene. For the second he picked another dangerous being from the same spell, the Devourer of Millions.\n\nThere’s a beautifully economical explanation for putting the same name to both figures. Suppose the artist wanted to show you exactly what it was about Medjed that made him dangerous. Leave out almost every feature you’d need to recognise a person. Give him feet so he can go about his business. And leave him the one thing he needs to be able to do you harm.\n\nHe can still see you.",
+    "words": 633
+  },
+  "attestations": [
+    {
+      "source": "[budge-1895]",
+      "locus": "New Kingdom, Nebseni BM 9900, BD 17, supplied text in the edition of Ani, pp. 42 n. 1 and 46",
+      "attests": "Unseen figure, eye and circuit of the sky in the interlinear text."
+    },
+    {
+      "source": "[cariddi-2018]",
+      "locus": "BD 17b, opening discussion and transcription, pp. 195–196",
+      "attests": "Reading of the name in the verse and proposed connection to the illustrated figure."
+    },
+    {
+      "source": "[tarasenko-2025]",
+      "locus": "Greenfield Papyrus, BM EA 10554, sheets 12 and 76, fig. 5a–d",
+      "attests": "Two images attributed to Medjed in different textual surroundings."
+    }
+  ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**",
-    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**",
-    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895), chapter 17. The masthead of plate X can obscure the restoration from another papyrus.",
+    "`[cariddi-2018]` — Ilaria Cariddi, [Reinventing the Afterlife](https://doi.org/10.2307/j.ctvdf0j5w.15) (2018), opening discussion of BD 17b and figs. 1–5.",
+    "`[tarasenko-2025]` — Mykola Tarasenko, [Visuality of the Invisible](https://www.mdpi.com/2076-0752/14/4/87), *Arts* 14.4 (2025), fig. 5 and discussion of the two Greenfield scenes."
   ],
   "open_threads": [
-    "**Get the Greenfield Papyrus.** That is where the Medjed vignette is, and it is a",
-    "Establish the \"smiter\" reading, and whether the name is attached to the figure in the",
-    "Determine whether Medjed appears in any recension other than the Greenfield."
+    "Compare versions where a name is written adjacent to the figure. Separate Per-Metchet, a place in Budge’s narrative, from this passage."
   ],
   "art_notes": [
-    "Historical plate: none available.",
-    "New art: **hold the slot.** The figure is famous precisely for its appearance, and reproducing it from memory rather than from the papyrus would be exactly backwards."
+    "Specify the sheet when illustrating the position of the feet."
   ]
 }

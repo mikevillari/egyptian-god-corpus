@@ -1,27 +1,58 @@
 {
   "slug": "yam",
   "display_name": "Yam",
-  "epithet": "unresearched",
-  "grade": "stub",
-  "status_date": "2026-07-29",
-  "generated": true,
+  "epithet": "the Sea who demands tribute",
+  "grade": "partial",
+  "status_date": "2026-12-25",
+  "generated": false,
+  "badge": "New Kingdom",
   "chips": [
-    "unresearched"
+    "foreign-god"
+  ],
+  "also_known_as": [
+    "the Sea",
+    "pꜣ ym (in the Berlin medical papyrus)"
+  ],
+  "domains": [
+    "sea",
+    "divine conflict"
   ],
   "related": [
-    "master index"
+    "astarte",
+    "set",
+    "baal",
+    "the Ennead"
   ],
+  "group": "the Foreign Gods",
   "sections": {
-    "What is claimed": "The census carries this name with the following description, taken verbatim\nfrom the aggregate list it was extracted from:\n\n> A Syrian god of the sea who appears in some Ancient Egyptian literature\n\nSource grading in that list: **Minor deities / Gods**.",
-    "Research status": "**Not yet researched.** Nothing above has been checked against a primary text.\nNo claim on this page should be cited. The description is recorded so the\nroster is complete and so the starting point is visible — not because it is\nestablished.\n\nPer `00-README.md` rule 4, an aggregate list is sufficient to show a name is in\ncirculation and never sufficient to show it is attested. This entry becomes a\nreal one when someone finds it in a primary source and fills in the format from\n`ENTRY-FORMAT.md`.\n\n---"
+    "Overview": "In an Egyptian tale of the New Kingdom, the gods have to reckon with a power who expects payment. Astarte figures in the negotiations. The recipient of the tribute is the **Sea** [collombert-coulon-2000].\n\nYam is the conventional name used here for the comparison with the sea god in the Ugaritic story of Baal. The Egyptian evidence has its own wording. In a spell for taking medicine, the words *pꜣ ym*, the sea, have a remarkable place in the sentence. The Sea can hear [Set](set.md) speak [collombert-coulon-2000].",
+    "What the texts say": "The tale is preserved in fragments now known as pBN 202 and pAmherst IX. The beginning names a king whom Philippe Collombert and Laurent Coulon identify as Amenhotep II. The date written into that opening need not be the date when the surviving copy was made. A Ramesside copy remains possible [tla-astarte] [collombert-coulon-2000].\n\nThe damaged title announces a fight on behalf of the Ennead. The early episodes concern tribute and messengers. A surviving passage on page 15 brings Set into a scene of conflict. The gaps matter most at the climax. The editors discuss the case for Set as the hero praised at the opening, but the text does not preserve a continuous account of his victory [collombert-coulon-2000].\n\n---"
   },
+  "attestations": [
+    {
+      "source": "[collombert-coulon-2000]",
+      "locus": "New Kingdom, pBN 202, 1.1–3, edition pp. 200–201, notes b and g",
+      "attests": "Royal date and fragmentary heading about fighting the Sea for the Ennead."
+    },
+    {
+      "source": "[collombert-coulon-2000]",
+      "locus": "pAmherst IX, tribute episodes and 15, v, discussion following the opening hymn",
+      "attests": "Astarte among the participants in the tribute story and Set in the later conflict."
+    },
+    {
+      "source": "[collombert-coulon-2000]",
+      "locus": "pBerlin 3038, XXI.3, §189, cited in the commentary on the tale",
+      "attests": "The Sea hears Set in a comparison outside the narrative."
+    }
+  ],
   "sources": [
-    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*, retrieved 2026-07-28. Aggregate list; census use only."
+    "`[collombert-coulon-2000]` — Philippe Collombert and Laurent Coulon, [Les dieux contre la mer](https://www.hisoma.mom.fr/sites/hisoma.mom.fr/files/annuaire-du-personnel/coulon-laurent/2000_Collombert_Coulon_BIFAO%20100_SD.pdf), *BIFAO* 100 (2000), 193–242. Edition of pBN 202 and discussion of pAmherst IX.",
+    "`[tla-astarte]` — Lutz Popko, [pBN 202 + pAmherst 9](https://thesaurus-linguae-aegyptiae.de/object/7SAABXFCZZDKLC4JV5NYV623YI), *Thesaurus Linguae Aegyptiae*, object record and dating discussion."
   ],
   "open_threads": [
-    "Search the Amduat and Book of Gates rosters [budge-1905] for this name.",
-    "Search the Book of the Dead spell list [budge-1901].",
-    "Establish the Egyptological transliteration and the earliest attested period.",
-    "Determine whether this is an independent deity or an epithet."
+    "Compare the writing of the Sea in each surviving fragment. Keep proposed restorations and the ending of the Ugaritic narrative separate from the Egyptian text."
+  ],
+  "art_notes": [
+    "No individual Egyptian portrait established from the narrative."
   ]
 }

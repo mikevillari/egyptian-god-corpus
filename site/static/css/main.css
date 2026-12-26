@@ -145,6 +145,7 @@ code {
 .grade--name-only { color: var(--carbon-soft);background: rgba(59,50,42,.08); }
 .grade--audit     { color: var(--ochre-red);  background: rgba(166,64,42,.11); }
 .grade--stub      { color: #877764;           background: rgba(135,119,100,.10); border-style: dashed; }
+.grade--duplicate { color: var(--ink-soft);    background: rgba(91,80,68,.08); border-style: dotted; }
 
 .badge, .chip {
   display: inline-block; font-family: var(--sans); font-size: .67rem; font-weight: 600;
@@ -152,6 +153,7 @@ code {
   white-space: nowrap;
 }
 /* stratum badges run deep-time dark → late light */
+.badge--early-dynastic   { background: #4A2E1A; color: #F1E3CC; }
 .badge--old-kingdom      { background: #2A2118; color: #EFE0C6; }
 .badge--middle-kingdom   { background: var(--egypt-blue); color: #E7EFFA; }
 .badge--new-kingdom      { background: var(--malachite); color: #E4F1EA; }
@@ -531,6 +533,7 @@ td.num { font-variant-numeric: tabular-nums; }
     repeating-linear-gradient(135deg, rgba(232,222,203,.04) 0 9px, transparent 9px 18px),
     linear-gradient(160deg, #221D19, #1A1614); }
   .asset--placeholder span { background: rgba(29,25,22,.8); }
+  .badge--early-dynastic { background: #D9C3A5; color: #1A1614; }
   .badge--old-kingdom { background: #E8DECB; color: #1A1614; }
   .badge--greco-roman { background: #2A241F; color: var(--ink); }
   .footer { background: #100E0C; }

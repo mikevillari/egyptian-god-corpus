@@ -1,80 +1,47 @@
-# Hauron (ḥwrwn) — a Canaanite god in Egypt
+# Hauron — the falcon sheltering a child king
 
-**Status:** ○ name-only (2026-07-29) · **Chips:** searched-not-found
-**Also known as:** Hauron, Horon, Hawran
-**Domains:** per the census, "a protector and healing god, originally a Canaanite god"
-**Cult centres:** associated with Giza in the New Kingdom
-**Iconography:** not recovered here
-**Related:** [anat](anat.md) · [resheph](resheph.md) · [baal](baal.md) · [horus](horus.md)
+**Status:** ◐ partial (2026-12-25) · **Badge:** New Kingdom · **Chips:** foreign-god
+**Also known as:** Horon
+**Domains:** royal protection
+**Iconography:** falcon sheltering the child Ramesses II in Cairo JE 64735
+**Related:** [horus](horus.md) · [anat](anat.md) · [resheph](resheph.md)
+**Group:** [the Foreign Gods](../pages/the-foreign-gods.md)
 
 ## Overview
 
-Hauron is a Canaanite god taken into Egypt, and he is **not in any source this reference
-has read** — including, notably, Budge's chapter on foreign gods.
+In a statue found at Tanis, Ramesses II appears as a child under the protection of an immense falcon. The god in this group is **Hauron**. The head of the bird was made separately in dark limestone. Its body is granodiorite [cincotti-2022].
 
-## What was searched, and what was found
+The findspot was a mudbrick chapel. That gives the statue a place in the Delta, while a separate body of evidence connects the Canaanite god with Giza [cincotti-2022] [quack-2015].
 
-The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*
-(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,
-Petrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.
+## Local variation
 
-Terms tried: **Hauron**, and the whole of Budge vol. II ch. XVIII "Foreign Gods" was read directly.
+In his discussion of New Kingdom worship, Joachim Friedrich Quack describes two ways people understood Hauron in Egypt. At Giza worshippers could recognise him in the Great Sphinx. He could also be identified with the falcon god [Horus](horus.md) [quack-2015].
 
-**Result: nothing.** This entry records that search rather than leaving the name looking
-merely unvisited.
+One stela from Giza makes the difficulty of identifying a god from a picture particularly clear. Quack reads a connection to Hauron’s cult in the dedicator’s title, while the image in question shows Horus. The office and the figure supply different kinds of evidence [quack-2015].
 
-**Recorded so the search is not repeated a third time.** Hauron is absent from the one
-chapter where he would be expected. See [the Foreign Gods](../pages/the-foreign-gods.md).
+## Attestation history
 
-## Why this matters
-
-A stub can mean two different things, and the difference is worth marking. It can mean
-*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not
-contain this*.
-
-This is the second kind. The name is real and stands on the census; the evidence for it is
-simply outside the material this reference has read. **What is needed is named below**, so
-the next attempt starts from a source rather than from a search that has already failed.
-
-> ### ⚠ What this search did NOT cover
->
-> The sweep generated **vowel-shifted variants of the modern spelling**. It could not
-> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's
-> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).
->
-> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while
-> attested in four sources under six spellings, and Banebdjedet was graded absent while
-> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that
-> could be identified by hand — **but it cannot be complete**, and this entry was not
-> individually checked against a Greek or compound form.
->
-> **Read this as "not found under the spellings searched," not as "not in the archive."**
-> See C365 and C366.
+By the seventh century BCE the association had entered a priestly work. In Quack’s reading of a mythological manual, Hauron is one of five forms of Horus. The reading depends on a correction to the published edition. It gives a precise setting for the identification, which need not apply to every Egyptian falcon [quack-2015].
 
 ---
 
 ## Primary attestations
 
-**None.** No attestation was found in any archived source.
+| Source | Locus | Attests |
+|---|---|---|
+| `[cincotti-2022]` | Cairo JE 64735, Ramesses II, Dynasty 19, found at Tanis, discussion at n. 63 | Falcon identified as Hauron protects the king shown as a child. |
+| `[quack-2015]` | Giza stela published by Hassan, pp. 259–260, discussed by Quack, p. 263 n. 41 | Dedicator’s title connected with Hauron and image of Horus. |
+| `[quack-2015]` | Seventh-century BCE mythological manual, Quack p. 264 n. 42, correcting Meeks pp. 21–23 | Hauron among five forms of Horus in Quack’s reading. |
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**
-- `[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**
-- `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
+- `[cincotti-2022]` — Silvana Cincotti, Simon Connor and Hourig Sourouzian, [Amun, Mut and… Ramesses II?](https://doi.org/10.29353/rime.2022.4451), *Rivista del Museo Egizio* 6 (2022), discussion at note 63.
+- `[quack-2015]` — Joachim Friedrich Quack, [Importing and Exporting Gods?](https://archiv.ub.uni-heidelberg.de/propylaeumdok/4349/1/Quack_Importing_and_exporting_gods_2015.pdf#page=9) (2015), 263–264, notes 41–42.
 
 ## Open threads
 
-- **Budge's Foreign Gods chapter does not contain him**, which was checked twice
-  (findings C82, and again this batch). That chapter covers Anat, Astarte, Qetesh,
-  Resheph, Baal, Aasith and the Sutekh gods — **and omits Hauron entirely.** The omission
-  is itself worth noting: Budge's list of Semitic imports is not complete.
-- **Get the Giza material.** Hauron's best-known Egyptian association is with the Great
-  Sphinx, identified with him in the New Kingdom as Hauron-Haremakhet. None of that is
-  archived.
-- Establish the date of entry into Egypt and whether he was, like [Anat](anat.md), given
-  an Egyptian parent after his cult took hold.
+- Locate a dated Egyptian source for the healing role sometimes assigned to Hauron. Verify the manual reading against the signs.
+
 ## Art notes
 
-- Historical plate: none available.
-- New art: **hold the slot.** Nothing about his Egyptian appearance is recoverable from the archive.
+- Use the statue’s scale and posture. Keep its findspot distinct from any proposed original location.

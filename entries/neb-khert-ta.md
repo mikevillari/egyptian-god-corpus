@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Seventh Division of the Tuat](../pages/the-seventh-division.md) — one of the **Twelve Goddesses of the Hours**, each shown facing right with a star on her head [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the member and describe only the company.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the member and describe only the company.
 
 ---
 

@@ -26,11 +26,11 @@ the gods are to thee, O Ra, with light."
 Three names sit within four lines — **Aqen**, **Aneq**, **Nag** — and the OCR of this scan is
 poor. *Aqen* and *Aneq* are anagrams of each other; *Nag* is the serpent-fiend elsewhere in
 the Book of Gates. **Whether the rope binds Aqen or is fed through him to bind something
-else, the passage does not settle**, and the corpus does not decide it.
+else, the passage does not settle**, and this reference does not decide it.
 
 What is legible and worth having: **the rope, the mouth, and a place where hours are born.**
 The hauling-rope of the sun-boat is one of the recurring objects of the underworld books, and
-this is the only passage the corpus has met in which it goes into somebody.
+this is the only passage this reference has met in which it goes into somebody.
 
 The gods who hold it are then fed: "Their provisions of loaves of bread are to them, their
 beer is **tchesert**, and their libations are of **cool water**, and offerings are made to

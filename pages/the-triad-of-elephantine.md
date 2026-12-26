@@ -41,7 +41,7 @@ composed of an Egyptian god, an Egyptian goddess and **a Nubian one** reads like
 theological form of a working arrangement with the people on the other side.
 
 **Nothing in the archived sources says that.** Budge notes Anqet's origin in passing
-and does not pursue it. But the corpus has now seen the same north/south accommodation
+and does not pursue it. But this reference has now seen the same north/south accommodation
 staged three other ways — the [Two Ladies](../entries/nekhbet.md) titulary, the
 [Souls of Pe and Nekhen](the-souls-of-pe-and-nekhen.md), and the white and red crowns
 of the [eleventh division](the-companies-of-the-eleventh-division.md) — and this looks
@@ -99,13 +99,13 @@ it is flagged on [Khnum's](../entries/khnum.md) open threads.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. III "The Triad of Elephantine", and the coloured plates 11–13 (Khnemu at the potter's table; the goddess Sati; the goddess Anqet). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]`, `[brugsch-religion]` — cited by Budge at second hand for Khnum's titles and the four-headed reading. Public domain; not archived here.
+- `[lanzone-1881]`, `[brugsch-religion]` — cited by Budge at second hand for Khnum's titles and the four-headed reading. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads
 
 - **The two goddesses need their own sources.** Budge describes them only as adjuncts to Khnum, and the coloured plates of both exist without any accompanying description of what is on them. Getting the iconography is the cheapest available improvement to two entries at once.
-- **Pursue Anqet's Nubian origin.** If she is genuinely an imported frontier goddess, this triad is a political arrangement as much as a theological one — the fourth instance of that pattern the corpus has found, and the only one at the southern border rather than between Upper and Lower Egypt.
+- **Pursue Anqet's Nubian origin.** If she is genuinely an imported frontier goddess, this triad is a political arrangement as much as a theological one — the fourth instance of that pattern this reference has found, and the only one at the southern border rather than between Upper and Lower Egypt.
 - Get the Elephantine and Philae excavation record. The temple of Satet has been dug extensively and none of it is cited here.
 - Establish the Sept / Sothis identification independently.
 - Identify **Menhet, lady of Latopolis**, who exists here only inside an identification.

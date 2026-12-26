@@ -41,7 +41,7 @@ vague pointer; it is a citation to a numbered line in a published text. Maspero'
 and **Sethe's edition and any modern translation (Faulkner, Allen) would give the sentence
 she stands in.** One line of one spell would take this entry from a name to a context.
 
-The corpus records the pointer rather than guessing what it points at.
+This reference records the pointer rather than guessing what it points at.
 
 ---
 

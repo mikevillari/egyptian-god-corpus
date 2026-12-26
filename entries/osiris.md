@@ -40,11 +40,11 @@ constantly and describe it almost never — the murder is assumed known.
 sets and the dead go. Osiris absorbs him: by the Middle Kingdom the name has
 become one of Osiris's standard epithets, and the older god effectively
 disappears into it [wilkinson-2003]. This kind of absorption is normal here
-and is one reason the divine name-count runs so high (see
-`05-TRANSLITERATION.md`, the epithet trap).
+and is one reason the divine name-count runs so high — see
+[the epithet trap](../pages/the-epithet-trap.md).
 
 **Middle Kingdom (c. 2100–1750 BCE).** The Coffin Texts extend the Osirian
-afterlife beyond the king [faulkner-1973 — cite only, in copyright]. Abydos
+afterlife beyond the king [faulkner-1973]. Abydos
 becomes a mass pilgrimage site; those who could not attend sent stelae to stand
 in for them.
 
@@ -160,7 +160,7 @@ modern practice, on its own terms.
 - `[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain (German).
 - `[budge-1901]` — Budge, trans., *Egyptian Literature* (1901). Public domain. **Budge caveat applies** (`04-BIBLIOGRAPHY.md`): used here for the text of the confession, not for interpretation.
 - `[plutarch-iside]` — Plutarch, *De Iside et Osiride*, trans. King (1908). Public domain.
-- `[herodotus-ii]` — Herodotus, *Histories* II, trans. Rawlinson (1858). Public domain.
+- `[herodotus-ii]` — Herodotus, *An Account of Egypt* (*Histories* II), trans. G. C. Macaulay. Public domain, archived.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses of Ancient Egypt*. In copyright; cited, not reproduced.
 - `[faulkner-1973]` — Faulkner, *The Ancient Egyptian Coffin Texts*. In copyright; cited only.
 

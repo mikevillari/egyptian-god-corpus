@@ -1,96 +1,92 @@
-# Imsety (jmstj) — the human-headed one, south
+# Imsety (jmstj) — the human-faced guardian of the liver
 
-**Status:** ● full (2026-07-29) · **Badge:** Old Kingdom
-**Also known as:** Mestha, Amset, Amseth (Budge-era forms); Imset, Amset
-**Domains:** protection of the stomach and large intestines; the south; one of the Four Sons of Horus
-**Cult centres:** none of his own — a funerary god, present wherever a burial was equipped
-**Iconography:** a mummiform figure with a **human head**; the canopic jar lid bearing that head
+**Status:** ● full (2026-12-25) · **Badge:** Old Kingdom
+**Also known as:** Imseti · Imset · Amset · Mestha · Amseth
+**Domains:** funerary protection, guardianship of the liver in the usual canopic arrangement
+**Iconography:** a human face on a mummiform figure or on a jar in a set with four different heads
+**Family:** one of the four sons of Horus and Isis in Book of the Dead 112
 **Related:** [horus](horus.md) · [hapy](hapy.md) · [duamutef](duamutef.md) · [qebehsenuef](qebehsenuef.md) · [isis](isis.md) · [osiris](osiris.md)
 **Group:** [the Four Sons of Horus](../pages/the-four-sons-of-horus.md)
 
 ## Overview
 
-Imsety is the one with the human face.
+Of the four faces on Taremetenbastet's canopic jars, one is human. On
+the vessel below it the inscription names the woman herself, her mother
+Ptahirdis, [Isis](isis.md) and **Imsety**. The Louvre catalogues him as
+*Amset* [louvre-taremetenbastet].
 
-Of the four gods who guard the viscera of the dead, three are given animal heads
-— ape, jackal, hawk — and Imsety alone keeps a man's. He takes the **south**, and
-he protects the **stomach and large intestines** [budge-1904].
-
-He is also the first-named of the four in nearly every list, which in Egyptian
-practice usually means something.
+In a set like this one, made in the Late Period, Imsety is the guardian
+of the **liver** [met-ankhshepenwepet]. The face is a useful way of
+finding him only if you know what the other three lids looked like.
 
 ## Attestation history
 
-**Old Kingdom.** Budge's roster of gods named in the Pyramid Texts gives **Amset
-at Teta 60 and 197** [budge-1904] — an Old Kingdom attestation, and among the
-earliest for any funerary deity.
+**Old Kingdom.** In Utterance 215 of the Pyramid Texts the king's two
+legs are Imsety and [Qebehsenuef](qebehsenuef.md). The next movement the
+king must make with them is a descent. His arms, needed for the ascent,
+are the other two sons of Horus (Utterance 215, §149a–b) [mercer-1952].
 
-The four are called "**the children of Horus**" in the Pyramid Texts, where they
-"played a prominent part in connexion with the deceased": at one point summoned
-to bring him the boat of the Eye of Tem on the Lake of Kha, at another "exhorted
-to protect his life by their magical power and amulets," and finally, at **Pepi I
-l. 672**, the deceased "is said to become one of these four gods" [budge-1904].
+The order of the brothers' names changes. In a spell against hunger and
+thirst Imsety comes last, after Hapy, Duamutef and Qebehsenuef. Each
+has a place in the recitation that will keep hunger out of the king's
+body and thirst from his lips (Utterance 338, §552b–d). When the four
+take their places to his right in Utterance 359, §601c–d, Imsety heads
+the list [mercer-1952].
 
-**Book of the Dead.** Imsety is among the four gods who stand on a lotus before
-the enthroned Osiris in the judgment scene [budge-1904]. In **chapter cli. A** he
-speaks to the deceased, telling him that he has "stablished his house firmly"
-[budge-1904].
-
-**With Isis.** Isis is his protecting counterpart, and the formula is
-first-person: "**I conquer the foe, I make protection for Amseth who is in me**"
-[budge-1904]. The phrasing is worth noting — *who is in me*. The goddess is the
-jar.
-
-**The Souls of Pe.** Budge records that "the Souls of the city of Pe were Horus,
-Mestha, and Hapi" (Book of the Dead ch. cxii) [budge-1904] — so Imsety is also
-one of the deified predynastic rulers of the Delta capital. See
-[the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md).
+**New Kingdom.** In chapter 112 of the Book of the Dead, Horus asks Ra
+to divide four brothers between two towns. The spell names Isis as the
+mother of all four. It closes with [Hapy](hapy.md) and Imsety beside
+Horus as the powers of Pe. Hepres had the spell copied in his funerary
+papyrus around 1400 BCE [ucl-hepres]. The two gods who form a pair here
+had been assigned to different limbs in the king's ascent and descent.
 
 ## What the texts say
 
-**The four are one system, and it is unusually tidy.** Each son takes a cardinal
-point, a set of organs, a head, and a protecting goddess:
+**A house made secure.** The figure of Imsety in chapter 151 has a few
+lines to speak. He addresses Osiris as a son, announces that he has come
+to protect him and says that he has secured his house. The authority
+for what he has done goes back through [Ptah](ptah.md) to [Ra](ra.md)
+[ucl-bd151].
 
-| Son | Direction | Organs | Head | Goddess |
-|---|---|---|---|---|
-| Imsety (Mestha) | south | stomach, large intestines | man | Isis |
-| Hapy | north | small viscera | ape | Nephthys |
-| Duamutef (Tuamutef) | east | heart and lungs | jackal | Neith |
-| Qebehsenuef | west | liver, gall bladder | hawk | Serqet |
-
-Budge gives the directions and organs in vol. I and the heads from the judgment
-scene of the Papyrus of Ani in vol. II [budge-1904].
-
-**Why a human head.** The sources here do not explain it, and this entry will not
-invent a reason. What can be said is that the asymmetry is deliberate and stable
-across centuries: whoever fixed this scheme wanted one of the four to look like a
-person, and put him first.
-
-**The body was distributed.** Budge records that "the two arms of the deceased
-were identified with Hapi and Tuamutef, and his two legs with Amset and
-Qebhsennuf; and when he went into the Sekhet-Aaru they were his guides and went in
-with him, two on each side" [budge-1904].
-
-So the four are not merely custodians of organs in jars. They are limbs. The dead
-person walks into the field of reeds on gods.
+The house also figures in Qebehsenuef's speech. The two promises come
+at different moments. Qebehsenuef has just gathered the bones and set
+the heart back in its place when he turns to the house. Imsety goes
+straight to the house itself. The words about Ptah and Ra belong to
+his part of the scene in UCL's comparison of New Kingdom manuscripts
+[ucl-bd151].
 
 ## Iconography
 
-A **mummiform figure with a human head**, most familiar as a canopic jar lid
-[budge-1904]. In the judgment scene he stands with his three brothers on a lotus
-before Osiris, the lotus sometimes rooted in a stream running from beneath the
-god's throne.
+In the New Kingdom judgment vignette of Ani, Horus leads Ani to a
+shrine. Four small figures stand on a lotus before the enthroned Osiris.
+Budge identifies the first figure as Mestha, with a human face. The
+other three heads are those of a baboon, a jackal and a falcon
+[budge-1895].
 
-Budge notes that the four children of Horus are the "gods with long flowing hair…
-each of whom wore a lock or tress" [budge-1904].
+A human face has a different value as evidence on an early jar. In the
+Middle Kingdom it was a common form of lid. UCL places the convention
+of using four different heads on a set of jars in Dynasty 19 and later
+[ucl-canopic]. Before then the name on the jar can tell us something
+the shape alone cannot.
 
 ## Cult and practice
 
-No temple. Imsety's practice is the **canopic jar** — one of a set of four, placed
-in the burial chamber, holding an organ removed during embalming.
+**Deir el-Bahri, Dynasty 25.** In the tomb of Ankhshepenwepet, excavators
+found the four gods beside the coffin. Imsety's features are picked out
+in black paint, with a collar drawn between the ends of his wig. The
+object looks like a vessel with a lid, down to the line around the
+neck. It is a single piece of solid limestone [met-ankhshepenwepet].
 
-That makes him among the most materially attested gods in Egypt. Canopic sets
-survive in very large numbers, and every complete one contains him.
+The Met dates this burial equipment to about 721–664 BCE, when embalmers
+often returned the wrapped organs to the body. Imsety's image could
+therefore still be part of a burial even when his jar could hold nothing
+[met-ankhshepenwepet].
+
+Attributions in older handbooks differ. Budge associated Imsety with
+the south and assigned him the stomach and large intestines [budge-1904].
+The modern museum account associates him with the liver. Neither the
+shape of the limestone model nor the names on Taremetenbastet's jar
+identify actual contents [met-ankhshepenwepet] [louvre-taremetenbastet].
 
 ---
 
@@ -98,29 +94,32 @@ survive in very large numbers, and every complete one contains him.
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[budge-1904]` | *Gods of the Egyptians* I, Pyramid Texts god-list, Teta 60 and 197 | Amset among the gods of the Pyramid Texts |
-| `[budge-1904]` | *Gods of the Egyptians* I, on the followers of Horus, citing Pepi I l. 672 | the deceased becoming one of the four children of Horus |
-| `[budge-1904]` | *Gods of the Egyptians* I, on the Four Children | Amset as god of the southern cardinal point; protects the stomach and large intestines |
-| `[budge-1904]` | *Gods of the Egyptians* I, on Neith and the four protecting goddesses | Isis: "I conquer the foe, I make protection for Amseth who is in me" |
-| `[budge-1904]` | *Gods of the Egyptians* I, Book of the Dead ch. cxii | the Souls of Pe: Horus, Mestha and Hapi |
-| `[budge-1904]` | *Gods of the Egyptians* II, judgment scene, Papyrus of Ani | Mestha with the head of a man, standing on a lotus before Osiris |
-| `[budge-1904]` | *Gods of the Egyptians* II, Book of the Dead ch. cli. A | Mestha tells the deceased he has "stablished his house firmly" |
+| `[mercer-1952]` | Pyramid Texts 215, §149a–b | Imsety and Qebehsenuef as the king's legs for descent |
+| `[mercer-1952]` | Pyramid Texts 338, §552b–d | Imsety last in the quartet that expels hunger and thirst |
+| `[mercer-1952]` | Pyramid Texts 359, §601c–d | Imsety first among the four on the king's right |
+| `[ucl-hepres]` | Book of the Dead 112, UC 71000, closing speech and list | Isis as mother of the four and Imsety among the powers of Pe |
+| `[budge-1895]` | Papyrus of Ani, plate IV, p. 259 | Mestha as the human-headed figure on the lotus before Osiris |
+| `[ucl-bd151]` | Book of the Dead 151, New Kingdom manuscripts, speech of Imseti | protection of Osiris and the enduring house under the decrees of Ptah and Ra |
+| `[louvre-taremetenbastet]` | Louvre E 18868, Late Period (664–332 BCE), canopic formula and lid | Imsety with Isis and a human head |
+| `[met-ankhshepenwepet]` | Deir el-Bahri, tomb MMA 56, Met 25.3.205c, Dynasty 25 | painted, solid limestone model with Imsety's face and collar |
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The Pyramid Text line numbers, Book of the Dead chapters and the organ assignments are transcription and reporting, which is where Budge is most reliable.
-- `[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify the Teta and Pepi I loci.
-- `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
+- `[mercer-1952]` — S. A. B. Mercer, *The Pyramid Texts* (1952), cited by utterance and paragraph. The line numbers in older editions follow a different system.
+- `[budge-1895]` — E. A. Wallis Budge, *The Papyrus of Ani* (1895), plate IV, p. 259, and chapter XVII, lines 89–92. Used for the scene and the roster.
+- `[budge-1904]` — E. A. Wallis Budge, *The Gods of the Egyptians* (1904), I, pp. 456, 491–492. His compass points are given for comparison. His organ assignments differ from the Met’s.
+- `[ucl-hepres]` — UCL, *Digital Egypt for Universities* (2002), [Hepres, UC 71000](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs1.html), [chapter 112](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs112.html) and [chapter 113](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd113.html).
+- `[ucl-bd151]` — UCL, [Book of the Dead, chapter 151](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hpres151.html) (2002), speeches of the four children after Barbara Lüscher’s comparison of New Kingdom manuscripts.
+- `[louvre-taremetenbastet]` — Musée du Louvre, [canopic jar of Taremetenbastet, E 18868](https://collections.louvre.fr/en/ark:/53355/cl010003976), inscription, head and stylistic date.
+- `[met-ankhshepenwepet]` — Metropolitan Museum of Art, [25.3.205c, Dummy Canopic Jar with the Head of Imseti](https://www.metmuseum.org/art/collection/search/576909), including the catalogue’s associations for all four sons.
+- `[ucl-canopic]` — UCL, *Digital Egypt for Universities*, [Canopic jars](https://www.ucl.ac.uk/museums-static/digitalegypt/burialcustoms/canopic.html), forms of lids by period.
 
 ## Open threads
 
-- Verify Teta 60, Teta 197 and Pepi I 672 against Sethe.
-- **Establish when the four heads become fixed.** Early canopic sets are all human-headed; the ape, jackal and hawk are a later development, and Budge — writing from the Ani papyrus — gives only the developed scheme. Getting the date would explain why Imsety is the odd one out: he may simply be the original form the other three moved away from. **This is the most promising thread on any of the four.**
-- Confirm the reading of the name; *jmstj* is given here without an etymology because the sources archived do not supply one.
-- Get a museum reference for a dated canopic set with all four lids.
-- Find the Book of the Dead ch. cli. A passage in a modern translation.
+- Collate the spellings at Teti 60 and 197 in Budge's older line numbering against the individual inscriptions.
+- Compare Middle Kingdom inscribed jars with human lids to establish the names actually recorded on each set.
 
 ## Art notes
 
-- Historical plate: a canopic jar with a human-headed lid; the four sons on the lotus from the Ani judgment scene.
-- New art: the human-headed jar lid, **frontal and at eye level**, so the viewer is looked back at. Three of his brothers are animals; the whole point of him is that this one has a face.
+- Historical examples include the human lid on Louvre E 18868 and the model Met 25.3.205c.
+- For a portrait of Imsety, use the frontal face and painted collar of the model. Keep its painted line distinct from a removable stopper.

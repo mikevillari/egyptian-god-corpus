@@ -13,7 +13,7 @@
 Nehebkau is a serpent who brings food, sits on the bench that judges the dead, and —
 in the fourth hour of the underworld — has three heads arranged wrong.
 
-He is also the corpus's clearest case of a deity whose **gender Budge cannot keep
+He is also this reference's clearest case of a deity whose **gender Budge cannot keep
 straight**: masculine in the Pyramid Text quotation and in the Tuat, feminine
 throughout the Henen-su section. See below; it is not silently resolved here.
 
@@ -84,7 +84,7 @@ is offered.
 **Budge cannot decide his gender.** *Nehebu-kau* is the seeing subject in a masculine
 construction at Unas; the serpent of the fourth hour is "which"; and the Henen-su
 passage is consistently "she," "her," "the goddess." Modern Egyptology treats
-Nehebkau as male. The corpus records the inconsistency rather than picking a side —
+Nehebkau as male. This reference records the inconsistency rather than picking a side —
 this is the second such case after Anhefta, and both are in Budge.
 
 ## Iconography

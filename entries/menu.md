@@ -18,7 +18,7 @@ following each to its Wikipedia article. Where a name is ambiguous, that
 resolution silently lands on the wrong page — and the pipeline recorded the
 result as though it described a god.
 
-The corpus already tracks these as a **`mislinked`** tier, so the failure was
+This reference already tracks these as a **`mislinked`** tier, so the failure was
 known in aggregate. What was not known is that some of them are not merely
 mislinked but **not Egyptian at all**. This entry records the specific case.
 

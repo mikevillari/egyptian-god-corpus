@@ -114,13 +114,13 @@ leaves her at hour twelve. See [nut](../entries/nut.md).
 
 **Second: these gods are manufactured, and Ra says so.** Not begotten, not
 emanated — *made*, "of my bodies," "of my soul," "by means of my enchantments."
-This is the clearest statement yet for the **fabrication** category (C230): the
+This is the clearest statement yet for the **fabrication** category: the
 Egyptians had a vocabulary for gods as **products**, and it sits in the mouth of
 the creator without embarrassment.
 
 ## The C267 test — consistent, but not decisive
 
-The prediction (C267) is that body/*ba*/shadow language runs **integrated** in
+The prediction is that body/*ba*/shadow language runs **integrated** in
 blessed contexts and **separated** in punitive ones.
 
 The First Division was searched for the full punitive vocabulary. It returns
@@ -138,7 +138,7 @@ was a real confirmation because absence of punishment and assertion of intactnes
 appeared *together*; the First offers only the absence. **A case that cannot
 refute a claim is not evidence for it.** Logged as consistent, not as support.
 
-## Reversed heads again (C277)
+## Reversed heads again
 
 The god beside the beetle in the lower boat kneels toward the prow "**having his
 head turned behind him**" [budge-1905].

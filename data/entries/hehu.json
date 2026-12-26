@@ -6,7 +6,6 @@
   "grade": "partial",
   "status_date": "2026-07-29",
   "generated": false,
-  "badge": "Ogdoad",
   "chips": [
     "attested-in-pair"
   ],
@@ -67,7 +66,7 @@
   ],
   "sources": [
     "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
-    "`[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.",
+    "`[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.",
     "`[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.",
     "`[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here."
   ],

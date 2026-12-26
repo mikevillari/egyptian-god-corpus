@@ -1,232 +1,158 @@
-# The Metternich Stele — Isis and the Seven Scorpions, and the night the sun stopped
+# The Metternich Stele — Isis, the Seven Scorpions and the day the sun stood still
 
-**Status:** ● full (2026-07-30) · **Badge:** Late Period · **Source:** a single dated object
+**Status:** ● full (2026-12-25) · **Badge:** Late Period · **Source:** Metropolitan Museum of Art 50.85
 **Related:** [isis](../entries/isis.md) · [horus](../entries/horus.md) · [nephthys](../entries/nephthys.md) · [serqet](../entries/serqet.md) · [thoth](../entries/thoth.md) · [set](../entries/set.md) · [ra](../entries/ra.md) · [neb-un](../entries/neb-un.md) · [heka](../entries/heka.md) · [apesh](../entries/apesh.md) · [bennu](../entries/bennu.md)
 
-## The object
+## Two children in danger
 
-Almost everything in this reference is a name in a list. This is a thing you could put your
-hand on.
+On the back of the Metternich Stele, [Isis](../entries/isis.md) saves the
+son of a woman who has just shut her out of the house. Around the base
+of the same stone, Isis finds her own son desperately ill. This time she
+has to call for help [dils-2024].
 
-> It is cut in hieroglyphs upon a large stone stele which was made for **Ankh-Psemthek, a
-> prophet of Nebun**, in the reign of **Nectanebus I**, who reigned from **373 B.C. to 360
-> B.C.** The stele was **dug up in 1828 at Alexandria**, and was given to **Prince Metternich**
-> by Muhammad Ali Pasha; it is now commonly known as the "**Metternich Stele**."
-> [budge-1914]
+The two stories belong to separate spells. Each extends the promise of
+the child's recovery to a person suffering from a bite or sting.
 
-A named owner. A thirteen-year window. A findspot and a date of discovery. **That is firmer
-provenance than anything else this corpus handles**, and it is worth stating plainly because
-the contrast is the point: the gods on this page are attested on an object, not in a list of
-names.
+## The stone and the people named on it
 
-The man who paid for it, and the god he served, have their own problem — see
-[neb-un](../entries/neb-un.md), who survives **only** in the phrase "a prophet of Nebun" and
-is otherwise unknown.
+The Met dates the stone to **360–343 BCE**. At its top the kneeling
+king **Nectanebo II** raises his arms to the sun. In the middle the
+child Horus faces us, one leg forward, a crocodile under each foot.
+He holds snakes and scorpions, a lion by its tail and an antelope by
+its horns. Above him is the head of [Bes](../entries/bes.md)
+[met-metternich].
 
-## What kind of text this is
+A short note on the back, lines 87–88, names two generations of
+priests of [Nebwen](../entries/neb-un.md). Nesatum, called Esatum in
+the Met catalogue, says he renewed a text he had found set aside from
+the temple of Osiris-Mnevis. Ankh-Psammetichus is his father. The note
+preserves a story about the transmission of a text. Where the monument
+itself originally stood is less certain [dils-2024] [met-metternich].
 
-A *cippus* — a plaque covered edge to edge in spells against **snakebite and scorpion sting**.
-These were practical objects. Water was poured over the inscribed surface and collected, and
-the water, having run across the spells, was drunk or applied.
+The stone was reportedly found in Alexandria early in the nineteenth
+century. **1828** is the date of the gift from Muhammad Ali to Prince
+Metternich, whose name it now bears [dils-2024].
 
-**So this is not literature that happens to be about healing. It is medical equipment**, and
-the legend on it is there because reciting the story is how the cure works: what saved the
-infant Horus will save the person in front of you.
+## What a visitor could do
 
----
+The Met describes a *cippus*, a stone monument bearing protective words
+and pictures. A visitor could recite the words. Water poured over the
+carving and collected below was also drunk in the belief that it had
+taken on the healing power of the inscriptions [met-metternich].
 
-## Part one: the flight, and the Seven Scorpions
+The numbering below follows the edition by Peter Dils. The first story
+occupies lines 48–71 on the back. The second occupies lines 168–251 on
+the base [dils-2024].
 
-Isis is pregnant, hiding from **Set**, who has killed her husband. Thoth tells her to go:
+## Spell 6 · The seven scorpions
 
-> **Hide thyself with thy child**, and these things shall happen unto him. His body shall grow
-> and flourish… He shall sit upon his father's throne, **he shall avenge him**. [budge-1914]
+[Thoth](../entries/thoth.md) advises Isis to hide with her little son.
+The day will come when he is strong enough to take his father's throne.
+She sets out at dusk. Seven scorpions escort her [dils-2024].
 
-She leaves at evening with an escort, and the escort is the strangest bodyguard in Egyptian
-literature.
+Budge and Dils give different readings of the names and of one detail
+of the formation. The difference concerns the two scorpions nearest Isis
+[budge-1914] [dils-2024].
 
-> There accompanied me **Seven Scorpions**, that were to travel with me, and **sting with
-> their stings on my behalf**. [budge-1914]
+| Duty | Names in Budge | Dils's reading of the passage |
+|---|---|---|
+| Follow Isis | Tefen and Befen | Tefen(et) and Befen(et) follow her. |
+| Stay close | Mestet and Mestetef | The pair may be under a carrying bed or litter. Budge puts one on each side. |
+| Clear the road | Petet, Thetet and Maatet | Petet, Tschetet and Matet guard the way. |
 
-**All seven are named**, and they travel in formation:
+Isis orders the escort to keep their eyes on the path. No one searching
+for her must be led to her hiding place [dils-2024].
 
-| Position | Scorpions |
-|---|---|
-| **Behind her** | **Tefen** · **Befen** |
-| **One on each side** | **Mestet** · **Mestetef** |
-| **Ahead, leading** | **Petet** · **Thetet** · **Maatet** |
+### A closed door
 
-Their orders are to speak to nobody, ignore anyone who addresses them, and **keep their gaze
-towards the ground so that they might show me the way.**
+A wealthy woman sees Isis coming and shuts the door. A young woman
+with a poor house lets her in. Budge calls the women Usert and Taha.
+Dils translates descriptions where these apparent personal names occur
+in the older English version [budge-1914] [dils-2024].
 
-## The two women
+The scorpions decide among themselves how to answer the insult. They
+pool their venom on one sting. Tefenet slips under the doors of the
+wealthy woman's house and stings her son. Fire breaks out. There is
+no water to put it out, and rain falls out of season. The mother walks
+through the town crying aloud. Nobody comes [dils-2024].
 
-They reach **Teb**, and the legend turns into something much sharper than a myth about gods.
+### The child is innocent
 
-> A certain **woman of quality** spied me as I was journeying along the road, and **she shut her
-> door in my face**, for she was afraid because of the Seven Scorpions. … As for me, **a peasant
-> woman called Taha opened her door**, and I went into the house of this humble woman.
-> [budge-1914]
+Isis hears her. The point on which the goddess intervenes is the
+innocence of the boy. In Budge's translation she calls to his mother,
+“Come to me! Come to me! There is life in my mouth” [budge-1914].
 
-The rich woman is **Usert**. The poor woman is **Taha**. Isis is taken in by the one with
-nothing.
+She lays hands on the boy. The speech that follows answers the pooling
+of the venom one name at a time. Isis orders the poison of Tefenet out
+onto the ground. Then she addresses the poison of Befenet and of each
+of the others. The spell finally asks that the child live and the
+venom die. It extends the same recovery to Horus and to anyone who has
+suffered a bite or sting [dils-2024].
 
-Then the scorpions take their own counsel — *they* decide, not Isis — and pool their venom:
+The wealthy woman brings her possessions in recompense. The account
+brings us back to the house whose door opened for Isis [dils-2024].
 
-> They took counsel concerning her, and **they shot out their poison on the tail of Tefen**.
-> [budge-1914]
+The formula that pairs the life of Ra with the death of the venom has
+a parallel in chapter 161 of the Book of the Dead. There the adversary
+is a [tortoise](../entries/apesh.md) [budge-1914] [budge-1901v3].
 
-**Seven doses loaded into one sting.** Tefen crawls under Usert's door and stings her son. A
-fire breaks out in the house, and there is no water to put it out —
+## Spell 14 · The child in the marsh
 
-> but **the sky sent down rain, though it was not the time of rain**. [budge-1914]
+Isis has hidden Horus in the Delta marshes for fear of
+[Set](../entries/set.md). When she returns she finds the ground wet
+with the child's tears and saliva. His body has gone slack. Her cries
+bring the neighbours from their houses, and a woman known for her
+knowledge urges her to search for a cause [dils-2024].
 
-Usert runs through the town screaming for help and **nobody comes out.** She had shut her door;
-now every door is shut to her.
+The woman suggests a scorpion sting or a snakebite. Budge's “reptile
+Aunab” reflects his reading of this passage. In Dils's translation
+the woman is considering possibilities, and the snake has no certain
+proper name [budge-1914] [dils-2024].
 
-## And then Isis heals him anyway
+Isis presses her nose to the child's mouth and recognises the presence
+of venom. She gathers him up. Budge compares her frantic motion to that
+of a fish on hot coals [budge-1914]. Over and over she cries out that
+Horus has been hurt. Each time she gives another reason why he must
+live [dils-2024].
 
-This is the moral turn, and the text does not labour it:
+### Who tells Isis to call to the sky?
 
-> **And I was sad for the child's sake, and I wished the innocent one to live again.**
-> [budge-1914]
+[Nephthys](../entries/nephthys.md) comes weeping. In the reading given
+by Dils, the next voice is [Serqet](../entries/serqet.md). She asks
+what has happened and tells Isis to appeal to the sky so that Ra's boat
+will have to stop while the child lies ill (lines 202–206) [dils-2024].
 
-She calls out to the mother — "**Come to me! Come to me! There is life in my mouth**" — and
-recites the spell that names each poison in turn and orders it to the ground:
+Isis calls. **The sun stands still.** Thoth comes down from the boat
+and asks Isis much the same question that Serqet has just asked her.
+The sun is still in yesterday's place. Its journey must wait for the
+recovery of Horus [dils-2024] [met-metternich].
 
-> O poison of **Tefent**, come forth, fall on the ground; go no further. O poison of **Befent**,
-> come forth… **I am Isis, the goddess, the mistress of words of power. I am a weaver of spells,
-> I know how to utter words so that they take effect.** … O poison of **Mestet**, go no further.
-> O poison of **Mestetef**, rise not up in his body. O poison of **Petet** and **Thetet**, enter
-> not his body. O poison of **Maatet**, fall on the ground. [budge-1914]
+### The protection of Horus
 
-The child lives. The fire goes out. And Usert — who is not punished further, and not forgiven
-in words — **loads gifts onto the peasant woman's house** for a goddess she had not recognised.
+Thoth recites one protection after another. Among the forms he names
+are a dwarf, a ram, a falcon, a beetle and the [Bennu](../entries/bennu.md)
+bird. The recitation repeatedly extends the protection of Horus to
+the person who has suffered a bite or sting [dils-2024].
 
-> The child shall live! The poison shall die! **For Ra liveth and the poison dieth.**
-
-### That last line is a formula, and the corpus has met it before
-
-**"For Ra liveth and the poison dieth."**
-
-Set it beside the password said at all four doors of heaven in Book of the Dead chapter CLXI:
-**"Ra liveth, the Tortoise dieth"** (see [apesh](../entries/apesh.md)).
-
-**Same shape, same first clause, different enemy.** *The god survives; the thing opposing him
-does not* — a fill-in-the-blank formula with the hostile term swapped for whatever is being
-faced. **This is the second member of a family**, and the corpus should now be collecting them
-rather than treating each as a one-off.
-
----
-
-## Part two: the death of Horus, and the sun stops
-
-Isis hides the child in the papyrus swamp and goes out for food. She comes back:
-
-> I found him, **Horus, the beautiful one of gold, the boy, the child, lifeless!** He had
-> bedewed the ground with the water of his eye and with the foam of his lips. **His body was
-> motionless, his heart did not beat, and his muscles were relaxed.** [budge-1914]
-
-A neighbour identifies the cause — "**a scorpion hath stung him, the reptile Aunab hath wounded
-him**" — and Isis, examining the wound and finding poison, takes him up:
-
-> **She leaped about with him like a fish that is put upon hot coals.** [budge-1914]
-
-That is one of the most physical images in Egyptian writing, and it is describing a mother.
-
-**Nephthys** arrives, and with her the scorpion-goddess **Serqet** — who is, precisely, the
-goddess of the sting. And Nephthys gives the advice that turns the story:
-
-> It is **wholly impossible for the Boat of Ra to travel across the sky whilst Horus is lying
-> dead**. [budge-1914]
-
-So Isis cries out to the **Boat of Millions of Years**.
-
-> And the Sun-god **stopped the Boat**. [budge-1914]
-
-**The sun stops in the sky because one child is dead.** Not a king, not a god of the first
-rank — an infant hidden in a marsh. Thoth comes down out of the halted boat:
-
-> What is it, what is it, O Isis, **thou goddess of spells, whose mouth hath skill to utter them
-> with supreme effect**? … **I have come from the Boat of the Disk to heal Horus.** [budge-1914]
-
-## Thoth's protection list
-
-Thoth's argument is that Horus cannot die because of everything he already is — and the list is
-a compact catalogue of forms:
-
-> the **Dweller in his disk** · the **firstborn son of heaven** · the **Great Dwarf** · the
-> **Mighty Ram** · the **Great Hawk** · the **Holy Beetle** · the **Hidden Body** · the
-> **Governor of the Other World** · the **Holy Benu Bird** [budge-1914]
-
-**The Great Dwarf** is the odd one and the interesting one — a protective dwarf-form among
-rams, hawks and beetles, in a healing text. Compare [bes](../entries/bes.md), whose whole
-business is protection at the domestic scale.
-
-And then the reason the boat is still standing still:
-
-> **The Boat of Ra standeth still and moveth not, and the Disk is in the place where it was
-> yesterday**, to heal Horus for his mother Isis. [budge-1914]
-
-The cure is finished with a line that reads like a fee note — *convey food of the town of
-Sekhem hither* — and one that reads like a physician's triumph:
-
-> **The poison is as the daughter of its own flame**; it is destroyed because it smote the
-> strong son. [budge-1914]
-
-Horus revives. Thoth returns to the boat, which **at once proceeds on its majestic course**, and
-Isis asks that the child be raised by the goddesses of **Pe-Tep** — Buto, in the Delta — where
-he grows up, fights Set, and wins.
-
----
-
-## Why this text matters to the rest of the corpus
-
-**It is a myth that exists to be used.** Most of what this reference handles is funerary: spells
-for a dead person in a papyrus that was buried with them. This is a stone in a public place,
-about a living child, poured over with water for someone who has just been stung. **The same
-gods, doing daytime work.**
-
-**It gives Isis her actual character.** Elsewhere she is a name in a roster or a gloss. Here she
-is frightened, escorted by scorpions, refused at a rich woman's door, taken in by a peasant, and
-then heals the child of the woman who refused her — **while saying out loud that she is doing it
-even though the mother deserved it.**
-
-**And it names eight beings the census does not carry** — the seven scorpions and the reptile
-**Aunab**. They are as attested as anything in this corpus: named, in a dated text, on a
-surviving object.
+He calls on Horus to wake and commands the poison to withdraw. By the
+end the child is alive, the crew can resume its journey and Thoth has
+news to carry back to the boat. The spell returns once more to the
+child's mother and to the mother of the human patient [dils-2024].
 
 ## Sources
 
-- `[budge-1914]` — Budge, *Literature of the Ancient Egyptians*, "Legends of the Gods," pp. 88–92. Public domain, archived. **Budge translates the legend nearly in full and summarises two short bridging passages**; where he summarises rather than translates, this page says so.
+- `[dils-2024]` — Peter Dils, [Metternichstele](https://sae.saw-leipzig.de/de/dokumente/metternichstele?version=63), *Science in Ancient Egypt*, version 63 (2024), Met 50.85, especially spell 14. See the dating and provenance notes, spell 6 (48–71), the colophon (87–88) and spell 14 (168–251).
+- `[met-metternich]` — Metropolitan Museum of Art, [Magical Stela with Horus the Child, 50.85](https://www.metmuseum.org/art/collection/search/546037), 360–343 BCE, object record and photographs.
+- `[budge-1914]` — E. A. Wallis Budge, *The Literature of the Ancient Egyptians* (1914), pp. 88–92. Older English forms and narrative comparison. The royal attribution and the identities of the priests follow Dils.
+- `[budge-1901v3]` — Budge, *The Book of the Dead* (1901), vol. III, chapter CLXI, for the comparison with the tortoise.
 
 ## Open threads
 
-- **The seven scorpions are not in the census.** **Tefen, Befen, Mestet, Mestetef, Petet,
-  Thetet, Maatet** — named, formationed, and individually addressed in a spell. **They deserve
-  a group page of their own**, and they are the best-attested unlisted set the corpus has found.
-- ***Tefen* or *Tefent*?** The narrative spells him **Tefen**; the spell addresses **Tefent** and
-  **Befent**. **A feminine ending appears the moment they are spoken to** — which may be
-  grammar, or may mean the spell addresses the *poison* rather than the animal.
-- **Aunab**, the reptile blamed for the sting, is named once and nowhere else.
-- **Collect the "X liveth, Y dieth" formula.** Two members now: the tortoise at the four doors
-  of heaven, the poison here. **A third would establish the pattern properly.**
-- **The Great Dwarf.** Named in Thoth's protection list and not obviously any god in the census.
-  Test against [bes](../entries/bes.md) and [ptah](../entries/ptah.md).
-- **The goddesses of Pe-Tep (Buto)** who raise Horus are unnamed here. **Compare the Souls of
-  Pe and Nekhen**, who have a page.
-- **Get a photograph of the stele.** It is in the Metropolitan Museum, extensively published,
-  and **the object itself is the best plate target in the corpus** — the text on this page is
-  physically on it.
-- **Usert and Taha are named human women** in a mythological narrative, which is unusual.
-  Establish whether they are types or a local tradition.
+- Compare the uncertain word for a litter in spell 6 with parallel versions before reconstructing the position of the middle pair of scorpions.
+- Check the variant endings of Tefen and Befen in the narrative and the invocations against the signs.
+- Compare the protective dwarf of spell 14 with the Bes image above Horus. The image alone cannot identify the speaker's referent.
 
 ## Art notes
 
-- Historical plate: **the Metternich Stele itself.** Photographed exhaustively; public-domain
-  images exist. **The single strongest unclaimed plate target**, and unusually it can be
-  captioned as the actual source of the page rather than as an illustration of it.
-- New art: **the marching order.** Two scorpions behind, one at each side, three ahead with
-  their eyes on the ground, and a woman walking in the middle. **The formation is stated
-  precisely in the text and has a diagram in it.** Do not draw the stinging or the dead child;
-  the legend's own emphasis is on the journey and the words.
+- Use the Met record for photographs of 50.85. Distinguish the relief on the front, the text on the back and the inscription around the base.
+- An illustration of the journey can show the escort clearing the road. Keep the position of the middle pair tentative. Do not depict the injured child.

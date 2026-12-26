@@ -1,6 +1,6 @@
 # Kekuit (kkwt) — the raiser up of the night
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Ogdoad · **Chips:** attested-in-pair
+**Status:** ◐ partial (2026-07-29) · **Chips:** attested-in-pair
 **Also known as:** Kauket, Kauket (modern); Kekuit (Budge). Identified in one scene with **Kait**, "grandmother of the divine company"
 **Domains:** the female power of the darkness over the primeval water; the first part of the night, after dusk
 **Cult centres:** Khemennu / Hermopolis, as sixth of the Ogdoad. Associated at one period with Elephantine
@@ -85,7 +85,7 @@ Elephantine.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.
 - `[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.
 - `[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here.
 

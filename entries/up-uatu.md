@@ -10,7 +10,7 @@
 
 The census carried the two spellings as two names, and both were graded
 **searched-not-found** while the god sat in **four archived sources** under a third form.
-That is the fourth time this pattern has cost the corpus an entry (C365, C366).
+That is the fourth time this pattern has cost this reference an entry.
 
 **The merge was worth doing on its own.** The two `Upuat` passages in *Literature of the
 Ancient Egyptians* are the ones the [wepwawet](wepwawet.md) entry's open threads were

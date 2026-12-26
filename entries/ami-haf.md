@@ -15,7 +15,7 @@ The whole of him, in this archive, is four characters and a page number:
 
 That is the index to Budge's *Book of the Dead* vol. III, and **it is the only occurrence of
 the name in eighteen archived sources.** The page it points at is not in the archived text —
-these volumes were scanned as running text without a page grid the corpus can navigate, so
+these volumes were scanned as running text without a page grid this reference can navigate, so
 **the reference survives and the referent does not.**
 
 ## What the prefix tells you, and what it does not

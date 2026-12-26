@@ -17,7 +17,7 @@
 **Budge spells him *Shepes*; the census carries *Sepes*.** The *s*/*sh* difference is
 ordinary in nineteenth-century transliteration and is not treated as evidence of two beings.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry — but note that
+Under the **companies rule** this is a pointer rather than an entry — but note that
 he gets **more** description than most roster members: a **posture** (seated), a **form**
 (mummied), and **an object in a named hand**.
 
@@ -26,7 +26,7 @@ he gets **more** description than most roster members: a **posture** (seated), a
 The object is the interesting part, and Budge does not identify it — he describes its
 *shape*: "**some curved object, which resembles a boomerang**."
 
-That hedge is worth keeping exactly as written (C340, C377). A throwing-stick is a real
+That hedge is worth keeping exactly as written. A throwing-stick is a real
 Egyptian implement, used in fowling and carried by figures in tomb scenes; it is also a
 weapon. **A seated mummy holding one is not a combination this corpus has met elsewhere**,
 and Budge's refusal to name it is more useful than a confident guess would have been.
@@ -53,11 +53,11 @@ declaration that closes the run: *I died yesterday but I come to-day.*
 
 **Whether this Sepes is the seated mummy of the Seventh Division remains open.** One is a
 figure in a register holding a curved object; the other is a god who emerges from a tree in an
-identification-spell. **The string is the same and nothing else is** (C336, C379). What has
+identification-spell. **The string is the same and nothing else is**. What has
 changed is that the *tree* is no longer a loose end: it belongs to a god of this name,
 whichever god that is.
 
-**Coming forth from a tree** is worth marking on its own. The corpus has a **persea** at the
+**Coming forth from a tree** is worth marking on its own. This reference has a **persea** at the
 Mnevis story, an **acacia of Anu** in the Book of Breathings, and now a god who emerges from
 his own tree — **and no page collecting them.**
 

@@ -1,76 +1,38 @@
-<!-- generated: do not hand-edit; see scripts/generate-entries.py -->
-# Iat — searched, and every hit means “body”
+# Iat — the king’s nurse in the Pyramid Texts
 
-**Status:** ☐ stub (2026-07-30) · **Chips:** searched-not-found
-**Related:** [master index](../01-MASTER-INDEX.md)
+**Status:** ○ name-only (2026-12-25) · **Badge:** Old Kingdom · **Chips:** attested-name-only
+**Also known as:** ’iȝ.t (Mercer)
+**Domains:** nursing, birth, nourishment
+**Related:** [Imentet](imentet.md) · [Hesat](hesat.md) · [Isis](isis.md)
 
-## What the census claims
+## Overview
 
-> Minor goddess of milk
+A king who refuses hunger and thirst can provide food for others. Who fed him? In Utterance 211 of the Pyramid Texts his nurse is **Iat**. The next line credits the same woman with sustaining his life and giving birth to him [mercer-1952].
 
-Source: the aggregate list the census was built from. Per `00-README.md` rule 4, that is
-sufficient to show a name is in circulation and never sufficient to show it is attested.
+Tobin identifies her as a goddess of milk. The verse gives her both maternal roles in a single sentence. Other spells give the king other mothers, including the [Beautiful West](imentet.md) [tobin-2010].
 
-## What was searched, and what was found
+## What the texts say
 
-**Searched 2026-07-30** — the name and its generated Budge-era variants, whole-word and
-hyphen-insensitive, against every archived source:
-
-`budge-1895` Papyrus of Ani · `budge-1901` BD 125 · `budge-1901v3` BD English vol. III · `budge-1904` Gods of the Egyptians I–II · `budge-1905` Am-Tuat I · `budge-1905` Book of Gates II · `budge-1906` Egyptian Heaven and Hell · `budge-1914` Literature of the Ancient Egyptians · `mariette-1882` Sérapéum de Memphis · `maspero-1894` Inscriptions des Pyramides · `maspero-1912` Hymne au Nil · `naville-1886` Todtenbuch Einleitung · `petrie-1895` ×2 · `herodotus` · `plutarch` · `breasted-1912` — 18 sources in all
-
-**Five hits, all of them the ordinary word.** *Iat* in these texts is a
-noun meaning **body**, and it appears in running transliteration, never as a name:
-
-- "*ba ar pet, **iat** ar ta*" — "**Soul** to heaven, **body** to earth," a Vth-dynasty
-  formula [budge-1895].
-- "*tatdiu **iat** em dati*" — in the passage on fettering the enemies of Neb-er-tcher.
-- "***iat**-tuf an nehem-tu tep en Ausar*" — "…it was cut off; not was carried away the
-  head of Osiris."
-
-The census calls Iat "a minor goddess of milk." **That claim is not supported by
-anything archived here**, and the word this corpus can see means something else.
-
-> ### ⚠ What this search did NOT cover
->
-> The sweep generated **vowel-shifted variants of the modern spelling**. It could not
-> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's
-> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).
->
-> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while
-> attested in four sources under six spellings, and Banebdjedet was graded absent while
-> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that
-> could be identified by hand — **but it cannot be complete**, and this entry was not
-> individually checked against a Greek or compound form.
->
-> **Read this as "not found under the spellings searched," not as "not in the archive."**
-> See C365 and C366.
-
-## Why this is not graded higher
-
-The grade stays **☐** because **nothing is attested**. It carries the
-**searched-not-found** chip because the search happened, was thorough, and produced a
-result: the name is in the archive, and it is not a god there.
-
-## What would recover it
-
-**Leitz, *Lexikon der ägyptischen Götter und Götterbezeichnungen* (LGG)** — the only
-reference that indexes divine names and epithets at a scale that could show whether this
-name is attested as a deity anywhere. **Named as a fallback, not as a specific lead**:
-no source archived here points at one.
+Mercer writes the name *’iȝ.t*. A search for the three plain letters *iat* in Budge’s interlinear text finds an ordinary word translated as body [budge-1895]. Even the spelling in Mercer needs context. In §1537b it occurs in a series of names addressed to the deceased. That passage supplies no nursing scene and is excluded from the evidence for this figure [mercer-1952].
 
 ---
 
 ## Primary attestations
 
-None as a deity. The occurrences above are attested and are something else.
+| Source | Locus | Attests |
+|---|---|---|
+| `[mercer-1952]` | Old Kingdom, PT 211, §§131a–e, especially 131d–e | Iat is named as the king’s nurse. The following line credits her with his life and birth. |
 
 ## Sources
 
-- Eighteen sources searched, listed above. Citations in the findings are to the archived
-  OCR in `sources-texts/`.
+- `[mercer-1952]` — Samuel A. B. Mercer, *The Pyramid Texts in Translation and Commentary* (1952), numbered paragraphs in the archived translation.
+- `[tobin-2010]` — V. A. Tobin, [Gender Symbolism in the Pyramid Texts](https://ssea2020.thessea.org/images/SSEA_assets/journals/JSSEA_37.pdf#page=106), *JSSEA* 37 (2010), p. 106, on PT 211 and the personified West.
+- `[budge-1895]` — *The Papyrus of Ani*, introduction, formula contrasting the soul in heaven with the body on earth. A spelling comparison only.
 
 ## Open threads
 
-- Check **LGG** for the name as a divine name or epithet.
-- If a genuine deity of this name exists, it is not in this archive — a new source is
-  needed, and this entry should be rewritten rather than amended.
+- Compare the signs in each copy of PT 211 and locate an independently labelled representation before assigning an emblem.
+
+## Art notes
+
+- The verse describes a relationship and gives no physical details.

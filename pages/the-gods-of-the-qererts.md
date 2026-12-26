@@ -100,8 +100,8 @@ all, and both were already ● full.
 That is the finding. **The census — an aggregate list — did not contain Aha,
 Sheta, Setek, Sherem, Sta, Senk, Amemet, Ageh, Agen, Tesert, Mehenit, Anenit, or
 the Nine Watchers.** A whole chapter of named underworld gods is simply absent
-from it. The corpus now records them because a primary text was read, which is
-what the corpus is for.
+from it. This reference now records them because a primary text was read, which is
+what this reference is for.
 
 **They are recorded here as a roster, not promoted to entries** (companies rule,
 C246): the chapter names each being and says nothing about it beyond the petition

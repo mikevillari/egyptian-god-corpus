@@ -20,7 +20,7 @@
 **Standing, right hand, sceptre.** That is the whole of him, and it is more than most figures
 in these registers get — a posture and an object.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 ## The division he stands in
 

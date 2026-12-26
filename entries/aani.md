@@ -15,9 +15,9 @@ variants and a hyphen-insensitive pass.
 
 `aani` sat in the **`common-word` tier** — names where a search score is
 meaningless because the name is also an ordinary word, or collides with one
-(C143). The tier was created because counting could not triage it, then deferred
+. The tier was created because counting could not triage it, then deferred
 for nine batches. Reading it out has so far produced **nine census mislinks**
-(C222) and this set of false positives.
+ and this set of false positives.
 
 **A hit count told us nothing here. Reading told us in a minute.**
 

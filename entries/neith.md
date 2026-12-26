@@ -1,6 +1,6 @@
 # Neith (nt) — the goddess older than the country
 
-**Status:** ● full (2026-07-29) · **Badge:** Predynastic
+**Status:** ● full (2026-07-29) · **Badge:** Early Dynastic
 **Also known as:** Nit, Net (Budge's forms, and closer to the Egyptian); Νηΐθ *Neith* (Greek)
 **Domains:** hunting, weaving, war, creation; the Red Crown and Lower Egyptian kingship
 **Cult centres:** **Sais** (Saut), capital of the fifth nome of Lower Egypt — Sapi to the Egyptians, Saites to the Greeks

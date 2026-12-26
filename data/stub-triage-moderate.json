@@ -4,6 +4,7 @@
     "breasted-1912-development-of-religion-and-thought.txt",
     "budge-1895-book-of-the-dead-ani-ocr.txt",
     "budge-1901-bd125-negative-confession.txt",
+    "budge-1901-book-of-the-dead-vol3-english.txt",
     "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
     "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
     "budge-1905-am-tuat-vol1-ocr.txt",
@@ -11,35 +12,25 @@
     "budge-1906-egyptian-heaven-and-hell-vol1-alt-scan.txt",
     "budge-1914-literature-of-the-ancient-egyptians.txt",
     "herodotus-book2-account-of-egypt-macaulay.txt",
+    "herodotus-book3-history-macaulay.txt",
     "mariette-1882-serapeum-de-memphis-fr-ocr.txt",
     "maspero-1894-inscriptions-pyramides-saqqarah-fr.txt",
     "maspero-1912-hymne-au-nil-fr.txt",
+    "mercer-1952-pyramid-texts.txt",
     "naville-1886-todtenbuch-einleitung-de.txt",
     "petrie-1895-egyptian-tales-second-series-griffith.txt",
     "petrie-1895-egyptian-tales-westcar-ocr.txt",
     "plutarch-de-iside-et-osiride-babbitt-loeb.txt"
   ],
-  "note": "Hit counts are the best single variant spelling per name, matched on word boundaries, case-insensitive. 'absent' means no archived source contains the name under any generated variant \\u2014 it does NOT mean the deity is unattested, only that a new source is needed. Always eyeball a 'findable' result before trusting it: a common word will score high for the wrong reason.",
+  "note": "Hits count the strongest single spelling in one source. Terms with hits aggregate each spelling across sources. Absent means none of the tested spellings matched. Every match needs a human reading in context.",
   "counts": {
-    "findable": 2,
-    "marginal": 2,
+    "findable": 0,
+    "marginal": 0,
     "common-word": 2,
-    "absent": 18
+    "collision": 0,
+    "absent": 13
   },
   "entries": [
-    {
-      "slug": "tatenen",
-      "name": "Tatenen",
-      "tier": "moderate",
-      "hits": 6,
-      "best_term": "Tatenen",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
-      "terms_with_hits": {
-        "Tatenen": 9
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
-    },
     {
       "slug": "shed",
       "name": "Shed",
@@ -48,31 +39,10 @@
       "best_term": "Shed",
       "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
       "terms_with_hits": {
-        "Shed": 21
+        "Shed": 24
       },
       "snippet_alts": null,
       "verdict": "common-word"
-    },
-    {
-      "slug": "wepwawet",
-      "name": "Wepwawet",
-      "tier": "moderate",
-      "hits": 4,
-      "best_term": "Apuat",
-      "best_source": "budge-1905-am-tuat-vol1-ocr.txt",
-      "terms_with_hits": {
-        "Apuat": 12,
-        "apuat": 12,
-        "upuat": 1
-      },
-      "snippet_alts": [
-        "Apuat",
-        "Ophois",
-        "Upuaut",
-        "Wep-wawet",
-        "Wepawet"
-      ],
-      "verdict": "findable"
     },
     {
       "slug": "bat",
@@ -86,39 +56,6 @@
       },
       "snippet_alts": null,
       "verdict": "common-word"
-    },
-    {
-      "slug": "onuris",
-      "name": "Onuris",
-      "tier": "moderate",
-      "hits": 1,
-      "best_term": "Anhur",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
-      "terms_with_hits": {
-        "Anhur": 2,
-        "anhur": 2
-      },
-      "snippet_alts": [
-        "Anhur",
-        "Anhuret",
-        "Han-Her",
-        "Inhert",
-        "Onouris"
-      ],
-      "verdict": "marginal"
-    },
-    {
-      "slug": "heryshaf",
-      "name": "Heryshaf",
-      "tier": "moderate",
-      "hits": 1,
-      "best_term": "Herishaf",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Herishaf": 1
-      },
-      "snippet_alts": null,
-      "verdict": "marginal"
     },
     {
       "slug": "teka-her",
@@ -154,42 +91,6 @@
       "verdict": "absent"
     },
     {
-      "slug": "sopdet",
-      "name": "Sopdet",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
-      "slug": "iunmutef",
-      "name": "Iunmutef",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": [
-        "Her-iunmutef",
-        "Horus-Iunmutef"
-      ],
-      "verdict": "absent"
-    },
-    {
-      "slug": "mehet-weret",
-      "name": "Mehet-Weret",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
       "slug": "pataikos",
       "name": "Pataikos",
       "tier": "moderate",
@@ -214,17 +115,6 @@
     {
       "slug": "kek-and-kauket",
       "name": "Kek and Kauket",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
-      "slug": "hedjhotep",
-      "name": "Hedjhotep",
       "tier": "moderate",
       "hits": 0,
       "best_term": null,
@@ -316,19 +206,6 @@
       "best_source": null,
       "terms_with_hits": null,
       "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
-      "slug": "banebdjedet",
-      "name": "Banebdjedet",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": [
-        "Banebdjed"
-      ],
       "verdict": "absent"
     }
   ]

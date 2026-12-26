@@ -12,8 +12,8 @@
 > It was graded **absent** — zero hits — while appearing in **four archived sources** as
 > **Ahi**. The variant generator shifts vowels on the modern slug (*Ihey*, *Ahy*) and cannot
 > reach a form that drops the *y* and changes the first vowel. This is the same failure that
-> hid [wepwawet](wepwawet.md) and [heryshaf](heryshaf.md) (C365, C366) — **the third time,
-> and each time the god was in a sentence the corpus had already read.**
+> hid [wepwawet](wepwawet.md) and [heryshaf](heryshaf.md) — **the third time,
+> and each time the god was in a sentence this reference had already read.**
 
 ## Overview
 
@@ -47,7 +47,7 @@ does not choose. Then a third parent arrives — the father is **Un-nefer**, whi
 whose son is normally Horus by **Isis**. So the formula stacks the Hathor parentage and the
 Osirian one without reconciling them, and the result is called **a form of Ra**.
 
-This is the corpus's clearest small example of Egyptian theology **adding rather than
+This is this reference's clearest small example of Egyptian theology **adding rather than
 replacing**. Compare [onuris](onuris.md), where a god was displaced outright, and
 [heryshaf](heryshaf.md), where Amon annexed a local god by becoming him. Here nothing is
 displaced: the child simply acquires another parent and another identity, and the
@@ -71,7 +71,7 @@ day. **He is calendrical furniture, which means he was current enough to date th
   Budge queries his own reading of it. **Different name, different roster, not merged here.**
 - **"Ahi, Ahi!"** in Maspero's French Pyramid Texts is an **interjection** — a call to the
   dead king to rise — not a divine name. A word-boundary search finds it and it is a
-  **collision**, of the kind that mis-scored `mehit` and `kherty` (C336, C368).
+  **collision**, of the kind that mis-scored `mehit` and `kherty`.
 
 ---
 

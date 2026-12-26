@@ -18,8 +18,8 @@ admits it knows nothing.
 
 Read that carefully, because it is doing two things at once. *The exact part is unknown* —
 and *it is certain that it was of considerable importance*. Budge is reporting that the
-scenes place her centrally and the texts do not explain her. **The corpus keeps both halves**
-(C340, C377): a goddess who helped raise Osiris, and no account of how.
+scenes place her centrally and the texts do not explain her. **This reference keeps both halves**
+: a goddess who helped raise Osiris, and no account of how.
 
 ## What she looks like
 

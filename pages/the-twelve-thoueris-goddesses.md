@@ -7,7 +7,7 @@ goddesses"** and supplies, in place of a roster, two names and a parenthesis:
 
 > (first: Ami-pet-seshem-neterit, second: Ami-utchat-saakhu-Atemt)
 
-Two of twelve. This page records what happened when the corpus went looking for the
+Two of twelve. This page records what happened when this reference went looking for the
 other ten.
 
 ## What was searched
@@ -46,7 +46,7 @@ civilization," a place beside the birth-couch of Hatshepsut, a role in the last
 vignette of the Theban recension, and an appearance on the Metternich healing stele
 [budge-1904].
 
-So the group's patron is one of the best-evidenced goddesses in the corpus. It is the
+So the group's patron is one of the best-evidenced goddesses in this reference. It is the
 *twelve* that cannot be found.
 
 ## What this probably is
@@ -70,7 +70,7 @@ Thoueris — is equally consistent with the evidence.
 
 ## Why this is not recorded as a dead end
 
-The corpus keeps three different verdicts apart, and the distinction matters:
+This reference keeps three different verdicts apart, and the distinction matters:
 
 - **`NO_ROSTER`** — searched, and the material does not exist in any form we can
   reach. *The Hemsut* and *The Shebtiu* sit here.

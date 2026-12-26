@@ -40,7 +40,7 @@ Heliopolitan generation. Circle Asneteru holds the Osirian family entire.
 
 ## The sounds
 
-This is what makes the division unlike anything else in the corpus.
+This is what makes the division unlike anything else in this reference.
 
 Egyptian funerary texts are overwhelmingly **visual** — registers, figures,
 attitudes, what is depicted where. Here the text repeatedly stops describing what
@@ -59,7 +59,7 @@ a thing looks like and tells you what it **sounds like through a closed door**:
 > Ra [budge-1905]
 
 Bees. Mummies. Mourners. And, in Circle Nebt-semu-nifu, "**the sound of those who
-make supplication through terror**" [budge-1906-alt].
+make supplication through terror**" [budge-1906].
 
 Four similes, and they climb: from an insect hum, through the muffled sound of
 the wrapped, to open weeping, to begging in fear. Whether the sequence is
@@ -138,10 +138,10 @@ stand in front of the rams; the servants carry their swathings; one Circle's
 inhabitants sound like *the swathed ones* already. The eighth hour is where the
 dead are **clothed**, and knowing it buys you the same treatment.
 
-> **A note on how this page was found.** The corpus first proposed that the
+> **A note on how this page was found.** This reference first proposed that the
 > *Ninth* Division was "the wrapping hour," flagged it as a reading to be
 > checked, then counted linen vocabulary across all twelve divisions and found it
-> concentrated here instead — weaving 14 against 2, linen 5 against 1 (C236).
+> concentrated here instead — weaving 14 against 2, linen 5 against 1.
 > **The reading survived; the address was wrong.** This page exists because a
 > guess was marked as a guess and then tested.
 

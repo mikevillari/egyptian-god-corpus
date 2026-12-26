@@ -43,12 +43,12 @@ door and a tool, both named, both filed as gods.
 ## Verdict — identified, not a deity
 
 **In plain English: this is a piece of ritual equipment, and the god with the similar name
-is spelled differently and is already in the corpus.**
+is spelled differently and is already in this reference.**
 
-**The epithet trap's seventh form** (C394): a named object or piece of architecture read as
-a deity. See [the Epithet Trap](../pages/the-epithet-trap.md). The previous six are title × roster (C290), compound first element (C300), an
-element used both ways (C310), variant collision in search (C336), toponym + feminine ending
-(C343), and priestly office (C347).
+**The epithet trap's seventh form**: a named object or piece of architecture read as
+a deity. See [the Epithet Trap](../pages/the-epithet-trap.md). The previous six are title × roster, compound first element, an
+element used both ways, variant collision in search, toponym + feminine ending
+, and priestly office.
 
 ---
 

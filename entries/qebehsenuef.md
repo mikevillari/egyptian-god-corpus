@@ -1,86 +1,87 @@
-# Qebehsenuef (qbḥ-snw-f) — the hawk-headed one, west
+# Qebehsenuef (qbḥ-snw-f) — the falcon-headed guardian of the intestines
 
-**Status:** ● full (2026-07-29) · **Badge:** Old Kingdom
-**Also known as:** Qebhsennuf, Qebli-sennuf (Budge-era forms). The name is usually read "he who refreshes his brothers"
-**Domains:** protection of the liver and gall bladder; the west; one of the Four Sons of Horus
-**Cult centres:** none of his own — a funerary god
-**Iconography:** a mummiform figure with the head of a **hawk**; the canopic jar lid bearing that head
-**Related:** [horus](horus.md) · [imsety](imsety.md) · [hapy](hapy.md) · [duamutef](duamutef.md) · [osiris](osiris.md)
+**Status:** ● full (2026-12-25) · **Badge:** Old Kingdom
+**Also known as:** Qébehsenouf · Qebhsennuf · Qebh-sennuf · Qebli-sennuf
+**Domains:** funerary protection, guardianship of the intestines in the usual canopic arrangement
+**Iconography:** a falcon head on a mummiform figure or on a jar in a set with four different heads
+**Family:** one of the four sons of Horus and Isis in Book of the Dead 112
+**Related:** [horus](horus.md) · [imsety](imsety.md) · [hapy](hapy.md) · [duamutef](duamutef.md) · [serqet](serqet.md) · [osiris](osiris.md) · [set](set.md)
 **Group:** [the Four Sons of Horus](../pages/the-four-sons-of-horus.md)
 
 ## Overview
 
-Qebehsenuef is the hawk of the four, and he takes the **west** — the direction of
-sunset, and of the cemetery.
+Qebehsenuef returns the heart. In the New Kingdom Book of the Dead he
+tells [Osiris](osiris.md) that he has gathered his bones, brought his
+limbs together and set his heart back where it belongs [ucl-bd151].
 
-He protects the **liver and gall bladder** [budge-1904]. His name is usually read
-"he who refreshes his brothers," which if right is the only name in the group that
-refers to the group.
-
-The hawk head matters structurally: the hawk is [horus](horus.md)'s own bird, so
-of the four sons, this is the one drawn in his father's likeness.
+On a set of canopic jars, look for the **falcon**. The organs most often
+associated with Qebehsenuef there are the **intestines**. His companion
+on the jar made for Taremetenbastet is the scorpion goddess
+[Serqet](serqet.md) [met-ankhshepenwepet] [louvre-taremetenbastet].
 
 ## Attestation history
 
-**Old Kingdom.** Budge's roster of gods named in the Pyramid Texts gives
-**Qebhsennuf at Teta 60** [budge-1904]. He is one of the four "children of Horus"
-of that corpus; at **Pepi I l. 672** the deceased becomes one of them
-[budge-1904].
+**Old Kingdom.** In the Pyramid Texts the king's legs are
+[Imsety](imsety.md) and Qebehsenuef. He needs them when he descends
+from the sky (Utterance 215, §149b). The four sons of Horus also go
+with him to the Marsh of Reeds. At the crossing the company divides,
+two to each side. The last name before the speaker takes the role of
+the rudder is Qebehsenuef (Utterance 505, §§1092–1093) [mercer-1952].
 
-**Book of the Dead.** In the judgment scene: "the fourth, Qebhsennuf, the head of
-a hawk" [budge-1904]. Budge notes the four standing on a lotus before the
-enthroned Osiris, "the lotus on which these gods stand… seen to have its roots in
-a lake, or stream, of water, which flows from under the throne of Osiris"
-[budge-1904].
+In Utterance 545 the children are called again, one by one. They are to
+carry their father and lead him. Their father here is the deceased king
+as Osiris (§§1339b–1340b) [mercer-1952].
 
-He appears in the list of gods to whom twenty-nine funerary boats were dedicated,
-and among the figures placed beneath the bier of Osiris [budge-1904].
-
-**With Serqet.** The scorpion goddess is his counterpart: "**I employ each day in
-making protection for Qebhsennuf who is in me**" [budge-1904].
-
-**The Souls of Nekhen.** "The Souls of the city of Nekhen were Horus, Tuamutef,
-and Qebhsennuf" (Book of the Dead ch. cxiii) [budge-1904]. See
-[the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md).
+**New Kingdom.** In the Book of the Dead of Hepres, around 1400 BCE,
+Horus asks for two of the brothers by name in a story about the recovery
+of his hands. They are [Duamutef](duamutef.md) and Qebehsenuef. Together
+with Horus they make up the powers of Nekhen in the closing line of
+chapter 113 [ucl-hepres].
 
 ## What the texts say
 
-**The four are one system, and it is unusually tidy.** Each son takes a cardinal
-point, a set of organs, a head, and a protecting goddess:
+**The heart in square brackets.** A reader of Budge's edition of the
+Papyrus of Ani can see the point where his evidence changes. On page
+362 the first part of Qebehsenuef's speech in chapter 151 takes the
+reader as far as the gathering of the limbs. The sentence about the
+heart begins inside a square bracket. The bracket closes only after
+the promise to look after the house [budge-1895].
 
-| Son | Direction | Organs | Head | Goddess |
-|---|---|---|---|---|
-| Imsety (Mestha) | south | stomach, large intestines | man | Isis |
-| Hapy | north | small viscera | ape | Nephthys |
-| Duamutef (Tuamutef) | east | heart and lungs | jackal | Neith |
-| Qebehsenuef | west | liver, gall bladder | hawk | Serqet |
+Budge explains in a footnote that he considers the end of this speech
+in Ani corrupt. He supplies the rest from other papyri. UCL's comparison
+of New Kingdom manuscripts also gives Qebehsenuef the return of the
+heart [ucl-bd151]. There is good reason to tell this part of the story
+about the god. Attributing the whole speech word for word to Ani's
+scribe would go beyond the evidence.
 
-Budge gives the directions and organs in vol. I and the heads from the judgment
-scene of the Papyrus of Ani in vol. II [budge-1904].
-
-**A leg.** Budge: "his two legs [were identified] with Amset and Qebhsennuf; and
-when he went into the Sekhet-Aaru they were his guides and went in with him, two
-on each side" [budge-1904]. Qebehsenuef is one of the legs the dead walk in on.
-
-**The four are also the sovereign chiefs at the Balance.** Budge identifies the
-"sovereign chiefs" attending the weighing as "Mestha, Hapi, Tuamutef, and
-Qebhsennuf, the children of Horus" [budge-1904]. They are not only jar-lids; they
-sit on the court.
-
-**Serqet is the least documented of the four goddesses,** and she has no entry in
-this corpus — see open threads. That the scorpion goddess guards the liver is not
-explained anywhere in the archived sources.
+**The Thigh in the sky.** In chapter 17 of the same papyrus a question
+about the figures behind Osiris brings a list of four names. The last
+is Qebehsenuef. All four are placed behind the Thigh in the northern
+sky [budge-1895]. Budge connects the constellation with the restraint
+of [Set](set.md) [budge-1904].
 
 ## Iconography
 
-A **mummiform figure with a hawk's head** [budge-1904]. Canopic jar lid; on the
-lotus in the judgment scene; beneath the bier of Osiris; among the four heads
-carried by the seventh-hour serpent.
+In the judgment scene of the Papyrus of Ani, two falcon heads appear
+within a short distance of each other. One belongs to Horus, wearing
+the double crown and leading Ani by the hand. The other belongs to
+the last of the four small figures standing on a lotus before the
+throne of Osiris [budge-1895]. The position on the flower distinguishes
+the son from his father.
 
 ## Cult and practice
 
-No temple. The **canopic jar**, the funerary boats, the images under the bier
-[budge-1904].
+In the Late Period a falcon head was carved for the stopper of one of
+Taremetenbastet's jars. The Louvre dates it by style to 664–332 BCE.
+The hieroglyphic formula names the two deities the catalogue calls
+*Selkis* and *Qébehsenouf*, alongside the owner and her mother Ptahirdis
+[louvre-taremetenbastet].
+
+Budge associated this son with the west and assigned him the liver and
+gall bladder [budge-1904]. In the Met's account the liver belongs to
+Imsety. The distinction between those assignments and the speech about
+the heart is a distinction between two acts, caring for organs during
+burial and restoring a person to life [met-ankhshepenwepet] [ucl-bd151].
 
 ---
 
@@ -88,29 +89,31 @@ No temple. The **canopic jar**, the funerary boats, the images under the bier
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[budge-1904]` | *Gods of the Egyptians* I, Pyramid Texts god-list, Teta 60 | Qebhsennuf among the gods of the Pyramid Texts |
-| `[budge-1904]` | *Gods of the Egyptians* I, citing Pepi I l. 672 | the deceased becoming one of the four children of Horus |
-| `[budge-1904]` | *Gods of the Egyptians* I, on the Four Children | Qebhsennuf represents the west; protects the liver and gall bladder; identified with a leg of the deceased |
-| `[budge-1904]` | *Gods of the Egyptians* I, on the four protecting goddesses | Serqet: "I employ each day in making protection for Qebhsennuf who is in me" |
-| `[budge-1904]` | *Gods of the Egyptians* I, Book of the Dead ch. cxiii | the Souls of Nekhen: Horus, Tuamutef and Qebhsennuf |
-| `[budge-1904]` | *Gods of the Egyptians* II, judgment scene, Papyrus of Ani | "the fourth, Qebhsennuf, the head of a hawk"; the four on a lotus rooted beneath Osiris's throne |
-| `[budge-1904]` | *Gods of the Egyptians* II, on the Balance | the four children of Horus as the "sovereign chiefs" at the weighing |
+| `[mercer-1952]` | Pyramid Texts 215, §149b | Qebehsenuef and Imsety as the legs for descent |
+| `[mercer-1952]` | Pyramid Texts 505, §§1092–1093 | Qebehsenuef named among the four at the crossing |
+| `[mercer-1952]` | Pyramid Texts 545, §§1339b–1340b | the four are called to carry their father |
+| `[ucl-hepres]` | Book of the Dead 113, UC 71000, request of Horus and closing list | Qebehsenuef among the powers of Nekhen |
+| `[budge-1895]` | Papyrus of Ani, chapter XVII, lines 89–92 | the four behind the Thigh in the northern sky |
+| `[budge-1895]` | Papyrus of Ani, plate IV, p. 259 | the fourth figure on the lotus has a falcon head |
+| `[budge-1895]` | Papyrus of Ani, chapter CLI, p. 362 and note 1 | gathering of bones and limbs in Ani, ending supplied from other manuscripts |
+| `[ucl-bd151]` | Book of the Dead 151, New Kingdom manuscripts, speech of Qebehsenuef | return of the heart to the body and strengthening the house |
+| `[louvre-taremetenbastet]` | Louvre E 18869, Late Period (664–332 BCE), canopic formula and lid | Qebehsenuef with Serqet and a falcon head |
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The Pyramid Text line numbers, Book of the Dead chapters and the organ assignments are transcription and reporting, which is where Budge is most reliable.
-- `[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify the Teta and Pepi I loci.
-- `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
+- `[mercer-1952]` — S. A. B. Mercer, *The Pyramid Texts* (1952), cited by utterance and paragraph. The line numbers in older editions follow a different system.
+- `[budge-1895]` — E. A. Wallis Budge, *The Papyrus of Ani* (1895), plate IV, p. 259, and chapter XVII, lines 89–92. Used for the scene and the roster.
+- `[budge-1904]` — E. A. Wallis Budge, *The Gods of the Egyptians* (1904), I, pp. 456, 491–492. His compass points are given for comparison. His organ assignments differ from the Met’s. For the interpretation of the Thigh, see II, p. 249.
+- `[ucl-hepres]` — UCL, *Digital Egypt for Universities* (2002), [Hepres, UC 71000](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs1.html), [chapter 112](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs112.html) and [chapter 113](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd113.html).
+- `[ucl-bd151]` — UCL, [Book of the Dead, chapter 151](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hpres151.html) (2002), speeches of the four children after Barbara Lüscher’s comparison of New Kingdom manuscripts.
+- `[louvre-taremetenbastet]` — Musée du Louvre, [canopic jar of Taremetenbastet, E 18869](https://collections.louvre.fr/ark:/53355/cl010003975), inscription, head and stylistic date.
+- `[met-ankhshepenwepet]` — Metropolitan Museum of Art, [25.3.205c, Dummy Canopic Jar with the Head of Imseti](https://www.metmuseum.org/art/collection/search/576909), including the catalogue’s associations for all four sons.
 
 ## Open threads
 
-- **Serqet has no entry in this corpus and is not on the 497-name census.** She is one of the four canopic goddesses and appears in Budge in her own right. Confirm the census omission and add her — a genuine gap, unlike the Ogdoad case.
-- Verify the "he who refreshes his brothers" reading of *qbḥ-snw-f*; if correct it is the only self-referential name in the group and worth remarking on.
-- Verify Teta 60 and Pepi I 672 against Sethe.
-- Explain the scorpion–liver pairing if any source can. Unexplained here.
-- Get a museum reference for a hawk-headed canopic lid with a secure date.
+- Identify which individual manuscripts supplied the end of the speech in Budge, p. 362, n. 1.
+- Test the proposed reading “he who refreshes his brothers” against a lexicon.
 
 ## Art notes
 
-- Historical plate: a hawk-headed canopic lid; the four sons beneath the bier of Osiris.
-- New art: the hawk head **against a low sun**, west-facing, the light almost gone. He is his father's bird posted at the direction of sunset, and the art should make the family resemblance to Horus visible without making him Horus.
+- Compare the falcon head on Louvre E 18869 with the small upright figure on the lotus, Papyrus of Ani, plate IV. Reserve the double crown for Horus leading Ani.

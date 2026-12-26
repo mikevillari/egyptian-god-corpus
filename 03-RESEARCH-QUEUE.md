@@ -4420,3 +4420,44 @@ moved into the renderer; **these working notes had no other home and live here n
 `an-hetep-f` (30), `neb-abui` (33), `an-a-f` (42). **They are not separate gods with lost
 mythologies — they are members of this bench**, and should be read that way before anyone
 writes them up as standalone entries.
+
+## 2026-12-25 — Batch 112, first reviews and corrections
+
+**0 STUBS TO COMPLETE in the first review. 240 searched names remain unverified. Do not cite them.**
+
+This is a local research update. The 601 records include alternate spellings and roster pointers. The initial review covers the current census. Finding or verifying additional names remains open.
+
+| Grade | Before | After |
+|---|---:|---:|
+| Full | 55 | 55 |
+| Partial | 87 | 98 |
+| Name-only | 84 | 86 |
+| Audit | 51 | 51 |
+| Stub | 252 | 240 |
+| Duplicate or roster pointer | 72 | 71 |
+
+### Evidence and scope
+
+- The last nine first reviews yielded five partial entries ([Am-heh](entries/am-heh.md), [Imentet](entries/imentet.md), [Izi](entries/izi.md), [Sebeg](entries/sebeg.md), [Yam](entries/yam.md)), three name-only entries ([Khenti-qerer](entries/khenti-qerer.md), [Metu-ta-f](entries/metu-ta-f.md), [Ur-at](entries/ur-at.md)) and one unresolved search ([Neterti](entries/neterti.md)). The word Neterti occurs in print. Neither passage establishes an individual.
+- Four earlier negatives changed. [Sopdet](entries/sopdet.md) reached partial. [Hedjhotep](entries/hedjhotep.md), [Iat](entries/iat.md) and [Ba Ra](entries/ba-ra.md) reached name-only. These depended on alternate readings, a new source or checking the actual numbered roster.
+- All five name-only records without rows now carry evidence. [Hauron](entries/hauron.md), [Hermes Trismegistus](entries/hermes-trismegistus.md), [Medjed](entries/medjed.md) and [Meretseger](entries/meretseger.md) reached partial. [Esna](entries/esna.md) records the place and the cult of a fish. The sources do not name a god called Esna.
+- [Ishtar](entries/ishtar.md) now has her own record. [Astarte](entries/astarte.md) and the [Foreign Gods](pages/the-foreign-gods.md) distinguish the royal letter from the tribute story.
+- Astra compared the [Four Sons of Horus](pages/the-four-sons-of-horus.md), [Souls of Pe and Nekhen](pages/the-souls-of-pe-and-nekhen.md) and [Metternich Stele](pages/the-metternich-stele.md) with object records and numbered texts. Related revisions cover the Nile flood, Serqet, Sah and the two ferryman epithets. See [C492–C505](08-RETELLING-FINDINGS.md) for source decisions.
+- A corpus-wide row check exposed seven places where the source key had no matching source note. The passages were checked, the index-only lead for Nebt-ankh moved out of the evidence table, and the Plutarch, Metes and Seta-ta references corrected. Two additional passages on Serapis bring the total from **959 to 1,031 rows**. The 72 net additional rows include comparisons and corrections.
+- The starting snapshot and final files differ on **39 substantive entries** and **221 generated notices**. Dates, search terms, source lists and individual notes in those 221 records are preserved. Six essays changed. Nine retellings are new and eight revised. All 158 entries eligible for narrative treatment have either an individual reading (98) or coverage through a group (60).
+
+### Recheck list
+
+The whole-stub scan covers all 240 names against 20 plain-text files. The separate Strabo excerpt is indexed by `lookup.py`. The saved priority list is historical. Use `python3 scripts/rank-research.py --cached` to report current tiers without replacing the 411 saved rankings.
+
+1. Compare the signs at the measuring cord in *Book of Gates*, fifth division, with a modern edition before changing Neterti. Pin Metu-ta-f to a manuscript and check Ba-Rā and Khenti-qerer against the wall of KV 17.
+2. Follow the three strongest index leads in the relevant **earlier volumes** of Budge’s *Book of the Dead*. The index in III sends Anpet to p. 336, Tebti to p. 370 and Ur-maat-f to p. 343. Check the readings before equating them with Anput, Djebuty and Ur-maati-f.
+3. Compare *Am-kar* in the singing apes and the serpent *Am-khu* with the signs for Ami-kar and Ami-kehau. Read *Nesert* and *Nesertet* in the address to Horus on p. 545 before attributing a separate identity to Neseret. These remain leads.
+4. The other hits came from the Matet boat in two texts, Nebti in a company, Serat-Beqet, Senti-Ra twice across different proposed names, and the Ur-heka instrument. A hit for Pehor in Mariette was already inside the original search scope. A suffix difference had caused the checker to flag that file again. The four Wosret results in Mercer are parts of personal names.
+5. The narrower `check-negatives.py` comparison flags 13 spelling/source combinations for 12 names, including the inconclusive matches above. It reads 221 dated records missing at least one current text and skips 18 without a machine-readable baseline. Its nonzero result calls for review. The 240-name sweep runs independently of those older records. `check-stale-threads.py` reports zero contradictions and six possible follow-ups (Djedefhor, Min, An-tcher-f, Kherty, Hebit and Neferhotep).
+
+### Local verification
+
+- 601 matching JSON twins and 59 source pages. All 239 full, partial and name-only records carry at least one row. All 1,031 rows have a source key, matching note, bibliography entry, locus and claim. This checks structure. The close readings in this batch concern the revised material.
+- 705 content pages plus the 404 page. The smoke test returned zero failures and warnings. The link check found zero broken links, orphaned pages or unrendered Markdown. No unresolved duplicate candidates. All 689 sitemap URLs match their local canonical tags. Sixteen spelling aliases resolve to a listed main page. No deployment. The optional post-deploy redirect test could not resolve the public hostname from the sandbox.
+- The initial asset audit found 199 of 213 expected files. A follow-up added [seven modern portrait and card pairs](VISUAL-ASSETS.md). All 213 files now pass the dimension checks. The build excludes 56 entries from the illustration brief, including the older Hra-f-ha-f pair still on disk.

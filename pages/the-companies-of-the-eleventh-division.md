@@ -118,7 +118,7 @@ two unrelated gods called *Hapi*.
 - Resolve which three companies the twelve goddesses belong to.
 - Identify Mati; a cat-headed goddess in the eleventh hour deserves more than a clause, and she may connect to the Great Cat of the Litany of Re.
 - Get a tomb reference — Seti I and Ramesses VI both carry Book of Gates material.
-- **Add the Akebiu to the corpus's running record of census omissions**, alongside Serqet.
+- **Add the Akebiu to this reference's running record of census omissions**, alongside Serqet.
 
 
 > ### Expanded 2026-07-30 — a second source, a different register
@@ -219,8 +219,8 @@ And a serpent called "**the Everlasting Set**," with Horus standing upon his tai
 The hour-name given above is one of **seven**. Every division of the Am-Tuat is meant to
 close with a three-part formula — gate, city, **hour of the night** — and **All twelve hours are named** — see [the Names of the Hours](the-names-of-the-hours.md).
 The Am-Tuat gives the formula in only seven of its divisions, which led this reference to
-conclude twice that the rest did not exist (C400, then C414). **They are all in the *Book of
-Gates* summary, listed consecutively** (C417). *A bounded negative should trigger a wider
+conclude twice that the rest did not exist. **They are all in the *Book of
+Gates* summary, listed consecutively**. *A bounded negative should trigger a wider
 search, not a narrower footnote.*
 
 The seven are the Second, Seventh, Eighth, Ninth, Tenth, Eleventh and Twelfth. They are

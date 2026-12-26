@@ -1,71 +1,32 @@
-<!-- generated: do not hand-edit; see scripts/generate-not-found.py -->
-# Hedjhotep — searched, not found
+# Hedjhotep (ḥḏ-ḥtp) — at work for the Nile flood
 
-**Status:** ☐ stub (2026-07-29) · **Chips:** searched-not-found
-**Related:** [master index](../01-MASTER-INDEX.md)
+**Status:** ○ name-only (2026-12-25) · **Badge:** New Kingdom · **Chips:** attested-name-only
+**Also known as:** Hedjhetep
+**Domains:** clothing, flax
+**Related:** [hapi](hapi.md) · [tayt](tayt.md)
 
-## What the census claims
+## Overview
 
-> Hedjhotep (also Hedj-hotep from ḥḏ-ḥtp) was a minor ancient Egyptian deity, a god of fabrics and clothes and, to a lesser extent, of weaving and the deceased. H
+In the eighth section of the *Hymn to the Nile Flood*, the fields provide flax for clothing. The very next line names **Hedjhotep**, whom the flood puts to work [ucl-flood].
 
-## What was searched, and what was found
-
-The whole archive was searched on **2026-07-30** — 16 sources:
-`breasted-1912-development-of-religion-and-thought`, `budge-1895-book-of-the-dead-ani`, `budge-1901-bd125-negative-confession`, `budge-1904-gods-of-the-egyptians-vol1`, `budge-1904-gods-of-the-egyptians-vol2`, `budge-1905-am-tuat-vol1`, `budge-1905-book-of-gates-vol2`, `budge-1914-literature-of-the-ancient-egyptians`, `herodotus-book2-account-of-egypt-macaulay`, `mariette-1882-serapeum-de-memphis-fr`, `maspero-1894-inscriptions-pyramides-saqqarah-fr`, `maspero-1912-hymne-au-nil-fr`, `naville-1886-todtenbuch-einleitung-de`, `petrie-1895-egyptian-tales-second-series-griffith`, `petrie-1895-egyptian-tales-westcar`, `plutarch-de-iside-et-osiride-babbitt-loeb`.
-
-Terms tried: **Hedjhotep**, together with generated Budge-era spelling variants
-(consonant substitutions, leading- and trailing-vowel shifts) and a
-hyphen-insensitive pass, since Budge writes names like *Ap-uat* and *Khenti-Amenti*
-that a plain word match would miss.
-
-**Result: no occurrence in any archived source.**
-
-## Why this is recorded rather than left blank
-
-A stub can mean *nobody has looked yet*, or *somebody looked properly and the
-sources do not contain this*. This is the second kind, and the difference matters:
-one is a gap in the work, the other is a gap in the library.
-
-Nothing here says this deity is unattested. It says the material is **not in the
-eight books this reference has read**, and names what to read next.
-
-> ### ⚠ What this search did NOT cover
->
-> The sweep generated **vowel-shifted variants of the modern spelling**. It could not
-> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's
-> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).
->
-> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while
-> attested in four sources under six spellings, and Banebdjedet was graded absent while
-> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that
-> could be identified by hand — **but it cannot be complete**, and this entry was not
-> individually checked against a Greek or compound form.
->
-> **Read this as "not found under the spellings searched," not as "not in the archive."**
-> See C365 and C366.
-
-## What would recover it
-
-**No specific recovery source has been identified.** The census description is not detailed enough to route this name to a body of material, and guessing one would be worse than leaving it open. The general answer is **Leitz, *Lexikon der ägyptischen Götter und Götterbezeichnungen*** — it indexes divine names and epithets on a scale nothing else approaches, and it is the correct first stop for any name this thin.
+The surviving copies are New Kingdom manuscripts. The language has prompted proposals for an earlier composition. The hymn places Hedjhotep beside the making of clothes, though the line never says which part of the work he does [ucl-flood].
 
 ---
 
 ## Primary attestations
 
-**None.** No attestation was found in any archived source.
+| Source | Locus | Attests |
+|---|---|---|
+| `[ucl-flood]` | Hymn to the Nile Flood, §8, line iry HD-Htp bAk n.f, UCL synthesis based chiefly on Chester Beatty V | Hedjhetep at work for the flood directly after the line about flax and clothing. |
 
 ## Sources
 
-- Searched but not matched: all 16 archived sources listed above.
-- `[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; census use only, never evidence of attestation.
+- `[ucl-flood]` — UCL, Digital Egypt for Universities, [The Hymn to the Nile flood](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/floodindex.html) and [translation](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/floodtransl.html), with transliteration and section numbers after Helck (1972).
 
 ## Open threads
 
-- Obtain the source named above and search it directly.
-- Establish the Egyptological transliteration and the earliest attested period.
-- Determine whether this is an independent deity, an epithet, or a title — a large fraction of thin census names turn out to be one of the latter two.
-- Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the eight books behind it.
+- Collate the manuscript readings in Helck before assigning the line to a particular copy or specifying a craft.
 
 ## Art notes
 
-- **Hold the slot.** Nothing is known about this figure's appearance. Drawing one would be inventing evidence.
+- No appearance given in the verse.

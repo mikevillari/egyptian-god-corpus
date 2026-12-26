@@ -97,7 +97,7 @@ time* — to fix the periods and the years — for the god they are towing. Time
 the medium the journey happens in. It is manufactured by the journey, by the beings
 doing the pulling, as they pull.
 
-Which is the corpus's recurring finding in yet another form: nothing here runs by
+Which is this reference's recurring finding in yet another form: nothing here runs by
 itself. The sun is towed. The sky is held up. Maat is propped. Time is established by
 twelve goddesses with a rope, nightly.
 

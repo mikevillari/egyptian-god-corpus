@@ -55,7 +55,7 @@ mighty Syrian war-god."
 ## What the texts say
 
 **A god with a temple and no picture.** This is the reverse of almost every other entry
-here. Usually the corpus has iconography and no cult — a plate, a headdress, no shrine.
+here. Usually this reference has iconography and no cult — a plate, a headdress, no shrine.
 Baal has a **temple at Tanis**, a royal comparison, and a Delta following, and **not one
 recorded image**.
 

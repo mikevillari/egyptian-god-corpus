@@ -1,6 +1,6 @@
 # Matchet — the twelfth hour, who closes the circle
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Late Period · **Chips:** not-on-census
+**Status:** ◐ partial (2026-07-29) · **Badge:** Late & Ptolemaic · **Chips:** not-on-census
 **Also known as:** as printed by Budge; no variant spellings recorded unless noted
 **Domains:** the twelfth hour of the day and of the night
 **Cult centres:** none — a calendrical deity

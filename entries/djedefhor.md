@@ -1,6 +1,6 @@
 # Djedefhor (ḏd.f-ḥr) — the prince who found the book
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** Old Kingdom man; sage thereafter · **Chips:** venerated-mortal
+**Status:** ◐ partial (2026-07-30) · **Chips:** venerated-mortal
 **Also known as:** **Herutataf** (Budge's form); **Hardedef** (Breasted's); Hordjedef
 **Domains:** as a figure — learning, difficult speech, the discovery of sacred texts. **No cult attested here**
 **Cult centres:** none identified
@@ -15,7 +15,7 @@ Hardedef** — and Budge, independently, gives them a joint chapter heading:
 **"Iemhetep and Herutataf"** [budge-1904].
 
 They are the matched pair of Egyptian wisdom. One of them became a god of the
-Memphite triad. This one did not, and the corpus carries him as a
+Memphite triad. This one did not, and this reference carries him as a
 **venerated-mortal** for exactly that reason — see the policy note on
 [imhotep](imhotep.md).
 

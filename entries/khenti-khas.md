@@ -20,7 +20,7 @@ Budge indexes him **three times** — *Gods of the Egyptians* i. 111, and the *B
 
 ## Why this is ○ name-only and not ⚠ audit
 
-The distinction matters and the corpus has been sloppy about it before.
+The distinction matters and this reference has been sloppy about it before.
 
 **An ⚠ audit entry** is for a name that could not be traced to an acceptable source at all, or
 that turned out to be a door, a tool, a place or a person — see

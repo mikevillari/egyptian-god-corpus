@@ -14,7 +14,7 @@ All 22 hits are the **Egyptian common noun** *neter*, "god" — chiefly in **Net
 ## Why this took so long
 
 `neter` sat in the **`common-word` tier** — names where a search score is
-meaningless because the name is also an ordinary word (C143). Counting could not
+meaningless because the name is also an ordinary word. Counting could not
 triage it; only reading could. **Of the 29 names in that tier, 22 turned out never
 to have been research at all** — nine Wikipedia disambiguation pages, six false
 positives, and this set.

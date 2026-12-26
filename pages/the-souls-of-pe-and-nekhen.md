@@ -1,95 +1,96 @@
 # The Souls of Pe and Nekhen
 
-**Status:** ◐ drafted (2026-07-29) · **Source:** Book of the Dead chs. cxii–cxiii, per Budge 1904
+**Status:** ◐ drafted (2026-12-25) · **Source:** Book of the Dead of Hepres, UC 71000, chapters 112–114
 
-Egypt had two capitals before it was one country: **Pe** in the northern marshes
-and **Nekhen** in the south. Long after both had been superseded, their dead rulers
-were still being addressed as gods — and the Book of the Dead expects you to know
-their names before you are allowed into their cities.
+In the Book of the Dead of Hepres a speaker challenges his listeners to
+explain how [Horus](../entries/horus.md) came by the town of Pe. The answer
+involves a black boar and an injured eye. In the next spell the town is
+Nekhen, the missing parts are the hands of Horus, and the god called in
+to recover them is a crocodile [ucl-hepres].
 
-The rosters are short, and they contain a surprise.
+Both stories end with three names.
 
 ## The two lists
 
-Budge gives them plainly, with chapter references [budge-1904]:
+The Egyptian word *bꜣw* in the titles is often rendered as *souls*. UCL
+translates it here as *powers*. These are the names the speaker claims
+to know at the end of each spell [ucl-hepres].
 
-| | Members | Source |
+| Place | Powers in the closing line | Book of the Dead |
 |---|---|---|
-| **Souls of Pe** (north) | [Horus](../entries/horus.md), [Imsety](../entries/imsety.md), [Hapy](../entries/hapy.md) | Book of the Dead ch. **cxii** |
-| **Souls of Nekhen** (south) | [Horus](../entries/horus.md), [Duamutef](../entries/duamutef.md), [Qebehsenuef](../entries/qebehsenuef.md) | Book of the Dead ch. **cxiii** |
+| **Pe** | [Horus](../entries/horus.md), [Imsety](../entries/imsety.md), [Hapy](../entries/hapy.md) | 112 |
+| **Nekhen** | [Horus](../entries/horus.md), [Duamutef](../entries/duamutef.md), [Qebehsenuef](../entries/qebehsenuef.md) | 113 |
 
-The surprise is that these are not a separate set of deities at all. **They are
-[the Four Sons of Horus](the-four-sons-of-horus.md), split two and two, with
-Horus himself at the head of each pair.**
+Pe was part of Buto in the Delta [ungureanu-2022]. Nekhen is the Upper
+Egyptian town also called Hierakonpolis. Across the river stood **Nekheb**,
+modern Elkab, the town of [Nekhbet](../entries/nekhbet.md) [ucl-elkab].
 
-The same four gods who hold the organs of every mummy in Egypt are also the
-deified predynastic rulers of the two original capitals. One group, two entirely
-different jobs, and the census lists them as two groups because the tradition
-did.
+## An eye for Pe
 
-## Why it works
+In chapter 112, [Ra](../entries/ra.md) asks Horus to look at a black
+boar. Pain flares in the eye that [Set](../entries/set.md) injured.
+Horus loses consciousness. As the gods lay him down, Ra identifies the
+boar as Set in another form. The chapter explains the gift of Pe to
+Horus as compensation for the damage to his eye [ucl-hepres].
 
-Look at the split and it is not arbitrary.
+All [four sons of Horus](the-four-sons-of-horus.md) now enter the story
+at once. The spell names their father as Horus and their mother as
+[Isis](../entries/isis.md). Horus asks Ra to divide the brothers evenly
+between Pe and Nekhen. At the end of the spell the speaker names the pair
+who belong with Horus at Pe [ucl-hepres].
 
-Imsety and Hapy take **Pe**, in the north — and in the canopic scheme they hold
-the **south and north** points. Duamutef and Qebehsenuef take **Nekhen**, in the
-south — and hold **east and west**.
+## Two hands for Nekhen
 
-Horus appears in both lists, which is the point of the exercise. The god who
-unites Upper and Lower Egypt in the Osirian succession stands at the head of both
-predynastic benches, and his sons are divided between them. The arrangement makes
-the same argument the Two Ladies titulary makes with
-[Nekhbet](../entries/nekhbet.md) and [Wadjet](../entries/wadjet.md): the north and
-the south each have their own authority, and one figure holds both.
+In chapter 113, Ra sends for [Sobek](../entries/sobek.md) to fish for
+what Horus has lost. Sobek describes feeling the scattered parts under
+his fingers at the water's edge and catching them in a snare. The spell
+pauses to account for the invention of the snare itself [ucl-hepres].
 
-## Knowing the names is the mechanism
+It is here that the text connects the gift of Nekhen with the recovery
+of the hands. Horus asks by name for Duamutef and Qebehsenuef. By the
+time the speaker repeats the three names in the last line, both towns
+have their pair [ucl-hepres].
 
-Budge is unusually direct about what these lists were *for*: "To enjoy the power to
-enter into certain cities in heaven the deceased was obliged to know the various
-gods or 'Souls' who were worshipped in them" [budge-1904].
+## What the two companies look like
 
-That is the operating principle of a great deal of Egyptian funerary literature.
-Admission is by correct naming. The chapters are not hymns of praise; they are
-credentials.
+Look at the inlaid base of a small statuette of Amenopet in the
+Metropolitan Museum, dated about 800–595 BCE. On either side a company
+of gods faces the goddess Meret in acclamation. The Souls of Pe have
+falcon heads. The Souls of Nekhen have jackal heads [met-amenopet].
 
-Budge is also sharp about the theology underneath, and the sentence is worth
-quoting because it is not flattering: "The texts of all periods exhibit an almost
-childish anxiety to prove that every god of Egypt is interested in the welfare of
-the beings in the Underworld… and it was a common belief also in all periods that
-the mere asserting in writing that the gods would minister to the deceased would
-produce the assistance desired" [budge-1904].
+The distinction is between the two companies. Trying to pick out
+baboon-headed Hapy among the falcons by the shape of a canopic lid
+would get a viewer nowhere.
 
-The condescension is his. The observation is sound: writing a thing down was
-understood to make it operative.
+Scholars have also read the two companies as ancestors of the king or as
+the former rulers of the two cities honoured as gods [ungureanu-2022].
+The closing lines in Hepres give divine names. They furnish no list of
+historical kings or dates of reign.
 
-## The other Souls
+## A third town on the roll
 
-Pe and Nekhen are two of six such lists Budge records [budge-1904], and the set is
-worth having whole:
+The papyrus belongs to the middle of Dynasty 18, about 1400 BCE.
+A surviving run of spells begins with chapter 114 on Khemenu
+(Hermopolis), followed by 112 on Pe and 113 on Nekhen. The order
+of the numbers differs from the order a reader would meet them on
+the roll. UCL traces the three spells respectively to Coffin Texts
+156, 157 and 158 of the Middle Kingdom [ucl-hepres].
 
-| City / region | Souls | Chapter |
-|---|---|---|
-| The West | [Tem](../entries/atum.md), [Sebek](../entries/sobek.md) "lord of the Mountain of Sunrise", [Hathor](../entries/hathor.md) "lady of the Evening" | cviii |
-| The East | Heru-khuti (Harmachis), the Calf of the goddess Khera, the Morning Star | cix |
-| **Pe** | Horus, Imsety, Hapy | cxii |
-| **Nekhen** | Horus, Duamutef, Qebehsenuef | cxiii |
-| Heliopolis | [Ra](../entries/ra.md), [Shu](../entries/shu.md), [Tefnut](../entries/tefnut.md) | cxv |
-| Hermopolis | [Thoth](../entries/thoth.md), Sa, [Tem](../entries/atum.md) | cxvi |
-
-Every list is a triad. Every list is tied to a real place. And the two oldest
-capitals are the only ones whose souls are described as *rulers* rather than as
-gods of the locality — which is what makes Pe and Nekhen a group in the census and
-the others merely chapter contents.
+The spell for Khemenu has its own way of ending. The speaker hails
+the powers of the city and claims to know them every day. A list of
+three names is a feature of the spells for Pe and Nekhen in this
+manuscript, and no requirement of the genre [ucl-hepres].
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the deification of the dead. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The chapter references are transcription; the editorial asides are his period.
-- `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
+- `[ucl-hepres]` — UCL, *Digital Egypt for Universities* (2002), [Hepres, UC 71000](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs1.html), [chapter 112](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs112.html) and [chapter 113](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd113.html). See also [chapter 114](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd114.html). In the English heading of 112, “Khemenu” conflicts with the transliterated title, the body and the final list, which all give Pe.
+- `[met-amenopet]` — Metropolitan Museum of Art, [Statuette of Amenopet naming Amenirdis son of Horiaa, 10.184.2](https://www.metmuseum.org/art/collection/search/570693), acclamations on the sides of the base.
+- `[ungureanu-2022]` — Viorela Atena Ungureanu, [Recurrences in iconographic programmes of Late Period Egyptian monuments for the afterlife](https://discovery.ucl.ac.uk/id/eprint/10166710/4/Ungureanu_10166710_thesis_Vol.%201.pdf#page=150), UCL PhD thesis (2022), vol. I, pp. 149–150, on Buto and interpretations of the royal ancestors.
+- `[ucl-elkab]` — UCL, *Digital Egypt for Universities*, [Elkab](https://www.ucl.ac.uk/museums-static/digitalegypt/elkab/index.html), on the two settlements.
+- `[budge-1895]` — Budge, *The Papyrus of Ani* (1895), introductory register of chapters CXII and CXIII, for the older term “souls” and its rosters. These are descriptions of vignettes.
+- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the deification of the dead, for the earlier comparison of the two lists.
 
 ## Open threads
 
-- **Get the chapters themselves.** Budge names the members and the chapter numbers but does not quote chs. cxii–cxiii. The actual text would show whether the Souls are addressed as rulers or as gods, which is the question the census framing turns on.
-- Establish the archaeology: Pe (Buto) is largely gone — Delta sites are wet, low and farmed — while Nekhen (El Kab) still has its enclosure walls. Same asymmetry recorded on [Nekhbet](../entries/nekhbet.md) and [Wadjet](../entries/wadjet.md).
-- Identify "Sa" in the Hermopolis triad; probably the god of Perception paired with Hu, but not verified here.
-- Identify "the Calf of the goddess Khera" in the Souls of the East. Not traced.
-- Confirm whether the Souls of Pe and Nekhen are ever depicted, and in what form. No iconography is recorded in the archived sources.
+- Compare the Middle Kingdom narratives in Coffin Texts 157 and 158 with the New Kingdom manuscript, especially the names in each closing declaration.
+- Check the numbering and membership of the other groups in Budge's list against named witnesses. His assignment of Hermopolis to chapter 116 differs from the text of chapter 114 given here.

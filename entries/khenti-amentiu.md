@@ -17,7 +17,7 @@ reads as an epithet. The dispute is about what happened before that. Was
 Khenti-Amentiu **a separate Abydos god whom Osiris absorbed**, or was he **Osiris
 all along**, under a title?
 
-Three scholars in this archive disagree, and the corpus cannot settle it. What it
+Three scholars in this archive disagree, and this reference cannot settle it. What it
 can do is set out the positions accurately, which turns out to be more useful
 than picking one.
 
@@ -66,11 +66,11 @@ exactly the thing in question.
 
 **A Pyramid Text placing the two names in apposition.** Meyer's claim is
 negative and therefore falsifiable by a single citation. Breasted, who had read
-the corpus closely, does not produce one — which is itself evidence, though not
+this reference closely, does not produce one — which is itself evidence, though not
 proof.
 
 **Sethe's edition** would allow the search to be run directly. It has been
-fetched and is **unusable** (C167): the volumes are printed hieroglyphs and the
+fetched and is **unusable**: the volumes are printed hieroglyphs and the
 OCR is noise. Breasted's translations are the practical substitute and they are
 selective.
 

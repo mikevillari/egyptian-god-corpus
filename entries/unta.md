@@ -28,7 +28,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the First Division of the Tuat](../pages/the-first-division.md) — as **Un-ta**, **the first of the nine apes** described as "the gods who open the gates to the Great Soul" [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the member and describe only the company.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the member and describe only the company.
 
 ---
 

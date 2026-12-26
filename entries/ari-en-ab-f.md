@@ -20,7 +20,7 @@ Budge indexes him once — "Ari-en-ab-f, ii. 325" — pointing at the name-list 
 
 ## Why this is ○ name-only and not ⚠ audit
 
-The distinction matters and the corpus has been sloppy about it before.
+The distinction matters and this reference has been sloppy about it before.
 
 **An ⚠ audit entry** is for a name that could not be traced to an acceptable source at all, or
 that turned out to be a door, a tool, a place or a person — see
@@ -37,7 +37,7 @@ exactly the grade for that**, and the entry stays this length until a passage tu
 >
 > ***Ari-en-ab-f* and *Ari-em-ab-f* differ by one letter and share an index page.** They may be
 > one name miscopied or two names correctly copied, and **nothing in the archive decides it**.
-> The corpus does not merge them (C336, C379) — but anyone using this entry should know that
+> This reference does not merge them — but anyone using this entry should know that
 > the far better-attested near-twin exists.
 
 ---

@@ -15,7 +15,7 @@
 >
 > **The census description on the stub page read: "Mehet-Weret *or Mehturt*."** The variant
 > that finds her was sitting in the entry's own text, unsearched, for a year. Same failure as
-> [wepwawet](wepwawet.md), nearly lost as *Ap-uat* (C365) — except this one came with the
+> [wepwawet](wepwawet.md), nearly lost as *Ap-uat* — except this one came with the
 > answer attached.
 >
 > **She is by a wide margin the most substantial figure this corpus ever recorded as absent.**
@@ -88,7 +88,7 @@ And then further, with his hedges intact:
 
 **If he is right, the weighing of the heart began in the sky, inside a cow, and moved
 underground later.** "Seems to prove," "probably," "it would seem" — three hedges in one
-paragraph, all preserved. The corpus records the claim and does not adopt it (C340, C374).
+paragraph, all preserved. This reference records the claim and does not adopt it.
 
 See [the Bench of Forty-Two](../pages/the-assessors-of-maat.md) for what the judgment became.
 
@@ -106,7 +106,7 @@ But she is also named in a creation speech, in the first person, as something ma
 > [budge-1904]
 
 **Existing from the beginning and being brought into being are not the same claim, and both
-are in the same volume.** The corpus does not resolve it.
+are in the same volume.** This reference does not resolve it.
 
 ## Who she is a form of, which is nearly everyone
 
@@ -118,7 +118,7 @@ is identified with her in late texts [budge-1904]. And an index line records "**
 Meh-urt**" [budge-1904].
 
 **Five identifications and a son.** That is the signature of a very old goddess being absorbed
-repeatedly, not of a small one being padded out — the same pattern the corpus recorded for
+repeatedly, not of a small one being padded out — the same pattern this reference recorded for
 [hathor](hathor.md).
 
 ---
@@ -140,14 +140,14 @@ repeatedly, not of a small one being padded out — the same pattern the corpus 
 | `[budge-1904]` | *Gods of the Egyptians* II | the Cow **Ahat**, "*i.e.* the goddess **Meh-urt or Net**, who **made a picture of herself and placed it under the head of Ra** when he was setting" — an **amulet rubric** |
 | `[budge-1904]` | *ibid.*, indexes | "**Eye of Ra = Meh-urt**, i. 422"; "**Hall of Meh-urt**, i. 423"; "**Ka, son of Meh-urt**, i. 516" |
 | `[budge-1904]` | *ibid.* | her Book of the Dead occurrences — "mentioned but rarely" — **xvii. 76, 79; lxxi. 13; cxxiv. 17** |
-| `[naville]` | *Todtenbuch, Einleitung* | the vignettes showing the deceased before "**der Kuh Mehurt**" — twice, once behind the hippopotamus form of Hathor |
+| `[naville-1886]` | *Todtenbuch, Einleitung* | the vignettes showing the deceased before "**der Kuh Mehurt**" — twice, once behind the hippopotamus form of Hathor |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols. I and II. Public domain, archived. **Pages 422–423 are the fullest account of her in the archive**, and also where he argues hardest past his evidence; the hedges are preserved verbatim.
 - `[budge-1895]` — Budge, *The Papyrus of Ani*. Public domain, archived. **The two-solar-barks sentence is his**, and it is the best single line about her appearance anywhere here.
 - `[budge-1901v3]` — Budge, *The Book of the Dead* III (1901). Public domain, archived. **Eight page loci in the index, all unread.**
-- `[naville]` — Naville, *Das aegyptische Todtenbuch, Einleitung* (1886). Public domain, archived. In German; **confirms the vignette type independently of Budge**, which little else in this entry is.
+- `[naville-1886]` — Naville, *Das aegyptische Todtenbuch, Einleitung* (1886). Public domain, archived. In German; **confirms the vignette type independently of Budge**, which little else in this entry is.
 
 ## Open threads
 

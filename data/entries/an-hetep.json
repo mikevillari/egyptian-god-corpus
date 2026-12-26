@@ -29,9 +29,9 @@
   "group": "the Her-Hequi",
   "sections": {
     "Overview": "An-hetep is the second of the four sovereign chiefs of the fifth hour, and his name\ncarries the word the whole group is about.\n\n***Hetep*** is one of the most common words in the Egyptian language. It means\noffering, and it means peace, and it means being satisfied — the same word covers a\nplate of food and a state of contentment, which tells you something about the\nculture that used it. It is the word carved on every offering formula on every stela\nin Egypt.\n\nA god named with *hetep*, in a group whose function is \"to provide food,\" is not a\ncoincidence.",
-    "Attestation history": "**The scene.** In the fifth hour Ra travels in his serpent boat, towed by seven gods\nand seven goddesses \"who represent the gods of fourteen days of the month,\" and\n\"before these are the divine sovereign chiefs\" [budge-1904]. The Am-Tuat text calls\nthe four \"the **great sovereign chiefs who provide food** in this Circle,\" and places\nthem \"under the guidance of **Isis of Amentet**\" [budge-1905-amtuat]:\n\n| | God | Holds |\n|---|---|---|\n| 1 | [Her-khu](her-khu.md) | a staff |\n| 2 | [An-hetep](an-hetep.md) | a sceptre |\n| 3 | [Heru-hequi](heru-hequi.md) | a crook — **hawk-headed** |\n| 4 | [Ut-metu](ut-metu.md) | **a tree**, in his left hand |\n\nTheir address from Ra is lost: \"The text containing the address of the Sun-god to the\nseven gods is broken away\" [budge-1905-amtuat].",
+    "Attestation history": "**The scene.** In the fifth hour Ra travels in his serpent boat, towed by seven gods\nand seven goddesses \"who represent the gods of fourteen days of the month,\" and\n\"before these are the divine sovereign chiefs\" [budge-1904]. The Am-Tuat text calls\nthe four \"the **great sovereign chiefs who provide food** in this Circle,\" and places\nthem \"under the guidance of **Isis of Amentet**\" [budge-1905]:\n\n| | God | Holds |\n|---|---|---|\n| 1 | [Her-khu](her-khu.md) | a staff |\n| 2 | [An-hetep](an-hetep.md) | a sceptre |\n| 3 | [Heru-hequi](heru-hequi.md) | a crook — **hawk-headed** |\n| 4 | [Ut-metu](ut-metu.md) | **a tree**, in his left hand |\n\nTheir address from Ra is lost: \"The text containing the address of the Sun-god to the\nseven gods is broken away\" [budge-1905].",
     "What the texts say": "**The name states the function.** This corpus keeps meeting the pattern: a deity\nnamed with the word for what he does. [Tefnut](tefnut.md) from *tef*, to spit.\n[Khonsu](khonsu.md) from *khens*, to travel. [Renen-sbau](renen-sbau.md) with *sba*,\nstar. An-hetep carries *hetep* and provides offerings.\n\n**Food and peace are the same word.** Worth pausing on, because the whole fifth hour\nturns on it. Ra \"makes arrangements for their supply of food, and reminds them of\ntheir duties to him their creator\" [budge-1904]. Being fed and being at peace are\nnot two benefits in Egyptian; they are one, and the god in charge of the first is\nnamed for the second.\n\n**The first element is unresolved.** *An* has several possible values in Budge's\ntransliteration and he does not gloss it. See open threads.",
-    "Iconography": "A god holding a **sceptre** [budge-1905-amtuat]. No head type recorded.",
+    "Iconography": "A god holding a **sceptre** [budge-1905]. No head type recorded.",
     "Cult and practice": "None.\n\n---"
   },
   "attestations": [
@@ -41,14 +41,14 @@
       "attests": "An-hetep second of the four divine sovereign chiefs"
     },
     {
-      "source": "[budge-1905-amtuat]",
+      "source": "[budge-1905]",
       "locus": "*Book of Am-Tuat* I, fifth circle",
       "attests": "An-hetep holds a sceptre; one of the chiefs \"who provide food in this Circle\""
     }
   ],
   "sources": [
     "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the Fifth Hour of the Book of the Underworld, p. 222. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).",
-    "`[budge-1905-amtuat]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`. **Budge transcribes the fourth chief differently in the two books** — see open threads.",
+    "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`. **Budge transcribes the fourth chief differently in the two books** — see open threads.",
     "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
   ],
   "open_threads": [

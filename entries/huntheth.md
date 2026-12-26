@@ -14,7 +14,7 @@ from the aggregate list it was extracted from:
 Source grading in that list: **Minor deities / Goddesses**.
 
 **And for once the aggregate list is exactly right.** She is lioness-headed, and the
-archive says so — which is worth recording, because the corpus has spent many batches
+archive says so — which is worth recording, because this reference has spent many batches
 finding census descriptions that were unattested, unconfirmable, or wrong. This one lands.
 
 ## Identified
@@ -25,13 +25,12 @@ finding census descriptions that were unattested, unconfirmable, or wrong. This 
 > eight are described in one clause: they are "the goddesses who make the **reckoning of his
 > Eye for Horus**."
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the source
+> Under the **companies rule** this is a pointer rather than an entry: the source
 > names the member and describes only the set she belongs to. See
 > [the Tenth Division](../pages/the-tenth-division.md).
 
 Her two sisters in the same rank of eight — [usit](usit.md) and [themath](themath.md) —
-were closed the same day and from the same passage. **Three census stubs, one paragraph**
-(C362).
+were closed the same day and from the same passage. **Three census stubs, one paragraph**.
 
 ---
 

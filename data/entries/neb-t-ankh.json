@@ -3,7 +3,7 @@
   "display_name": "Nebt-ankh",
   "epithet": "a goddess in the First Division, and a name Budge gives to Isis",
   "grade": "partial",
-  "status_date": "2026-07-30",
+  "status_date": "2026-12-25",
   "generated": false,
   "badge": "New Kingdom",
   "also_known_as": [
@@ -28,8 +28,8 @@
     "neb-aa"
   ],
   "sections": {
-    "Two attestations, and they are not obviously the same goddess": "**This entry exists because the archive uses one name for two things**, and the corpus\nrecords both rather than choosing.\n\n### 1. The guardian of the road\n\nShe closes a numbered register in the **First Division** of the Am-Tuat:\n\n> …9–11. Three gods, each of whom carries the *ankh* in his left hand, whose names are\n> **Sem-ankh**, **An-her**, and **Ut-met**. **12. The goddess Nebt-ankh.** [budge-1905]\n\nHer neighbours in that register include **Uatch-hra**, \"**Green Face**,\" and **Hetep**, who\ncarries **the crook of Osiris**. And **An-her** at position 10 is\n[Onuris](onuris.md) — the god this corpus has recorded as having lost the underworld to\nOsiris, here reduced to one of three *ankh*-bearers.\n\nThe text explains what the whole register is for, and it is the best sentence in the entry:\n\n> Those who are in this picture, in their forms of their bodies, are **the hidden [travellers]\n> upon the way of the holy country whose secret things are hidden**. **They are the guardians\n> of the way of the holy [land] for those who enter into the hidden place**… [budge-1905]\n\n**Travellers who are also guardians.** They are on the road and they are the road's keepers,\nwhich is a double role the corpus has not met stated so plainly elsewhere.\n\n### 2. Isis, in a hymn to Amen-Ra\n\nIn a completely different book and register, Budge translates and then glosses:\n\n> The gods rejoice, Ra is content, and Annu is glad because the enemies of Atmu are\n> overthrown, and **the heart of Nebt-Ankh (*i.e.*, Isis) is happy because the enemies of her\n> lord are overthrown**. [budge-1904]\n\n**Budge's parenthesis does the identifying**, in a hymn celebrating the destruction of **Nak**\n— \"his limbs stabbed with the knife, and the fire devouring him, and his filthy soul beaten\nout of his filthy body.\"",
-    "Which is she?": "**The corpus does not say.** *Nebt-ankh*, \"Lady of Life,\" is exactly the sort of epithet a\ngreat goddess collects and a minor one is named with — and the two occurrences share nothing\nbut the string: one is twelfth in an Am-Tuat register, the other is a gloss in a hymn.\n\n**Note also that the Twelfth Division's roster of twelve adorers opens with *Neb-ankh*** —\nmasculine, no *t* — which this corpus has separately closed as an **epithet of Osiris** from\nthe shrine-name lists (see [neb-ankh](neb-ankh.md)). **Three closely related strings, three\ndifferent contexts.** They are kept apart (C336, C379).\n\n---"
+    "Two attestations, and they are not obviously the same goddess": "**This entry exists because the archive uses one name for two things**, and this reference\nrecords both rather than choosing.\n\n### 1. The guardian of the road\n\nShe closes a numbered register in the **First Division** of the Am-Tuat:\n\n> …9–11. Three gods, each of whom carries the *ankh* in his left hand, whose names are\n> **Sem-ankh**, **An-her**, and **Ut-met**. **12. The goddess Nebt-ankh.** [budge-1905]\n\nHer neighbours in that register include **Uatch-hra**, \"**Green Face**,\" and **Hetep**, who\ncarries **the crook of Osiris**. And **An-her** at position 10 is\n[Onuris](onuris.md) — the god this corpus has recorded as having lost the underworld to\nOsiris, here reduced to one of three *ankh*-bearers.\n\nThe text explains what the whole register is for, and it is the best sentence in the entry:\n\n> Those who are in this picture, in their forms of their bodies, are **the hidden [travellers]\n> upon the way of the holy country whose secret things are hidden**. **They are the guardians\n> of the way of the holy [land] for those who enter into the hidden place**… [budge-1905]\n\n**Travellers who are also guardians.** They are on the road and they are the road's keepers,\nwhich is a double role this reference has not met stated so plainly elsewhere.\n\n### 2. Isis, in a hymn to Amen-Ra\n\nIn a completely different book and register, Budge translates and then glosses:\n\n> The gods rejoice, Ra is content, and Annu is glad because the enemies of Atmu are\n> overthrown, and **the heart of Nebt-Ankh (*i.e.*, Isis) is happy because the enemies of her\n> lord are overthrown**. [budge-1904]\n\n**Budge's parenthesis does the identifying**, in a hymn celebrating the destruction of **Nak**\n— \"his limbs stabbed with the knife, and the fire devouring him, and his filthy soul beaten\nout of his filthy body.\"",
+    "Which is she?": "**This reference does not say.** *Nebt-ankh*, \"Lady of Life,\" is exactly the sort of epithet a\ngreat goddess collects and a minor one is named with — and the two occurrences share nothing\nbut the string: one is twelfth in an Am-Tuat register, the other is a gloss in a hymn.\n\n**Note also that the Twelfth Division's roster of twelve adorers opens with *Neb-ankh*** —\nmasculine, no *t* — which this corpus has separately closed as an **epithet of Osiris** from\nthe shrine-name lists (see [neb-ankh](neb-ankh.md)). **Three closely related strings, three\ndifferent contexts.** They are kept apart.\n\n---"
   },
   "retelling": {
     "eyebrow": "The figure, plainly",
@@ -63,18 +63,16 @@
       "source": "[budge-1914]",
       "locus": "*Literature of the Ancient Egyptians*, the Litany, **stanza XXII**",
       "attests": "\"The heart of the goddess **Nebt-ankh** is happy, [for] the enemies of **her Lord** are overthrown\" — **again no Isis gloss**; the stanza runs **Anu · the enemies of Temu · the Apts · Nebt-ankh · the gods of Kher-aha**"
-    },
-    {
-      "source": "[budge-1901v3]",
-      "locus": "*Book of the Dead* III, index",
-      "attests": "\"**Nebt-ankh, 78**\" — an index line only"
     }
   ],
   "sources": [
+    "`[budge-1895]` — *The Papyrus of Ani*, hymn with the spelling Neb-ankh.",
+    "`[budge-1914]` — *The Literature of the Ancient Egyptians*, litany, stanza XXII.",
     "`[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I. Public domain, archived.",
     "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived. **The Isis identification is his parenthetical gloss**, offered without argument."
   ],
   "open_threads": [
+    "Check the entry for Nebt-ankh at page 78 in the index reproduced in Budge’s *Book of the Dead* III. An index reference alone cannot identify her.",
     "**Are the two the same goddess?** A register-guardian and a name for Isis. **The entry records both and merges neither.** A text calling the Am-Tuat figure Isis would settle it.",
     "~~**Read the three remaining hits.**~~ **Closed 2026-07-30, and the result changes the entry.**",
     "**All three are the same hymn line.** Budge printed one stanza in three books in three",

@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Third Division of the Tuat](../pages/the-third-division.md) — **the last figure of the upper register**, paired with Meh-Maat and following the Hennu standard, the hawk of Sokar [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the figure and describe only the register it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the figure and describe only the register it belongs to.
 
 ---
 

@@ -109,16 +109,16 @@ The executioners' address ends:
 
 > **Whosoever knoweth this shall pass by the goddess in peace.** [budge-1905]
 
-That is the second such clause in the corpus, after the [Seventh
+That is the second such clause in this reference, after the [Seventh
 Division](the-seventh-division.md)'s promise that whoever utters the words of
 power "shall become one of those who are in the boat of Ra, both in heaven and
-upon earth" (C293).
+upon earth".
 
 Two divisions, two direct addresses to a **reader who knows**, each offering safe
 passage as the reward. Against C281 — the dead stop at hour one — and C298 — the
 dead take Re-stau instead — the picture sharpens: **the Am-Tuat repeatedly offers
 its benefits to whoever has the knowledge, and the knowledge is what is being
-sold.** Batch 66's failed prediction (C304) was about *which* division would carry
+sold.** Batch 66's failed prediction was about *which* division would carry
 one, not about whether the pattern exists. It does.
 
 ## The C299 test — PRESENT
@@ -154,11 +154,10 @@ In the [First Division](the-first-division.md) the same element appears as a
 formula across four figures — *Ut-metu-Ra*, *Ut-metu-Tem*, *Ut-metu-Khepera*,
 *Ut-metu-Asar*, which C290 read as one title crossed with a roster.
 
-So the element does both. That is the **epithet trap** (C290, C300) in its
+So the element does both. That is the **epithet trap** in its
 genuinely ambiguous form: not a title mistaken for a name, and not a name mistaken
 for a title, but **an element that is demonstrably used as both within one
-composition**. Where *Metes-* looks like a door-formula only, *Ut-metu* has a
-standalone attestation. The entry should say so.
+composition**. For a different comparison, [Metes](../entries/metes.md) names a corridor guardian in the *Book of Gates*, while longer compounds beginning with *Metes-* name doors in the [Fourth Division](the-fourth-division.md) of the *Amduat*.
 
 ---
 

@@ -63,7 +63,7 @@ Aker" — followed by *ker-er-sen*, "those beneath them" [budge-1904].
 > Akerou of the Pyramid Texts are the same conception at different dates, or two
 > things Budge merged, is now the live question.
 >
-> Note this does not disturb the two-headed lion (C216): Maspero himself calls
+> Note this does not disturb the two-headed lion: Maspero himself calls
 > the singular Aker "lion à deux têtes." **He uses both.**
 
 Budge's gloss names the form: "even the bones of **the great double lion-headed

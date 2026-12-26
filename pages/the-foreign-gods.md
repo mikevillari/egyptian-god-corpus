@@ -1,141 +1,62 @@
 # The Foreign Gods
 
-**Status:** ◐ drafted (2026-07-29) · **Source:** Budge 1904, vol. II ch. XVIII
+**Status:** ◐ drafted (2026-12-25) · **Sources:** Amarna letters, Egyptian narrative, sculpture and inscriptions
 
-Egypt imported gods, gave them Egyptian crowns, married them into Egyptian families,
-built them Delta temples — and, when it took a city, carried its statues away.
+A goddess travels to Egypt with a request for her safe return. A king appears as a small child under a falcon’s beak. The Sea demands payment from the gods. Each story brings a divinity known elsewhere into an Egyptian setting. Only one tells us who arranged the journey.
 
-Both halves of that are Budge's, and they sit oddly together on purpose.
+## Eight names and their settings
 
-## Who came in
-
-| God | From | What they brought |
+| Figure | Where to look | What to look for |
 |---|---|---|
-| [Anat](../entries/anat.md) | Syria | shield, spear and club — **equipment**, not a nature |
-| [Astarte](../entries/astarte.md) | Syria / Mesopotamia | the **horse and chariot** |
-| [Qetesh](../entries/qetesh.md) | Syria | nudity, a lion, two serpents, and a **full-face** stare |
-| [Resheph](../entries/resheph.md) | Syria | lightning, and a **gazelle** above the brow |
-| [Baal](../entries/baal.md) | Syria | a temple at Tanis and **no recorded image at all** |
+| [Anat](../entries/anat.md) | Egyptian monuments described by Budge | Shield, spear and club |
+| [Astarte](../entries/astarte.md) | The New Kingdom tale of the Sea | A goddess involved in negotiations over tribute |
+| [Qetesh](../entries/qetesh.md) | Stelae with Min and Resheph | A frontal figure standing on a lion |
+| [Resheph](../entries/resheph.md) | Stelae, including the group with Qetesh | A gazelle above the brow |
+| [Baal](../entries/baal.md) | Royal accounts of battle | A comparison for Ramesses II |
+| [Ishtar](../entries/ishtar.md) | A tablet from Amarna | Shaushka of Nineveh, a guest of Amenhotep III |
+| [Hauron](../entries/hauron.md) | A statue found at Tanis | The falcon protecting the young Ramesses II |
+| [Yam](../entries/yam.md) | Fragments of a tale and a medical spell | The Sea can receive tribute and hear a god speak |
 
-Budge also names **Aasith**, a war goddess on horseback known from a stele at Redesiyeh;
-**Ba'alath-Sephon**; and a long roster of **Sutekh gods** of individual Hittite cities
-listed in the treaty between Rameses II and the prince of the Kheta.
+The eight belong together here by comparison. The monuments give no reason to imagine a sanctuary where all eight were worshipped together.
 
-## The policy, stated by Budge
+## A visit arranged by letter
 
-> As a rule Orientals have always been exceedingly tolerant of alien gods, and the
-> Egyptians formed no exception to the rule; there is, moreover, in the Egyptian
-> inscriptions, **no evidence that they ever tried to suppress the gods of the races
-> they conquered** — though we may assume that they **never failed, whenever it was
-> possible, to carry off the images of foreign gods**, because in so doing they
-> displayed the superior power of the gods of Egypt, and destroyed the religious and
-> political importance of the cities and towns wherein the shrines of the foreign gods
-> were situated.
+Tushratta of Mitanni gives the visitor the first word. Shaushka of Nineveh wants to see Egypt, a country she loves. She also wants to come back. The king then takes charge of the arrangements. He reminds Amenhotep III of a visit in his father’s time, asks for ten times the honours on this occasion and seeks the protection of the goddess for both kings.
 
-**Tolerant of the god. Not of the city that owned it.**
+The tablet survived at Amarna. It gives an unusually intimate view of relations between the two courts. A request for a more lavish welcome might sound like a complaint about the last one. The king actually offers the earlier visit as a precedent. He says nothing about the collapse of a cult.
 
-That is not hypocrisy so much as a precise distinction. A god was a real being who might
-be useful; a shrine was an institution belonging to a rival. Take the second, keep the
-first.
+Budge included this episode in his account of Astarte. Singer identifies the visitor as the Hurrian Ishtar. The two have separate entries here so that a reader can tell which goddess the letter names.
 
-## How you can tell an import
+## A debt to the Sea
 
-Two diagnostics emerged from writing these entries, and both hold across the set.
+Astarte has a journey of her own in an Egyptian tale. A power called the Sea expects tribute, and the gods have to deal with him. The pieces of papyrus that tell the story are now divided between collections. The surviving opening looks forward to a fight on the gods’ behalf. Much later in the roll, [Set](../entries/set.md) appears in a scene of conflict.
 
-**Equipment, not nature.** Egypt's own fierce deities are dangerous *by what they are* —
-[Sekhmet](../entries/sekhmet.md) is a lioness, [Wadjet](../entries/wadjet.md) a cobra,
-Hathor-as-the-Eye a disc sent out to burn. You do not arm a lioness.
+The story of Baal and the Sea from Ugarit offers an enticing way to fill the gaps. An Egyptian reader could also have recognised the quarrel from a very different setting. In a spell for taking medicine, the writer reaches for a comparison involving the Sea hearing Set. For the comparison to work, the audience has to be able to imagine the Sea listening.
 
-The Syrians are **armed**. Anat carries a shield, a spear and a club. Resheph carries the
-same three. Aasith rides in with shield and club. Astarte drives a chariot. Weapons are
-the mark of a god from somewhere with a different idea of what a war deity is.
+## A king twice over
 
-**Partly borrowed regalia.** Compare [Iusaaset](../entries/iusaaset.md), who was
-*invented* to plug a hole in the Heliopolitan story: her outfit is assembled **entirely**
-from other goddesses — Nekhbet's vulture cap, Wadjet's uraeus, Hathor's horns. Nothing is
-hers.
+Ramesses II has two quite different parts to play in these encounters. Budge reports that in a battle account the king in his chariot likens himself to Baal. The comparison borrows the god’s force for the royal charge.
 
-The imports are different. Resheph wears an Egyptian White Crown **over a Syrian
-turban**, with an archaic gazelle above the brow. Qetesh gets a crescent-and-disk and
-later the Hathor headdress, but the nudity, the lion and the snakes are not Egyptian and
-no native goddess is drawn nude. **Wholly borrowed suggests invention; partly borrowed
-suggests import.**
+In the sculpture found in a mudbrick chapel at Tanis, the same king appears as a child, small enough to shelter beneath a falcon. The large bird is Hauron. Its dark limestone head was made separately from its granodiorite body. A visitor looking at the falcon might think of [Horus](../entries/horus.md). There was ancient precedent for that thought. In Quack’s reading of a later priestly manual, Hauron is one of five forms of Horus.
 
-## Where Egypt filed them
+That comparison puts a useful limit on an older argument. Budge connects Baal with Set through the sign a scribe used to classify his name. The example of Hauron shows how much depended on the particular god, place and text. A crown or a weapon alone tells us little about where a cult began.
 
-Consistently, and in one folder: **[Set](../entries/set.md)**.
+## Reading the older accounts
 
-- [Anat](../entries/anat.md) "is declared to have been produced by Set" — though Budge
-  suspects the parentage was assigned "only after her cult was well established."
-- [Baal](../entries/baal.md)'s name is written with the **Set animal** as its
-  determinative, which Budge takes as proof the Egyptians "believed Bar and Set to have
-  qualities and attributes in common."
-- [Resheph](../entries/resheph.md)'s gazelle marks "his sovereignty over the desert" —
-  Set's own domain.
-
-Set is the god of the desert, of foreign lands, of storm and disorder. Egyptian writing
-*cannot* leave a noun unclassified — every name takes a sign saying what kind of thing it
-is — so a scribe writing "Baal" had to decide what Baal was. The answer was always the
-same.
-
-**The filing acknowledges the foreignness rather than concealing it.**
-
-## Gods arrived with technology, and with diplomacy
-
-Two of the entries carry unusually hard evidence for *when* and *how*.
-
-**Astarte came with the chariot.** Her title is "mistress of horses, lady of the
-chariot," and Budge's dating argument follows from it: Egypt learned war-horse use from
-the Semites, and "their knowledge of the value of that animal… is not older than about
-B.C. 1800." A goddess whose defining attribute is a technology **cannot predate the
-technology**. Same reasoning that dates [Khnum](../entries/khnum.md) by his extinct ram.
-
-**And she came with correspondence.** In a letter preserved among the Amarna tablets,
-**Tushratta, king of Mitanni**, writes to Amenhotep III about "Ishtar of Nineveh, lady of
-the world" going down into Egypt — notes that her worship there **has declined** — and
-asks the pharaoh to increase it tenfold.
-
-A foreign king formally lobbying an Egyptian one about the upkeep of a goddess. Gods
-travelled with treaties and royal marriages, and their maintenance was a matter of state
-correspondence.
-
-## And a pharaoh compared himself to the enemy's god
-
-The single most striking fact in the chapter. Rameses II, in triumphal inscriptions
-about attacking the Hittites, boasts that in his war panoply and his chariot **"he was
-like the god Bar."**
-
-Not that his gods were stronger than theirs. That he personally resembled theirs.
-
-Egypt regarded Baal, Budge says, "with a certain awe and reverence" precisely because he
-"supported their foes the Syrians in many a hard-fought battle." The enemy's god was
-taken seriously *as* the enemy's god.
-
-## A warning about this chapter
-
-Budge's chapter on foreign gods ends with several pages arguing that pre-Islamic Arabs
-were "worshippers of stocks and stones," and doubting whether they were "sufficiently
-developed, either mentally or spiritually," to understand Egyptian religion.
-
-**That is 1904, not evidence.** It is the crudest passage this reference has encountered
-in him, and it is worth knowing about before going to the source. Nothing on this page or
-in the five entries rests on any of it.
-
-The irony is not subtle: a chapter demonstrating that Egypt took foreign gods seriously,
-closing with an argument that a foreign people could not have understood gods at all.
+Budge also describes Aasith on horseback at Redesiyeh and the local gods named in the Hittite treaty. His chapter is useful as a guide to monuments. Its sweeping assertions about the conduct of conquerors and its racial judgements about Arab peoples have no evidentiary weight here. The older descriptions of Anat, Qetesh, Resheph and Baal still need checking against individual objects and editions.
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XVIII "Foreign Gods". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`), plus the specific warning above.
-- `[muller-asien]` — W. M. Müller, *Asien und Europa*, cited repeatedly by Budge. Public domain; not archived here.
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*. Public domain; not archived here.
-- `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
+- `[budge-1904]` — *The Gods of the Egyptians* II, ch. XVIII, historical descriptions and comparisons.
+- `[cdli-ea23]` — Cuneiform Digital Library Initiative, [EA 023, P270896](https://cdli.earth/artifacts/270896), British Museum 29793, excavated at Amarna.
+- `[singer-2023]` — Graciela Singer, [Beyond Amarna](https://doi.org/10.21814/diacritica.4757), *Diacrítica* 37.2 (2023), 56–57, including EA 21 and EA 23 in William Moran’s translation.
+- `[collombert-coulon-2000]` — Philippe Collombert and Laurent Coulon, [Les dieux contre la mer](https://www.hisoma.mom.fr/sites/hisoma.mom.fr/files/annuaire-du-personnel/coulon-laurent/2000_Collombert_Coulon_BIFAO%20100_SD.pdf), *BIFAO* 100 (2000), 193–242. Edition of pBN 202 and discussion of pAmherst IX.
+- `[tla-astarte]` — Lutz Popko, [pBN 202 + pAmherst 9](https://thesaurus-linguae-aegyptiae.de/object/7SAABXFCZZDKLC4JV5NYV623YI), *Thesaurus Linguae Aegyptiae*, object record and dating discussion.
+- `[cincotti-2022]` — Silvana Cincotti, Simon Connor and Hourig Sourouzian, [Amun, Mut and… Ramesses II?](https://doi.org/10.29353/rime.2022.4451), *Rivista del Museo Egizio* 6 (2022), discussion at note 63.
+- `[quack-2015]` — Joachim Friedrich Quack, [Importing and Exporting Gods?](https://archiv.ub.uni-heidelberg.de/propylaeumdok/4349/1/Quack_Importing_and_exporting_gods_2015.pdf#page=9) (2015), 263–264, notes 41–42.
 
 ## Open threads
 
-- **Get the Ugaritic material (Ras Shamra).** Anat, Baal and Resheph are all major figures there and properly documented; every entry in this group currently rests on Budge's Egyptian-side summary alone. **The single largest improvement available to this page.**
-- **Get British Museum stele No. 191** — the Qetesh–Min–Resheph triad, which would settle a relationship Budge admits he cannot.
-- **The "god of Rethenu" is NOT resolved by this chapter.** The monkey with a star in the tenth-division Akhemu-seku register remains unexplained; this chapter names Rethenu/Ruthennu only as a region Thothmes III conquered. Finding C33 stays open.
-- **Hauron** is in the substantial tier and does **not** appear in this chapter. He needs a different source.
-- Write **Aasith** and the **Sutekh gods** of the Hittite treaty, both named here and neither given an entry.
-- Locate Het-Reshp and the Tanis Baal temple archaeologically.
+- Locate the Qetesh–Min–Resheph stela cited as British Museum no. 191 and verify the current catalogue number.
+- Check the references to a temple of Baal at Tanis and the location of Het-Reshp.
+- Trace Aasith and the city gods in the treaty back to editions. The “god of Rethenu” in the tenth division remains unidentified.

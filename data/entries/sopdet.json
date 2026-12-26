@@ -1,33 +1,73 @@
 {
   "slug": "sopdet",
   "display_name": "Sopdet",
-  "epithet": "searched, not found",
-  "grade": "stub",
-  "status_date": "2026-07-29",
-  "generated": true,
-  "chips": [
-    "searched-not-found"
+  "headword": "spdt",
+  "epithet": "Sirius, guide and year",
+  "grade": "partial",
+  "status_date": "2026-12-25",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "Sothis (Greek)",
+    "Sirius",
+    "Isis-Sopdet"
+  ],
+  "domains": [
+    "stars",
+    "the year",
+    "guidance of the dead"
   ],
   "related": [
-    "master index"
+    "sah",
+    "isis",
+    "osiris",
+    "sebeg",
+    "hapi"
   ],
   "sections": {
-    "What the census claims": "> Sopdet is the Ancient Egyptian name of the star Sirius and its personification as an Egyptian goddess. Known to the Greeks as Sothis, she was conflated with Isi",
-    "What was searched, and what was found": "The whole archive was searched on **2026-07-30** — 16 sources:\n`breasted-1912-development-of-religion-and-thought`, `budge-1895-book-of-the-dead-ani`, `budge-1901-bd125-negative-confession`, `budge-1904-gods-of-the-egyptians-vol1`, `budge-1904-gods-of-the-egyptians-vol2`, `budge-1905-am-tuat-vol1`, `budge-1905-book-of-gates-vol2`, `budge-1914-literature-of-the-ancient-egyptians`, `herodotus-book2-account-of-egypt-macaulay`, `mariette-1882-serapeum-de-memphis-fr`, `maspero-1894-inscriptions-pyramides-saqqarah-fr`, `maspero-1912-hymne-au-nil-fr`, `naville-1886-todtenbuch-einleitung-de`, `petrie-1895-egyptian-tales-second-series-griffith`, `petrie-1895-egyptian-tales-westcar`, `plutarch-de-iside-et-osiride-babbitt-loeb`.\n\nTerms tried: **Sopdet**, together with generated Budge-era spelling variants\n(consonant substitutions, leading- and trailing-vowel shifts) and a\nhyphen-insensitive pass, since Budge writes names like *Ap-uat* and *Khenti-Amenti*\nthat a plain word match would miss.\n\n**Result: no occurrence in any archived source.**",
-    "Why this is recorded rather than left blank": "A stub can mean *nobody has looked yet*, or *somebody looked properly and the\nsources do not contain this*. This is the second kind, and the difference matters:\none is a gap in the work, the other is a gap in the library.\n\nNothing here says this deity is unattested. It says the material is **not in the\neight books this reference has read**, and names what to read next.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.",
-    "What would recover it": "**No specific recovery source has been identified.** The census description is not detailed enough to route this name to a body of material, and guessing one would be worse than leaving it open. The general answer is **Leitz, *Lexikon der ägyptischen Götter und Götterbezeichnungen*** — it indexes divine names and epithets on a scale nothing else approaches, and it is the correct first stop for any name this thin.\n\n---"
+    "Overview": "At the end of a Pyramid Text about [Sah](sah.md), the king and his companion acquire a third traveller. Sopdet joins them and takes the lead. She knows the paths across the sky to the Marsh of Reeds [mercer-1952].\n\nMercer calls her **Sothis**, the Greek form of her name. The star is Sirius. After a long interval out of sight, it first became visible again just before sunrise around the time when the Nile began to rise in Egypt [kamrin-2017].",
+    "What the texts say": "The royal spells give her several relationships. In §929b she is the king’s sister and the morning star is his mother. In §965 the speaker calls Sopdet a daughter and brings her into the provision of sustenance under the name *Year*. These addresses belong to separate spells [mercer-1952].",
+    "Keeping time": "Two New Kingdom ceilings at Thebes pair *spdt* with Isis. In the astronomical lists for the tomb of Senenmut and the Ramesseum, both can be found at number 36 [aea-senenmut] [aea-ramesseum].\n\nA New Kingdom inscription discussed by Janice Kamrin brings Isis-Sopdet’s rising together with New Year’s morning. The civil calendar counted 365 days, a little short of the astronomical year. Over time the calendar date moved through the seasons, even while the star kept returning to the dawn sky [kamrin-2017].\n\n---"
   },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "The morning the star comes back",
+    "note_override": "A guide to Sirius in royal spells and calendars. The star’s seasonal return and the first day of the civil year could fall a long way apart.",
+    "body": "If you set out to watch the brightest star in the night sky make its first appearance after a long absence, you’d have to get up in time to catch the last few minutes of darkness. The longer you waited for a better look, the more daylight you’d have to contend with.\n\nIn Egypt the star was called Sopdet. In books about Egypt you’ll also find her under the Greek name Sothis. On a modern star chart, look for Sirius.\n\n### A third traveller\n\nTowards the end of an Old Kingdom spell a king has a travelling companion in the sky. His companion is Sah, the figure we know roughly as Orion. The two have already been through quite a journey by the time we learn that someone else is going with them.\n\nThey’ve risen together in the east. They’ve gone down together in the west. The words of the spell seem to have paired them off quite satisfactorily. Then a voice addresses the two of them together and introduces their third.\n\nThe newcomer is Sopdet. She goes to the front.\n\nFor the rest of the little journey she’s the one who knows the beautiful paths through the sky, in a place called the Marsh of Reeds. The brightest star a traveller could ask for has arrived just in time to show the way.\n\n### A family that changes with the occasion\n\nIn another spell, if you want to know how Sopdet is related to the dead king, you get a very short answer. She’s his sister. The same line gives him a mother, the morning star. For the person who put that sentence together the two clearly had different places in the family.\n\nTurn a few pages further on and you’ll find Sopdet addressed as someone’s daughter. The important thing here is what she does for the person she loves. She sees to it that there’s something to live on. The name she bears while she’s making that provision is *Year*.\n\nIt’s a particularly apt name for a star that came back into view at about the time the river began to rise.\n\n### Two things to watch for\n\nAfter roughly seventy days out of sight, Sirius would become visible again low in the dawn sky. About the same time, people watching the Nile could begin to see the first signs of the annual flood. The water that came down from the highlands to the south would make another season of farming possible.\n\nThere’s a New Kingdom inscription that brings the rising of Isis-Sopdet and the morning of New Year’s Day together. You can find that association between the two goddesses overhead at Thebes as well. In a tomb belonging to Senenmut and in a hall of the temple of Ramesses II, Isis appears beside the name of Sopdet in the astronomical lists.\n\nBut try keeping an appointment with the star on the same calendar date every year and something odd begins to happen.\n\n### The missing quarter of a day\n\nCount twelve months of thirty days each. Add five extra days at the end. You’ve just made a year of the length used in the Egyptian civil calendar.\n\nThe seasons take about another quarter of a day to come round. Over four years that small difference adds up to about a day. Over a long lifetime it can amount to several weeks. Give it a few centuries and the season named on a document might be a poor guide to what a farmer was actually doing in the fields.\n\nSo you could inherit the name of a festival, keep it quite faithfully on the first morning of the year, and find that the star your ancestors watched for on that morning was keeping an appointment of her own.",
+    "words": 630
+  },
+  "attestations": [
+    {
+      "source": "[mercer-1952]",
+      "locus": "Old Kingdom, PT 442, §§819c–822c",
+      "attests": "Sothis guides the pair after the ascent and descent with Sah."
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts §§929b and 965a–c",
+      "attests": "Sister in one address, daughter and Year in another."
+    },
+    {
+      "source": "[aea-senenmut]",
+      "locus": "TT 353, Dynasty 18, decan list 36",
+      "attests": "spdt paired with Isis."
+    },
+    {
+      "source": "[aea-ramesseum]",
+      "locus": "Second hypostyle hall ceiling, Dynasty 19, decan list 36",
+      "attests": "spdt and Isis again."
+    }
+  ],
   "sources": [
-    "Searched but not matched: all 16 archived sources listed above.",
-    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; census use only, never evidence of attestation."
+    "`[mercer-1952]` — Samuel A. B. Mercer, *The Pyramid Texts in Translation and Commentary* (1952), numbered paragraphs in the archived translation.",
+    "`[aea-senenmut]` — Ancient Egyptian Astronomy, [tomb of Senenmut](https://aea.physics.mcmaster.ca/index.php/en/database/ars/ar1-type-menu/tomb-of-senenmut), TT 353, astronomical ceiling, row 36.",
+    "`[aea-ramesseum]` — Ancient Egyptian Astronomy, [Ramesseum](https://aea.physics.mcmaster.ca/index.php/en/database/ars/ar1-type-menu/ramesseum-second-hypostyle-hall), second hypostyle hall, row 36.",
+    "`[kamrin-2017]` — Janice Kamrin, [Telling Time in Ancient Egypt](https://www.metmuseum.org/essays/telling-time-in-ancient-egypt), The Metropolitan Museum of Art (2017), calendar and rising of Sopdet."
   ],
   "open_threads": [
-    "Obtain the source named above and search it directly.",
-    "Establish the Egyptological transliteration and the earliest attested period.",
-    "Determine whether this is an independent deity, an epithet, or a title — a large fraction of thin census names turn out to be one of the latter two.",
-    "Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the eight books behind it."
+    "Pin down the New Kingdom inscription cited by Kamrin and the Dendera parallel. Do not transfer the visibility interval of Sirius to Orion."
   ],
   "art_notes": [
-    "**Hold the slot.** Nothing is known about this figure's appearance. Drawing one would be inventing evidence."
+    "Use the astronomical diagrams for a period-specific image."
   ]
 }

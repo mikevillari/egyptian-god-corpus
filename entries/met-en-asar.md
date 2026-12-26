@@ -11,7 +11,7 @@ from the aggregate list it was extracted from:
 
 > A Serpent god
 
-**The archive does not support "serpent."** He appears in a roster of gods ministering to Osiris, immediately after **Mest-en-Asar** — a near-identical name — and Budge glosses him not as an animal but as **"the term of Osiris."** No serpent is mentioned. The census description is recorded as **unconfirmed** (C374).
+**The archive does not support "serpent."** He appears in a roster of gods ministering to Osiris, immediately after **Mest-en-Asar** — a near-identical name — and Budge glosses him not as an animal but as **"the term of Osiris."** No serpent is mentioned. The census description is recorded as **unconfirmed**.
 
 ## Identified
 
@@ -24,10 +24,9 @@ from the aggregate list it was extracted from:
 > side of the boat some twenty more gods. Of all of them Budge says: "**All these gods
 > worship the great god, and guide him on his way.**"
 
-Under the **companies rule** (C246) this is a pointer rather than an entry: the source
+Under the **companies rule** this is a pointer rather than an entry: the source
 names the member and describes only the set it belongs to. **Found by reading the scene
-whole rather than searching the name** — none of these names is printed outside its list
-(C362).
+whole rather than searching the name** — none of these names is printed outside its list.
 
 ---
 

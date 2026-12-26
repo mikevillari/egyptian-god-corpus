@@ -20,7 +20,7 @@
 > Budge's conclusion from the list: "**It is, then, quite certain that in late dynastic times,
 > at least, Hathor became the representative**" [of the goddesses of Egypt generally].
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 ## What the list actually shows
 
@@ -29,7 +29,7 @@ most useful single passages in the archive for understanding how Egyptian goddes
 to each other.
 
 Some fifteen towns, each with its own goddess, and in each one Hathor is declared to *be*
-her. The same move the corpus has documented at Mendes with [hatmehit](hatmehit.md), and at
+her. The same move this reference has documented at Mendes with [hatmehit](hatmehit.md), and at
 Herakleopolis with [heryshaf](heryshaf.md) — **except here it is not a takeover by one god
 of one city, it is a national consolidation performed fifteen times in a paragraph.**
 

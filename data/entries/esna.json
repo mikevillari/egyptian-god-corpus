@@ -1,46 +1,49 @@
 {
   "slug": "esna",
   "display_name": "Esna",
-  "epithet": "a divine perch",
+  "epithet": "the town and its sacred Nile perch",
   "grade": "name-only",
-  "status_date": "2026-07-29",
+  "status_date": "2026-12-25",
   "generated": false,
+  "badge": "Greco-Roman",
   "chips": [
-    "searched-not-found"
-  ],
-  "also_known_as": [
-    "the census gives only \"Esna,\" the town name. The fish is the *Lates niloticus*, the Nile perch, from which **Latopolis** takes its Greek name"
+    "attested-name-only"
   ],
   "domains": [
-    "per the census",
-    "\"a divine perch\" — a sacred fish"
+    "sacred animals"
   ],
   "cult_centres": [
-    "**Esna / Latopolis** in Upper Egypt, also [Khnum](khnum.md)'s great late temple site"
+    "Esna (Latopolis)"
   ],
-  "iconography": "not recovered here",
   "related": [
-    "hatmehit",
+    "neith",
     "khnum",
-    "menhit"
+    "hatmehit"
   ],
   "sections": {
-    "Overview": "The census lists \"Esna\" and describes it as \"**a divine perch**\" — meaning not the town\nbut **the sacred fish of the town**.\n\nThat is coherent. Esna is Latopolis, and the Greeks named it for the *Lates*, the Nile\nperch venerated there. But **neither the fish nor the cult is in any source this reference\nhas read.**",
-    "What was searched, and what was found": "The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*\n(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,\nPetrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.\n\nTerms tried: **Lates**, **Latopolis**, **Esna**. *Latopolis* returns ten hits — all of them the town, in discussions of [Hathor](hathor.md)'s local forms and of [Menhit](menhit.md) — and **none** the fish.\n\n**Result: nothing.** This entry records that search rather than leaving the name looking\nmerely unvisited.",
-    "Why this matters": "A stub can mean two different things, and the difference is worth marking. It can mean\n*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not\ncontain this*.\n\nThis is the second kind. The name is real and stands on the census; the evidence for it is\nsimply outside the material this reference has read. **What is needed is named below**, so\nthe next attempt starts from a source rather than from a search that has already failed.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+    "Overview": "**Esna is the town.** The animal honoured there was the Nile perch. Writing in the early Roman period, Strabo includes Latopolis in his journey up the Nile and names the fish among the recipients of local worship [strabo-17]. Korshi Dosoo connects the *Lates* with [Neith](neith.md) and the Greek name of the town [dosoo-2022].\n\nA mummified *Lates* in the Louvre carries a question mark beside Esna as its place of origin [louvre-lates]. Neither the itinerary nor the museum label gives the fish the personal name Esna.\n\n---"
   },
+  "attestations": [
+    {
+      "source": "[strabo-17]",
+      "locus": "Geography XVII.1.47, Latopolis between Aphroditopolis and the city of Eileithyia",
+      "attests": "Cult of the latus fish at Latopolis. Esna is a locality in this record."
+    },
+    {
+      "source": "[louvre-lates]",
+      "locus": "Louvre AF 13022, Late Period by style",
+      "attests": "Mummified fish identified as lates. Attribution to Esna uncertain."
+    }
+  ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**",
-    "`[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**",
-    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+    "`[strabo-17]` — Strabo, [*Geography* 17.1.47](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0099.tlg001.perseus-eng4/section%3A17.1.47/), trans. H. C. Hamilton and W. Falconer (1854–57), Latopolis clause.",
+    "`[louvre-lates]` — Musée du Louvre, [fish mummy AF 13022](https://collections.louvre.fr/en/ark:/53355/cl010024312), Late Period by style. The catalogue flags the provenance as uncertain.",
+    "`[dosoo-2022]` — Korshi Dosoo, [Living Death and Deading Life](https://www.academia.edu/88932270/Living_Death_and_Deading_Life_Animal_Mummies_in_Graeco_Egyptian_Ritual), in *Magikon zōon* (2022), p. 345, note e, on the Nile perch and Neith."
   ],
   "open_threads": [
-    "**Get the Esna temple inscriptions.** They are the fullest late-period cosmological",
-    "Confirm the identification of the census's \"divine perch\" with the *Lates*.",
-    "Establish whether the fish had a name of its own, or was venerated as the emblem of the"
+    "Identify a securely provenanced burial and look for local titles for the fish in the temple texts."
   ],
   "art_notes": [
-    "Historical plate: none available.",
-    "New art: **hold the slot.** A fish cult with no recovered image or text cannot be illustrated honestly."
+    "Keep the uncertain provenance on any caption for AF 13022."
   ]
 }

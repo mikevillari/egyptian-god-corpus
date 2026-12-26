@@ -134,7 +134,7 @@ The [Third Division](the-third-division.md) suggested that **body, *ba* and
 shadow are described as integrated for the blessed and separated for the damned**
 — that the itemisation of souls and shades is not bookkeeping but the punishment
 itself. That reading was marked testable against the remaining divisions
-(C267).
+.
 
 **The Twelfth confirms it, by absence and by presence together.**
 
@@ -157,8 +157,8 @@ form the test could have taken.
 The hour-name given above is one of **seven**. Every division of the Am-Tuat is meant to
 close with a three-part formula — gate, city, **hour of the night** — and **All twelve hours are named** — see [the Names of the Hours](the-names-of-the-hours.md).
 The Am-Tuat gives the formula in only seven of its divisions, which led this reference to
-conclude twice that the rest did not exist (C400, then C414). **They are all in the *Book of
-Gates* summary, listed consecutively** (C417). *A bounded negative should trigger a wider
+conclude twice that the rest did not exist. **They are all in the *Book of
+Gates* summary, listed consecutively**. *A bounded negative should trigger a wider
 search, not a narrower footnote.*
 
 The seven are the Second, Seventh, Eighth, Ninth, Tenth, Eleventh and Twelfth. They are

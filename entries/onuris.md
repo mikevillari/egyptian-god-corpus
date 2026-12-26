@@ -1,6 +1,6 @@
 # Onuris (jn-ḥrt) — the god Osiris took the underworld from
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** Predynastic
+**Status:** ◐ partial (2026-07-30) · **Badge:** Early Dynastic
 **Also known as:** **An-Her**, **An-her**, **Anhur** (Budge); Greek **Onuris**
 **Domains:** originally **god of the dead**, under the title **Khenti Amentet**; the nome of **Abt** (Abydos); identified with **Shu** at Sebennytus
 **Cult centres:** **Abt** — the nome and capital of Abydos; **Sebennytus**, where Budge calls Shu "a form of An-her"
@@ -24,7 +24,7 @@ Budge's word is **usurpation**, and he uses it without hedging. The West itself 
 Amentet, the standing Egyptian name for the land of the dead — was **An-her's
 domain before it was anyone's**.
 
-This is the corpus's clearest case of a god being displaced rather than merged.
+This is this reference's clearest case of a god being displaced rather than merged.
 Compare [heryshaf](heryshaf.md) and [banebdjedet](banebdjedet.md), who were
 absorbed *into* Khnemu and kept their cities; An-her lost the office and kept the
 nome.

@@ -22,7 +22,7 @@ her… **reciting the words of power which shall make the boat to advance**"
 
 The division gives the full name-triple, as the Twelfth does: the **gate** is
 **Ruti-Asar**, the **city** is **Thephet-Sheta**, and the **hour** is
-**Kheftes-hau-hesqet-[neha]-hra** [budge-1905]. **Spelling flagged 2026-07-30:** the archived scan reads ***Kheftes-nau-hesqet***, with an *n*. One of the two readings is an OCR error and the corpus has not established which — recorded rather than silently harmonised (C400).
+**Kheftes-hau-hesqet-[neha]-hra** [budge-1905]. **Spelling flagged 2026-07-30:** the archived scan reads ***Kheftes-nau-hesqet***, with an *n*. One of the two readings is an OCR error and this reference has not established which — recorded rather than silently harmonised.
 
 ## Apep, pinned
 
@@ -141,8 +141,8 @@ corpse.**
 The hour-name given above is one of **seven**. Every division of the Am-Tuat is meant to
 close with a three-part formula — gate, city, **hour of the night** — and **All twelve hours are named** — see [the Names of the Hours](the-names-of-the-hours.md).
 The Am-Tuat gives the formula in only seven of its divisions, which led this reference to
-conclude twice that the rest did not exist (C400, then C414). **They are all in the *Book of
-Gates* summary, listed consecutively** (C417). *A bounded negative should trigger a wider
+conclude twice that the rest did not exist. **They are all in the *Book of
+Gates* summary, listed consecutively**. *A bounded negative should trigger a wider
 search, not a narrower footnote.*
 
 The seven are the Second, Seventh, Eighth, Ninth, Tenth, Eleventh and Twelfth. They are

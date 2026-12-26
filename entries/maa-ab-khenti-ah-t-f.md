@@ -8,8 +8,8 @@
 >
 > It was graded **absent** while sitting in a named roster in an archived volume. The slug
 > is hyphenated **`maa-ab-khenti-ah-t-f`** and Budge prints **Maa-ab-khenti-aht-f** — one
-> hyphen apart. **The fourth name lost to a hyphen** (C365, C366, C386), and the fourth
-> found by reading the scene instead of the name (C362).
+> hyphen apart. **The fourth name lost to a hyphen**, and the fourth
+> found by reading the scene instead of the name.
 
 ## Identified
 
@@ -32,9 +32,9 @@ the clearest cases in this corpus of Egyptian art declining to draw a body at al
 
 Note also **Heru-khenti-Ahet-f** standing two places before him in the same list. **The
 two names share the element *khenti-Ah(e)t-f*** and are not assumed to be related here;
-that is exactly the reasoning that produced three bad mappings (C368, C382).
+that is exactly the reasoning that produced three bad mappings.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 ---
 

@@ -1,85 +1,48 @@
-# Meretseger (mrt-sgr) — the cobra of the Theban necropolis
+# Meretseger (mrt-sgr) — the Peak of the Theban west bank
 
-**Status:** ○ name-only (2026-07-29) · **Chips:** searched-not-found
-**Also known as:** Meresger, Mert-seger, Mertseger. The name is usually read "**she who loves silence**"
-**Domains:** per the census, "a cobra goddess who oversaw the Theban Necropolis"
-**Cult centres:** the Theban west bank; the workmen's village at Deir el-Medina
-**Iconography:** not recovered here
-**Related:** [wadjet](wadjet.md) · [hathor](hathor.md) · [ptah](ptah.md)
+**Status:** ◐ partial (2026-12-25) · **Badge:** New Kingdom
+**Also known as:** Mereseger · Méretseger · the Peak
+**Domains:** the Theban necropolis, punishment, recovery
+**Cult centres:** Deir el-Medina (Upper Egypt, nome 4)
+**Iconography:** a serpent with a woman’s head, solar disk and two tall feathers on Louvre E 16366
+**Related:** [meret](meret.md) · [ptah](ptah.md) · [hathor](hathor.md)
 
 ## Overview
 
-Meretseger is a cobra goddess of the Theban necropolis, and she is **not in any source
-this reference has read**.
+On a stela from Deir el-Medina, a man named Neferabu warns everyone who can hear him to take care in the presence of **the Peak**. He has learned that lesson at a cost. His account also gives the goddess credit for his relief [turin-neferabu].
 
-That is worth stating plainly, because she is not obscure. She is one of the
-best-documented deities of the New Kingdom workmen's village at Deir el-Medina, where
-ordinary literate people left votive stelae to her, and her name — "she who loves
-silence" — is among the most evocative in the Egyptian pantheon.
+The museum identifies the Peak as Meretseger. The way Neferabu speaks about her matters. He can offend her. She can change her disposition towards him. And he can tell other people what happened [turin-neferabu].
 
-## What was searched, and what was found
+## What the texts say
 
-The whole archive was searched on **2026-07-29** — Budge's *Gods of the Egyptians*
-(both volumes), the *Papyrus of Ani*, the *Book of Am-Tuat*, the *Book of Gates*,
-Petrie's *Egyptian Tales*, and Mariette's *Sérapéum de Memphis*.
+Neferabu’s Dynasty 19 inscription recalls an offence, a period of suffering and the return of the goddess’s favour. The passage published by the Museo Egizio describes distress in his heart. It offers no secure basis for diagnosing a particular illness [turin-neferabu].
 
-Terms tried: **Meresger**, **Mert-seger**, **Meret-seger**.
+## Iconography
 
-**Result: nothing.** This entry records that search rather than leaving the name looking
-merely unvisited.
+A fragment from the votive chapels south of the temple at Deir el-Medina preserves her name beside the image of a serpent with a woman’s head. A disk and two upright feathers rise above her head. Three small snakes appear above her body. The mountain of the west is part of the same scene [louvre-meretseger].
 
-**A likely explanation, offered as one.** Deir el-Medina — the source of nearly all
-Meretseger material — was not systematically excavated until the 1920s, two decades after
-Budge wrote. His silence may be a date, not a judgement.
-
-## Why this matters
-
-A stub can mean two different things, and the difference is worth marking. It can mean
-*nobody has looked yet* — or it can mean *somebody looked properly and the sources do not
-contain this*.
-
-This is the second kind. The name is real and stands on the census; the evidence for it is
-simply outside the material this reference has read. **What is needed is named below**, so
-the next attempt starts from a source rather than from a search that has already failed.
-
-> ### ⚠ What this search did NOT cover
->
-> The sweep generated **vowel-shifted variants of the modern spelling**. It could not
-> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's
-> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).
->
-> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while
-> attested in four sources under six spellings, and Banebdjedet was graded absent while
-> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that
-> could be identified by hand — **but it cannot be complete**, and this entry was not
-> individually checked against a Greek or compound form.
->
-> **Read this as "not found under the spellings searched," not as "not in the archive."**
-> See C365 and C366.
+A limestone flake from the Valley of the Kings carries another drawing of the goddess. Beside it, a few lines name workmen from Deir el-Medina. The Metropolitan Museum takes the drawing for a study for a stela [met-meretseger].
 
 ---
 
 ## Primary attestations
 
-**None.** No attestation was found in any archived source.
+| Source | Locus | Attests |
+|---|---|---|
+| `[turin-neferabu]` | Turin Cat. 1593, Deir el-Medina, Dynasty 19, inscription of Neferabu | Offence against the Peak, restoration to favour and warning to the living. |
+| `[louvre-meretseger]` | Louvre E 16366, southern votive chapels, Ramesside | Name, female-headed serpent, three smaller snakes and mountain. |
+| `[met-meretseger]` | Met 09.184.705, Valley of the Kings, ca. 1300–1200 BCE | Sketch of Meretseger with names of workmen. |
 
 ## Sources
 
-- `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. **Searched; see above.**
-- `[budge-1895]` — Budge, *The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. **Searched; see above.**
-- `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
+- `[turin-neferabu]` — Museo Egizio, Turin, [stela of Neferabu, Cat. 1593](https://collezioni.museoegizio.it/en-GB/material/Cat_1593), Dynasty 19. The catalogue gives excerpts from the inscription.
+- `[louvre-meretseger]` — Musée du Louvre, [stela fragment E 16366](https://collections.louvre.fr/ark:/53355/cl010024549), Ramesside by excavation context, Deir el-Medina.
+- `[met-meretseger]` — The Metropolitan Museum of Art, [limestone sketch for a Mereseger stela, 09.184.705](https://www.metmuseum.org/art/collection/search/561347), ca. 1300–1200 BCE.
 
 ## Open threads
 
-- **Get the Deir el-Medina votive stelae.** Meretseger's evidence is overwhelmingly from
-  the workmen's village — personal piety texts in which individuals confess wrongdoing and
-  record her punishing and then forgiving them. **That material is among the most
-  personally revealing in Egyptian religion** and none of it is archived here.
-- Establish the "she who loves silence" reading against a lexicon.
-- Determine why Budge omits her. A cobra goddess of the Theban necropolis is not a
-  marginal figure, and his silence may reflect the state of excavation in 1904 —
-  Deir el-Medina was not systematically dug until the 1920s.
+- Compare the complete inscription of Cat. 1593 with the excerpts before adding details of Neferabu’s illness. Check the precise name gloss independently of Budge’s Mert.
+
 ## Art notes
 
-- Historical plate: none available.
-- New art: **hold the slot.** A cobra goddess with no recovered iconography cannot be drawn without importing an image from outside the evidence.
+- Keep the Turin text, Louvre image and Valley of the Kings sketch distinct.

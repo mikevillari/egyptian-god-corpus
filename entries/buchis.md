@@ -1,6 +1,6 @@
 # Buchis (bꜣ-ḫꜣ) — the bull that changed colour every hour
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** Late Period
+**Status:** ◐ partial (2026-07-30) · **Badge:** Late & Ptolemaic
 **Also known as:** **Bakha** (Budge's Egyptian form); Greek **Bacchis**, **Bacis**, **Basis**, **Pacis** (Macrobius); **Onuphis** (Aelian)
 **Domains:** the living sacred bull of **Hermonthis**; the sun on the far side of the world
 **Cult centres:** **Hermonthis** — *Annu-Rest*, "Heliopolis of the South," south of Thebes
@@ -11,7 +11,7 @@
 >
 > The census carries **Buchis**; the archive carries **Bakha**, and a plain search returns
 > nothing. Worse, the alternates table first mapped `buchis` → ***Bakhau*** and the mapping
-> was **withdrawn as invented** (C382) — *Bakhau* is the **Mountain of the Sunrise**, a place.
+> was **withdrawn as invented** — *Bakhau* is the **Mountain of the Sunrise**, a place.
 > Reading the passage shows both were partly right: **Bakha is the bull, Bakhau is the
 > mountain, and the bull is titled "the bull of Bakhau."** The withdrawal was correct and the
 > hunch was not wrong. See C385.
@@ -80,7 +80,7 @@ What the archive does say is that they share an address. Of Menthu:
 So the bull of Hermonthis and the god of Hermonthis are in the same town, and **Budge never
 joins them in a sentence**. The identification is standard in modern handbooks and may well
 be right — it is recorded here as **unconfirmed in this archive**, because a shared city is
-a lead and not an answer (C381). See [montu](montu.md).
+a lead and not an answer. See [montu](montu.md).
 
 Note also that Hermonthis is "Heliopolis of the South," and the Heliopolis of the North had
 [Mnevis](mnevis.md). **Two Heliopolises, two solar bulls.** Budge does not draw the parallel

@@ -84,7 +84,7 @@ stone, and **eventually worshipped as a god**.
 the Great Pyramid**" [budge-1914]. A prince of the Fourth Dynasty and one of the sages whose
 sayings were copied for a thousand years.
 
-**These are the two men Egypt held up as proof that wisdom lasts.** The corpus has entries
+**These are the two men Egypt held up as proof that wisdom lasts.** This reference has entries
 for both because both were remembered long enough to become more than human.
 
 **The poem names them to say their tombs are rubble.**

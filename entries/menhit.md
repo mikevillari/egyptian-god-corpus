@@ -1,6 +1,6 @@
 # Menhit (mnḥyt) — the lady of Latopolis
 
-**Status:** ○ name-only (2026-07-29) · **Badge:** unplaced · **Chips:** not-on-census
+**Status:** ○ name-only (2026-07-29) · **Chips:** not-on-census
 **Also known as:** Menhet, Menhit (Budge uses both)
 **Domains:** a local goddess of **Latopolis** (Esna); a form of Hathor there
 **Cult centres:** **Latopolis / Esna**, in Upper Egypt

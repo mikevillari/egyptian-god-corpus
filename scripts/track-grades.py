@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "grade-history.json"
-KEYS = ["full", "partial", "name-only", "audit", "stub"]
+KEYS = ["full", "partial", "name-only", "audit", "stub", "duplicate"]
 
 
 def main():

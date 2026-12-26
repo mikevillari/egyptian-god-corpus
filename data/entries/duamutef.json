@@ -2,88 +2,99 @@
   "slug": "duamutef",
   "display_name": "Duamutef",
   "headword": "dwꜣ-mwt-f",
-  "epithet": "the jackal-headed one, east",
+  "epithet": "the jackal-headed guardian of the stomach",
   "grade": "full",
-  "status_date": "2026-07-29",
+  "status_date": "2026-12-25",
   "generated": false,
   "badge": "Old Kingdom",
   "also_known_as": [
-    "Tuamutef, Tua-mut-f (Budge-era forms). The name is read \"he who adores his mother\""
+    "Douamoutef",
+    "Tuamutef",
+    "Tuamautef",
+    "Tua-mut-f"
   ],
   "domains": [
-    "protection of the heart and lungs; the east; one of the Four Sons of Horus"
+    "funerary protection",
+    "guardianship of the stomach in the usual canopic arrangement"
   ],
-  "cult_centres": [
-    "none of his own — a funerary god"
+  "iconography": "a jackal head on a mummiform figure or on a jar in a set with four different heads",
+  "family": [
+    "one of the four sons of Horus and Isis in Book of the Dead 112"
   ],
-  "iconography": "a mummiform figure with the head of a **jackal**; the canopic jar lid bearing that head",
   "related": [
     "horus",
     "imsety",
     "hapy",
     "qebehsenuef",
     "neith",
-    "anubis"
+    "osiris",
+    "anubis",
+    "set"
   ],
   "group": "the Four Sons of Horus",
   "sections": {
-    "Overview": "Duamutef takes the **east** and the **heart and lungs** — the two organs that\nmatter most, in a religion where the heart is what gets weighed [budge-1904].\n\nHe is jackal-headed, which puts him visually alongside [anubis](anubis.md) without\nbeing him. And his name, unusually for this group, appears to say something:\n*dwꜣ-mwt-f*, \"he who adores his mother.\"",
-    "Attestation history": "**Old Kingdom.** Budge's roster of gods named in the Pyramid Texts gives\n**Tuamutef at Teta 60** [budge-1904]. He is among the four \"children of Horus\" who\n\"played a prominent part in connexion with the deceased\" in that corpus, and at\n**Pepi I l. 672** the deceased becomes one of them [budge-1904].\n\n**Book of the Dead.** In the judgment scene: \"the third, Tuamutef, the head of a\njackal\" [budge-1904]. In the **seventh hour**, a serpent \"bears on its back the\nheads of the four Children of Horus, Mestha, Hapi, Tuamutef, and Qebhsennuf\"\n[budge-1904].\n\nBudge also records that Set \"was accompanied by the four children of Horus… who\nwere said to be 'behind the…'\" [budge-1904] — the passage breaks off in the\narchived scan and is flagged below rather than guessed at.\n\n**With Neith.** Her protection formula is the most temporal of the four: \"**I pass\nthe morning and I pass the night of each day in making protection for Tuamutef who\nis in me**\" [budge-1904]. Budge notes that Neith is one of four goddesses \"who\nshot forth flame and worked protection on behalf of the god Nu when he was seated\non his throne,\" and that the same four then assist the Four Sons with the canopic\njars [budge-1904].\n\n**The Souls of Nekhen.** \"The Souls of the city of Nekhen were Horus, Tuamutef,\nand Qebhsennuf\" (Book of the Dead ch. cxiii) [budge-1904] — placing him in the\nUpper Egyptian half of that scheme, against Imsety and Hapy in the Delta. See\n[the Souls of Pe and Nekhen](../pages/the-souls-of-pe-and-nekhen.md).",
-    "What the texts say": "**The four are one system, and it is unusually tidy.** Each son takes a cardinal\npoint, a set of organs, a head, and a protecting goddess:\n\n| Son | Direction | Organs | Head | Goddess |\n|---|---|---|---|---|\n| Imsety (Mestha) | south | stomach, large intestines | man | Isis |\n| Hapy | north | small viscera | ape | Nephthys |\n| Duamutef (Tuamutef) | east | heart and lungs | jackal | Neith |\n| Qebehsenuef | west | liver, gall bladder | hawk | Serqet |\n\nBudge gives the directions and organs in vol. I and the heads from the judgment\nscene of the Papyrus of Ani in vol. II [budge-1904].\n\n**He guards the organ that testifies.** The heart is not an ordinary viscus in\nEgyptian thought — it is the seat of the person, and at the judgment it is placed\non the scale and can speak against its owner. The heart scarab exists precisely to\nkeep it quiet (see [khepri](khepri.md)).\n\nWhich makes Duamutef's assignment the most consequential of the four, and raises a\nquestion the sources here do not resolve: the heart was normally left *in* the\nbody, not placed in a canopic jar. Recorded as unresolved rather than smoothed\nover.\n\n**An arm.** \"The two arms of the deceased were identified with Hapi and Tuamutef\"\n[budge-1904].\n\n**A name that means something.** Most of this group's names resist translation.\n\"He who adores his mother\" does not, and it points at the Osirian story — the son\nwhose devotion to his mother is the whole plot is [horus](horus.md), whose sons\nthese are.",
-    "Iconography": "A **mummiform figure with a jackal's head** [budge-1904]. Canopic jar lid; on the\nlotus before Osiris in the judgment scene; among the heads carried on a serpent's\nback in the seventh hour of the night.\n\nThe jackal is the animal of the desert cemetery and of [anubis](anubis.md). Two\ndifferent gods wearing the same animal, in the same tomb, doing different jobs.",
-    "Cult and practice": "No temple. His practice is the **canopic jar** and the funerary equipment — coffin\ntexts, boats, and the images beneath the bier [budge-1904].\n\n---"
+    "Overview": "There are two jackals to look for in a burial equipped with the familiar\nfour canopic heads. [Anubis](anubis.md) bends over the body in the\nembalming scene. **Duamutef** keeps company with a man, a baboon and\na falcon on the jars. In the usual arrangement he guards the **stomach**\n[ucl-bd151] [met-ankhshepenwepet].\n\nIn a New Kingdom speech of his own he takes another identity. Speaking\nto [Osiris](osiris.md), he calls himself Horus and tells his father\nwhat he has done to the man who attacked him [ucl-bd151].",
+    "Attestation history": "**Old Kingdom.** In Utterance 215 of the Pyramid Texts, Duamutef and\n[Hapy](hapy.md) are the king's arms. They enable him to climb into the\nsky (§149a). In Utterance 338 the two names again stand together, this\ntime at the head of a list of four gods who drive away the king's hunger\nand thirst (§552b–d) [mercer-1952].\n\nIn Utterance 541 the four are addressed together as the children of\nHorus. Duamutef comes second in the list. They must defend the king as\nOsiris and strike [Set](set.md) before daybreak (§§1333–1334)\n[mercer-1952]. The defence of a father will become the subject of\nDuamutef's own speech at the bier.\n\n**New Kingdom.** The Book of the Dead of Hepres, about 1400 BCE,\npreserves another pairing. In chapter 112, Horus asks Ra to divide\nthe four brothers between Pe and Nekhen. In chapter 113 he asks\nspecifically for Duamutef and [Qebehsenuef](qebehsenuef.md). The last\nline names Horus and these two together as the powers of Nekhen\n[ucl-hepres].",
+    "What the texts say": "**The son who speaks as Horus.** In the scene of the embalming place in\nchapter 151, the speech labelled with Duamutef's name opens by twice\naddressing Osiris as a son would. The second time, the speaker gives\nhis name as Horus. He has come to rescue his father and puts the attacker\nbeneath his father's legs [ucl-bd151].\n\nThe words matter precisely because the other spells give the generations\nso clearly. Chapter 112 gives the four brothers a father, Horus, and a\nmother, Isis. Chapter 151 gives one of those brothers the voice of Horus\nhimself in the act of defending Osiris [ucl-hepres] [ucl-bd151].\n\n**The heart at the bier.** Budge's account of the four jars in 1904\nput the heart and lungs in Duamutef's care and placed him in the east\n[budge-1904]. The Met pairs Duamutef with the stomach and Hapy with the\nlungs [met-ankhshepenwepet]. The heart does feature in the speeches\nof the four brothers in chapter 151. It is Qebehsenuef who says that\nhe has returned it to its place inside the body [ucl-bd151].",
+    "Iconography": "In the Papyrus of Ani the third figure standing on the lotus before\nOsiris has the head of a jackal. Budge gives his name as *Tuamautef*\n[budge-1895]. In his account of the seventh hour of the Amduat, the\nsame four brothers appear as heads carried on the back of the serpent\nAm-khu [budge-1904].",
+    "Cult and practice": "Taremetenbastet's canopic jar in the Louvre has a canid head. The\ninscription names Duamutef beside [Neith](neith.md), the goddess\nwho promises to watch over him by day and by night in the formula\nprinted by Budge [louvre-taremetenbastet] [budge-1904].\n\nThe museum dates this jar to the Late Period, 664–332 BCE, and also\nrecords mummified material. Its description does not identify the\norgan [louvre-taremetenbastet]. The conventional association gives a\nreason to look for the stomach. Establishing what survives would\nrequire examination of the material itself.\n\n---"
   },
   "attestations": [
     {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, Pyramid Texts god-list, Teta 60",
-      "attests": "Tuamutef among the gods of the Pyramid Texts"
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 215, §149a",
+      "attests": "Duamutef and Hapy as the arms for the ascent"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 338, §552b–d",
+      "attests": "second among the four who drive off hunger and thirst"
+    },
+    {
+      "source": "[mercer-1952]",
+      "locus": "Pyramid Texts 541, §§1333–1334",
+      "attests": "among the children charged with guarding Osiris and striking Set"
+    },
+    {
+      "source": "[ucl-hepres]",
+      "locus": "Book of the Dead 112–113, UC 71000, Horus's requests to Ra",
+      "attests": "Duamutef and Qebehsenuef assigned to Nekhen with Horus"
+    },
+    {
+      "source": "[ucl-bd151]",
+      "locus": "Book of the Dead 151, New Kingdom manuscripts, speeches of Duamutef and Qebehsenuef",
+      "attests": "Duamutef speaks as Horus to defend Osiris, Qebehsenuef returns the heart"
+    },
+    {
+      "source": "[budge-1895]",
+      "locus": "Papyrus of Ani, plate IV, p. 259",
+      "attests": "third figure on the lotus, jackal-headed"
     },
     {
       "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, citing Pepi I l. 672",
-      "attests": "the deceased becoming one of the four children of Horus"
+      "locus": "Gods of the Egyptians I, pp. 229–230, seventh hour",
+      "attests": "Duamutef among the four heads borne by Am-khu"
     },
     {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, on the Four Children",
-      "attests": "Tuamutef represents the east; protects the heart and lungs"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, on the four protecting goddesses",
-      "attests": "Neith: \"I pass the morning and I pass the night of each day in making protection for Tuamutef who is in me\""
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, Book of the Dead ch. cxiii",
-      "attests": "the Souls of Nekhen: Horus, Tuamutef and Qebhsennuf"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* II, judgment scene, Papyrus of Ani",
-      "attests": "\"the third, Tuamutef, the head of a jackal\""
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* I, the seventh hour",
-      "attests": "a serpent bearing the heads of the four Children of Horus"
+      "source": "[louvre-taremetenbastet]",
+      "locus": "Louvre E 18870, Late Period (664–332 BCE), canopic formula and lid",
+      "attests": "Duamutef with Neith and a jackal head"
     }
   ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). The Pyramid Text line numbers, Book of the Dead chapters and the organ assignments are transcription and reporting, which is where Budge is most reliable.",
-    "`[sethe-1908]` — Sethe, *Die altägyptischen Pyramidentexte* (1908–22). Public domain. Verify the Teta and Pepi I loci.",
-    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+    "`[mercer-1952]` — S. A. B. Mercer, *The Pyramid Texts* (1952), cited by utterance and paragraph. The line numbers in older editions follow a different system.",
+    "`[budge-1895]` — E. A. Wallis Budge, *The Papyrus of Ani* (1895), plate IV, p. 259, and chapter XVII, lines 89–92. Used for the scene and the roster.",
+    "`[budge-1904]` — E. A. Wallis Budge, *The Gods of the Egyptians* (1904), I, pp. 456, 491–492. His compass points are given for comparison. His organ assignments differ from the Met’s. For the serpent, see I, pp. 229–230.",
+    "`[ucl-hepres]` — UCL, *Digital Egypt for Universities* (2002), [Hepres, UC 71000](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs1.html), [chapter 112](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hprs112.html) and [chapter 113](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd113.html).",
+    "`[ucl-bd151]` — UCL, [Book of the Dead, chapter 151](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/hpres151.html) (2002), speeches of the four children after Barbara Lüscher’s comparison of New Kingdom manuscripts.",
+    "`[louvre-taremetenbastet]` — Musée du Louvre, [canopic jar of Taremetenbastet, E 18870](https://collections.louvre.fr/ark:/53355/cl010004068), inscription, head and stylistic date.",
+    "`[met-ankhshepenwepet]` — Metropolitan Museum of Art, [25.3.205c, Dummy Canopic Jar with the Head of Imseti](https://www.metmuseum.org/art/collection/search/576909), including the catalogue’s associations for all four sons."
   ],
   "open_threads": [
-    "**Resolve the heart problem.** Duamutef is assigned the heart and lungs, but the heart was normally left in the body during embalming. Either Budge's assignment is loose, or the tradition and the practice diverged. Check a modern account of canopic contents. **This is the sharpest unresolved question on the four.**",
-    "Verify the \"he who adores his mother\" reading of *dwꜣ-mwt-f* against a lexicon.",
-    "Recover the broken passage on Set being accompanied by the four children of Horus; the OCR fails mid-sentence and the claim is interesting enough to want whole.",
-    "Verify Teta 60 and Pepi I 672 against Sethe.",
-    "Establish the relationship between Duamutef's jackal and Anubis's — same animal, same tomb, different gods, and no source here explains the overlap."
+    "Check the reading “he who adores his mother” against a lexicon before drawing a conclusion about the mother's identity.",
+    "Look for a published identification of the mummified material associated with Louvre E 18870."
   ],
   "art_notes": [
-    "Historical plate: a jackal-headed canopic lid; the seventh-hour serpent bearing four heads.",
-    "New art: the jackal head **turned three-quarters away, ears up, listening** — east is the direction of sunrise and his job is the watch before it. Not the crouching Anubis posture; this one is standing guard over a jar."
+    "For the jar, use Louvre E 18870. In a scene of the four on the lotus, keep the jackal head on an upright figure, third of the four."
   ]
 }

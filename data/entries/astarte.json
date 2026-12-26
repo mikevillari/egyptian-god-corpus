@@ -4,88 +4,62 @@
   "headword": "ꜥstrt",
   "epithet": "mistress of horses, lady of the chariot",
   "grade": "partial",
-  "status_date": "2026-07-29",
+  "status_date": "2026-12-25",
   "generated": false,
   "badge": "New Kingdom",
   "chips": [
     "foreign-god"
   ],
   "also_known_as": [
-    "**Astharthet** (Budge)",
-    "Ashtoreth, Ishtar. Called \"**Ishtar of Nineveh, lady of the world**\" in a letter from Mitanni"
+    "Astharthet and Ashtoreth in Budge"
   ],
   "domains": [
-    "war",
-    "horses and the chariot; the moon. Title: \"**mistress of horses",
-    "lady of the chariot",
-    "dweller in Apollinopolis Magna**\""
+    "horses",
+    "chariots",
+    "warfare",
+    "negotiations with the Sea"
   ],
   "cult_centres": [
-    "**Edfu** (Apollinopolis Magna) by title; her cult \"flourished in the Delta… until Christian times\""
+    "Edfu in a title reported by Budge"
   ],
-  "iconography": "a woman with the **head of a lioness surmounted by a disk**, standing in a **chariot drawn by four horses, driving over her prostrate foes**",
+  "iconography": "lioness-headed charioteer in Budge’s illustration",
   "related": [
-    "anat",
-    "qetesh",
-    "sekhmet",
-    "hathor",
-    "isis"
+    "Anat",
+    "Ishtar",
+    "Yam",
+    "Set",
+    "Qetesh"
   ],
   "group": "the Foreign Gods",
   "sections": {
-    "Overview": "Astarte drives.\n\nHer Egyptian title is \"**mistress of horses, lady of the chariot, dweller in\nApollinopolis Magna**\" [budge-1904], and the image matches it exactly: a lioness-headed\nwoman with a solar disk, standing in a four-horse chariot, riding over the bodies of her\nenemies.\n\nShe is the clearest case in this reference of a god arriving **with a technology**.",
-    "Attestation history": "**The title and the image.** \"She is called 'mistress of horses, lady of the chariot,\ndweller in Apollinopolis Magna' (Edfu). Conformably to this description the goddess is\nrepresented in the form of a woman with the head of a lioness, which is surmounted by a\ndisk, and she **stands in a chariot drawn by four horses and drives over her prostrate\nfoes**\" [budge-1904].\n\n**When she arrived, and why.** Budge dates it: her cult \"cannot have been introduced\ninto Egypt much earlier than the beginning of the **XVIIIth Dynasty**, and it was\nprobably not well established until the reign of **Amen-hetep III**\" [budge-1904]. It\n\"was comparatively widespread in Egypt at the time when the priest-kings began to\nreign, and it flourished in the Delta, at least, **until Christian times**.\"\n\n**A letter from a foreign king.** \"In a letter from **Tushratta, king of Mitani**, to\n[Amenhotep III] he refers to the going down of '**Ishtar of Nineveh** (i.e., Ashtoreth,\nor Astharthet), **lady of the world**,' into Egypt, both during his own reign and that of\nhis father, and he seems to indicate that **her worship in Egypt had declined**, and begs\nAmen-hetep to make it to increase tenfold\" [budge-1904].\n\nA foreign king writing to a pharaoh to complain that his goddess is being neglected. The\nTell el-Amarna correspondence is the source.\n\n**Identified with Hathor and Isis.** In Egypt she \"was identified with one of the forms\nof Hathor,\" or with Isis, \"and was regarded both as a **Moon-goddess** and as a\n**terrible and destroying goddess of war**\" [budge-1904].",
-    "What the texts say": "**The horse dates her, and Budge makes the argument well.** \"As a war-goddess she was\nthe driver of the rampant war-maddened horses and the guide of the rushing chariot on\nthe field of battle, and this consideration shows that **as a goddess of horses she was\nunknown in Egypt before the XVIIIth Dynasty**. The Egyptians learned to employ the horse\nin war from the Semites of the Eastern Desert, and their knowledge of the value of that\nanimal for charging and for drawing war-chariots is **not older than about B.C. 1800**\"\n[budge-1904].\n\nThat is the same kind of reasoning that dates [Khnum](khnum.md) by his extinct ram, and\nit is sound: **a goddess whose defining attribute is a technology cannot predate the\ntechnology.** Egypt had no chariots before the Hyksos period; Astarte's title is\nuntranslatable before then.\n\n**She is Sekhmet's shape with a foreign job.** Lioness head, solar disk — that is\n[Sekhmet](sekhmet.md)'s exact iconography. But Sekhmet is a plague and a rage;\nAstarte is a **driver**. Same body, different profession, and the profession is the\nimported part.\n\n**A goddess with diplomatic standing.** The Tushratta letter is worth dwelling on: a\nking of Mitanni tracks whether his goddess is being properly honoured in Egypt and\nformally asks for it to be increased. Gods travelled with treaties and marriages, and\ntheir upkeep was a matter of correspondence between courts.",
-    "Iconography": "Lioness-headed, disk above, in a four-horse chariot, driving over fallen enemies\n[budge-1904]. Budge reproduces an illustration captioned \"'Ashtoreth.\"",
-    "Cult and practice": "Edfu by title; the **Delta** in practice, where her worship \"flourished… until Christian\ntimes\" [budge-1904]. No temple is named.\n\n---"
+    "Overview": "Astarte takes part in negotiations over the tribute that the gods owe the [Sea](yam.md). The fragments of an Egyptian story give her a role quite different from the one suggested by her familiar title, mistress of horses [collombert-coulon-2000] [budge-1904].",
+    "What the texts say": "Two pieces of the story are known as pBN 202 and pAmherst IX. The opening refers to a royal reign, identified by the editors as that of Amenhotep II. The tribute episodes belong to the Amherst fragments. Large gaps interrupt the account of the conflict. The surviving manuscript could have been copied in the Ramesside period [collombert-coulon-2000] [tla-astarte].\n\nBudge reports a title connecting Astarte with horses, the chariot and Apollinopolis Magna, modern Edfu. He illustrates a lioness-headed woman with a disk above her head driving a team of four over fallen enemies. The title can help date a particular description of the goddess. On its own it cannot establish when people first worshipped her in Egypt [budge-1904].",
+    "A comparison with Ishtar": "Budge also retells a visit to Egypt by the goddess of Nineveh under his heading for Astarte. In the Amarna letter EA 23 the visitor is Shaushka of Nineveh, the Hurrian [Ishtar](ishtar.md). The request for a tenfold welcome belongs to her story. The letter supplies no identification with Astarte [singer-2023] [cdli-ea23].\n\n---"
   },
   "attestations": [
     {
-      "source": "[budge-1904]",
-      "locus": "*Gods of the Egyptians* II, ch. XVIII",
-      "attests": "\"mistress of horses, lady of the chariot, dweller in Apollinopolis Magna\""
+      "source": "[collombert-coulon-2000]",
+      "locus": "pAmherst IX, tribute episodes, with pBN 202, 1.1–3 for the opening",
+      "attests": "Astarte takes part in the story of the tribute to the Sea."
     },
     {
       "source": "[budge-1904]",
-      "locus": "same",
-      "attests": "lioness-headed with disk, in a four-horse chariot over prostrate foes"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "same",
-      "attests": "introduced no earlier than the XVIIIth Dynasty, established under Amenhotep III; flourished in the Delta until Christian times"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "same, citing the Tell el-Amarna tablets",
-      "attests": "Tushratta of Mitanni on \"Ishtar of Nineveh, lady of the world\" going down into Egypt, and her declining worship"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "same",
-      "attests": "identified with forms of Hathor and Isis; both Moon-goddess and war-goddess"
-    },
-    {
-      "source": "[budge-1904]",
-      "locus": "same",
-      "attests": "the horse-and-chariot argument dating her arrival"
+      "locus": "*Gods of the Egyptians* II, ch. XVIII, Astharthet and accompanying illustration",
+      "attests": "Secondary report of the Edfu title and the four-horse chariot. The original monument remains to be identified."
     }
   ],
   "sources": [
-    "`[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. XVIII \"Foreign Gods\". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`). **The chapter closes with several pages of frankly racial argument about pre-Islamic Arabs** — his period, not evidence. See [the Foreign Gods](../pages/the-foreign-gods.md).",
-    "`[muller-asien]` — W. M. Müller, *Asien und Europa*, cited by Budge at second hand. Public domain; not archived here.",
-    "`[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only."
+    "`[budge-1904]` — *The Gods of the Egyptians* II, ch. XVIII, historical description and interpretation.",
+    "`[collombert-coulon-2000]` — Philippe Collombert and Laurent Coulon, [Les dieux contre la mer](https://www.hisoma.mom.fr/sites/hisoma.mom.fr/files/annuaire-du-personnel/coulon-laurent/2000_Collombert_Coulon_BIFAO%20100_SD.pdf), *BIFAO* 100 (2000), 193–242. Edition of pBN 202 and discussion of pAmherst IX.",
+    "`[tla-astarte]` — Lutz Popko, [pBN 202 + pAmherst 9](https://thesaurus-linguae-aegyptiae.de/object/7SAABXFCZZDKLC4JV5NYV623YI), *Thesaurus Linguae Aegyptiae*, object record and dating discussion.",
+    "`[singer-2023]` — Graciela Singer, [Beyond Amarna](https://doi.org/10.21814/diacritica.4757), *Diacrítica* 37.2 (2023), 56–57, including EA 21 and EA 23 in William Moran’s translation.",
+    "`[cdli-ea23]` — Cuneiform Digital Library Initiative, [EA 023, P270896](https://cdli.earth/artifacts/270896), British Museum 29793, excavated at Amarna."
   ],
   "open_threads": [
-    "**Get the Tushratta letter at first hand.** Budge cites the Tell el-Amarna tablets through a British Museum catalogue; the letter itself is published and would be a rare piece of *diplomatic* evidence for a cult.",
-    "**Test the chariot-dating argument** against a current account of when the horse and chariot enter Egypt. Budge's ~1800 BC is plausible and uncited.",
-    "Establish whether the Edfu epithet reflects a real cult there or is a formulaic address.",
-    "Find her in an Egyptian text rather than in Budge's summary; no locus is cited for any of the titles.",
-    "Distinguish, if possible, between Astarte and [Anat](anat.md) in Egyptian usage — Budge says they are \"sometimes mentioned\" together and the two overlap heavily.",
-    "Get the Ugaritic material."
+    "Identify the originals behind the Edfu title and chariot image. Check Budge’s claims about the duration of Delta worship and the comparisons with Hathor and Isis independently.",
+    "Compare the Egyptian roles of Astarte and Anat in passages naming both."
   ],
   "art_notes": [
-    "Historical plate: Budge's \"'Ashtoreth\" illustration.",
-    "New art: **the chariot at speed**, four horses, the lioness head turned to the direction of travel rather than to the viewer. Sekhmet stands still and burns; Astarte is going somewhere at pace, and the difference between them is entirely motion."
+    "Keep the chariot illustration distinct from the scenes in the damaged narrative."
   ]
 }

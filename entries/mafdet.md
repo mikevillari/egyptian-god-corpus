@@ -56,8 +56,8 @@ other god. **Those are absent, not merely unfound**, in fourteen archived source
 
 Breasted's footnote points at more: "Pyr. Ut. 338; see also **Ut. 339, 340, 400,
 438**" [breasted-1912]. Four further utterances he considered relevant, none of
-which he quotes and none of which this project can read — Sethe is unusable
-(C167) and no searchable Pyramid Texts translation is archived.
+which he quotes and none of which this reference can read — Sethe is unusable
+ and no searchable Pyramid Texts translation is archived.
 
 **So the grade is limited by the library, not by the goddess**, and the entry says
 so rather than padding.

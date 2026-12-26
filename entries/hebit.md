@@ -43,13 +43,13 @@ And the linen is inspected: "all the strips of linen used in fastening them shal
 from **sheets of linen that have been examined as to quality and texture in the presence of
 the inspector of the mysteries**" [budge-1914].
 
-**A quality-control officer for grave-cloth.** The corpus has been assembling this kind of
+**A quality-control officer for grave-cloth.** This reference has been assembling this kind of
 detail — the sealed papyrus round the bull's horns, the unsold funerary papyrus with the name
 left blank — and it belongs with them.
 
 **This also matches the Ninth Division of the Am-Tuat**, where twelve gods sit on looms and
 Ra addresses them as "ye who are **swathed in your holy swathings**, whom Horus covered up
-when he hid his father" (C408). **Here is the ritual those weavers correspond to**, performed
+when he hid his father". **Here is the ritual those weavers correspond to**, performed
 on an actual corpse, with an inspector present.
 
 ---

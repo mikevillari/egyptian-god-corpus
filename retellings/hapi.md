@@ -1,140 +1,91 @@
-A god so important that Egypt declined to draw him.
+:eyebrow: The figure, plainly
+:heading: How to tell the flood has come
 
-That is an overstatement — Hapi is drawn constantly, on thrones and temple walls
-— but it is the claim his own hymn makes, and the hymn is the reason he is worth
-your time.
+One way to find out whether the Nile has risen is to look at somebody's
+teeth.
 
-### He is not the river
+That comes from an Egyptian poem, the *Hymn to the Nile flood*. The surviving
+copies are from the New Kingdom. Nobody left a name on them to tell us who
+wrote it. Whoever did had an eye for faces.
 
-First, a correction that changes everything else.
+### The day the water comes
 
-Hapi is not the Nile. The Nile is always there. Hapi is the **flood** — the
-annual rise, when the river swells, breaks its banks, drowns the fields and lays
-down a fresh layer of black silt on top of them.
+The river has been there all year. What people are waiting for now is the
+annual rise that will bring water and a new layer of silt to the fields.
+The flood has a name, Hapi.
 
-That event is the reason Egypt existed. Rain is negligible; the whole country is
-a strip of green either side of a river running through desert, and it is green
-because once a year the water comes over and fertilises it for free.
+If he's late, the poet says, everybody is an orphan. Then he rises, and
+the change comes over people all at once. It starts in the belly. By the
+time it reaches the face everybody is laughing so hard you can see their
+teeth.
 
-So Hapi is not a landscape feature. He is a **date on the calendar**, and the
-most important one there is.
+What interests me is how far the writer is willing to follow that water
+after it gets here.
 
-### The passage
+Start with barley and emmer, the grains people need for food. Let the
+water reach a field of flax, and now you have the clothes on your back.
+Follow it to the reeds, and you begin to see how a writer might have a
+personal stake in the flood. What would you write on?
 
-Here is what a hymn from around 1400 BCE says about him. I have not trimmed it,
-because the accumulation is the effect:
+Even the gods depend on it. Think of all the offerings that have to go
+into their temples. Where will people get enough to feed the gods if
+there isn't enough to feed themselves?
 
-> He cannot be sculptured in stone, he is not seen in the images on which are
-> set the crowns of the South and the North and the uraei, neither works nor
-> offerings can be made to him. He cannot be brought forth from his secret
-> abodes, for the place wherein he is cannot be known. He is not to be found in
-> inscribed shrines, there is no habitation which is large enough to contain
-> him, and thou canst not make images of him in thy heart.
+### What the rich have to go without
 
-Count the refusals. No statue. No shrine. No offerings. Nowhere to find him. Not
-even a name in the underworld.
+There is such a thing as too much water. The poem takes you into a house
+that ought to be safe from a bad year, a house with money.
 
-And then the last one, which is the one that stopped me: **"thou canst not make
-images of him in thy heart."** Not only may you not carve him — you may not
-picture him privately either. The prohibition reaches inside your head.
+The food for the year is gone. People who normally go about their work
+are carrying weapons. Children who would have been dressed up have to go
+without their finery. Even the little things people put on their faces
+have run short.
 
-This is a way of talking about God that most people associate with quite
-different traditions, and here it is in Egypt, the civilisation that produced
-more images of more gods than anywhere else on earth.
+Then the poet starts naming expensive materials. Gold, silver, that
+beautiful blue stone, lapis lazuli.
 
-### Except that is not quite what it says
+Try eating it.
 
-I have to interrupt myself, because after writing the above I
-downloaded **Maspero** — the scholar Budge was working from — and checked the
-same lines against his French.
+The thing you want now is barley.
 
-Several of them do not survive the comparison.
+### Where does Hapi live?
 
-Where Budge has *"there is no habitation which is large enough to contain him"*,
-Maspero has *"there is no storehouse for his dues"* — a remark about **offerings**,
-not about a god too vast to house.
+This question has produced an extraordinary disagreement over a few lines
+of the hymn.
 
-Where Budge has *"he is not to be found in inscribed shrines"*, Maspero has *"one
-does not find his retreats **by means of writings**"* — not shrines at all, but
-the claim that no text can tell you where he is.
+If you read the old English translation by E. A. Wallis Budge, you meet
+a god you can't carve in stone. Carry on a little further and it sounds
+as though you can't even form a picture of him in your mind.
 
-And the line that stopped me? Maspero reads it: *"there is no guiding in the
-heart; **one cannot steer by him**."*
+That would be quite a claim to make about Hapi. Artists could give
+the flood a heavy belly and breasts. They could put plants on his head.
+They could show him pouring out water.
 
-Not mental images. **Bearings.** The god gives you nothing to navigate by.
+Now read the version published by University College London. The passage
+about working stone takes you to a boatbuilder. The poet is marvelling at
+what the flood can do without a craftsman and his tools. A few lines on,
+the difficulty is finding out where the flood has its home. You can
+search through writings for the cave it comes from and never catch sight
+of it.
 
-I would like to say I preferred the first version, and I did — it was a more
-dramatic idea and I built two paragraphs on it. But the corrected reading is
-arguably a better fit with everything else on this page, because a river whose
-source nobody can find is *exactly* a thing you cannot steer by. The theology and
-the geography line up more neatly, not less.
+There are different copies of the poem as well as different translations.
+It would take a close look at the manuscripts to say how much of that
+distance is down to the translators. But before you repeat the story that
+Egypt had a god nobody was allowed to draw, it's worth knowing about
+that boatbuilder.
 
-What it is no longer is a prohibition on imagining God. That was Budge's English,
-and I passed it along for weeks with a note on the entry saying it hadn't been
-checked.
+### A welcome fit for a king
 
-*(Two Victorians disagreeing is not the same as knowing what the Egyptian says.
-A modern translation is on the list.)*
+The part I like best comes just after the hidden cave. The poem has taken
+you as far as it can towards the place where Hapi lives. Now it turns you
+around to see who's following him.
 
-### Why him, though
+The children are out.
 
-There is a reason it landed on this god specifically, and it is not mystical.
-It is a matter of what you can see.
+People welcome the water the way they'd welcome a king. Later in the poem
+there's a harp playing and hands clapping. Children are shouting. When the
+water reaches a hungry town, people have stalks in their mouths and lotus
+flowers at their noses.
 
-You can watch the sun. It comes up over there, goes across, goes down over
-there, and it does it every day where everyone can check. Ra is the most
-observable thing in the world.
-
-**Nobody could see where the Nile came from.** The Egyptians thought it welled
-up out of the ground between two mountains near Aswan. They were wrong, and more
-to the point they had no way of finding out they were wrong — the actual sources
-are thousands of miles south, through territory no Egyptian ever crossed.
-
-So every year, water arrived from an unknown place, in an amount nobody could
-predict, and the entire country lived or starved on it.
-
-Of course that god is the one they declared unknowable. The theology is just an
-honest report of what they could and could not observe.
-
-### The contradiction nobody resolved
-
-Now the part I enjoy.
-
-Four pages after quoting the hymn that says Hapi cannot be sculptured, Budge
-describes the annual flood festival — during which **statues of Hapi were
-carried through the towns and villages** so that people could honour them.
-
-He does not remark on this. He just puts both facts down.
-
-I think that is closer to how religion actually works than a tidy version would
-be. The priests had a sophisticated argument that the flood-god exceeds any
-image. The villages had a statue and a holiday. Both were true at once for about
-two thousand years, and nobody appears to have found it a problem.
-
-### The body
-
-When he is depicted — which, again, he constantly is — Hapi is a man with
-**a woman's breasts** and a heavy, full belly.
-
-This is not confusion or a hybrid. It is a sentence made out of anatomy. The
-flood feeds the country the way a nursing body feeds a child, so the god is
-given the body that makes the point. Blue or green skin, for water; a sagging
-abdomen, for abundance.
-
-He is one of very few Egyptian gods where you cannot read the figure correctly
-without reading the gender of it as an argument.
-
-### The knot
-
-The image of him you have most likely seen is political.
-
-Two Hapis — one for the southern Nile, one for the northern — kneel facing each
-other and tie the stems of a lotus and a papyrus into a knot around a symbol
-meaning "union." Lotus is the south, papyrus is the north.
-
-This design was cut into **the sides of pharaohs' thrones**, from very early on.
-
-So the object a king sat on, in full view of anyone he received, had a picture
-on it of two river-gods tying the two halves of the country together beneath
-him. It is one of the most economical pieces of political art anyone has ever
-produced, and its subject is the weather.
+You can spend a long time asking where a god has been. Here he's finally
+arrived, and a whole town has something to eat.

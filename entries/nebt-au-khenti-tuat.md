@@ -49,7 +49,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Ninth Division companies](../pages/the-ninth-division-companies.md) — named in the Ninth Division of the Tuat.
 >
-> Under the **companies rule** (C246) this name does not get an individual entry beyond this pointer: the sources give one description for the whole company and nothing that distinguishes this member from the others. The full roster is on the group page.
+> Under the **companies rule** this name does not get an individual entry beyond this pointer: the sources give one description for the whole company and nothing that distinguishes this member from the others. The full roster is on the group page.
 ---
 
 ## Primary attestations

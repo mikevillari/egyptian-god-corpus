@@ -1,58 +1,43 @@
-<!-- generated: do not hand-edit; see scripts/generate-entries.py -->
-# Sebeg — unresearched
+# Sebeg (sbg) — Mercury on the ceilings of Thebes
 
-**Status:** ☐ stub (2026-07-29) · **Chips:** unresearched
-**Related:** [master index](../01-MASTER-INDEX.md)
+**Status:** ◐ partial (2026-12-25) · **Badge:** New Kingdom
+**Also known as:** Mercury · sbg.w (Quack)
+**Domains:** planets, Mercury
+**Related:** [set](set.md) · [horus](horus.md) · [sopdet](sopdet.md) · [sah](sah.md)
 
-## What is claimed
+## Overview
 
-The census carries this name with the following description, taken verbatim
-from the aggregate list it was extracted from:
+On two New Kingdom ceilings at Thebes, the planet Mercury keeps its name while the god beside it changes. In the tomb of Senenmut the name *sbg* is paired with Set. In the second hypostyle hall of the Ramesseum the corresponding place belongs to Horus [aea-senenmut] [aea-ramesseum].
 
-> Personification of the planet Mercury
+The familiar spelling **Sebeg** supplies vowels to the name of the planet. Joachim Friedrich Quack gives the form *sbg.w* and leaves its meaning open. The name offers no reason to bring the crocodile god [Sobek](sobek.md) into the scene [quack-2019].
 
-Source grading in that list: **Minor deities / Gods**.
+## Attestation history
 
-## Research status
+The ceiling in Senenmut’s tomb, TT 353, belongs to Dynasty 18, in the time of Thutmose III. Four planets appear in the astronomical scheme. Mars is missing. The Ramesseum ceiling of Dynasty 19 includes Mars as well. The two records can be compared at the same place in the astronomical catalogue, the first of the two planets grouped as inferior, Mercury and Venus [aea-senenmut] [aea-ramesseum].
 
-**Not yet researched.** Nothing above has been checked against a primary text.
-No claim on this page should be cited. The description is recorded so the
-roster is complete and so the starting point is visible — not because it is
-established.
-
-Per `00-README.md` rule 4, an aggregate list is sufficient to show a name is in
-circulation and never sufficient to show it is attested. This entry becomes a
-real one when someone finds it in a primary source and fills in the format from
-`ENTRY-FORMAT.md`.
-
-## Investigated claims
-
-> **Working material — not established fact.** This section records claims and
-> working hypotheses that have not yet been confirmed against a dated primary
-> source or peer-reviewed scholarship. It is provided to show the current state
-> of an open investigation, and it is expected to change: statements here may be
-> revised, reattributed, or withdrawn entirely as research proceeds. Nothing in
-> this section should be cited as established, and it carries none of the
-> authority of the attested sections above. Where a claim is later confirmed, it
-> moves out of this section and into the entry proper with its citation.
-
-**Classification lead.** The description supplied by the aggregate list would make this a personified abstraction, a large and productive class in Egyptian religion. If that is right, the place to look is the Coffin Texts and Book of the Dead spell lists.
-
-*What would settle any of the above:* the Amduat and Book of Gates rosters [budge-1905], the Book of the Dead spell list [budge-1901], and — decisively — a search of Leitz's *Lexikon der ägyptischen Götter und Götterbezeichnungen* [lgg], which indexes divine names and epithets on a scale nothing else approaches.
+A third ceiling gives a longer answer. In Dynasty 20 the south side of pillared chamber F in the tomb of Ramesses V and VI carries a formula beside *sbg*. Quack reads this type of caption as distinguishing Set at evening twilight from a god at morning twilight. Both appearances belong to Mercury [aea-kv9] [quack-2019].
 
 ---
 
 ## Primary attestations
 
-None checked.
+| Source | Locus | Attests |
+|---|---|---|
+| `[aea-senenmut]` | Dynasty 18, TT 353, burial chamber ceiling, list IP1 | sbg paired with Seth. Mars absent from the planetary list. |
+| `[aea-ramesseum]` | Dynasty 19, Ramesseum, second hypostyle hall ceiling, list IP1 | sbg paired with Horus. All five planets listed. |
+| `[aea-kv9]` | Dynasty 20, KV 9, pillared chamber F, south ceiling, list IP1 | sbg and a longer caption including Set and two times of day. |
 
 ## Sources
 
-- `[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*, retrieved 2026-07-28. Aggregate list; census use only.
+- `[aea-senenmut]` — Ancient Egyptian Astronomy, [tomb of Senenmut](https://aea.physics.mcmaster.ca/index.php/en/database/ars/ar1-type-menu/tomb-of-senenmut), TT 353, astronomical ceiling, row IP1.
+- `[aea-ramesseum]` — Ancient Egyptian Astronomy, [Ramesseum](https://aea.physics.mcmaster.ca/index.php/en/database/ars/ar1-type-menu/ramesseum-second-hypostyle-hall), second hypostyle hall, row IP1.
+- `[aea-kv9]` — Ancient Egyptian Astronomy, [tomb of Ramesses V and VI](https://aea.physics.mcmaster.ca/index.php/en/database/ars/ar3-type-menu/tomb-of-rameses-v-vi-pillared-chamber-f-south), KV 9, pillared chamber F, south, row IP1.
+- `[quack-2019]` — Joachim Friedrich Quack, [The Planets in Ancient Egypt](https://doi.org/10.1093/acrefore/9780190647926.013.61) (2019), discussion of Mercury and the Ramesside twilight formula.
 
 ## Open threads
 
-- Search the Amduat and Book of Gates rosters [budge-1905] for this name.
-- Search the Book of the Dead spell list [budge-1901].
-- Establish the Egyptological transliteration and the earliest attested period.
-- Determine whether this is an independent deity or an epithet.
+- Collate the individual signs against the ceiling photographs. IP1 is a modern catalogue position. Look for a dated Egyptian witness before extending any one pairing beyond these diagrams.
+
+## Art notes
+
+- Use the selected ceiling as the model. Preserve the association on that ceiling, and keep the catalogue row label out of the image.

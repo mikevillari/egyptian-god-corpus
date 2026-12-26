@@ -1,58 +1,46 @@
-<!-- generated: do not hand-edit; see scripts/generate-entries.py -->
-# Izi — unresearched
+# Izi — the governor whose tomb became a place of worship
 
-**Status:** ☐ stub (2026-07-29) · **Chips:** unresearched
-**Related:** [master index](../01-MASTER-INDEX.md)
+**Status:** ◐ partial (2026-12-25) · **Badge:** Middle Kingdom
+**Also known as:** Isi (Tell Edfu Project)
+**Domains:** local veneration of the dead
+**Cult centres:** Edfu (Upper Egypt, nome 2)
+**Related:** [imhotep](imhotep.md) · [horus](horus.md)
 
-## What is claimed
+## Overview
 
-The census carries this name with the following description, taken verbatim
-from the aggregate list it was extracted from:
+At Edfu, stonecutters working generations apart left two accounts of the same man. On the original surfaces of his tomb Izi is a provincial official with a family. On objects brought into the tomb later, he is a recipient of worship [alliot-1937].
 
-> Nomarch of the second nome of Upper Egypt who may have been deified after his death
+The difference can be followed through the building. The original tomb had a false door. Later visitors set up stelae against its inner walls, and a chapel was fitted into the older structure. The frame of its doorway became a place to inscribe his cult [alliot-1937].
 
-Source grading in that list: **Minor deities / Gods**.
+## Attestation history
 
-## Research status
+The Tell Edfu Project uses the spelling **Isi**. Its account traces his service at Memphis under the last kings of Dynasty 5, his appointment at Edfu under Teti in Dynasty 6 and the succession of his son Qar, also known as Pepy-Nefer. His mastaba belongs to the early Sixth Dynasty [tell-edfu].
 
-**Not yet researched.** Nothing above has been checked against a primary text.
-No claim on this page should be cited. The description is recorded so the
-roster is complete and so the starting point is visible — not because it is
-established.
+The date of the governor’s burial and the date of his worship answer different questions. Maurice Alliot distinguishes the inscriptions of Izi’s lifetime and family from the later texts that call him a living god. He assigns the latter cult to the Middle Kingdom [alliot-1937].
 
-Per `00-README.md` rule 4, an aggregate list is sufficient to show a name is in
-circulation and never sufficient to show it is attested. This entry becomes a
-real one when someone finds it in a primary source and fills in the format from
-`ENTRY-FORMAT.md`.
+## Cult and practice
 
-## Investigated claims
-
-> **Working material — not established fact.** This section records claims and
-> working hypotheses that have not yet been confirmed against a dated primary
-> source or peer-reviewed scholarship. It is provided to show the current state
-> of an open investigation, and it is expected to change: statements here may be
-> revised, reattributed, or withdrawn entirely as research proceeds. Nothing in
-> this section should be cited as established, and it carries none of the
-> authority of the attested sections above. Where a claim is later confirmed, it
-> moves out of this section and into the entry proper with its citation.
-
-**Classification lead.** The description supplied by the aggregate list would make this a local or nome deity. If that is right, the place to look is temple inscriptions for the named site, and the nome lists.
-
-*What would settle any of the above:* the Amduat and Book of Gates rosters [budge-1905], the Book of the Dead spell list [budge-1901], and — decisively — a search of Leitz's *Lexikon der ägyptischen Götter und Götterbezeichnungen* [lgg], which indexes divine names and epithets on a scale nothing else approaches.
+The later furnishings included offering tables, a statue and a shrine. Dedications also accumulated near the tomb. The excavators place stelae there in the Middle Kingdom and the Second Intermediate Period. The monuments show where people went to honour Izi, though they leave the first occasion of his deification uncertain [alliot-1937] [tell-edfu].
 
 ---
 
 ## Primary attestations
 
-None checked.
+| Source | Locus | Attests |
+|---|---|---|
+| `[alliot-1937]` | Edfu, mastaba of Isi, original false door, § I.1, p. 93 | Old Kingdom tomb inscriptions of the provincial governor and his family. |
+| `[alliot-1937]` | Edfu, later chapel doorjambs, interior stelae and furnishings, distinction of the two series, p. 93 | Middle Kingdom cult of Isi as a living god. |
+| `[tell-edfu]` | Tell Edfu cemetery, mastaba of Isi and surrounding dedicatory stelae | Early Dynasty 6 tomb and later dedications in the Middle Kingdom and Second Intermediate Period. |
 
 ## Sources
 
-- `[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*, retrieved 2026-07-28. Aggregate list; census use only.
+- `[alliot-1937]` — Maurice Alliot, [Un nouvel exemple de vizir divinisé dans l’Égypte ancienne](https://www.persee.fr/doc/bifao_0255-0962_1937_num_37_1_1991), *BIFAO* 37 (1937), 93–160, especially p. 93.
+- `[tell-edfu]` — Yale Egyptology, Tell Edfu Project, [Overview of other Edfu monuments](https://egyptology.yale.edu/expeditions/current-expeditions/tell-edfu-project/overview-other-edfu-monuments), cemetery and “Meet Isi, the Governor of Edfu.”
 
 ## Open threads
 
-- Search the Amduat and Book of Gates rosters [budge-1905] for this name.
-- Search the Book of the Dead spell list [budge-1901].
-- Establish the Egyptological transliteration and the earliest attested period.
-- Determine whether this is an independent deity or an epithet.
+- Identify and date the earliest individually numbered dedication. Do not infer the date of deification from the burial date.
+
+## Art notes
+
+- Distinguish the Old Kingdom false door from the later cult installation.

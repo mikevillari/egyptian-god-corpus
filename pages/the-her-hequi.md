@@ -5,7 +5,7 @@
 Four gods walk in front of the sun boat in the fifth hour of the night. Budge's
 Am-Tuat translation says who they are and what they are for:
 
-> the great sovereign chiefs **who provide food** in this Circle [budge-1905-amtuat]
+> the great sovereign chiefs **who provide food** in this Circle [budge-1905]
 
 Sovereign chiefs. Providing food. At the deepest point of the sun's night journey,
 four high-ranking gods are running the commissariat.
@@ -19,7 +19,7 @@ four high-ranking gods are running the commissariat.
 | 3 | [Heru-hequi](../entries/heru-hequi.md) | the crook | **hawk** |
 | 4 | [Ut-metu](../entries/ut-metu.md) | **a tree** | not recorded |
 
-They march "under the guidance of **Isis of Amentet**" [budge-1905-amtuat] — Isis in
+They march "under the guidance of **Isis of Amentet**" [budge-1905] — Isis in
 her western, funerary aspect. Four sovereign chiefs reporting to a goddess is a
 specified chain of command, which the Tuat registers rarely bother to give.
 
@@ -86,7 +86,7 @@ for a plate of food and a state of contentment.
 ## What is missing
 
 **Ra's speech to them is lost.** "The text containing the address of the Sun-god to
-the seven gods is broken away" [budge-1905-amtuat]. Every other register this corpus
+the seven gods is broken away" [budge-1905]. Every other register this corpus
 has expanded preserved the god's address; this one does not, and the four chiefs are
 consequently silent.
 
@@ -118,7 +118,7 @@ None of those is on the census either.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, Fifth Hour of the Book of the Underworld, p. 222. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[budge-1905-amtuat]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`.
+- `[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

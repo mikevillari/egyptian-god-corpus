@@ -68,7 +68,7 @@ exists.**
 [Ptah](../entries/ptah.md) is the god that doctrine is attached to at Memphis — thought
 in the heart, word on the tongue, world as a consequence.
 
-**This is the one account the corpus cannot yet cite properly.** The Shabaka Stone,
+**This is the one account this reference cannot yet cite properly.** The Shabaka Stone,
 which states it, is public domain and has not been obtained. Two ● full entries flag it
 as their largest gap, and it is tracked in the loop's `NEEDS_SOURCE`.
 
@@ -142,7 +142,7 @@ is cited on the page it comes from; this page is synthesis and adds no new attes
 
 ## Open threads
 
-- **Get the Shabaka Stone.** Memphis is the only one of the five whose text the corpus
+- **Get the Shabaka Stone.** Memphis is the only one of the five whose text this reference
   has not read, and it is the account with the most philosophical afterlife.
 - **Date the accounts against each other.** This page presents five positions; it does
   not establish which is oldest, and Budge's chronology is not independent of his

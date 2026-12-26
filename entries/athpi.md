@@ -28,7 +28,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Companies of the Eleventh Division](../pages/the-companies-of-the-eleventh-division.md) — the tenth of twelve gods who march before the boat **bearing the serpent Mehen on their heads** [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the member and describe only the company.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the member and describe only the company.
 ---
 
 ## Primary attestations

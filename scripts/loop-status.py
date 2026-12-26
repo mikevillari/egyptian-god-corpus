@@ -124,13 +124,15 @@ def group_state():
 
 
 def main():
-    entries = (load("entries.json") or {"entries": []})["entries"]
+    entries = (load("entries.json") or {}).get("entries")
+    if not entries:
+        sys.exit("No entry records. Run scripts/build-json.py before checking status.")
     grades = {}
     for e in entries:
         grades[e.get("grade", "stub")] = grades.get(e.get("grade", "stub"), 0) + 1
 
     prio = load("research-priority.json") or {}
-    prows = prio.get("entries", prio if isinstance(prio, list) else [])
+    prows = prio if isinstance(prio, list) else prio.get("entries", [])
     # research-priority.json is the census-derived work list and never shrinks: a name
     # stays in it after the entry is written. Counting it raw froze "moderate" at 44 while
     # the stub grade fell 411 -> 408, which meant the stop condition below could never
@@ -148,12 +150,11 @@ def main():
     unresearched = {e["slug"] for e in entries
                     if e.get("grade", "stub") == "stub"
                     and "searched-not-found" not in (e.get("chips") or [])}
+    ranked = {r.get("slug"): r.get("tier", "").split(" —")[0] for r in prows}
     tiers = {}
-    for r in prows:
-        if r.get("slug") not in unresearched:
-            continue
-        t = r.get("tier", "?").split(" —")[0]
-        tiers[t] = tiers.get(t, 0) + 1
+    for slug in unresearched:
+        tier = ranked.get(slug) or "unranked"
+        tiers[tier] = tiers.get(tier, 0) + 1
 
     groups = group_state()
     todo_groups = [g for g in groups if g[1] == "TODO"]
@@ -167,8 +168,7 @@ def main():
     # the archive refuted that: **87 findable and 50 marginal** sit outside the old
     # scope. Completion now means every stub has been either researched or recorded as
     # searched-not-found.
-    researchable = sum(tiers.get(k, 0) for k in
-                       ("substantial", "moderate", "thin", "no article", "mislinked"))
+    researchable = len(unresearched)
 
     print("=" * 66)
     print("  EGYPTIAN GOD CORPUS — loop status")
@@ -176,18 +176,18 @@ def main():
     # Michael asked (2026-07-30) for the remaining count up front, every batch, so he can
     # see progress at a glance without reading the whole report. It is the first thing
     # printed and the first line of every batch summary. See C359.
-    _left = sum(tiers.get(k, 0) for k in
-                ("substantial", "moderate", "thin", "no article", "mislinked"))
-    _blocked = len([g for g in group_state() if g[1] == "needs source"])
-    _togo = len([g for g in group_state() if g[1] == "TODO"])
+    _left = researchable
+    _blocked = len(needsrc)
+    _togo = len(todo_groups)
     if _left or _blocked or _togo:
         print(f"\n  >>> {_left} STUBS TO COMPLETE"
               + (f" · {_togo} group(s) to expand" if _togo else "")
               + (f" · {_blocked} blocked on a source" if _blocked else ""))
     else:
-        print("\n  >>> 0 STUBS TO COMPLETE — the corpus is done")
+        print("\n  >>> 0 STUBS TO COMPLETE — initial review complete")
+    print(f"  {grades.get('stub', 0) - researchable} searched but unverified — do not cite")
     print(f"\nentries {len(entries)}")
-    for k in ("full", "partial", "name-only", "audit", "stub"):
+    for k in ("full", "partial", "name-only", "audit", "stub", "duplicate"):
         if k in grades:
             print(f"  {k:11} {grades[k]:>4}")
 
@@ -202,12 +202,10 @@ def main():
             print(f"        {desc}")
 
     print(f"\nstub tiers:")
-    dupes = sum(1 for e in entries if e.get("grade") == "duplicate")
-    if dupes:
-        print(f"  duplicate    {dupes:>3}  (pointer pages; not outstanding work)")
-    for k in ("substantial", "moderate", "thin", "no article", "mislinked"):
-        if k in tiers:
-            print(f"  {k:12} {tiers[k]:>4}")
+    for k, n in sorted(tiers.items()):
+        print(f"  {k:12} {n:>4}")
+    if not tiers:
+        print("  no outstanding first reviews")
 
     # link integrity, if a build exists
     links = ROOT / "scripts" / "check-links.py"
@@ -230,7 +228,7 @@ def main():
         print("\n  Groups first — a group expansion yields several entries plus a")
         print("  page from one source section; a stub yields one entry.")
     else:
-        print("  COMPLETE — every group expanded, every stub researched or "
+        print("  COMPLETE — every group accounted for, every stub researched or "
               "recorded as searched-not-found.")
         print("  Stop the loop (ScheduleWakeup stop: true) and report.")
     print("-" * 66)

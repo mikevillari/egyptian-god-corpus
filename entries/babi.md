@@ -77,7 +77,7 @@ passage is now archived and reads:
 > that Bebon was still another name by which Typhon was called**. The name
 > signifies "**restraint**" or "**hindrance**," as much as to say that, when
 > things are going along in a proper way and making rapid progress towards the
-> right end, the power of Typhon obstructs them. [plutarch-de-iside]
+> right end, the power of Typhon obstructs them. [plutarch-babbitt]
 
 Two things this gives us that Budge's second-hand report did not.
 
@@ -129,14 +129,14 @@ Nothing. No temple, festival or priesthood appears in the archived sources.
 | `[budge-1904]` | *Gods of the Egyptians* II, same passage | "the first-born son of Osiris" |
 | `[budge-1904]` | *Gods of the Egyptians* II, citing Brugsch | Typhonic animal form; presided over the phallus; the nosebleed-and-cedars aetiology |
 | `[budge-1904]` | *Gods of the Egyptians* II, citing Pleyte | identification with Plutarch's **Bebon** and Hellanicus's **Babys**; "Bebon was a name of Typhon" |
-| `[plutarch-de-iside]` | *De Iside* **§ 49**, direct | "Some say that one of the companions of Typhon was Bebon, but **Manetho says that Bebon was still another name by which Typhon was called**" |
-| `[plutarch-de-iside]` | *De Iside* § 49, direct | the name "signifies 'restraint' or 'hindrance'" — the obstructing power |
+| `[plutarch-babbitt]` | *De Iside* **§ 49**, direct | "Some say that one of the companions of Typhon was Bebon, but **Manetho says that Bebon was still another name by which Typhon was called**" |
+| `[plutarch-babbitt]` | *De Iside* § 49, direct | the name "signifies 'restraint' or 'hindrance'" — the obstructing power |
 | `[budge-1904]` | *Gods of the Egyptians* II | the name determined by the skin of an animal |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. Note that most of the substance here is Budge relaying **Brugsch** and **Pleyte**, so it is third-hand and should be treated as such.
-- `[plutarch-de-iside]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb) translation. Public domain, **archived 2026-07-29**. Note the Bebon passage is at **§ 49**, not § 62 as Budge's citation gives it.
+- `[plutarch-babbitt]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb) translation. Public domain, **archived 2026-07-29**. Note the Bebon passage is at **§ 49**, not § 62 as Budge's citation gives it.
 - `[sethe-1908]` — Sethe, *Pyramidentexte*. **Not fetched.** Needed to determine whether Baba / Babi / Baabu / Babua are one god or several.
 
 ## Open threads

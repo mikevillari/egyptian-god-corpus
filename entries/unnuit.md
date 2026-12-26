@@ -17,5 +17,5 @@
 >
 > **It is the first negative result this corpus has formally retracted**, and it was found by
 > `check-negatives.py` — which exists because a disproof is only true of the archive it was
-> computed against, and this one predated three sources (C472). *The searched-not-found grade
+> computed against, and this one predated three sources. *The searched-not-found grade
 > is a claim, and claims get audited.*

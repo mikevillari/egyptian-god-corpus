@@ -1,74 +1,57 @@
-# Maa-ha-f (mꜣ-ḥꜣ=f) — "he who sees behind him," the ferryman of the gods
+# Maa-ha-f (mꜣ-ḥꜣ=f) — he who sees behind him
 
-**Status:** ◐ partial (2026-07-31) · **Badge:** Old Kingdom
-**Also known as:** the census slug is `maa-ha-f`; Mercer translates the name inline — "**(thou) who seest behind him**"
-**Domains:** **the ferry** — of heaven, of Nut, of the gods; the crossing to the Marsh of Reeds
-**Cult centres:** none stated; he is a function of the sky's geography
-**Iconography:** not described in these sources — **the name is the image**: a boatman looking astern
-**Related:** [hra-f-ha-f](hra-f-ha-f.md) · [nut](nut.md) · [osiris](osiris.md) · [ra](ra.md) · [aqen](aqen.md) · [master index](../01-MASTER-INDEX.md)
-
-> ### Closed by the shelf's first modern source
->
-> This stood as an unresearched stub — "a ferry god," two hits, nothing readable — until
-> **Mercer's Pyramid Texts (1952)** was archived, the first source on this shelf whose public-
-> domain status rests on **verified non-renewal** rather than age (C488). The name was findable
-> within minutes of the file landing: **the census's "ferry god" is the Pyramid Texts' ferryman,
-> and he is in the oldest religious writing that survives from anywhere on earth.**
+**Status:** ◐ partial (2026-12-25) · **Badge:** Old Kingdom
+**Also known as:** He who sees behind him
+**Domains:** the ferry of heaven, of Nut and of the gods
+**Related:** [hra-f-ha-f](hra-f-ha-f.md) · [nut](nut.md) · [thoth](thoth.md) · [atum](atum.md) · [osiris](osiris.md) · [the Four Sons of Horus](../pages/the-four-sons-of-horus.md)
 
 ## Overview
 
-The dead king reaches the waterway between this world and the sky, and wakes the boatman:
+The king wants to cross in the ferry the gods use. In the Old Kingdom
+spell that asks for it, the ferryman receives two greetings in quick
+succession. One describes where his face is. The other describes
+what he can see [mercer-1952].
 
-> **383a.** To say: Awake thou in peace, **(thou) whose face is behind him** in peace, **(thou)
-> who seest behind him** in peace, **383b.** **ferryman of heaven** in peace, **ferryman of
-> Nut** in peace, **383c.** **ferryman of the gods** in peace. **384a.** N. comes to thee,
-> **384b.** that thou mayest **ferry him over in that ferry in which thou ferriest the gods
-> over.** [mercer-1952, Utterance 270]
+**Maa-ha-f** means “he who sees behind him”. The first greeting
+corresponds to [Hra-f-ha-f](hra-f-ha-f.md), “he whose face is behind
+him”. The two expressions address one ferryman in this spell. Elsewhere
+their histories are harder to join [mercer-1952] [budge-1904].
 
-Three titles in ascending order — heaven, the sky-goddess, the gods themselves — and then the
-request: take me across **in the same boat the gods use.** The king does not ask for special
-transport. He asks for the ordinary divine ferry, which is the whole theology of the Pyramid
-Texts in one line: the dead king travels as the gods travel.
+## Attestation history
 
-## One line, two names — and both are in the census
+Of the three passages compared here, only Pyramid Texts 270, §383a,
+uses the phrase about **seeing** behind. Utterances 310 and 505 use
+the description of the face [mercer-1952]. In his catalogue of names
+from the Book of the Dead, Budge lists *Maa-ha-f* and *Hra-f-ha-f*
+separately. The catalogue gives no account of their relationship
+[budge-1904].
 
-Look at §383a again. It greets the boatman twice: **"whose face is behind him"**, then **"who
-seest behind him."**
+## What the texts say
 
-The first epithet is **Hra-f-ha-f** (*ḥr=f-ḥꜣ=f*), who already has an entry in this corpus from
-Budge's Book of the Dead material. The second is **Maa-ha-f** (*mꜣ-ḥꜣ=f*) — this entry. **The
-census carries both as separate gods; the oldest attestation puts both phrases on one being in
-a single breath.**
+**Waking the ferryman.** In Utterance 270 every greeting ends in
+peace. After the two descriptions come three titles, ferryman of
+heaven, of [Nut](nut.md) and of the gods. The king approaches as a
+god would. No accuser stands against him, whether of the living,
+the dead, a goose or an ox [mercer-1952].
 
-Whether they were always one ferryman under two epithets, or two who merged, or one who split,
-is exactly the kind of question this corpus does not settle from a single line (C424, C431).
-**The two entries stand, each pointing at the other, and §383a is quoted in both directions.**
+The last lines allow for the possibility that the ferryman might
+leave the king on the bank. In that case the king will spring up
+onto the wing of [Thoth](thoth.md), who will carry him over. The
+spell gives no reply from the ferryman [mercer-1952].
 
-And §493b deepens it rather than resolving it:
+**Which boat?** In Utterance 310 the king’s fate is bound to Atum’s.
+To hinder one on the road would hinder the other. The call now goes
+to someone whose face is in front of him and behind him. Asked
+which boat to bring, the speaker requests the one that flies up and
+alights [mercer-1952].
 
-> **493b.** O thou, **whose face is before him, whose face is behind him**, **494a.** bring
-> this (boat) to N. — *Which boat shall I bring to thee, O N.?* [mercer-1952, before Utterance 311]
-
-**Before him and behind him at once** — a boatman who watches both banks. And note the form:
-**the ferryman talks back.** The exchange runs as a dialogue, question for answer, which is the
-same interrogation-at-the-crossing that BD 99 later builds into a full catechism (see the open
-thread on [aqen](aqen.md)).
-
-## The destination
-
-> **1091a.** O **thou whose face is behind thee, ferry me over to the Marsh of Reeds.**
-> **1091b.** *Whence art thou come here?* [mercer-1952]
-
-The Marsh of Reeds — *Sekhet-Aaru*, the field of the blessed dead. Again the challenge:
-**"Whence art thou come?"** The ferryman is not an obstacle and not a servant. He is a
-**checkpoint**, and the texts treat being questioned by him as the normal cost of the crossing.
-
-## Why "sees behind him"?
-
-The sources do not say, and this entry does not guess past them. What can be said: **a boatman
-facing his passengers while rowing looks astern by trade** — the name may be no more mysterious
-than an accurate description of rowing. What is *attested* is only the epithet itself, in three
-passages, always attached to the ferry.
+**Where from?** In Utterance 505 the traveller asks to cross to
+the Marsh of Reeds. The answer to a question about his origin
+includes the name of a place and a companion, a uraeus serpent.
+Four spirits join the crossing, two on each side [mercer-1952].
+This conversation belongs to the figure addressed as face-behind.
+Whether the speaker could equally have called him Maa-ha-f here
+is an open question.
 
 ---
 
@@ -76,32 +59,21 @@ passages, always attached to the ferry.
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[mercer-1952]` | **Utterance 270, Pyr. §383a–384b** | "**(thou) who seest behind him**" beside "whose face is behind him"; **ferryman of heaven, of Nut, of the gods**; the request to cross **in the ferry the gods use** |
-| `[mercer-1952]` | **Pyr. §493b–494a** | "**whose face is before him, whose face is behind him**"; the ferryman **answers back** — "Which boat shall I bring to thee?" |
-| `[mercer-1952]` | **Pyr. §1091a–b** | "ferry me over to **the Marsh of Reeds**"; the challenge "**Whence art thou come here?**" |
+| `[mercer-1952]` | Pyramid Texts 270, §§383a–384b | both descriptions in §383a, the three ferry titles and the request for the gods’ boat |
+| `[mercer-1952]` | Pyramid Texts 270, §§385a–387c | the king approaches as a god, denies any accusation and can cross on Thoth’s wing |
+| `[mercer-1952]` | Pyramid Texts 310, §§492a–494b | comparison only, face in front and behind, question about the boat |
+| `[mercer-1952]` | Pyramid Texts 505, §§1089a–1092d | comparison only, face behind, request to cross to the Marsh of Reeds, question about origin |
+| `[budge-1904]` | *Gods of the Egyptians* II, pp. 330 and 337, Book of the Dead catalogue | separate listings of Maa-ha-f and Hra-f-ha-f |
 
 ## Sources
 
-- `[mercer-1952]` — Mercer, *The Pyramid Texts in Translation and Commentary* (1952). **Public domain by verified non-renewal** (Stanford renewal database, searched 2026-07-31: no records); retrieved via Wayback Machine snapshots of the sacred-texts transcription. **The first post-Budge translation on this shelf**, and it cites by Sethe § numbers — the modern standard.
+- `[mercer-1952]` — Samuel A. B. Mercer, *The Pyramid Texts in Translation and Commentary* (1952), Utterances 270, 310 and 505.
+- `[budge-1904]` — E. A. Wallis Budge, *The Gods of the Egyptians* (1904), II, catalogue of gods of the Book of the Dead. The name Maa-ha-f is legible on p. 330 despite the apparent “380” in the digitised index.
 
 ## Open threads
 
-- **Is Maa-ha-f Hra-f-ha-f?** §383a greets one being by both epithets. **Do not merge without a
-  text that uses one name where the other is expected** (standing rule) — but the case is now
-  strong enough that the eventual answer belongs on both pages.
-- **Read the full ferryman dialogues.** §494 and §1091 both run as question-and-answer; **BD 99
-  turns the same scene into a part-by-part interrogation of the boat itself.** A page on the
-  ferryman-catechism would join the Old Kingdom and New Kingdom ends of one rite.
-- **Aqen** — the corpus's other ferry-adjacent figure — stands on one Middle Kingdom passage.
-  **Test whether Mercer's ferryman material touches him.**
-- **"My companion is the uraeus-serpent"** (§1091c) — the passenger travels with a snake.
-  Another item for the serpents-carried-not-fought file.
-- **Budge-era loci.** The two old hits that scored this stub were never read; with the PT
-  attestation secured they are upgrades, not the foundation.
+- Locate the manuscript and spell behind Budge’s Maa-ha-f listing. Compare the names used for the ferryman in individual copies of Book of the Dead 99 with §383a.
 
 ## Art notes
 
-- Historical plate: none identified — PT-era material predates the vignette tradition.
-- New art: **the boatman rowing, face turned astern, both banks in frame.** The name is a
-  posture, like [hra-f-ha-f](hra-f-ha-f.md)'s — and if both are ever drawn, **they must not be
-  drawn as two different figures**, which would decide the open question by illustration.
+- For an illustration of Utterance 270, give both greetings to one ferryman. A choice of rowing posture would be an artist’s interpretation.

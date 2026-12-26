@@ -3,8 +3,8 @@
 Paste everything below the line into Codex. It is self-contained.
 
 Assets go into `site/static/img/` using the **exact filenames** given. The site
-already has every slot wired with a labelled placeholder, so a correctly named
-file drops straight in with no code changes.
+displays eligible portraits and cards when the files exist. Check the current
+brief against the entry and its sources before adding any missing image.
 
 ---
 
@@ -54,7 +54,7 @@ verifiability is worse than none.
 ## MANIFEST — every file, one checklist
 
 Deliver exactly these names. The site matches on the filename, so a typo fails
-silently as an empty placeholder.
+silently.
 
 | # | Filename | Dimensions | Format | Subject |
 |---|---|---|---|---|
@@ -70,180 +70,196 @@ silently as an empty placeholder.
 | 10 | `art-akebiu.jpg` | 900×1200 | JPG | Akebiu — portrait, new art |
 | 11 | `card-aker.jpg` | 800×800 | JPG | Aker — square tile |
 | 12 | `art-aker.jpg` | 900×1200 | JPG | Aker — portrait, new art |
-| 13 | `card-ammit.jpg` | 800×800 | JPG | Ammit — square tile |
-| 14 | `art-ammit.jpg` | 900×1200 | JPG | Ammit — portrait, new art |
-| 15 | `card-amun.jpg` | 800×800 | JPG | Amun — square tile |
-| 16 | `art-amun.jpg` | 900×1200 | JPG | Amun — portrait, new art |
-| 17 | `card-an-hetep.jpg` | 800×800 | JPG | An-hetep — square tile |
-| 18 | `art-an-hetep.jpg` | 900×1200 | JPG | An-hetep — portrait, new art |
-| 19 | `card-anat.jpg` | 800×800 | JPG | Anat — square tile |
-| 20 | `art-anat.jpg` | 900×1200 | JPG | Anat — portrait, new art |
-| 21 | `card-anubis.jpg` | 800×800 | JPG | Anubis — square tile |
-| 22 | `art-anubis.jpg` | 900×1200 | JPG | Anubis — portrait, new art |
-| 23 | `card-apesh.jpg` | 800×800 | JPG | Apesh — square tile |
-| 24 | `art-apesh.jpg` | 900×1200 | JPG | Apesh — portrait, new art |
-| 25 | `card-apis.jpg` | 800×800 | JPG | Apis — square tile |
-| 26 | `art-apis.jpg` | 900×1200 | JPG | Apis — portrait, new art |
-| 27 | `card-apophis.jpg` | 800×800 | JPG | Apophis — square tile |
-| 28 | `art-apophis.jpg` | 900×1200 | JPG | Apophis — portrait, new art |
-| 29 | `card-astarte.jpg` | 800×800 | JPG | Astarte — square tile |
-| 30 | `art-astarte.jpg` | 900×1200 | JPG | Astarte — portrait, new art |
-| 31 | `card-aten.jpg` | 800×800 | JPG | Aten — square tile |
-| 32 | `art-aten.jpg` | 900×1200 | JPG | Aten — portrait, new art |
-| 33 | `card-atum.jpg` | 800×800 | JPG | Atum — square tile |
-| 34 | `art-atum.jpg` | 900×1200 | JPG | Atum — portrait, new art |
-| 35 | `card-banebdjedet.jpg` | 800×800 | JPG | Banebdjedet — square tile |
-| 36 | `art-banebdjedet.jpg` | 900×1200 | JPG | Banebdjedet — portrait, new art |
-| 37 | `card-banti.jpg` | 800×800 | JPG | Banti — square tile |
-| 38 | `art-banti.jpg` | 900×1200 | JPG | Banti — portrait, new art |
-| 39 | `card-bastet.jpg` | 800×800 | JPG | Bastet — square tile |
-| 40 | `art-bastet.jpg` | 900×1200 | JPG | Bastet — portrait, new art |
-| 41 | `card-bata.jpg` | 800×800 | JPG | Bata — square tile |
-| 42 | `art-bata.jpg` | 900×1200 | JPG | Bata — portrait, new art |
-| 43 | `card-bennu.jpg` | 800×800 | JPG | Bennu — square tile |
-| 44 | `art-bennu.jpg` | 900×1200 | JPG | Bennu — portrait, new art |
-| 45 | `card-bes.jpg` | 800×800 | JPG | Bes — square tile |
-| 46 | `art-bes.jpg` | 900×1200 | JPG | Bes — portrait, new art |
-| 47 | `card-buchis.jpg` | 800×800 | JPG | Buchis — square tile |
-| 48 | `art-buchis.jpg` | 900×1200 | JPG | Buchis — portrait, new art |
-| 49 | `card-duamutef.jpg` | 800×800 | JPG | Duamutef — square tile |
-| 50 | `art-duamutef.jpg` | 900×1200 | JPG | Duamutef — portrait, new art |
-| 51 | `card-geb.jpg` | 800×800 | JPG | Geb — square tile |
-| 52 | `art-geb.jpg` | 900×1200 | JPG | Geb — portrait, new art |
-| 53 | `card-hapi.jpg` | 800×800 | JPG | Hapi — square tile |
-| 54 | `art-hapi.jpg` | 900×1200 | JPG | Hapi — portrait, new art |
-| 55 | `card-hapy.jpg` | 800×800 | JPG | Hapy — square tile |
-| 56 | `art-hapy.jpg` | 900×1200 | JPG | Hapy — portrait, new art |
-| 57 | `card-harpocrates.jpg` | 800×800 | JPG | Harpocrates — square tile |
-| 58 | `art-harpocrates.jpg` | 900×1200 | JPG | Harpocrates — portrait, new art |
-| 59 | `card-hatmehit.jpg` | 800×800 | JPG | Hat-Mehit — square tile |
-| 60 | `art-hatmehit.jpg` | 900×1200 | JPG | Hat-Mehit — portrait, new art |
-| 61 | `card-hathor.jpg` | 800×800 | JPG | Hathor — square tile |
-| 62 | `art-hathor.jpg` | 900×1200 | JPG | Hathor — portrait, new art |
-| 63 | `card-hehu.jpg` | 800×800 | JPG | Hehu — square tile |
-| 64 | `art-hehu.jpg` | 900×1200 | JPG | Hehu — portrait, new art |
-| 65 | `card-heka.jpg` | 800×800 | JPG | Heka — square tile |
-| 66 | `art-heka.jpg` | 900×1200 | JPG | Heka — portrait, new art |
-| 67 | `card-heptet.jpg` | 800×800 | JPG | Heptet — square tile |
-| 68 | `art-heptet.jpg` | 900×1200 | JPG | Heptet — portrait, new art |
-| 69 | `card-heqet.jpg` | 800×800 | JPG | Heqet — square tile |
-| 70 | `art-heqet.jpg` | 900×1200 | JPG | Heqet — portrait, new art |
-| 71 | `card-her-khu.jpg` | 800×800 | JPG | Her-khu — square tile |
-| 72 | `art-her-khu.jpg` | 900×1200 | JPG | Her-khu — portrait, new art |
-| 73 | `card-heru-hequi.jpg` | 800×800 | JPG | Heru-hequi — square tile |
-| 74 | `art-heru-hequi.jpg` | 900×1200 | JPG | Heru-hequi — portrait, new art |
-| 75 | `card-heru-ur.jpg` | 800×800 | JPG | Heru-ur — square tile |
-| 76 | `art-heru-ur.jpg` | 900×1200 | JPG | Heru-ur — portrait, new art |
-| 77 | `card-heryshaf.jpg` | 800×800 | JPG | Heryshaf — square tile |
-| 78 | `art-heryshaf.jpg` | 900×1200 | JPG | Heryshaf — portrait, new art |
-| 79 | `card-horus.jpg` | 800×800 | JPG | Horus — square tile |
-| 80 | `art-horus.jpg` | 900×1200 | JPG | Horus — portrait, new art |
-| 81 | `card-hra-f-ha-f.jpg` | 800×800 | JPG | Hra-f-ha-f — square tile |
-| 82 | `art-hra-f-ha-f.jpg` | 900×1200 | JPG | Hra-f-ha-f — portrait, new art |
-| 83 | `card-hu.jpg` | 800×800 | JPG | Hu — square tile |
-| 84 | `art-hu.jpg` | 900×1200 | JPG | Hu — portrait, new art |
-| 85 | `card-imhotep.jpg` | 800×800 | JPG | Imhotep — square tile |
-| 86 | `art-imhotep.jpg` | 900×1200 | JPG | Imhotep — portrait, new art |
-| 87 | `card-imsety.jpg` | 800×800 | JPG | Imsety — square tile |
-| 88 | `art-imsety.jpg` | 900×1200 | JPG | Imsety — portrait, new art |
-| 89 | `card-isis.jpg` | 800×800 | JPG | Isis — square tile |
-| 90 | `art-isis.jpg` | 900×1200 | JPG | Isis — portrait, new art |
-| 91 | `card-iusaaset.jpg` | 800×800 | JPG | Iusaaset — square tile |
-| 92 | `art-iusaaset.jpg` | 900×1200 | JPG | Iusaaset — portrait, new art |
-| 93 | `card-ka-amenti.jpg` | 800×800 | JPG | Ka-Amenti — square tile |
-| 94 | `art-ka-amenti.jpg` | 900×1200 | JPG | Ka-Amenti — portrait, new art |
-| 95 | `card-kekui.jpg` | 800×800 | JPG | Kekui — square tile |
-| 96 | `art-kekui.jpg` | 900×1200 | JPG | Kekui — portrait, new art |
-| 97 | `card-kekuit.jpg` | 800×800 | JPG | Kekuit — square tile |
-| 98 | `art-kekuit.jpg` | 900×1200 | JPG | Kekuit — portrait, new art |
-| 99 | `card-kerh.jpg` | 800×800 | JPG | Kerh — square tile |
-| 100 | `art-kerh.jpg` | 900×1200 | JPG | Kerh — portrait, new art |
-| 101 | `card-khepri.jpg` | 800×800 | JPG | Khepri — square tile |
-| 102 | `art-khepri.jpg` | 900×1200 | JPG | Khepri — portrait, new art |
-| 103 | `card-khnemiu.jpg` | 800×800 | JPG | Khnemiu — square tile |
-| 104 | `art-khnemiu.jpg` | 900×1200 | JPG | Khnemiu — portrait, new art |
-| 105 | `card-khnum.jpg` | 800×800 | JPG | Khnum — square tile |
-| 106 | `art-khnum.jpg` | 900×1200 | JPG | Khnum — portrait, new art |
-| 107 | `card-khonsu.jpg` | 800×800 | JPG | Khonsu — square tile |
-| 108 | `art-khonsu.jpg` | 900×1200 | JPG | Khonsu — portrait, new art |
-| 109 | `card-maat.jpg` | 800×800 | JPG | Maat — square tile |
-| 110 | `art-maat.jpg` | 900×1200 | JPG | Maat — portrait, new art |
-| 111 | `card-mehen.jpg` | 800×800 | JPG | Mehen — square tile |
-| 112 | `art-mehen.jpg` | 900×1200 | JPG | Mehen — portrait, new art |
-| 113 | `card-meskhenet.jpg` | 800×800 | JPG | Meskhenet — square tile |
-| 114 | `art-meskhenet.jpg` | 900×1200 | JPG | Meskhenet — portrait, new art |
-| 115 | `card-min.jpg` | 800×800 | JPG | Min — square tile |
-| 116 | `art-min.jpg` | 900×1200 | JPG | Min — portrait, new art |
-| 117 | `card-mnevis.jpg` | 800×800 | JPG | Mnevis — square tile |
-| 118 | `art-mnevis.jpg` | 900×1200 | JPG | Mnevis — portrait, new art |
-| 119 | `card-montu.jpg` | 800×800 | JPG | Montu — square tile |
-| 120 | `art-montu.jpg` | 900×1200 | JPG | Montu — portrait, new art |
-| 121 | `card-mut.jpg` | 800×800 | JPG | Mut — square tile |
-| 122 | `art-mut.jpg` | 900×1200 | JPG | Mut — portrait, new art |
-| 123 | `card-nefertem.jpg` | 800×800 | JPG | Nefertem — square tile |
-| 124 | `art-nefertem.jpg` | 900×1200 | JPG | Nefertem — portrait, new art |
-| 125 | `card-nehebkau.jpg` | 800×800 | JPG | Nehebkau — square tile |
-| 126 | `art-nehebkau.jpg` | 900×1200 | JPG | Nehebkau — portrait, new art |
-| 127 | `card-neith.jpg` | 800×800 | JPG | Neith — square tile |
-| 128 | `art-neith.jpg` | 900×1200 | JPG | Neith — portrait, new art |
-| 129 | `card-nekhbet.jpg` | 800×800 | JPG | Nekhbet — square tile |
-| 130 | `art-nekhbet.jpg` | 900×1200 | JPG | Nekhbet — portrait, new art |
-| 131 | `card-nephthys.jpg` | 800×800 | JPG | Nephthys — square tile |
-| 132 | `art-nephthys.jpg` | 900×1200 | JPG | Nephthys — portrait, new art |
-| 133 | `card-nut.jpg` | 800×800 | JPG | Nut — square tile |
-| 134 | `art-nut.jpg` | 900×1200 | JPG | Nut — portrait, new art |
-| 135 | `card-osiris.jpg` | 800×800 | JPG | Osiris — square tile |
-| 136 | `art-osiris.jpg` | 900×1200 | JPG | Osiris — portrait, new art |
-| 137 | `card-ptah.jpg` | 800×800 | JPG | Ptah — square tile |
-| 138 | `art-ptah.jpg` | 900×1200 | JPG | Ptah — portrait, new art |
-| 139 | `card-qebehsenuef.jpg` | 800×800 | JPG | Qebehsenuef — square tile |
-| 140 | `art-qebehsenuef.jpg` | 900×1200 | JPG | Qebehsenuef — portrait, new art |
-| 141 | `card-qetesh.jpg` | 800×800 | JPG | Qetesh — square tile |
-| 142 | `art-qetesh.jpg` | 900×1200 | JPG | Qetesh — portrait, new art |
-| 143 | `card-ra.jpg` | 800×800 | JPG | Ra — square tile |
-| 144 | `art-ra.jpg` | 900×1200 | JPG | Ra — portrait, new art |
-| 145 | `card-renen-sbau.jpg` | 800×800 | JPG | Renen-sbau — square tile |
-| 146 | `art-renen-sbau.jpg` | 900×1200 | JPG | Renen-sbau — portrait, new art |
-| 147 | `card-renniu.jpg` | 800×800 | JPG | Renniu — square tile |
-| 148 | `art-renniu.jpg` | 900×1200 | JPG | Renniu — portrait, new art |
-| 149 | `card-reret.jpg` | 800×800 | JPG | Reret — square tile |
-| 150 | `art-reret.jpg` | 900×1200 | JPG | Reret — portrait, new art |
-| 151 | `card-resheph.jpg` | 800×800 | JPG | Resheph — square tile |
-| 152 | `art-resheph.jpg` | 900×1200 | JPG | Resheph — portrait, new art |
-| 153 | `card-sekhmet.jpg` | 800×800 | JPG | Sekhmet — square tile |
-| 154 | `art-sekhmet.jpg` | 900×1200 | JPG | Sekhmet — portrait, new art |
-| 155 | `card-serapis.jpg` | 800×800 | JPG | Serapis — square tile |
-| 156 | `art-serapis.jpg` | 900×1200 | JPG | Serapis — portrait, new art |
-| 157 | `card-serqet.jpg` | 800×800 | JPG | Serqet — square tile |
-| 158 | `art-serqet.jpg` | 900×1200 | JPG | Serqet — portrait, new art |
-| 159 | `card-seshsha.jpg` | 800×800 | JPG | Seshsha — square tile |
-| 160 | `art-seshsha.jpg` | 900×1200 | JPG | Seshsha — portrait, new art |
-| 161 | `card-set.jpg` | 800×800 | JPG | Set — square tile |
-| 162 | `art-set.jpg` | 900×1200 | JPG | Set — portrait, new art |
-| 163 | `card-setheniu-tep.jpg` | 800×800 | JPG | Setheniu-tep — square tile |
-| 164 | `art-setheniu-tep.jpg` | 900×1200 | JPG | Setheniu-tep — portrait, new art |
-| 165 | `card-shai.jpg` | 800×800 | JPG | Shai — square tile |
-| 166 | `art-shai.jpg` | 900×1200 | JPG | Shai — portrait, new art |
-| 167 | `card-shu.jpg` | 800×800 | JPG | Shu — square tile |
-| 168 | `art-shu.jpg` | 900×1200 | JPG | Shu — portrait, new art |
-| 169 | `card-sia.jpg` | 800×800 | JPG | Sia — square tile |
-| 170 | `art-sia.jpg` | 900×1200 | JPG | Sia — portrait, new art |
-| 171 | `card-sobek.jpg` | 800×800 | JPG | Sobek — square tile |
-| 172 | `art-sobek.jpg` | 900×1200 | JPG | Sobek — portrait, new art |
-| 173 | `card-taweret.jpg` | 800×800 | JPG | Taweret — square tile |
-| 174 | `art-taweret.jpg` | 900×1200 | JPG | Taweret — portrait, new art |
-| 175 | `card-tefnut.jpg` | 800×800 | JPG | Tefnut — square tile |
-| 176 | `art-tefnut.jpg` | 900×1200 | JPG | Tefnut — portrait, new art |
-| 177 | `card-thoth.jpg` | 800×800 | JPG | Thoth — square tile |
-| 178 | `art-thoth.jpg` | 900×1200 | JPG | Thoth — portrait, new art |
-| 179 | `card-ut-metu.jpg` | 800×800 | JPG | Ut-metu — square tile |
-| 180 | `art-ut-metu.jpg` | 900×1200 | JPG | Ut-metu — portrait, new art |
-| 181 | `card-wadjet.jpg` | 800×800 | JPG | Wadjet — square tile |
-| 182 | `art-wadjet.jpg` | 900×1200 | JPG | Wadjet — portrait, new art |
-| 183 | `card-wepwawet.jpg` | 800×800 | JPG | Wepwawet — square tile |
-| 184 | `art-wepwawet.jpg` | 900×1200 | JPG | Wepwawet — portrait, new art |
+| 13 | `card-am-heh.jpg` | 800×800 | JPG | Am-heh — square tile |
+| 14 | `art-am-heh.jpg` | 900×1200 | JPG | Am-heh — portrait, new art |
+| 15 | `card-ammit.jpg` | 800×800 | JPG | Ammit — square tile |
+| 16 | `art-ammit.jpg` | 900×1200 | JPG | Ammit — portrait, new art |
+| 17 | `card-amun.jpg` | 800×800 | JPG | Amun — square tile |
+| 18 | `art-amun.jpg` | 900×1200 | JPG | Amun — portrait, new art |
+| 19 | `card-an-hetep.jpg` | 800×800 | JPG | An-hetep — square tile |
+| 20 | `art-an-hetep.jpg` | 900×1200 | JPG | An-hetep — portrait, new art |
+| 21 | `card-anat.jpg` | 800×800 | JPG | Anat — square tile |
+| 22 | `art-anat.jpg` | 900×1200 | JPG | Anat — portrait, new art |
+| 23 | `card-anubis.jpg` | 800×800 | JPG | Anubis — square tile |
+| 24 | `art-anubis.jpg` | 900×1200 | JPG | Anubis — portrait, new art |
+| 25 | `card-apesh.jpg` | 800×800 | JPG | Apesh — square tile |
+| 26 | `art-apesh.jpg` | 900×1200 | JPG | Apesh — portrait, new art |
+| 27 | `card-apis.jpg` | 800×800 | JPG | Apis — square tile |
+| 28 | `art-apis.jpg` | 900×1200 | JPG | Apis — portrait, new art |
+| 29 | `card-apophis.jpg` | 800×800 | JPG | Apophis — square tile |
+| 30 | `art-apophis.jpg` | 900×1200 | JPG | Apophis — portrait, new art |
+| 31 | `card-astarte.jpg` | 800×800 | JPG | Astarte — square tile |
+| 32 | `art-astarte.jpg` | 900×1200 | JPG | Astarte — portrait, new art |
+| 33 | `card-aten.jpg` | 800×800 | JPG | Aten — square tile |
+| 34 | `art-aten.jpg` | 900×1200 | JPG | Aten — portrait, new art |
+| 35 | `card-atum.jpg` | 800×800 | JPG | Atum — square tile |
+| 36 | `art-atum.jpg` | 900×1200 | JPG | Atum — portrait, new art |
+| 37 | `card-banebdjedet.jpg` | 800×800 | JPG | Banebdjedet — square tile |
+| 38 | `art-banebdjedet.jpg` | 900×1200 | JPG | Banebdjedet — portrait, new art |
+| 39 | `card-banti.jpg` | 800×800 | JPG | Banti — square tile |
+| 40 | `art-banti.jpg` | 900×1200 | JPG | Banti — portrait, new art |
+| 41 | `card-bastet.jpg` | 800×800 | JPG | Bastet — square tile |
+| 42 | `art-bastet.jpg` | 900×1200 | JPG | Bastet — portrait, new art |
+| 43 | `card-bata.jpg` | 800×800 | JPG | Bata — square tile |
+| 44 | `art-bata.jpg` | 900×1200 | JPG | Bata — portrait, new art |
+| 45 | `card-bennu.jpg` | 800×800 | JPG | Bennu — square tile |
+| 46 | `art-bennu.jpg` | 900×1200 | JPG | Bennu — portrait, new art |
+| 47 | `card-bes.jpg` | 800×800 | JPG | Bes — square tile |
+| 48 | `art-bes.jpg` | 900×1200 | JPG | Bes — portrait, new art |
+| 49 | `card-buchis.jpg` | 800×800 | JPG | Buchis — square tile |
+| 50 | `art-buchis.jpg` | 900×1200 | JPG | Buchis — portrait, new art |
+| 51 | `card-duamutef.jpg` | 800×800 | JPG | Duamutef — square tile |
+| 52 | `art-duamutef.jpg` | 900×1200 | JPG | Duamutef — portrait, new art |
+| 53 | `card-geb.jpg` | 800×800 | JPG | Geb — square tile |
+| 54 | `art-geb.jpg` | 900×1200 | JPG | Geb — portrait, new art |
+| 55 | `card-hapi.jpg` | 800×800 | JPG | Hapi — square tile |
+| 56 | `art-hapi.jpg` | 900×1200 | JPG | Hapi — portrait, new art |
+| 57 | `card-hapy.jpg` | 800×800 | JPG | Hapy — square tile |
+| 58 | `art-hapy.jpg` | 900×1200 | JPG | Hapy — portrait, new art |
+| 59 | `card-harpocrates.jpg` | 800×800 | JPG | Harpocrates — square tile |
+| 60 | `art-harpocrates.jpg` | 900×1200 | JPG | Harpocrates — portrait, new art |
+| 61 | `card-hatmehit.jpg` | 800×800 | JPG | Hat-Mehit — square tile |
+| 62 | `art-hatmehit.jpg` | 900×1200 | JPG | Hat-Mehit — portrait, new art |
+| 63 | `card-hathor.jpg` | 800×800 | JPG | Hathor — square tile |
+| 64 | `art-hathor.jpg` | 900×1200 | JPG | Hathor — portrait, new art |
+| 65 | `card-hauron.jpg` | 800×800 | JPG | Hauron — square tile |
+| 66 | `art-hauron.jpg` | 900×1200 | JPG | Hauron — portrait, new art |
+| 67 | `card-hehu.jpg` | 800×800 | JPG | Hehu — square tile |
+| 68 | `art-hehu.jpg` | 900×1200 | JPG | Hehu — portrait, new art |
+| 69 | `card-heka.jpg` | 800×800 | JPG | Heka — square tile |
+| 70 | `art-heka.jpg` | 900×1200 | JPG | Heka — portrait, new art |
+| 71 | `card-heptet.jpg` | 800×800 | JPG | Heptet — square tile |
+| 72 | `art-heptet.jpg` | 900×1200 | JPG | Heptet — portrait, new art |
+| 73 | `card-heqet.jpg` | 800×800 | JPG | Heqet — square tile |
+| 74 | `art-heqet.jpg` | 900×1200 | JPG | Heqet — portrait, new art |
+| 75 | `card-her-khu.jpg` | 800×800 | JPG | Her-khu — square tile |
+| 76 | `art-her-khu.jpg` | 900×1200 | JPG | Her-khu — portrait, new art |
+| 77 | `card-heru-hequi.jpg` | 800×800 | JPG | Heru-hequi — square tile |
+| 78 | `art-heru-hequi.jpg` | 900×1200 | JPG | Heru-hequi — portrait, new art |
+| 79 | `card-heru-ur.jpg` | 800×800 | JPG | Heru-ur — square tile |
+| 80 | `art-heru-ur.jpg` | 900×1200 | JPG | Heru-ur — portrait, new art |
+| 81 | `card-heryshaf.jpg` | 800×800 | JPG | Heryshaf — square tile |
+| 82 | `art-heryshaf.jpg` | 900×1200 | JPG | Heryshaf — portrait, new art |
+| 83 | `card-horus.jpg` | 800×800 | JPG | Horus — square tile |
+| 84 | `art-horus.jpg` | 900×1200 | JPG | Horus — portrait, new art |
+| 85 | `card-hu.jpg` | 800×800 | JPG | Hu — square tile |
+| 86 | `art-hu.jpg` | 900×1200 | JPG | Hu — portrait, new art |
+| 87 | `card-imentet.jpg` | 800×800 | JPG | Imentet — square tile |
+| 88 | `art-imentet.jpg` | 900×1200 | JPG | Imentet — portrait, new art |
+| 89 | `card-imhotep.jpg` | 800×800 | JPG | Imhotep — square tile |
+| 90 | `art-imhotep.jpg` | 900×1200 | JPG | Imhotep — portrait, new art |
+| 91 | `card-imsety.jpg` | 800×800 | JPG | Imsety — square tile |
+| 92 | `art-imsety.jpg` | 900×1200 | JPG | Imsety — portrait, new art |
+| 93 | `card-isis.jpg` | 800×800 | JPG | Isis — square tile |
+| 94 | `art-isis.jpg` | 900×1200 | JPG | Isis — portrait, new art |
+| 95 | `card-iusaaset.jpg` | 800×800 | JPG | Iusaaset — square tile |
+| 96 | `art-iusaaset.jpg` | 900×1200 | JPG | Iusaaset — portrait, new art |
+| 97 | `card-ka-amenti.jpg` | 800×800 | JPG | Ka-Amenti — square tile |
+| 98 | `art-ka-amenti.jpg` | 900×1200 | JPG | Ka-Amenti — portrait, new art |
+| 99 | `card-kekui.jpg` | 800×800 | JPG | Kekui — square tile |
+| 100 | `art-kekui.jpg` | 900×1200 | JPG | Kekui — portrait, new art |
+| 101 | `card-kekuit.jpg` | 800×800 | JPG | Kekuit — square tile |
+| 102 | `art-kekuit.jpg` | 900×1200 | JPG | Kekuit — portrait, new art |
+| 103 | `card-kerh.jpg` | 800×800 | JPG | Kerh — square tile |
+| 104 | `art-kerh.jpg` | 900×1200 | JPG | Kerh — portrait, new art |
+| 105 | `card-khepri.jpg` | 800×800 | JPG | Khepri — square tile |
+| 106 | `art-khepri.jpg` | 900×1200 | JPG | Khepri — portrait, new art |
+| 107 | `card-khnemiu.jpg` | 800×800 | JPG | Khnemiu — square tile |
+| 108 | `art-khnemiu.jpg` | 900×1200 | JPG | Khnemiu — portrait, new art |
+| 109 | `card-khnum.jpg` | 800×800 | JPG | Khnum — square tile |
+| 110 | `art-khnum.jpg` | 900×1200 | JPG | Khnum — portrait, new art |
+| 111 | `card-khonsu.jpg` | 800×800 | JPG | Khonsu — square tile |
+| 112 | `art-khonsu.jpg` | 900×1200 | JPG | Khonsu — portrait, new art |
+| 113 | `card-maat.jpg` | 800×800 | JPG | Maat — square tile |
+| 114 | `art-maat.jpg` | 900×1200 | JPG | Maat — portrait, new art |
+| 115 | `card-medjed.jpg` | 800×800 | JPG | Medjed — square tile |
+| 116 | `art-medjed.jpg` | 900×1200 | JPG | Medjed — portrait, new art |
+| 117 | `card-mehen.jpg` | 800×800 | JPG | Mehen — square tile |
+| 118 | `art-mehen.jpg` | 900×1200 | JPG | Mehen — portrait, new art |
+| 119 | `card-mehet-weret.jpg` | 800×800 | JPG | Mehet-Weret — square tile |
+| 120 | `art-mehet-weret.jpg` | 900×1200 | JPG | Mehet-Weret — portrait, new art |
+| 121 | `card-meret.jpg` | 800×800 | JPG | Meret — square tile |
+| 122 | `art-meret.jpg` | 900×1200 | JPG | Meret — portrait, new art |
+| 123 | `card-meretseger.jpg` | 800×800 | JPG | Meretseger — square tile |
+| 124 | `art-meretseger.jpg` | 900×1200 | JPG | Meretseger — portrait, new art |
+| 125 | `card-meskhenet.jpg` | 800×800 | JPG | Meskhenet — square tile |
+| 126 | `art-meskhenet.jpg` | 900×1200 | JPG | Meskhenet — portrait, new art |
+| 127 | `card-min.jpg` | 800×800 | JPG | Min — square tile |
+| 128 | `art-min.jpg` | 900×1200 | JPG | Min — portrait, new art |
+| 129 | `card-mnevis.jpg` | 800×800 | JPG | Mnevis — square tile |
+| 130 | `art-mnevis.jpg` | 900×1200 | JPG | Mnevis — portrait, new art |
+| 131 | `card-montu.jpg` | 800×800 | JPG | Montu — square tile |
+| 132 | `art-montu.jpg` | 900×1200 | JPG | Montu — portrait, new art |
+| 133 | `card-mut.jpg` | 800×800 | JPG | Mut — square tile |
+| 134 | `art-mut.jpg` | 900×1200 | JPG | Mut — portrait, new art |
+| 135 | `card-nefertem.jpg` | 800×800 | JPG | Nefertem — square tile |
+| 136 | `art-nefertem.jpg` | 900×1200 | JPG | Nefertem — portrait, new art |
+| 137 | `card-nehebkau.jpg` | 800×800 | JPG | Nehebkau — square tile |
+| 138 | `art-nehebkau.jpg` | 900×1200 | JPG | Nehebkau — portrait, new art |
+| 139 | `card-neith.jpg` | 800×800 | JPG | Neith — square tile |
+| 140 | `art-neith.jpg` | 900×1200 | JPG | Neith — portrait, new art |
+| 141 | `card-nekhbet.jpg` | 800×800 | JPG | Nekhbet — square tile |
+| 142 | `art-nekhbet.jpg` | 900×1200 | JPG | Nekhbet — portrait, new art |
+| 143 | `card-nephthys.jpg` | 800×800 | JPG | Nephthys — square tile |
+| 144 | `art-nephthys.jpg` | 900×1200 | JPG | Nephthys — portrait, new art |
+| 145 | `card-nut.jpg` | 800×800 | JPG | Nut — square tile |
+| 146 | `art-nut.jpg` | 900×1200 | JPG | Nut — portrait, new art |
+| 147 | `card-osiris.jpg` | 800×800 | JPG | Osiris — square tile |
+| 148 | `art-osiris.jpg` | 900×1200 | JPG | Osiris — portrait, new art |
+| 149 | `card-ptah.jpg` | 800×800 | JPG | Ptah — square tile |
+| 150 | `art-ptah.jpg` | 900×1200 | JPG | Ptah — portrait, new art |
+| 151 | `card-qebehsenuef.jpg` | 800×800 | JPG | Qebehsenuef — square tile |
+| 152 | `art-qebehsenuef.jpg` | 900×1200 | JPG | Qebehsenuef — portrait, new art |
+| 153 | `card-qetesh.jpg` | 800×800 | JPG | Qetesh — square tile |
+| 154 | `art-qetesh.jpg` | 900×1200 | JPG | Qetesh — portrait, new art |
+| 155 | `card-ra.jpg` | 800×800 | JPG | Ra — square tile |
+| 156 | `art-ra.jpg` | 900×1200 | JPG | Ra — portrait, new art |
+| 157 | `card-renen-sbau.jpg` | 800×800 | JPG | Renen-sbau — square tile |
+| 158 | `art-renen-sbau.jpg` | 900×1200 | JPG | Renen-sbau — portrait, new art |
+| 159 | `card-renniu.jpg` | 800×800 | JPG | Renniu — square tile |
+| 160 | `art-renniu.jpg` | 900×1200 | JPG | Renniu — portrait, new art |
+| 161 | `card-reret.jpg` | 800×800 | JPG | Reret — square tile |
+| 162 | `art-reret.jpg` | 900×1200 | JPG | Reret — portrait, new art |
+| 163 | `card-resheph.jpg` | 800×800 | JPG | Resheph — square tile |
+| 164 | `art-resheph.jpg` | 900×1200 | JPG | Resheph — portrait, new art |
+| 165 | `card-sah.jpg` | 800×800 | JPG | Sah — square tile |
+| 166 | `art-sah.jpg` | 900×1200 | JPG | Sah — portrait, new art |
+| 167 | `card-sekhmet.jpg` | 800×800 | JPG | Sekhmet — square tile |
+| 168 | `art-sekhmet.jpg` | 900×1200 | JPG | Sekhmet — portrait, new art |
+| 169 | `card-serapis.jpg` | 800×800 | JPG | Serapis — square tile |
+| 170 | `art-serapis.jpg` | 900×1200 | JPG | Serapis — portrait, new art |
+| 171 | `card-serqet.jpg` | 800×800 | JPG | Serqet — square tile |
+| 172 | `art-serqet.jpg` | 900×1200 | JPG | Serqet — portrait, new art |
+| 173 | `card-seshsha.jpg` | 800×800 | JPG | Seshsha — square tile |
+| 174 | `art-seshsha.jpg` | 900×1200 | JPG | Seshsha — portrait, new art |
+| 175 | `card-set.jpg` | 800×800 | JPG | Set — square tile |
+| 176 | `art-set.jpg` | 900×1200 | JPG | Set — portrait, new art |
+| 177 | `card-setheniu-tep.jpg` | 800×800 | JPG | Setheniu-tep — square tile |
+| 178 | `art-setheniu-tep.jpg` | 900×1200 | JPG | Setheniu-tep — portrait, new art |
+| 179 | `card-shai.jpg` | 800×800 | JPG | Shai — square tile |
+| 180 | `art-shai.jpg` | 900×1200 | JPG | Shai — portrait, new art |
+| 181 | `card-shu.jpg` | 800×800 | JPG | Shu — square tile |
+| 182 | `art-shu.jpg` | 900×1200 | JPG | Shu — portrait, new art |
+| 183 | `card-sia.jpg` | 800×800 | JPG | Sia — square tile |
+| 184 | `art-sia.jpg` | 900×1200 | JPG | Sia — portrait, new art |
+| 185 | `card-sobek.jpg` | 800×800 | JPG | Sobek — square tile |
+| 186 | `art-sobek.jpg` | 900×1200 | JPG | Sobek — portrait, new art |
+| 187 | `card-taweret.jpg` | 800×800 | JPG | Taweret — square tile |
+| 188 | `art-taweret.jpg` | 900×1200 | JPG | Taweret — portrait, new art |
+| 189 | `card-tefnut.jpg` | 800×800 | JPG | Tefnut — square tile |
+| 190 | `art-tefnut.jpg` | 900×1200 | JPG | Tefnut — portrait, new art |
+| 191 | `card-thoth.jpg` | 800×800 | JPG | Thoth — square tile |
+| 192 | `art-thoth.jpg` | 900×1200 | JPG | Thoth — portrait, new art |
+| 193 | `card-ut-metu.jpg` | 800×800 | JPG | Ut-metu — square tile |
+| 194 | `art-ut-metu.jpg` | 900×1200 | JPG | Ut-metu — portrait, new art |
+| 195 | `card-wadj-wer.jpg` | 800×800 | JPG | Wadj-wer — square tile |
+| 196 | `art-wadj-wer.jpg` | 900×1200 | JPG | Wadj-wer — portrait, new art |
+| 197 | `card-wadjet.jpg` | 800×800 | JPG | Wadjet — square tile |
+| 198 | `art-wadjet.jpg` | 900×1200 | JPG | Wadjet — portrait, new art |
+| 199 | `card-wepwawet.jpg` | 800×800 | JPG | Wepwawet — square tile |
+| 200 | `art-wepwawet.jpg` | 900×1200 | JPG | Wepwawet — portrait, new art |
 
-**184 files total.** All flat into `site/static/img/` — no subfolders.
+**200 files total.** All flat into `site/static/img/` — no subfolders.
 
 ---
 
@@ -334,7 +350,7 @@ wall.
 
 ## PER-GOD IMAGES
 
-89 entries, two files each — 178 images.
+97 entries, two files each — 194 images.
 
 ### 7. `card-ab-ta.jpg` — 800×800 (1:1) and `art-ab-ta.jpg` — 900×1200 (3:4)
 
@@ -381,7 +397,18 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 10. `card-ammit.jpg` — 800×800 (1:1) and `art-ammit.jpg` — 900×1200 (3:4)
+### 10. `card-am-heh.jpg` — 800×800 (1:1) and `art-am-heh.jpg` — 900×1200 (3:4)
+
+**Am-heh** — the watcher at the bend of the lake
+
+**Evidence in the entry**
+> described in a spell with a dog’s face and human skin
+
+**Current illustration.** Am-heh in profile with a dog’s face above a band of flames and water. An interpretation of the description in Coffin Text 335, IV 311c–316a. The spell leaves the shape of the ears open.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 11. `card-ammit.jpg` — 800×800 (1:1) and `art-ammit.jpg` — 900×1200 (3:4)
 
 **Ammit** — devourer of the dead
 
@@ -396,7 +423,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 11. `card-amun.jpg` — 800×800 (1:1) and `art-amun.jpg` — 900×1200 (3:4)
+### 12. `card-amun.jpg` — 800×800 (1:1) and `art-amun.jpg` — 900×1200 (3:4)
 
 **Amun** — the hidden one
 
@@ -411,7 +438,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 12. `card-an-hetep.jpg` — 800×800 (1:1) and `art-an-hetep.jpg` — 900×1200 (3:4)
+### 13. `card-an-hetep.jpg` — 800×800 (1:1) and `art-an-hetep.jpg` — 900×1200 (3:4)
 
 **An-hetep** — second of the four who provide food
 
@@ -426,7 +453,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 13. `card-anat.jpg` — 800×800 (1:1) and `art-anat.jpg` — 900×1200 (3:4)
+### 14. `card-anat.jpg` — 800×800 (1:1) and `art-anat.jpg` — 900×1200 (3:4)
 
 **Anat** — the war goddess who conceives but does not bear
 
@@ -441,7 +468,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 14. `card-anubis.jpg` — 800×800 (1:1) and `art-anubis.jpg` — 900×1200 (3:4)
+### 15. `card-anubis.jpg` — 800×800 (1:1) and `art-anubis.jpg` — 900×1200 (3:4)
 
 **Anubis** — he who is upon his mountain, lord of the embalming booth
 
@@ -456,7 +483,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 15. `card-apesh.jpg` — 800×800 (1:1) and `art-apesh.jpg` — 900×1200 (3:4)
+### 16. `card-apesh.jpg` — 800×800 (1:1) and `art-apesh.jpg` — 900×1200 (3:4)
 
 **Apesh** — the tortoise, and the five words said at every door
 
@@ -471,7 +498,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 16. `card-apis.jpg` — 800×800 (1:1) and `art-apis.jpg` — 900×1200 (3:4)
+### 17. `card-apis.jpg` — 800×800 (1:1) and `art-apis.jpg` — 900×1200 (3:4)
 
 **Apis** — the bull identified by its markings
 
@@ -486,7 +513,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 17. `card-apophis.jpg` — 800×800 (1:1) and `art-apophis.jpg` — 900×1200 (3:4)
+### 18. `card-apophis.jpg` — 800×800 (1:1) and `art-apophis.jpg` — 900×1200 (3:4)
 
 **Apophis** — the serpent that must be killed every night
 
@@ -501,12 +528,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 18. `card-astarte.jpg` — 800×800 (1:1) and `art-astarte.jpg` — 900×1200 (3:4)
+### 19. `card-astarte.jpg` — 800×800 (1:1) and `art-astarte.jpg` — 900×1200 (3:4)
 
 **Astarte** — mistress of horses, lady of the chariot
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a woman with the head of a lioness surmounted by a disk, standing in a chariot drawn by four horses, driving over her prostrate foes
+> lioness-headed charioteer in Budge’s illustration
 
 **`card-astarte.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -516,7 +543,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 19. `card-aten.jpg` — 800×800 (1:1) and `art-aten.jpg` — 900×1200 (3:4)
+### 20. `card-aten.jpg` — 800×800 (1:1) and `art-aten.jpg` — 900×1200 (3:4)
 
 **Aten** — the disk that was promoted
 
@@ -531,7 +558,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 20. `card-atum.jpg` — 800×800 (1:1) and `art-atum.jpg` — 900×1200 (3:4)
+### 21. `card-atum.jpg` — 800×800 (1:1) and `art-atum.jpg` — 900×1200 (3:4)
 
 **Atum** — the one who finishes
 
@@ -546,7 +573,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 21. `card-banebdjedet.jpg` — 800×800 (1:1) and `art-banebdjedet.jpg` — 900×1200 (3:4)
+### 22. `card-banebdjedet.jpg` — 800×800 (1:1) and `art-banebdjedet.jpg` — 900×1200 (3:4)
 
 **Banebdjedet** — the Ram, lord of Tettu, and the god a city is named after
 
@@ -561,7 +588,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 22. `card-banti.jpg` — 800×800 (1:1) and `art-banti.jpg` — 900×1200 (3:4)
+### 23. `card-banti.jpg` — 800×800 (1:1) and `art-banti.jpg` — 900×1200 (3:4)
 
 **Banti** — the one who makes the gates open
 
@@ -576,7 +603,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 23. `card-bastet.jpg` — 800×800 (1:1) and `art-bastet.jpg` — 900×1200 (3:4)
+### 24. `card-bastet.jpg` — 800×800 (1:1) and `art-bastet.jpg` — 900×1200 (3:4)
 
 **Bastet** — the lady of Bubastis
 
@@ -591,7 +618,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 24. `card-bata.jpg` — 800×800 (1:1) and `art-bata.jpg` — 900×1200 (3:4)
+### 25. `card-bata.jpg` — 800×800 (1:1) and `art-bata.jpg` — 900×1200 (3:4)
 
 **Bata** — the god who kept his soul in a tree
 
@@ -606,7 +633,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 25. `card-bennu.jpg` — 800×800 (1:1) and `art-bennu.jpg` — 900×1200 (3:4)
+### 26. `card-bennu.jpg` — 800×800 (1:1) and `art-bennu.jpg` — 900×1200 (3:4)
 
 **Bennu** — the bird the Greeks got wrong
 
@@ -621,7 +648,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 26. `card-bes.jpg` — 800×800 (1:1) and `art-bes.jpg` — 900×1200 (3:4)
+### 27. `card-bes.jpg` — 800×800 (1:1) and `art-bes.jpg` — 900×1200 (3:4)
 
 **Bes** — the god on the mirror handle
 
@@ -636,7 +663,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 27. `card-buchis.jpg` — 800×800 (1:1) and `art-buchis.jpg` — 900×1200 (3:4)
+### 28. `card-buchis.jpg` — 800×800 (1:1) and `art-buchis.jpg` — 900×1200 (3:4)
 
 **Buchis** — the bull that changed colour every hour
 
@@ -651,12 +678,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 28. `card-duamutef.jpg` — 800×800 (1:1) and `art-duamutef.jpg` — 900×1200 (3:4)
+### 29. `card-duamutef.jpg` — 800×800 (1:1) and `art-duamutef.jpg` — 900×1200 (3:4)
 
-**Duamutef** — the jackal-headed one, east
+**Duamutef** — the jackal-headed guardian of the stomach
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a mummiform figure with the head of a jackal; the canopic jar lid bearing that head
+> a jackal head on a mummiform figure or on a jar in a set with four different heads
 
 **`card-duamutef.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -666,7 +693,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 29. `card-geb.jpg` — 800×800 (1:1) and `art-geb.jpg` — 900×1200 (3:4)
+### 30. `card-geb.jpg` — 800×800 (1:1) and `art-geb.jpg` — 900×1200 (3:4)
 
 **Geb** — the earth, lying down
 
@@ -681,12 +708,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 30. `card-hapi.jpg` — 800×800 (1:1) and `art-hapi.jpg` — 900×1200 (3:4)
+### 31. `card-hapi.jpg` — 800×800 (1:1) and `art-hapi.jpg` — 900×1200 (3:4)
 
-**Hapi** — the god who cannot be depicted
+**Hapi** — the annual flood of the Nile
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a man with a woman's breasts and a heavy belly; lotus on the head (South) or papyrus (North); pouring water from two vases
+> a full belly and pendulous breasts, aquatic plants on the head, sometimes two vases pouring water
 
 **`card-hapi.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -696,12 +723,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 31. `card-hapy.jpg` — 800×800 (1:1) and `art-hapy.jpg` — 900×1200 (3:4)
+### 32. `card-hapy.jpg` — 800×800 (1:1) and `art-hapy.jpg` — 900×1200 (3:4)
 
-**Hapy** — the ape-headed one, north
+**Hapy** — the baboon-headed guardian of the lungs
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a mummiform figure with the head of an ape (baboon); the canopic jar lid bearing that head
+> a baboon head on a mummiform figure or on a jar in a set with four different heads
 
 **`card-hapy.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -711,7 +738,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 32. `card-harpocrates.jpg` — 800×800 (1:1) and `art-harpocrates.jpg` — 900×1200 (3:4)
+### 33. `card-harpocrates.jpg` — 800×800 (1:1) and `art-harpocrates.jpg` — 900×1200 (3:4)
 
 **Harpocrates** — Horus the Child
 
@@ -726,7 +753,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 33. `card-hatmehit.jpg` — 800×800 (1:1) and `art-hatmehit.jpg` — 900×1200 (3:4)
+### 34. `card-hatmehit.jpg` — 800×800 (1:1) and `art-hatmehit.jpg` — 900×1200 (3:4)
 
 **Hat-Mehit** — the goddess who wears her own province
 
@@ -741,7 +768,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 34. `card-hathor.jpg` — 800×800 (1:1) and `art-hathor.jpg` — 900×1200 (3:4)
+### 35. `card-hathor.jpg` — 800×800 (1:1) and `art-hathor.jpg` — 900×1200 (3:4)
 
 **Hathor** — house of Horus, lady of the sycamore
 
@@ -756,7 +783,18 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 35. `card-hehu.jpg` — 800×800 (1:1) and `art-hehu.jpg` — 900×1200 (3:4)
+### 36. `card-hauron.jpg` — 800×800 (1:1) and `art-hauron.jpg` — 900×1200 (3:4)
+
+**Hauron** — the falcon sheltering a child king
+
+**Evidence in the entry**
+> falcon sheltering the child Ramesses II in Cairo JE 64735
+
+**Current illustration.** A large falcon shelters the child Ramesses II, who holds one finger to his mouth. Detail adapted from the falcon and child in the Cairo statue JE 64735. The colors are modern choices.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 37. `card-hehu.jpg` — 800×800 (1:1) and `art-hehu.jpg` — 900×1200 (3:4)
 
 **Hehu** — millions of years
 
@@ -771,7 +809,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 36. `card-heka.jpg` — 800×800 (1:1) and `art-heka.jpg` — 900×1200 (3:4)
+### 38. `card-heka.jpg` — 800×800 (1:1) and `art-heka.jpg` — 900×1200 (3:4)
 
 **Heka** — magic, at the tiller
 
@@ -786,7 +824,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 37. `card-heptet.jpg` — 800×800 (1:1) and `art-heptet.jpg` — 900×1200 (3:4)
+### 39. `card-heptet.jpg` — 800×800 (1:1) and `art-heptet.jpg` — 900×1200 (3:4)
 
 **Heptet** — the snake-headed goddess who helped raise Osiris
 
@@ -801,7 +839,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 38. `card-heqet.jpg` — 800×800 (1:1) and `art-heqet.jpg` — 900×1200 (3:4)
+### 40. `card-heqet.jpg` — 800×800 (1:1) and `art-heqet.jpg` — 900×1200 (3:4)
 
 **Heqet** — the frog at the birth and at the bier
 
@@ -816,7 +854,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 39. `card-her-khu.jpg` — 800×800 (1:1) and `art-her-khu.jpg` — 900×1200 (3:4)
+### 41. `card-her-khu.jpg` — 800×800 (1:1) and `art-her-khu.jpg` — 900×1200 (3:4)
 
 **Her-khu** — first of the four who provide food
 
@@ -831,7 +869,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 40. `card-heru-hequi.jpg` — 800×800 (1:1) and `art-heru-hequi.jpg` — 900×1200 (3:4)
+### 42. `card-heru-hequi.jpg` — 800×800 (1:1) and `art-heru-hequi.jpg` — 900×1200 (3:4)
 
 **Heru-hequi** — the hawk with the crook
 
@@ -846,7 +884,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 41. `card-heru-ur.jpg` — 800×800 (1:1) and `art-heru-ur.jpg` — 900×1200 (3:4)
+### 43. `card-heru-ur.jpg` — 800×800 (1:1) and `art-heru-ur.jpg` — 900×1200 (3:4)
 
 **Heru-ur** — Horus the Elder, who is not the son of Isis
 
@@ -861,7 +899,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 42. `card-heryshaf.jpg` — 800×800 (1:1) and `art-heryshaf.jpg` — 900×1200 (3:4)
+### 44. `card-heryshaf.jpg` — 800×800 (1:1) and `art-heryshaf.jpg` — 900×1200 (3:4)
 
 **Heryshaf** — the ram of Herakleopolis, and a name that means virility
 
@@ -876,7 +914,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 43. `card-horus.jpg` — 800×800 (1:1) and `art-horus.jpg` — 900×1200 (3:4)
+### 45. `card-horus.jpg` — 800×800 (1:1) and `art-horus.jpg` — 900×1200 (3:4)
 
 **Horus** — the falcon, the living king
 
@@ -891,22 +929,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 44. `card-hra-f-ha-f.jpg` — 800×800 (1:1) and `art-hra-f-ha-f.jpg` — 900×1200 (3:4)
-
-**Hra-f-ha-f** — he whose face is behind him
-
-**Attested iconography, transcribed from the corpus — use only this:**
-> none attested here; the name describes a posture, not an animal or emblem
-
-**`card-hra-f-ha-f.jpg` (square):** bust or upper-body, frontal or profile per the
-iconography above, centred, on a flat limestone ground. It sits in a grid of
-tiles, so keep the composition simple and the silhouette strong.
-
-**`art-hra-f-ha-f.jpg` (portrait 3:4):** full figure, standing or seated on a
-groundline, in the manner of a tomb-wall register. More room for the attributes
-listed above — include the held objects and emblems named, and nothing else.
-
-### 45. `card-hu.jpg` — 800×800 (1:1) and `art-hu.jpg` — 900×1200 (3:4)
+### 46. `card-hu.jpg` — 800×800 (1:1) and `art-hu.jpg` — 900×1200 (3:4)
 
 **Hu** — authoritative utterance, and the food of the gods
 
@@ -921,7 +944,18 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 46. `card-imhotep.jpg` — 800×800 (1:1) and `art-imhotep.jpg` — 900×1200 (3:4)
+### 47. `card-imentet.jpg` — 800×800 (1:1) and `art-imentet.jpg` — 900×1200 (3:4)
+
+**Imentet** — the West who comes to meet the dead
+
+**Evidence in the entry**
+> a woman offering life signs to two human-headed birds on the board of Henettawy
+
+**Current illustration.** Imentet holds out two ankhs to a pair of human-headed birds. Adapted from the inside of Henettawy’s mummy board, Metropolitan Museum of Art 25.3.6.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 48. `card-imhotep.jpg` — 800×800 (1:1) and `art-imhotep.jpg` — 900×1200 (3:4)
 
 **Imhotep** — the man who finished the climb
 
@@ -936,12 +970,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 47. `card-imsety.jpg` — 800×800 (1:1) and `art-imsety.jpg` — 900×1200 (3:4)
+### 49. `card-imsety.jpg` — 800×800 (1:1) and `art-imsety.jpg` — 900×1200 (3:4)
 
-**Imsety** — the human-headed one, south
+**Imsety** — the human-faced guardian of the liver
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a mummiform figure with a human head; the canopic jar lid bearing that head
+> a human face on a mummiform figure or on a jar in a set with four different heads
 
 **`card-imsety.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -951,7 +985,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 48. `card-isis.jpg` — 800×800 (1:1) and `art-isis.jpg` — 900×1200 (3:4)
+### 50. `card-isis.jpg` — 800×800 (1:1) and `art-isis.jpg` — 900×1200 (3:4)
 
 **Isis** — great of magic, mother of Horus
 
@@ -966,7 +1000,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 49. `card-iusaaset.jpg` — 800×800 (1:1) and `art-iusaaset.jpg` — 900×1200 (3:4)
+### 51. `card-iusaaset.jpg` — 800×800 (1:1) and `art-iusaaset.jpg` — 900×1200 (3:4)
 
 **Iusaaset** — mother, wife and daughter of the same god
 
@@ -981,7 +1015,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 50. `card-ka-amenti.jpg` — 800×800 (1:1) and `art-ka-amenti.jpg` — 900×1200 (3:4)
+### 52. `card-ka-amenti.jpg` — 800×800 (1:1) and `art-ka-amenti.jpg` — 900×1200 (3:4)
 
 **Ka-Amenti** — the bull of the west
 
@@ -996,7 +1030,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 51. `card-kekui.jpg` — 800×800 (1:1) and `art-kekui.jpg` — 900×1200 (3:4)
+### 53. `card-kekui.jpg` — 800×800 (1:1) and `art-kekui.jpg` — 900×1200 (3:4)
 
 **Kekui** — the raiser up of the light
 
@@ -1011,7 +1045,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 52. `card-kekuit.jpg` — 800×800 (1:1) and `art-kekuit.jpg` — 900×1200 (3:4)
+### 54. `card-kekuit.jpg` — 800×800 (1:1) and `art-kekuit.jpg` — 900×1200 (3:4)
 
 **Kekuit** — the raiser up of the night
 
@@ -1026,7 +1060,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 53. `card-kerh.jpg` — 800×800 (1:1) and `art-kerh.jpg` — 900×1200 (3:4)
+### 55. `card-kerh.jpg` — 800×800 (1:1) and `art-kerh.jpg` — 900×1200 (3:4)
 
 **Kerh** — night, or repose
 
@@ -1041,7 +1075,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 54. `card-khepri.jpg` — 800×800 (1:1) and `art-khepri.jpg` — 900×1200 (3:4)
+### 56. `card-khepri.jpg` — 800×800 (1:1) and `art-khepri.jpg` — 900×1200 (3:4)
 
 **Khepri** — the one who comes into being
 
@@ -1056,7 +1090,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 55. `card-khnemiu.jpg` — 800×800 (1:1) and `art-khnemiu.jpg` — 900×1200 (3:4)
+### 57. `card-khnemiu.jpg` — 800×800 (1:1) and `art-khnemiu.jpg` — 900×1200 (3:4)
 
 **Khnemiu** — four in red crowns
 
@@ -1071,7 +1105,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 56. `card-khnum.jpg` — 800×800 (1:1) and `art-khnum.jpg` — 900×1200 (3:4)
+### 58. `card-khnum.jpg` — 800×800 (1:1) and `art-khnum.jpg` — 900×1200 (3:4)
 
 **Khnum** — the potter who makes people
 
@@ -1086,7 +1120,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 57. `card-khonsu.jpg` — 800×800 (1:1) and `art-khonsu.jpg` — 900×1200 (3:4)
+### 59. `card-khonsu.jpg` — 800×800 (1:1) and `art-khonsu.jpg` — 900×1200 (3:4)
 
 **Khonsu** — the traveller, and the slaughterer
 
@@ -1101,7 +1135,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 58. `card-maat.jpg` — 800×800 (1:1) and `art-maat.jpg` — 900×1200 (3:4)
+### 60. `card-maat.jpg` — 800×800 (1:1) and `art-maat.jpg` — 900×1200 (3:4)
 
 **Maat** — truth, order, and the way things ought to run
 
@@ -1116,7 +1150,18 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 59. `card-mehen.jpg` — 800×800 (1:1) and `art-mehen.jpg` — 900×1200 (3:4)
+### 61. `card-medjed.jpg` — 800×800 (1:1) and `art-medjed.jpg` — 900×1200 (3:4)
+
+**Medjed** — the unseen one in the house of Osiris
+
+**Evidence in the entry**
+> scholars associate the name with a covered figure with eyes and human legs
+
+**Current illustration.** A covered figure with eyes and outward-pointing feet stands next to two birds. Detail from the Greenfield Papyrus, sheet 12, reimagined in color. The identification with Medjed is uncertain.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 62. `card-mehen.jpg` — 800×800 (1:1) and `art-mehen.jpg` — 900×1200 (3:4)
 
 **Mehen** — the serpent wrapped around the god
 
@@ -1131,7 +1176,44 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 60. `card-meskhenet.jpg` — 800×800 (1:1) and `art-meskhenet.jpg` — 900×1200 (3:4)
+### 63. `card-mehet-weret.jpg` — 800×800 (1:1) and `art-mehet-weret.jpg` — 900×1200 (3:4)
+
+**Mehet-Weret** — the Great Flood, the cow the sun sails along
+
+**Attested iconography, transcribed from the corpus — use only this:**
+> the great cow of the sky, with the two barks of the sun sailing along her body; also a pregnant woman with full, protruding breasts; also a woman's body with a cow's head, holding a sceptre twined with a lotus
+
+**`card-mehet-weret.jpg` (square):** bust or upper-body, frontal or profile per the
+iconography above, centred, on a flat limestone ground. It sits in a grid of
+tiles, so keep the composition simple and the silhouette strong.
+
+**`art-mehet-weret.jpg` (portrait 3:4):** full figure, standing or seated on a
+groundline, in the manner of a tomb-wall register. More room for the attributes
+listed above — include the held objects and emblems named, and nothing else.
+
+### 64. `card-meret.jpg` — 800×800 (1:1) and `art-meret.jpg` — 900×1200 (3:4)
+
+**Meret** — the voice at the royal jubilee
+
+**Evidence in the entry**
+> shown beside the royal procession and on the sides of a sistrum
+
+**Current illustration.** Meret extends both hands in front of her as she stands on a low platform. Based on a jubilee relief, Metropolitan Museum of Art 09.180.18. The damaged headdress is left out.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 65. `card-meretseger.jpg` — 800×800 (1:1) and `art-meretseger.jpg` — 900×1200 (3:4)
+
+**Meretseger** — the Peak of the Theban west bank
+
+**Evidence in the entry**
+> a serpent with a woman’s head, solar disk and two tall feathers on Louvre E 16366
+
+**Current illustration.** A serpent with a woman’s head wears a disk and two tall plumes. Three smaller snakes rise above the coils. The figure from Louvre stela fragment E 16366, shown here without the mountain.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 66. `card-meskhenet.jpg` — 800×800 (1:1) and `art-meskhenet.jpg` — 900×1200 (3:4)
 
 **Meskhenet** — the birth-brick at the weighing of the heart
 
@@ -1146,7 +1228,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 61. `card-min.jpg` — 800×800 (1:1) and `art-min.jpg` — 900×1200 (3:4)
+### 67. `card-min.jpg` — 800×800 (1:1) and `art-min.jpg` — 900×1200 (3:4)
 
 **Min** — the god of the lifted hand
 
@@ -1161,7 +1243,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 62. `card-mnevis.jpg` — 800×800 (1:1) and `art-mnevis.jpg` — 900×1200 (3:4)
+### 68. `card-mnevis.jpg` — 800×800 (1:1) and `art-mnevis.jpg` — 900×1200 (3:4)
 
 **Mnevis** — the bull of Heliopolis, and Akhenaten's exception
 
@@ -1176,7 +1258,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 63. `card-montu.jpg` — 800×800 (1:1) and `art-montu.jpg` — 900×1200 (3:4)
+### 69. `card-montu.jpg` — 800×800 (1:1) and `art-montu.jpg` — 900×1200 (3:4)
 
 **Montu** — the destroying heat, absorbed by Thebes
 
@@ -1191,7 +1273,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 64. `card-mut.jpg` — 800×800 (1:1) and `art-mut.jpg` — 900×1200 (3:4)
+### 70. `card-mut.jpg` — 800×800 (1:1) and `art-mut.jpg` — 900×1200 (3:4)
 
 **Mut** — the mother who was never born
 
@@ -1206,7 +1288,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 65. `card-nefertem.jpg` — 800×800 (1:1) and `art-nefertem.jpg` — 900×1200 (3:4)
+### 71. `card-nefertem.jpg` — 800×800 (1:1) and `art-nefertem.jpg` — 900×1200 (3:4)
 
 **Nefertem** — the lotus the sun came out of
 
@@ -1221,7 +1303,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 66. `card-nehebkau.jpg` — 800×800 (1:1) and `art-nehebkau.jpg` — 900×1200 (3:4)
+### 72. `card-nehebkau.jpg` — 800×800 (1:1) and `art-nehebkau.jpg` — 900×1200 (3:4)
 
 **Nehebkau** — the serpent who feeds the dead
 
@@ -1236,7 +1318,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 67. `card-neith.jpg` — 800×800 (1:1) and `art-neith.jpg` — 900×1200 (3:4)
+### 73. `card-neith.jpg` — 800×800 (1:1) and `art-neith.jpg` — 900×1200 (3:4)
 
 **Neith** — the goddess older than the country
 
@@ -1251,7 +1333,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 68. `card-nekhbet.jpg` — 800×800 (1:1) and `art-nekhbet.jpg` — 900×1200 (3:4)
+### 74. `card-nekhbet.jpg` — 800×800 (1:1) and `art-nekhbet.jpg` — 900×1200 (3:4)
 
 **Nekhbet** — the vulture of the south
 
@@ -1266,7 +1348,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 69. `card-nephthys.jpg` — 800×800 (1:1) and `art-nephthys.jpg` — 900×1200 (3:4)
+### 75. `card-nephthys.jpg` — 800×800 (1:1) and `art-nephthys.jpg` — 900×1200 (3:4)
 
 **Nephthys** — lady of the house, the other mourner
 
@@ -1281,7 +1363,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 70. `card-nut.jpg` — 800×800 (1:1) and `art-nut.jpg` — 900×1200 (3:4)
+### 76. `card-nut.jpg` — 800×800 (1:1) and `art-nut.jpg` — 900×1200 (3:4)
 
 **Nut** — the sky, arched over the world
 
@@ -1296,7 +1378,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 71. `card-osiris.jpg` — 800×800 (1:1) and `art-osiris.jpg` — 900×1200 (3:4)
+### 77. `card-osiris.jpg` — 800×800 (1:1) and `art-osiris.jpg` — 900×1200 (3:4)
 
 **Osiris** — lord of the dead and foremost of the westerners
 
@@ -1311,7 +1393,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 72. `card-ptah.jpg` — 800×800 (1:1) and `art-ptah.jpg` — 900×1200 (3:4)
+### 78. `card-ptah.jpg` — 800×800 (1:1) and `art-ptah.jpg` — 900×1200 (3:4)
 
 **Ptah** — the craftsman who made the world by speaking it
 
@@ -1326,12 +1408,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 73. `card-qebehsenuef.jpg` — 800×800 (1:1) and `art-qebehsenuef.jpg` — 900×1200 (3:4)
+### 79. `card-qebehsenuef.jpg` — 800×800 (1:1) and `art-qebehsenuef.jpg` — 900×1200 (3:4)
 
-**Qebehsenuef** — the hawk-headed one, west
+**Qebehsenuef** — the falcon-headed guardian of the intestines
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a mummiform figure with the head of a hawk; the canopic jar lid bearing that head
+> a falcon head on a mummiform figure or on a jar in a set with four different heads
 
 **`card-qebehsenuef.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -1341,7 +1423,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 74. `card-qetesh.jpg` — 800×800 (1:1) and `art-qetesh.jpg` — 900×1200 (3:4)
+### 80. `card-qetesh.jpg` — 800×800 (1:1) and `art-qetesh.jpg` — 900×1200 (3:4)
 
 **Qetesh** — naked, on a lion, facing you
 
@@ -1356,7 +1438,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 75. `card-ra.jpg` — 800×800 (1:1) and `art-ra.jpg` — 900×1200 (3:4)
+### 81. `card-ra.jpg` — 800×800 (1:1) and `art-ra.jpg` — 900×1200 (3:4)
 
 **Ra** — the sun, and the journey it makes
 
@@ -1371,7 +1453,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 76. `card-renen-sbau.jpg` — 800×800 (1:1) and `art-renen-sbau.jpg` — 900×1200 (3:4)
+### 82. `card-renen-sbau.jpg` — 800×800 (1:1) and `art-renen-sbau.jpg` — 900×1200 (3:4)
 
 **Renen-sbau** — the one who sets the stars in their places
 
@@ -1386,7 +1468,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 77. `card-renniu.jpg` — 800×800 (1:1) and `art-renniu.jpg` — 900×1200 (3:4)
+### 83. `card-renniu.jpg` — 800×800 (1:1) and `art-renniu.jpg` — 900×1200 (3:4)
 
 **Renniu** — four bearded gods
 
@@ -1401,7 +1483,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 78. `card-reret.jpg` — 800×800 (1:1) and `art-reret.jpg` — 900×1200 (3:4)
+### 84. `card-reret.jpg` — 800×800 (1:1) and `art-reret.jpg` — 900×1200 (3:4)
 
 **Reret** — the hippopotamus who holds the Great Bear on a chain
 
@@ -1416,7 +1498,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 79. `card-resheph.jpg` — 800×800 (1:1) and `art-resheph.jpg` — 900×1200 (3:4)
+### 85. `card-resheph.jpg` — 800×800 (1:1) and `art-resheph.jpg` — 900×1200 (3:4)
 
 **Resheph** — the gazelle on the war god's brow
 
@@ -1431,7 +1513,18 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 80. `card-sekhmet.jpg` — 800×800 (1:1) and `art-sekhmet.jpg` — 900×1200 (3:4)
+### 86. `card-sah.jpg` — 800×800 (1:1) and `art-sah.jpg` — 900×1200 (3:4)
+
+**Sah** — Orion, and a name of Osiris
+
+**Evidence in the entry**
+> a god with a was sceptre and an ankh on diagonal star tables
+
+**Current illustration.** Sah holds a long was sceptre and an ankh. Based on the description of Sah on diagonal star tables in the Ancient Egyptian Astronomy glossary.
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+
+### 87. `card-sekhmet.jpg` — 800×800 (1:1) and `art-sekhmet.jpg` — 900×1200 (3:4)
 
 **Sekhmet** — the powerful one, lady of plague and of healing
 
@@ -1446,9 +1539,9 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 81. `card-serapis.jpg` — 800×800 (1:1) and `art-serapis.jpg` — 900×1200 (3:4)
+### 88. `card-serapis.jpg` — 800×800 (1:1) and `art-serapis.jpg` — 900×1200 (3:4)
 
-**Serapis** — the god a king invented for two audiences
+**Serapis** — Osiris, Apis and an Alexandrian cult
 
 **Attested iconography, transcribed from the corpus — use only this:**
 > in Egyptian form a bull or bull-headed figure; in Greek form a bearded, enthroned man, indistinguishable from Zeus or Pluto
@@ -1461,12 +1554,12 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 82. `card-serqet.jpg` — 800×800 (1:1) and `art-serqet.jpg` — 900×1200 (3:4)
+### 89. `card-serqet.jpg` — 800×800 (1:1) and `art-serqet.jpg` — 900×1200 (3:4)
 
-**Serqet** — the scorpion who lets you breathe
+**Serqet** — the scorpion goddess who tells Isis to call to the sky
 
 **Attested iconography, transcribed from the corpus — use only this:**
-> a woman with a scorpion on her head, tail raised; also as a scorpion holding the shen and ankh; occasionally a scorpion with a woman's head wearing disk and horns
+> a woman with a scorpion on her head · a scorpion holding the shen and ankh · a scorpion with a woman's head
 
 **`card-serqet.jpg` (square):** bust or upper-body, frontal or profile per the
 iconography above, centred, on a flat limestone ground. It sits in a grid of
@@ -1476,7 +1569,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 83. `card-seshsha.jpg` — 800×800 (1:1) and `art-seshsha.jpg` — 900×1200 (3:4)
+### 90. `card-seshsha.jpg` — 800×800 (1:1) and `art-seshsha.jpg` — 900×1200 (3:4)
 
 **Seshsha** — the one who calls out to the stars
 
@@ -1491,7 +1584,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 84. `card-set.jpg` — 800×800 (1:1) and `art-set.jpg` — 900×1200 (3:4)
+### 91. `card-set.jpg` — 800×800 (1:1) and `art-set.jpg` — 900×1200 (3:4)
 
 **Set** — lord of the desert, storm, and disorder
 
@@ -1506,7 +1599,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 85. `card-setheniu-tep.jpg` — 800×800 (1:1) and `art-setheniu-tep.jpg` — 900×1200 (3:4)
+### 92. `card-setheniu-tep.jpg` — 800×800 (1:1) and `art-setheniu-tep.jpg` — 900×1200 (3:4)
 
 **Setheniu-tep** — four in white crowns
 
@@ -1521,7 +1614,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 86. `card-shai.jpg` — 800×800 (1:1) and `art-shai.jpg` — 900×1200 (3:4)
+### 93. `card-shai.jpg` — 800×800 (1:1) and `art-shai.jpg` — 900×1200 (3:4)
 
 **Shai** — what was decreed for you
 
@@ -1536,7 +1629,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 87. `card-shu.jpg` — 800×800 (1:1) and `art-shu.jpg` — 900×1200 (3:4)
+### 94. `card-shu.jpg` — 800×800 (1:1) and `art-shu.jpg` — 900×1200 (3:4)
 
 **Shu** — the space that holds the sky up
 
@@ -1551,7 +1644,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 88. `card-sia.jpg` — 800×800 (1:1) and `art-sia.jpg` — 900×1200 (3:4)
+### 95. `card-sia.jpg` — 800×800 (1:1) and `art-sia.jpg` — 900×1200 (3:4)
 
 **Sia** — the god who is understanding
 
@@ -1566,7 +1659,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 89. `card-sobek.jpg` — 800×800 (1:1) and `art-sobek.jpg` — 900×1200 (3:4)
+### 96. `card-sobek.jpg` — 800×800 (1:1) and `art-sobek.jpg` — 900×1200 (3:4)
 
 **Sobek** — the crocodile in the water
 
@@ -1581,7 +1674,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 90. `card-taweret.jpg` — 800×800 (1:1) and `art-taweret.jpg` — 900×1200 (3:4)
+### 97. `card-taweret.jpg` — 800×800 (1:1) and `art-taweret.jpg` — 900×1200 (3:4)
 
 **Taweret** — the great one, in the shape of a hippopotamus
 
@@ -1596,7 +1689,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 91. `card-tefnut.jpg` — 800×800 (1:1) and `art-tefnut.jpg` — 900×1200 (3:4)
+### 98. `card-tefnut.jpg` — 800×800 (1:1) and `art-tefnut.jpg` — 900×1200 (3:4)
 
 **Tefnut** — the moisture, and half a soul
 
@@ -1611,7 +1704,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 92. `card-thoth.jpg` — 800×800 (1:1) and `art-thoth.jpg` — 900×1200 (3:4)
+### 99. `card-thoth.jpg` — 800×800 (1:1) and `art-thoth.jpg` — 900×1200 (3:4)
 
 **Thoth** — reckoner, scribe, and keeper of the record
 
@@ -1626,7 +1719,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 93. `card-ut-metu.jpg` — 800×800 (1:1) and `art-ut-metu.jpg` — 900×1200 (3:4)
+### 100. `card-ut-metu.jpg` — 800×800 (1:1) and `art-ut-metu.jpg` — 900×1200 (3:4)
 
 **Ut-metu** — the one holding a tree
 
@@ -1641,7 +1734,22 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 94. `card-wadjet.jpg` — 800×800 (1:1) and `art-wadjet.jpg` — 900×1200 (3:4)
+### 101. `card-wadj-wer.jpg` — 800×800 (1:1) and `art-wadj-wer.jpg` — 900×1200 (3:4)
+
+**Wadj-wer** — the Great Green, who is a god, a goddess and a lake
+
+**Attested iconography, transcribed from the corpus — use only this:**
+> a god with each hand extended over a pool — one the Pool of Natron, the other the Pool of Salt
+
+**`card-wadj-wer.jpg` (square):** bust or upper-body, frontal or profile per the
+iconography above, centred, on a flat limestone ground. It sits in a grid of
+tiles, so keep the composition simple and the silhouette strong.
+
+**`art-wadj-wer.jpg` (portrait 3:4):** full figure, standing or seated on a
+groundline, in the manner of a tomb-wall register. More room for the attributes
+listed above — include the held objects and emblems named, and nothing else.
+
+### 102. `card-wadjet.jpg` — 800×800 (1:1) and `art-wadjet.jpg` — 900×1200 (3:4)
 
 **Wadjet** — the cobra on the crown
 
@@ -1656,7 +1764,7 @@ tiles, so keep the composition simple and the silhouette strong.
 groundline, in the manner of a tomb-wall register. More room for the attributes
 listed above — include the held objects and emblems named, and nothing else.
 
-### 95. `card-wepwawet.jpg` — 800×800 (1:1) and `art-wepwawet.jpg` — 900×1200 (3:4)
+### 103. `card-wepwawet.jpg` — 800×800 (1:1) and `art-wepwawet.jpg` — 900×1200 (3:4)
 
 **Wepwawet** — the Opener of the Ways, and the other jackal
 
@@ -1673,26 +1781,20 @@ listed above — include the held objects and emblems named, and nothing else.
 
 ---
 
-## DO NOT GENERATE THESE — 47 HELD SLOTS
+## DO NOT GENERATE THESE — 56 HELD SLOTS
 
-These gods are ● full or ◐ partial in the corpus and are **deliberately absent from
-the brief above**. Each has a cult, or a text, or a dated temple — and **no attested
-appearance**. The research says so in each entry's own art note, reproduced here.
-
-**Do not draw them, do not infer them from a similar god, and do not fill the gap
-from general knowledge about Egyptian religion.** A god with a documented cult and no
-surviving image is a real historical result, and the blank is the finding. This table
-is the reason the brief is 89 gods and not 136.
+These entries have no usable portrait brief or an explicit hold in their art notes.
+Leave them unillustrated until the evidence and the entry support an image.
 
 | God | Why the slot is held |
 |---|---|
 | **Aaa** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
-| **An-erta-nef-nebat** | **hold the slot.** No iconography is recorded for any of the twelve. Inventing twelve faces to fill a name-list is exactly what the grades exist to prevent. |
+| **An-erta-nef-nebat** | **hold the slot.** No iconography is recorded for any of the twelve. |
 | **Anhefta** | **hold this slot** — no iconography and an unresolved gender. Inventing an appearance here would be inventing the figure. |
 | **Anit** | **not recommended.** The sources give her no distinguishing attribute. Anything drawn would be a generic goddess with an invented emblem, which is precisely what the two- |
 | **Ankh-f-em-fent** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Anqet** | **hold the slot.** One clause of evidence and no description. Drawing the reed crown would be reproducing modern general knowledge rather than the archived record. |
-| **Ar-ren-f-tchesef** | **hold the slot.** No iconography is recorded for any of the twelve. Inventing twelve faces to fill a name-list is exactly what the grades exist to prevent. |
+| **Ar-ren-f-tchesef** | **hold the slot.** No iconography is recorded for any of the twelve. |
 | **Armai** | hold the slot, as for the whole group. |
 | **Baal** | **hold the slot, and hold it loudly.** This is the corpus's clearest case of a god with a cult and no recorded image. Drawing him would mean importing a Syrian stela type |
 | **Babi** | **hold** until the animal is established. The determinative says "an animal hide" and nothing more; picking a species now would be illustrating a guess. |
@@ -1700,47 +1802,55 @@ is the reason the brief is 89 gods and not 136.
 | **Ermen-ta** | **hold this slot.** No iconography is recorded, and inventing an appearance for a being described only by his post would be exactly the kind of quiet invention the grades |
 | **Ha-kheru** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Hehut** | **hold this slot** for the same reason as Naunet. If made: the kneeling arm-extended pose from the Harpocrates scene, since it is the only thing she is actually recorded |
-| **Hentch-hentch** | **hold the slot.** No iconography is recorded for any of the twelve. Inventing twelve faces to fill a name-list is exactly what the grades exist to prevent. |
+| **Hentch-hentch** | **hold the slot.** No iconography is recorded for any of the twelve. |
 | **Hentet-Arqiu** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Heq** | **hold the slot.** No iconography is recorded for any of the twelve, and inventing twelve faces for a name-list would be the worst kind of filling-in. |
+| **Hermes Trismegistus** | No appearance recorded in this entry. |
+| **Hra-f-ha-f** | No appearance recorded in this entry. |
 | **Ihy** | **not yet.** The obvious image — the child with the sistrum — is the one this archive does not support, and drawing it would import the census's claim into the corpus's o |
+| **Ishtar** | No appearance recorded in this entry. |
+| **Izi** | No appearance recorded in this entry. |
 | **Kerhet** | **hold this slot.** She is the least defined figure in the corpus and the entry says so; a portrait would contradict the text. If made: a cat-headed figure at the far edg |
 | **Khesef-A^** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Khesef-hra-asht-kheru** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Khu-tchet-f** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Kneph** | **hold.** A god defined entirely by having no beginning, no end and no events is not obviously drawable, and the archive gives no form to work from. |
-| **Maa-tef-f** | **hold the slot.** No iconography is recorded for any of the twelve. Inventing twelve faces to fill a name-list is exactly what the grades exist to prevent. |
+| **Maa-ha-f** | No appearance recorded in this entry. |
+| **Maa-tef-f** | **hold the slot.** No iconography is recorded for any of the twelve. |
 | **Mandulis** | **not yet.** No iconography is attested here at all, and the familiar plumed-and-horned Mandulis of the Kalabsha reliefs comes from material this reference has not read. |
-| **Matchet** | **hold the slot.** No iconography is recorded for any of the twelve. Inventing twelve faces to fill a name-list is exactly what the grades exist to prevent. |
+| **Matchet** | **hold the slot.** No iconography is recorded for any of the twelve. |
 | **Mes-Ptah** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Naunet** | **hold this slot.** Until it is settled whether she is a figure or a grammatical shadow of Nu, a confident portrait would decide the question the entry says is open. If a |
-| **Neb-aut-ab** | **the reapers, not the god.** Nothing is said about his appearance. What the passage gives is a field, a harvest and a speech, and the corpus's other entries in this regi |
-| **Nebt-ankh** | **not of her** — nothing about her appearance is attested. What is drawable is **the register's idea**: figures walking a road who are also standing guard on it. |
+| **Neb-aut-ab** | not described in these sources |
+| **Nebt-ankh** | not described — Budge names her and does not draw her |
 | **Nekau** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Neruit** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Nu** | **no figure at all** — dark water, flat, unlit, going to the edge of the frame in every direction, with the faintest possible suggestion of something about to break the s |
 | **Onuris** | **not recommended yet.** The familiar Onuris — plumed crown, spear, dragging the lioness home — comes from material this corpus has not read. Drawing him from general kno |
 | **Qeq-hauau-ent-pehui** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Qerti** | **not recommended as a figure.** The sources give Qerti no body. Two dark cavern-mouths under a cliff with water coming out would be truer to the name than an invented de |
-| **Qet** | **hold the slot.** No iconography is recorded for any of the twelve. Inventing twelve faces to fill a name-list is exactly what the grades exist to prevent. |
+| **Qet** | **hold the slot.** No iconography is recorded for any of the twelve. |
 | **Renenet** | **hold until the identification is settled.** Drawing her as a cobra would decide a question the entry says is open; drawing her as a plain woman would contradict every m |
-| **Sah** | **the constellation, drawn as a constellation.** Sah is one of very few Egyptian gods whose actual appearance is still visible every winter, and the honest image is the s |
 | **Sakti-f** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Satet** | **hold until the iconography is sourced.** Drawing the White Crown with horns would be reproducing general knowledge, not the archived evidence. If made: the star above t |
 | **Se-res-hrd** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Sebaq** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
+| **Sebeg** | No appearance recorded in this entry. |
 | **Sekhen-ur** | **hold the slot.** If this group is illustrated it should be the gate, not the keeper — the text's own emphasis. |
 | **Sekhet-hra-asht-aru** | **hold the slot.** Twenty-one guardians differing only by head and office is a roster, not twenty-one characters. If the group is illustrated it should be one composition |
 | **Seshat** | **hold the slot** until the iconography is sourced. Drawing the seven-pointed emblem would be reproducing modern general knowledge rather than the archived record — and t |
+| **Sopdet** | No appearance recorded in this entry. |
+| **Sopdu** | **not yet.** The falcon-on-a-standard of the standard account is not attested in |
 | **Tatenen** | **not recommended as a figure.** A god whose attributes were "unknown even to the Egyptians" should not be given a confident portrait. If anything, unworked matter — ston |
+| **Unnit** | not described; she is stated to be placed upon the head, which makes her a uraeus or crown rather than a figure |
+| **Yam** | No appearance recorded in this entry. |
 
 ---
 
 ## DELIVERY — FILENAMES ARE THE INTERFACE
 
 The site loads images **by exact filename**. There is no lookup table and no fuzzy
-matching: a name that is off by one character loads nothing and renders an empty
-placeholder, silently, with no error anywhere.
+matching: a name that is off by one character can leave the slot empty.
 
 **Copy the name from the manifest. Do not derive it, tidy it, or improve it.**
 
@@ -1767,7 +1877,7 @@ meant for and prints the `mv` command to fix it.**
 
 If generating in batches, this order improves the site fastest:
 
-1. `mark-feather.svg` — it appears on all 543 pages
+1. `mark-feather.svg` — it appears on every page
 2. `hero-horizon.jpg` — the front door
 3. the three `gate-*.jpg` — the home page is bare without them
 4. the `card-*.jpg` set — fills the featured grid
@@ -1776,11 +1886,8 @@ If generating in batches, this order improves the site fastest:
 
 ## WHY THESE ARE NAMED `art-` AND NOT `plate-`
 
-The site keeps two separate image tracks and labels both on the page. Anything
-you generate is **new art**, published under a caption that says so — "Drawn for
-this reference from the attested iconography. Not an ancient image." The
-`plate-*` filenames are reserved for genuine public-domain historical
-engravings, which carry their own caption with work and date.
+The site labels illustrations **New art**. The `plate-*` filenames are reserved
+for historical images with their own sources and captions.
 
 Do not generate anything named `plate-*`. Passing new art off as an ancient
 image is the one failure this project cannot absorb.

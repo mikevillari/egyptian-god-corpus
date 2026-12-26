@@ -61,7 +61,7 @@ of the funeral chamber**" [budge-1904].
 Birth chamber and funeral chamber. One letter apart in English and opposite ends of a
 life, and the same author gives both without noticing.
 
-**The corpus does not resolve it, and suspects the 1904 reading is a slip** — every
+**This reference does not resolve it, and suspects the 1904 reading is a slip** — every
 other attestation here is obstetric, and the Egyptian *meskhen* is a birth-brick.
 But it is also possible he meant it: see below.
 
@@ -120,7 +120,7 @@ itself, deified.
 
 - `[budge-1895]` — Budge, *The Book of the Dead: The Papyrus of Ani* (1895). Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived in `sources-texts/`. **Note the internal contradiction with the 1895 volume on this goddess.**
-- `[westcar]` — the Westcar Papyrus, cited by Budge at second hand. Public domain; not archived here.
+- `[petrie-1895]` — Petrie, *Egyptian Tales*, first series (1895): the Westcar Papyrus in English. Public domain, archived; the birth narrative is quoted from it above.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

@@ -19,11 +19,11 @@ after page. **Ur-pehui-f** sits on p. 328 between **Ur-at** and **Ur-maat**:
 > Ur-mertu-s-teshert-sheui · Ur-hekau · User-ab · User-ba · Usert [budge-1904]
 
 **No chapter, no scene, no gloss, no translation.** Budge does not say which spell the name
-comes from, and the corpus has searched every other archived source for it and found nothing.
+comes from, and this reference has searched every other archived source for it and found nothing.
 
 ## Why the neighbours prove nothing — and why they prove less than usual
 
-The corpus already holds that **adjacency in an index is not membership in a set** (C395).
+This reference already holds that **adjacency in an index is not membership in a set**.
 This list makes the point harder than the ordinary case, because **it is not alphabetical**.
 
 Read the run again: *at · pehui · maat · maat-s · mertu · hekau*. **In Latin order that is
@@ -43,7 +43,7 @@ of what membership is worth.
 
 *Ur* is "great" and *pehui* is "hind parts, the end, the rear." **Great of his hind parts**
 would be an odd but not impossible divine name — the Book of the Dead is full of gods named
-for a body part, and the corpus already holds several. **Budge offers no translation and this
+for a body part, and this reference already holds several. **Budge offers no translation and this
 one is not offered as an answer.** It is recorded so that a reader who meets the name
 elsewhere has something to test.
 

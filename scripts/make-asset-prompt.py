@@ -11,6 +11,8 @@ import json
 import re
 from pathlib import Path
 
+from art_eligibility import hold_reason
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "CODEX-ASSET-PROMPT.md"
 
@@ -19,8 +21,8 @@ HEADER = """# Codex Asset Prompt — the Egyptian God Corpus
 Paste everything below the line into Codex. It is self-contained.
 
 Assets go into `site/static/img/` using the **exact filenames** given. The site
-already has every slot wired with a labelled placeholder, so a correctly named
-file drops straight in with no code changes.
+displays eligible portraits and cards when the files exist. Check the current
+brief against the entry and its sources before adding any missing image.
 
 ---
 
@@ -70,7 +72,7 @@ verifiability is worse than none.
 ## MANIFEST — every file, one checklist
 
 Deliver exactly these names. The site matches on the filename, so a typo fails
-silently as an empty placeholder.
+silently.
 
 {MANIFEST}
 
@@ -85,8 +87,7 @@ FOOTER = """
 ## DELIVERY — FILENAMES ARE THE INTERFACE
 
 The site loads images **by exact filename**. There is no lookup table and no fuzzy
-matching: a name that is off by one character loads nothing and renders an empty
-placeholder, silently, with no error anywhere.
+matching: a name that is off by one character can leave the slot empty.
 
 **Copy the name from the manifest. Do not derive it, tidy it, or improve it.**
 
@@ -113,7 +114,7 @@ meant for and prints the `mv` command to fix it.**
 
 If generating in batches, this order improves the site fastest:
 
-1. `mark-feather.svg` — it appears on all 543 pages
+1. `mark-feather.svg` — it appears on every page
 2. `hero-horizon.jpg` — the front door
 3. the three `gate-*.jpg` — the home page is bare without them
 4. the `card-*.jpg` set — fills the featured grid
@@ -122,11 +123,8 @@ If generating in batches, this order improves the site fastest:
 
 ## WHY THESE ARE NAMED `art-` AND NOT `plate-`
 
-The site keeps two separate image tracks and labels both on the page. Anything
-you generate is **new art**, published under a caption that says so — "Drawn for
-this reference from the attested iconography. Not an ancient image." The
-`plate-*` filenames are reserved for genuine public-domain historical
-engravings, which carry their own caption with work and date.
+The site labels illustrations **New art**. The `plate-*` filenames are reserved
+for historical images with their own sources and captions.
 
 Do not generate anything named `plate-*`. Passing new art off as an ancient
 image is the one failure this project cannot absorb.
@@ -226,11 +224,25 @@ wall.
 """
 
 
-def spec_block(i, e):
+def spec_block(i, e, illustrations):
     name = e["display_name"]
     slug = e["slug"]
     icon = re.sub(r"\*", "", e.get("iconography", "")).strip()
     epi = e.get("epithet", "")
+    if slug in illustrations:
+        art = illustrations[slug]
+        return f"""
+### {i}. `card-{slug}.jpg` — 800×800 (1:1) and `art-{slug}.jpg` — 900×1200 (3:4)
+
+**{name}** — {epi}
+
+**Evidence in the entry**
+> {icon}
+
+**Current illustration.** {art['alt']} {art['caption']}
+See the [illustration guide](VISUAL-ASSETS.md#december-additions) for the evidence
+and the [prompt set](ARTWORK-2026-12-25.md) for modern design choices.
+"""
     return f"""
 ### {i}. `card-{slug}.jpg` — 800×800 (1:1) and `art-{slug}.jpg` — 900×1200 (3:4)
 
@@ -270,37 +282,6 @@ def manifest(art):
     return "\n".join(out)
 
 
-# An entry's "New art:" note is the corpus deciding whether the figure may be drawn at
-# all, and for a great many it says no: `baal` is "hold the slot, and hold it loudly —
-# this is the corpus's clearest case of a god with a cult and no recorded image";
-# `mandulis` is "not yet, no iconography is attested here at all"; `naunet`, `kneph`,
-# `anit`, `renenutet`, `satet`, `seshat` and the whole gate-keeper roster all refuse for
-# their own stated reasons.
-#
-# Grade does not encode that. A god can be ◐ partial on a firm cult and a dated temple
-# and still have no attested appearance, so selecting on grade alone hands Codex 136
-# gods and asks it to invent faces for the ones the research deliberately left blank.
-# That is the single failure this project cannot absorb, and the brief's own footer says
-# so. So the refusals are honoured here, and listed in the output rather than dropped
-# silently — a held slot is a finding, not an omission.
-REFUSES = re.compile(r"^\**\s*(hold|none|not recommended|not yet|no\b)", re.I)
-
-
-def art_verdict(slug):
-    """(may_draw, note) from the entry's own Art notes section."""
-    f = ROOT / "entries" / f"{slug}.md"
-    if not f.exists():
-        return True, ""
-    m = re.search(r"##\s*Art notes(.*)$", f.read_text(), re.S)
-    if not m:
-        return True, ""
-    na = re.search(r"New art:\s*(.+?)(?:\n- |\n##|\Z)", m.group(1), re.S)
-    if not na:
-        return True, ""
-    note = re.sub(r"\s+", " ", na.group(1)).strip()
-    return (not REFUSES.match(note)), note
-
-
 def held_table(held):
     out = ["| God | Why the slot is held |", "|---|---|"]
     for name, note in held:
@@ -312,13 +293,12 @@ def main():
     data = json.loads((ROOT / "data" / "entries.json").read_text())
     cand = [e for e in data["entries"] if e.get("grade") in ("full", "partial")]
 
+    illustrations = json.loads((ROOT / "data" / "illustrations.json").read_text())
     art, held = [], []
     for e in sorted(cand, key=lambda x: x["display_name"]):
-        ok, note = art_verdict(e["slug"])
-        # An entry with no iconography recorded has nothing to transcribe either.
-        icon = re.sub(r"\*", "", e.get("iconography", "")).strip()
-        if not ok or not icon or re.match(r"not (described|stated|recorded)", icon, re.I):
-            held.append((e["display_name"], note or f"no attested iconography — \"{icon[:90]}\""))
+        reason = hold_reason(e)
+        if reason:
+            held.append((e["display_name"], reason))
         else:
             art.append(e)
 
@@ -326,21 +306,15 @@ def main():
              "\n---\n\n## PER-GOD IMAGES\n\n"
              f"{len(art)} entries, two files each — {len(art) * 2} images.\n"]
     for i, e in enumerate(art, start=7):
-        parts.append(spec_block(i, e))
+        parts.append(spec_block(i, e, illustrations))
 
     parts.append(f"""
 ---
 
 ## DO NOT GENERATE THESE — {len(held)} HELD SLOTS
 
-These gods are ● full or ◐ partial in the corpus and are **deliberately absent from
-the brief above**. Each has a cult, or a text, or a dated temple — and **no attested
-appearance**. The research says so in each entry's own art note, reproduced here.
-
-**Do not draw them, do not infer them from a similar god, and do not fill the gap
-from general knowledge about Egyptian religion.** A god with a documented cult and no
-surviving image is a real historical result, and the blank is the finding. This table
-is the reason the brief is {len(art)} gods and not {len(art) + len(held)}.
+These entries have no usable portrait brief or an explicit hold in their art notes.
+Leave them unillustrated until the evidence and the entry support an image.
 
 {held_table(held)}
 """)

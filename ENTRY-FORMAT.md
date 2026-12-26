@@ -10,18 +10,20 @@ Everything below serves that.
 
 ---
 
-## The four research grades
+## The six research grades
 
 Every entry declares its grade in the Status line. This is the honest core of
-the format — it is what lets 497 entries coexist without the thin ones
+the format — it is what lets six hundred entries coexist without the thin ones
 poisoning the rich ones.
 
 | Grade | Means | Length |
 |---|---|---|
 | **● full** | Multiple primary attestations across periods; myth, cult, and iconography all documented | 800–2500 words |
 | **◐ partial** | Genuinely attested, but the record is thin or single-period | 200–800 words |
-| **○ name-only** | A name and a function in a spell list; that is all that survives | 50–150 words, and it says so |
+| **○ name-only** | The verified evidence supports a name or a limited role | 50–150 words, and it says so |
 | **⚠ audit** | Attestation could not be verified — a contamination-register entry. The *entry is the audit*: what was searched, what was found, the verdict | 100–300 words |
+| **☐ stub** | Unverified claim. The `searched-not-found` chip marks a documented search without a secure identification. **Do not cite** | search record |
+| **⧉ duplicate** (written `⧉ duplicate` or `⧉ roster`) | A spelling variant, or a roster member treated on its group page, that points at the entry where the name is actually handled. The title-line epithet reads `see X`; the machine layer records the grade as `duplicate` | a few lines |
 
 **Never upgrade a grade by writing more.** A grade rises only when a new
 attestation is found. This is the rule that stops the corpus drifting into

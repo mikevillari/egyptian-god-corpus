@@ -1,6 +1,6 @@
 # Maa-tef-f — seventh hour, and the nineteenth finger
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Late Period · **Chips:** not-on-census
+**Status:** ◐ partial (2026-07-29) · **Badge:** Late & Ptolemaic · **Chips:** not-on-census
 **Also known as:** as printed by Budge; no variant spellings recorded unless noted
 **Domains:** the seventh hour of the day and of the night; a finger-breadth of the royal cubit
 **Cult centres:** none — a calendrical deity

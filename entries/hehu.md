@@ -1,6 +1,6 @@
 # Hehu (ḥḥw) — millions of years
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Ogdoad · **Chips:** attested-in-pair
+**Status:** ◐ partial (2026-07-29) · **Chips:** attested-in-pair
 **Also known as:** Heh, Huh (modern); Hehu (Budge). The word *heh* also functions as an ordinary numeral term
 **Domains:** unlimited number, boundless time — "millions of years"; in some readings, fire, or the air between heaven and earth
 **Cult centres:** Khemennu / Hermopolis, as third of the Ogdoad
@@ -89,7 +89,7 @@ None recorded in the sources here.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.
 - `[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.
 - `[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here.
 

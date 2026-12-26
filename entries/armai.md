@@ -1,6 +1,6 @@
 # Armai — sixth hour, and the eighteenth finger
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Late Period · **Chips:** not-on-census · name-unstable
+**Status:** ◐ partial (2026-07-29) · **Badge:** Late & Ptolemaic · **Chips:** not-on-census · name-unstable
 **Also known as:** **Armai** (hours list), **Armaiu** (rota table), **Armaua** (cubit list) — three spellings in one chapter of one book
 **Domains:** the sixth hour of the day and of the night; the eighteenth finger-breadth of the royal cubit
 **Cult centres:** none — a calendrical and metrological deity

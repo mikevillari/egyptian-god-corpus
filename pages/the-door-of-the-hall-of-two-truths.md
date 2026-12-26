@@ -64,14 +64,14 @@ on. The same logic runs through the spell that identifies each limb of the dead 
 different god — his face is [Wepwawet](../entries/wepwawet.md)'s, his nose is Thoth's — and
 here it is turned into a challenge.
 
-## Why any of this matters to the corpus
+## Why any of this matters to this reference
 
 **This is where the census got a goddess who is a door.**
 
 [neb-pehti](../entries/neb-pehti.md) was carried in the aggregate list as "a goddess." She is
 the **left leaf**, and her full name is *Neb-pehti-thesu-menmenet*. The first two elements
 were scraped and promoted. That is the seventh form of the epithet trap — **a named object
-read as a deity** — and it was found by reading this passage (C394). All seven are set out on
+read as a deity** — and it was found by reading this passage. All seven are set out on
 [the Epithet Trap](the-epithet-trap.md).
 
 So the obvious next question is: **how many more?** This page is the answer to a deliberate
@@ -82,7 +82,7 @@ vignette description. **Every other name in the dialogue is given in English tra
 *Weight of the place of right and truth*, *Ox of Seb*, *Flesh of his mother*. A scraper
 harvesting proper nouns from this chapter would find the two leaves and nothing else.
 
-**The exposure is bounded, and it was worth one search to establish that** (C380). One of the
+**The exposure is bounded, and it was worth one search to establish that**. One of the
 two leaked; the other, *Neb-Maat-heri-tep-retui-f*, did not.
 
 ## What the names are actually doing

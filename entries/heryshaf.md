@@ -38,7 +38,7 @@ Osiris' name means:
 > Ariston, the author of *Athenian Colonization*, happened upon a letter of
 > Alexarchus, in which it is recorded that Dionysus was the son of Zeus and Isis,
 > and is called not Osiris, but **Arsaphes**, spelled with an "a," **the name
-> denoting virility**. [plutarch]
+> denoting virility**. [plutarch-babbitt]
 
 That is a Greek report of a Greek etymology, at two removes (Plutarch citing
 Ariston citing Alexarchus), and it is recorded here as such rather than as the
@@ -71,7 +71,7 @@ produce:
 - the **Budge compound** *Her-shef* / *Heru-shefit*, and
 - the **Greek** *Arsaphes* / *Harsaphes*.
 
-See C365. It is the mirror of the collision problem (C336): there a variant
+See C365. It is the mirror of the collision problem: there a variant
 matched the wrong word; here the right word went unmatched because its attested
 forms are not vowel-shifts of the slug.
 
@@ -85,13 +85,13 @@ forms are not vowel-shifts of the slug.
 | `[budge-1904]` | *ibid.* | **Hershef** / **Hersheft** at **Sutenhenen / Henensu / Het-Henensu**; **horned, ram-headed man**; **White Crown with plumes** and a disk |
 | `[budge-1904]` | *Gods of the Egyptians* I, plate caption and deity list | "**Heru-shefit, lord of Suten-henen**," listed between Anqet and Anit |
 | `[budge-1904]` | *ibid.*, index | "**Arsaphes**, ii. 58" |
-| `[plutarch]` | *De Iside et Osiride*, citing Ariston citing Alexarchus | the Greek **Arsaphes**, "the name denoting **virility**" |
+| `[plutarch-babbitt]` | *De Iside et Osiride*, citing Ariston citing Alexarchus | the Greek **Arsaphes**, "the name denoting **virility**" |
 | `[breasted-1912]` | *Development of Religion and Thought*, quoting the Amon hymn | "at Heracleopolis he had become **Harsaphes**," beside Atum at Heliopolis and Ptah at Memphis |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. **Budge subordinates him to Khnemu throughout**; whether that is Egyptian theology or Budge's arrangement is not settled here.
-- `[plutarch]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb). Archived. The Arsaphes etymology is Greek and third-hand.
+- `[plutarch-babbitt]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb). Archived. The Arsaphes etymology is Greek and third-hand.
 - `[breasted-1912]` — Breasted, *Development of Religion and Thought in Ancient Egypt*. Archived.
 
 ## Open threads

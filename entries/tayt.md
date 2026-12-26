@@ -51,7 +51,7 @@ archived sources.
 > *Swathings* is the ordinary word for **mummy bandages**. Horus concealed Osiris
 > by wrapping him, and these gods were covered in the same act.
 >
-> That does not attest Tayt. It does mean the corpus can now say what a linen
+> That does not attest Tayt. It does mean this reference can now say what a linen
 > goddess would have been *for*: not clothmaking as a craft, but **the wrapping
 > of the dead**, which the Tuat treats as an hour's worth of divine work. See
 > C232.

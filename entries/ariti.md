@@ -29,9 +29,9 @@ stated: salutation, then hearing, then breath, then speech.
 > Netert-en-khentet-Ra
 
 **That is twenty-four names for twelve goddesses**, which is Budge running two registers
-together — the corpus has recorded the same over-count before and does not silently split it.
+together — this reference has recorded the same over-count before and does not silently split it.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. Several of the
+Under the **companies rule** this is a pointer rather than an entry. Several of the
 others are already worked: [neb-pat](neb-pat.md), [shemat-khu](shemat-khu.md),
 [neb-t-shat](neb-t-shat.md), [neb-t-setau](neb-t-setau.md).
 

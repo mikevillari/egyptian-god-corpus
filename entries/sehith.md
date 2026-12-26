@@ -19,8 +19,8 @@ Elsewhere in the Am-Tuat gods sit on thrones, on serpents, on looms, on the stif
 of a snake. **This register's twelve sit on nothing at all**, and Budge records the absence
 as a feature rather than skipping it.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-locating the name and reading the register** (C393).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+locating the name and reading the register**.
 
 ---
 

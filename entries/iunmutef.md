@@ -10,7 +10,7 @@
 > ### A disproof retracted — the second, and by the newest source
 >
 > This entry stood as **☐ searched, not found** across sixteen sources. **Mercer's Pyramid
-> Texts, archived 2026-07-31, contains the name** — the disproof predated the source (C472),
+> Texts, archived 2026-07-31, contains the name** — the disproof predated the source,
 > exactly the mechanism that retracted [unnit](unnit.md)'s. The negative was true of the shelf
 > it was computed against, and the shelf grew.
 
@@ -24,7 +24,7 @@ repeated:
 > South; **1593d.** they open not to those who are in the middle of the land; **1594a.** (but)
 > **they are open to Horus.** [mercer-1952]
 
-**Two hits, one attestation** (C384, C436). And note what kind of occurrence it is: a
+**Two hits, one attestation**. And note what kind of occurrence it is: a
 **simile**. The doors are not guarded *by* Inmutef; they stand fast *like* him. The name
 explains the comparison itself — *iwn* is "**pillar**," the whole name "Pillar of his Mother,"
 and doors stand fast the way a pillar does. **The oldest use of this name on the shelf is the
@@ -37,13 +37,13 @@ The census carries this name twice: **`an-mut-f`** (Budge-era spelling) and **`i
 (modern spelling, glossed "an ancient Egyptian deity and an aspect of Horus").
 
 - **[an-mut-f](an-mut-f.md)** was audited on Budge's evidence: there, *An-mut-f* is **a
-  priestly title held by living men** — the epithet trap, form 6 (C347). That audit stands;
+  priestly title held by living men** — the epithet trap, form 6. That audit stands;
   it is what Budge's books attest.
 - **This row** now holds the Old Kingdom evidence: the name in the Pyramid Texts, **a thousand
   years before Budge's priests**, used as a byword — neither clearly a god nor clearly an
   office.
 
-**The corpus keeps both findings and rules on neither**, because the honest reading is that the
+**This reference keeps both findings and rules on neither**, because the honest reading is that the
 name is old, its referent shifted, and this shelf catches it at two moments without the moment
 in between. Whether the priestly office was named after a divine figure, or the "god" is a
 ritual role divinized, is the standard Iunmutef question — **and a simile plus a job title

@@ -72,7 +72,7 @@ sixth is the one that matters for the argument below.
 
 ## The C267 test — confirmed, and this is the best case yet
 
-The prediction (C267): body, *ba* and shadow are described as **integrated** for
+The prediction: body, *ba* and shadow are described as **integrated** for
 the blessed and **separated** for the damned; the itemisation of souls is the
 punishment rather than the bookkeeping.
 
@@ -149,8 +149,8 @@ The formula here is the short one — **"The name of this hour is Seshet-maket-n
 
 **All twelve hours are named** — see [the Names of the Hours](the-names-of-the-hours.md).
 The Am-Tuat gives the formula in only seven of its divisions, which led this reference to
-conclude twice that the rest did not exist (C400, then C414). **They are all in the *Book of
-Gates* summary, listed consecutively** (C417). *A bounded negative should trigger a wider
+conclude twice that the rest did not exist. **They are all in the *Book of
+Gates* summary, listed consecutively**. *A bounded negative should trigger a wider
 search, not a narrower footnote.*
 
 ---

@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** **the festival calendar of days** — named as the owner of a day in Budge’s festival calendar — “Heb-kep. Day of **Ari-tchet-f**” — in a sequence running through Amset, Hapi, Tuamutef, Qebhsennuf, Maa-tef-f, Ari-tchet-f, Ari-ren-f-tchesef, Netchti-ur [budge-1904].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
 
 ---
 

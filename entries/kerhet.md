@@ -1,6 +1,6 @@
 # Kerhet (krḥt) — the last of the eight
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Ogdoad · **Chips:** attested-in-pair · name-unstable
+**Status:** ◐ partial (2026-07-29) · **Chips:** attested-in-pair · name-unstable
 **Also known as:** Gerhet (modern); Kerhet (Budge). **Substituted in the texts** by Ennit, Nenuit, Nut, or Nit
 **Domains:** the female counterpart of night, or of nature in repose
 **Cult centres:** Khemennu / Hermopolis, as eighth and last of the Ogdoad
@@ -40,7 +40,7 @@ substitute names. That is not how a deity with a cult behaves; it is how a
 structural slot behaves. The Ogdoad needed a fourth pair to be an Ogdoad, and
 various traditions supplied one.
 
-This is the strongest evidence in the corpus for Maspero's side of the argument —
+This is the strongest evidence in this reference for Maspero's side of the argument —
 that the eight were "gods formed according to the laws of grammar, four being
 masculine, and four feminine" [budge-1904] — even though Budge himself rejected
 that reading. The honest position, set out on the
@@ -77,7 +77,7 @@ None recorded in the sources here.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff., cited by Budge at second hand. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff., cited by Budge at second hand. Public domain; not archived here.
 - `[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, p. 142, cited by Budge. Public domain; not archived here.
 - `[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here.
 

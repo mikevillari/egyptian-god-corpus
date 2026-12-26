@@ -15,11 +15,15 @@ So every entry here declares a **research grade**:
 
 | Grade | Meaning | Count |
 |---|---|---|
-| ● full | multiple attestations across periods | 13 |
-| ◐ partial | genuinely attested, thin or single-period | 2 |
-| ○ name-only | a name and a function; that is all that survives | 42 |
-| ⚠ audit | attestation could not be verified — the entry *is* the audit | 17 |
-| ☐ stub | not yet researched; **do not cite** | 462 |
+| ● full | multiple attestations across periods | 55 |
+| ◐ partial | genuinely attested, thin or single-period | 98 |
+| ○ name-only | limited evidence for a name or role | 86 |
+| ⚠ audit | attestation could not be verified — the entry *is* the audit | 51 |
+| ☐ stub | unverified after a documented search, **do not cite** | 240 |
+| ⧉ duplicate | a spelling variant or roster member that points at the entry where the name is treated | 71 |
+
+(601 entries in all. Counts are regenerated into `data/entries.json` on every build;
+the numbers here are as of 2026-12-25.)
 
 **A grade rises only when a new attestation is found — never by writing more.**
 
@@ -43,7 +47,8 @@ So every entry here declares a **research grade**:
 
 ## Two kinds of content, never mixed
 
-- **`attestations`** — verified loci from dated sources. Citable.
+- **`attestations`** give the source, location and specific claim supported.
+  Check the grade, date and qualifications before citing a row.
 - **`investigated_claims`** — working material that has *not* been confirmed.
   Provided so an open investigation is visible rather than hidden. **Not
   citable**, expected to change, and never merged into `attestations`. Every
@@ -61,12 +66,29 @@ data/book-of-gates.json    the gates
 data/audit-verdicts.json   resolved contamination verdicts
 data/provenance-audit.md   the contamination register
 entries/                   the markdown source of truth
+retellings/                the popular-register retellings shown above ● / ◐ entries
+pages/                     thematic essays and group pages (the Ennead, the hours, the gates)
 scripts/                   every extractor; all output is reproducible
 sources-texts/             archived public-domain source texts
 ```
 
-`entries/*.md` is the source of truth. Everything in `data/` is **derived** —
-regenerate with `scripts/build-json.py`, never hand-edit.
+Edit the Markdown in `entries/` and `retellings/`, then run
+`python3 scripts/build-json.py` to regenerate `data/entries.json` and
+`data/entries/*.json`. The [illustration guide](VISUAL-ASSETS.md) links
+the new artwork to its sources and explains which entries have no portrait.
+
+## Building and checking the reference
+
+```bash
+python3 scripts/build-json.py
+python3 scripts/check-assets.py
+python3 site/build.py
+python3 scripts/check-sources.py
+python3 scripts/check-links.py
+python3 scripts/smoke-test.py
+```
+
+The static site is written to `site/dist.nosync/`.
 
 ## Reproducing the data
 
@@ -89,9 +111,9 @@ be cited as attestations.
 
 ## Known limits
 
-- **Most of the corpus is unresearched.** 462 of 536 entries are stubs carrying
-  a name and an aggregate-list description. They are marked, and they should not
-  be cited.
+- **240 entries remain unverified.** Each has a search record. A new spelling,
+  edition or object may change the result. These entries should not be cited as
+  evidence for a deity.
 - **OCR.** Several rosters were extracted from scans of century-old print.
   Diacritics are frequently mangled. Anything marked `requires_verification`
   needs checking against page images.

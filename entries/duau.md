@@ -34,7 +34,7 @@ outright.
 
 ## What would recover it
 
-Lunar-cult material — the Khonsu temple texts at Karnak, or a study of Egyptian lunar deities. Note the corpus already has [iah](iah.md) and [khonsu](khonsu.md) and cannot currently distinguish three moon gods.
+Lunar-cult material — the Khonsu temple texts at Karnak, or a study of Egyptian lunar deities. Note this reference already has [iah](iah.md) and [khonsu](khonsu.md) and cannot currently distinguish three moon gods.
 
 ---
 

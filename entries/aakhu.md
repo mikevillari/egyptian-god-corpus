@@ -9,7 +9,7 @@
 
 The variant generator produced **Aakhe** from the slug, and that string returns **nine hits**
 in *Literature of the Ancient Egyptians*, seven of them tightly clustered. A cluster that
-tight normally means a roster (C393). It is not one.
+tight normally means a roster. It is not one.
 
 **Every hit is the first element of a royal throne name:**
 
@@ -28,7 +28,7 @@ not a company of gods.
 that collides with a different word — with a subtype worth naming: **the word it collided
 with is a pharaoh's name.**
 
-And the standing caution applies (C396): **ruling out the collision is not the same as ruling
+And the standing caution applies: **ruling out the collision is not the same as ruling
 out the god.** All that is established here is that *Aakhe-* in this archive is royal
 titulary. Whether a deity called Aakhu exists elsewhere is untouched, and this entry does not
 claim otherwise.

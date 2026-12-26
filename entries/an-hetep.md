@@ -28,7 +28,7 @@ coincidence.
 and seven goddesses "who represent the gods of fourteen days of the month," and
 "before these are the divine sovereign chiefs" [budge-1904]. The Am-Tuat text calls
 the four "the **great sovereign chiefs who provide food** in this Circle," and places
-them "under the guidance of **Isis of Amentet**" [budge-1905-amtuat]:
+them "under the guidance of **Isis of Amentet**" [budge-1905]:
 
 | | God | Holds |
 |---|---|---|
@@ -38,7 +38,7 @@ them "under the guidance of **Isis of Amentet**" [budge-1905-amtuat]:
 | 4 | [Ut-metu](ut-metu.md) | **a tree**, in his left hand |
 
 Their address from Ra is lost: "The text containing the address of the Sun-god to the
-seven gods is broken away" [budge-1905-amtuat].
+seven gods is broken away" [budge-1905].
 
 ## What the texts say
 
@@ -58,7 +58,7 @@ transliteration and he does not gloss it. See open threads.
 
 ## Iconography
 
-A god holding a **sceptre** [budge-1905-amtuat]. No head type recorded.
+A god holding a **sceptre** [budge-1905]. No head type recorded.
 
 ## Cult and practice
 
@@ -71,12 +71,12 @@ None.
 | Source | Locus | Attests |
 |---|---|---|
 | `[budge-1904]` | *Gods of the Egyptians* I, Fifth Hour, p. 222 | An-hetep second of the four divine sovereign chiefs |
-| `[budge-1905-amtuat]` | *Book of Am-Tuat* I, fifth circle | An-hetep holds a sceptre; one of the chiefs "who provide food in this Circle" |
+| `[budge-1905]` | *Book of Am-Tuat* I, fifth circle | An-hetep holds a sceptre; one of the chiefs "who provide food in this Circle" |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the Fifth Hour of the Book of the Underworld, p. 222. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[budge-1905-amtuat]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`. **Budge transcribes the fourth chief differently in the two books** — see open threads.
+- `[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`. **Budge transcribes the fourth chief differently in the two books** — see open threads.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

@@ -31,8 +31,8 @@ Thirty-six figures, and the middle twelve are the goddesses.
 Soul by means of their words* is the phrase worth keeping — an embrace performed by
 speaking.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-reading the division whole** (C393).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+reading the division whole**.
 
 ---
 

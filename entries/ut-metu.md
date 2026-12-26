@@ -13,7 +13,7 @@
 The fourth sovereign chief of the fifth hour holds **a tree**.
 
 Not a sceptre, not a staff, not a crook — the other three have those. A tree, in his
-left hand [budge-1905-amtuat].
+left hand [budge-1905].
 
 In a register of gods whose function is to provide food, one of them is carrying
 vegetation. That is either the plainest statement of the group's purpose or a piece
@@ -25,7 +25,7 @@ of iconography nobody has explained, and the sources here do not say which.
 and seven goddesses "who represent the gods of fourteen days of the month," and
 "before these are the divine sovereign chiefs" [budge-1904]. The Am-Tuat text calls
 the four "the **great sovereign chiefs who provide food** in this Circle," and places
-them "under the guidance of **Isis of Amentet**" [budge-1905-amtuat]:
+them "under the guidance of **Isis of Amentet**" [budge-1905]:
 
 | | God | Holds |
 |---|---|---|
@@ -35,7 +35,7 @@ them "under the guidance of **Isis of Amentet**" [budge-1905-amtuat]:
 | 4 | [Ut-metu](ut-metu.md) | **a tree**, in his left hand |
 
 Their address from Ra is lost: "The text containing the address of the Sun-god to the
-seven gods is broken away" [budge-1905-amtuat].
+seven gods is broken away" [budge-1905].
 
 **The name is unstable.** Budge gives this god as **Ut-metu** in the 1905 *Book of
 Am-Tuat* and as **Hetch-met** in the 1904 *Gods of the Egyptians*, describing the
@@ -64,7 +64,7 @@ iconography is the only stable thing about him.
 
 ## Iconography
 
-A god holding **a tree in his left hand** [budge-1905-amtuat]. No head type
+A god holding **a tree in his left hand** [budge-1905]. No head type
 recorded.
 
 ## Cult and practice
@@ -85,7 +85,7 @@ figures** — *Ut-metu-Ra*, *Ut-metu-Tem*, *Ut-metu-Khepera*, *Ut-metu-Asar*, wh
 Budge calls the four Terms [budge-1905]. See [the First Division](../pages/the-first-division.md).
 
 So the element functions as **both a name and a title within one composition**.
-This is the ambiguous form of the epithet trap (C290, C300): where *Metes-* looks
+This is the ambiguous form of the epithet trap: where *Metes-* looks
 like a compound formula only, *Ut-metu* has a standalone attestation as well, and
 neither reading can be used to dismiss the other.
 ---
@@ -94,13 +94,13 @@ neither reading can be used to dismiss the other.
 
 | Source | Locus | Attests |
 |---|---|---|
-| `[budge-1905-amtuat]` | *Book of Am-Tuat* I, fifth circle | Ut-metu, fourth chief, holding a tree in his left hand |
+| `[budge-1905]` | *Book of Am-Tuat* I, fifth circle | Ut-metu, fourth chief, holding a tree in his left hand |
 | `[budge-1904]` | *Gods of the Egyptians* I, Fifth Hour, p. 222 | the same figure as **Hetch-met**, fourth of the divine sovereign chiefs |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, on the Fifth Hour of the Book of the Underworld, p. 222. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[budge-1905-amtuat]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`.
+- `[budge-1905]` — Budge, *The Book of Am-Tuat* (1905), vol. I, fifth circle. Public domain, archived in `sources-texts/`.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

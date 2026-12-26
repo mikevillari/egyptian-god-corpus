@@ -5,8 +5,13 @@
     "Same principle as the hour glance lines: the jargon stays, because it is precise, but it never travels alone."
   ],
   "chronology_note": "Date ranges follow the conventional Egyptological chronology and are approximate — scholars differ by decades, and more at the earlier end.",
-
   "badges": [
+    {
+      "badge": "Early Dynastic",
+      "dates": "before c. 2686 BCE",
+      "glance": "Attested before the Pyramid Texts were written — on Predynastic and Early Dynastic objects: ceremonial palettes, ivory labels, seal impressions, and royal names. The thinnest stratum and the oldest; what survives is a name or an image, rarely a sentence.",
+      "short": "Older than the oldest religious text."
+    },
     {
       "badge": "Old Kingdom",
       "dates": "c. 2686–2181 BCE",
@@ -44,38 +49,90 @@
       "short": "A modern invention, and we can date it."
     }
   ],
-
   "grades": [
-    { "grade": "full",      "short": "Well documented. Several independent sources across different periods." },
-    { "grade": "partial",   "short": "Real, but the surviving record is thin or comes from one period only." },
-    { "grade": "name-only", "short": "A name and a job. Nothing else survives — and that is the finding, not a gap in our work." },
-    { "grade": "audit",     "short": "We could not trace this name to a source we trust. The page is the investigation." },
-    { "grade": "stub",      "short": "Not researched yet. Recorded so the roster is complete. Do not cite it." }
+    {
+      "grade": "full",
+      "short": "Well documented. Several independent sources across different periods."
+    },
+    {
+      "grade": "partial",
+      "short": "Real, but the surviving record is thin or comes from one period only."
+    },
+    {
+      "grade": "name-only",
+      "short": "The evidence establishes a name or a limited role. Check the cited passage for its scope."
+    },
+    {
+      "grade": "audit",
+      "short": "We could not trace this name to a source we trust. The page is the investigation."
+    },
+    {
+      "grade": "stub",
+      "short": "The claimed identity remains unverified. Do not cite it."
+    },
+    {
+      "grade": "duplicate",
+      "short": "Another spelling or listing. Follow the link to the main entry."
+    }
   ],
-
   "chips": [
-    { "chip": "attested-name-only",     "short": "Everything that survives of this figure is a name and a function." },
-    { "chip": "suspected contamination","short": "Reached our list from a source we do not accept. Under investigation." },
-    { "chip": "reclassified",           "short": "Turned out not to be a deity at all — see the entry for what it actually is." },
-    { "chip": "epithet",                "short": "A byname of a better-known god rather than a god in its own right." },
-    { "chip": "living practice",        "short": "Still worshipped today, by people, somewhere." },
-    { "chip": "unresearched",           "short": "Nobody has checked this one against a primary source yet." },
-    { "chip": "documentary register",   "short": "Handled soberly: excavation, human remains, repatriation." },
-    { "chip": "Nubian / Kushite",       "short": "Belongs to its own tradition, not to Egypt with a footnote." }
+    {
+      "chip": "attested-name-only",
+      "short": "Only limited information about this name has been verified."
+    },
+    {
+      "chip": "searched-not-found",
+      "short": "The search did not establish this identification. Other spellings or sources may help."
+    },
+    {
+      "chip": "suspected contamination",
+      "short": "Reached our list from a source we do not accept. Under investigation."
+    },
+    {
+      "chip": "reclassified",
+      "short": "Turned out not to be a deity at all — see the entry for what it actually is."
+    },
+    {
+      "chip": "epithet",
+      "short": "A byname of a better-known god rather than a god in its own right."
+    },
+    {
+      "chip": "living practice",
+      "short": "Still worshipped today, by people, somewhere."
+    },
+    {
+      "chip": "unresearched",
+      "short": "Nobody has checked this one against a primary source yet."
+    },
+    {
+      "chip": "documentary register",
+      "short": "Handled soberly: excavation, human remains, repatriation."
+    },
+    {
+      "chip": "Nubian / Kushite",
+      "short": "Belongs to its own tradition, not to Egypt with a footnote."
+    }
   ],
-
   "verdicts": [
-    { "verdict": "not-a-deity",
+    {
+      "verdict": "not-a-deity",
       "plain": "This is real — but it is not a god.",
-      "short": "A real thing, wrongly filed as a god." },
-    { "verdict": "epithet",
+      "short": "A real thing, wrongly filed as a god."
+    },
+    {
+      "verdict": "epithet",
       "plain": "This is a nickname for a god we already have, not a separate one.",
-      "short": "A byname of another god." },
-    { "verdict": "plausible-pending-primary",
+      "short": "A byname of another god."
+    },
+    {
+      "verdict": "plausible-pending-primary",
       "plain": "Probably genuine, but nobody has yet shown us an ancient text that names it.",
-      "short": "Probably real. Not yet proven." },
-    { "verdict": "unsupported-pending",
+      "short": "Probably real. Not yet proven."
+    },
+    {
+      "verdict": "unsupported-pending",
       "plain": "We looked and found nothing. That is not proof it was invented — only that nothing we can check supports it.",
-      "short": "Nothing found. Still open." }
+      "short": "Nothing found. Still open."
+    }
   ]
 }

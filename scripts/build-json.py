@@ -142,7 +142,7 @@ def parse_entry(path: Path):
     status_raw = fields.get("status", "")
     symbol = next((s for s in GRADES if s in status_raw), None)
     grade = GRADES.get(symbol)
-    date_m = re.search(r"\((\d{4}-\d{2}-\d{2})\)", status_raw)
+    date_m = re.search(r"\((\d{4}-\d{2}-\d{2})", status_raw)
 
     sections = parse_sections(lines)
 
@@ -220,7 +220,9 @@ def main():
         "with_investigated_claims": sum(1 for r in records if r.get("investigated_claims")),
         "with_retelling": sum(1 for r in records if r.get("retelling")),
         "field_notes": {
-            "attestations": "Verified loci from dated primary sources. Citable.",
+            "attestations": "Source, locus and specific claim supported. Check the grade and any qualifications before citing.",
+            "stub": "Unverified. The searched-not-found chip marks a documented search without a secure identification.",
+            "duplicate": "An alternate spelling or roster pointer. Follow the reference to its main treatment.",
             "investigated_claims": "Unverified working material. NOT citable as fact; "
                                    "expected to change. See ENTRY-FORMAT.md section 3b.",
         },

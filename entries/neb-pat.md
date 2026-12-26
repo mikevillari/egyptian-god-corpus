@@ -31,8 +31,8 @@ are the linen — swathed themselves, told to uncover their own faces so they ca
 his. Budge calls them the **tchatcha**, the divine sovereign chiefs, and says "the work which
 they do in the Tuat is to **overthrow the enemies of Osiris**."
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-reading the division whole** (C393).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+reading the division whole**.
 
 ---
 

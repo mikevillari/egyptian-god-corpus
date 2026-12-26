@@ -70,7 +70,7 @@ obeys his instructions as to the steering" [budge-1905]. Perception does not
 steer. Magic does not decide where to go. Neither is sufficient; the boat needs
 both, and the text says so twice in consecutive divisions.
 
-I find this the single most useful thing in the corpus for correcting what
+I find this the single most useful thing in this reference for correcting what
 "Egyptian magic" is usually taken to mean. It is not a way of cheating. It is
 the **executive faculty** — the component that makes a decision take effect. Put
 in a boat, that is obviously the tiller.

@@ -22,7 +22,7 @@ That is what this does. It is the negative-space twin of check-stale-threads.py,
 asks the same question of positive claims (C388).
 
   UNVERIFIED   the disproof never saw source X. Says nothing about whether it is wrong.
-  FALSE        the name DOES occur in a source the disproof never searched. Fix the entry.
+  LEAD         a possible spelling occurs in a source the entry did not list.
 
     python3 scripts/check-negatives.py
     python3 scripts/check-negatives.py --verbose
@@ -52,7 +52,10 @@ MIN_LEN = 5
 
 
 def norm(stem):
-    return SUFFIX.sub("", stem)
+    # Some older notices drop -ocr but keep -fr. Normalise both records alike.
+    while SUFFIX.search(stem):
+        stem = SUFFIX.sub("", stem)
+    return stem
 
 
 def declared(text):
@@ -76,12 +79,14 @@ def main():
 
     rows, unverified = [], Counter()
     checked = 0
+    no_baseline = 0
     for p in sorted(ENTRIES.glob("*.md")):
         text = p.read_text()
-        if "searched-not-found" not in text:
+        if "**Status:** ☐ stub" not in text[:500] or "searched-not-found" not in text[:500]:
             continue
         date, seen = declared(text)
         if not date:
+            no_baseline += 1
             continue
         gaps = sorted(set(corpus) - seen)
         if not gaps:
@@ -96,30 +101,27 @@ def main():
         for g in gaps:
             body = corpus[g]
             for v in cands:
-                # CASE-SENSITIVE on the capitalised form. This is the whole filter.
-                #
-                # The first run reported 61 "FALSE" results and the top of the list was
-                # `swenet` -> "sent" (63 hits in an English translation of Herodotus) and
-                # `ami-nu` -> "amen". Both are ordinary words, and a case-insensitive
-                # match cannot tell them from a god. In every source here a divine name
-                # is capitalised and a common word is not, so requiring the capital does
-                # the discrimination for free — no word list to maintain, and it works
-                # the same in the English, French and German volumes.
-                n = len(re.findall(rf"\b{re.escape(v[0].upper() + v[1:])}\b", body))
+                # Capitalisation reduces noise from common words but may miss
+                # all-caps, lowercase or transliterated names. These are leads.
+                term = v[0].upper() + v[1:]
+                if term not in body:
+                    continue
+                n = len(re.findall(rf"\b{re.escape(term)}\b", body))
                 if n:
                     rows.append((slug, g, v, n))
                     break
 
-    print(f"{checked} disproofs have at least one source they never searched")
-    print(f"{len(files)} sources in the archive now\n")
+    print(f"{checked} search records omit at least one current text")
+    print(f"{no_baseline} stubs lack a machine-readable search baseline")
+    print(f"{len(files)} plain-text sources in the archive now\n")
 
-    print("UNVERIFIED — disproofs that predate a source, by source:")
+    print("Search records missing each text:")
     for s, c in unverified.most_common():
-        print(f"  {c:>4} disproofs never tested against  {s}")
+        print(f"  {c:>4} records omit  {s}")
 
-    print(f"\nFALSE — the name occurs in a source the disproof never searched  ({len(rows)})")
+    print(f"\nLEADS — a candidate spelling occurs in a source missing from the search record  ({len(rows)})")
     if not rows:
-        print("  none. Every disproof still holds against the sources it never saw.")
+        print("  none with the spellings and case tested.")
     for slug, src, v, n in sorted(rows, key=lambda r: -r[3])[: None if a.verbose else 40]:
         print(f"  {slug:24} {v:22} {n:>4} hit(s) in {src}")
     if not a.verbose and len(rows) > 40:

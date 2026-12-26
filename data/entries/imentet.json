@@ -1,27 +1,64 @@
 {
   "slug": "imentet",
   "display_name": "Imentet",
-  "epithet": "unresearched",
-  "grade": "stub",
-  "status_date": "2026-07-29",
-  "generated": true,
-  "chips": [
-    "unresearched"
+  "epithet": "the West who comes to meet the dead",
+  "grade": "partial",
+  "status_date": "2026-12-25",
+  "generated": false,
+  "badge": "Old Kingdom",
+  "also_known_as": [
+    "the Beautiful West (Pyramid Texts)"
   ],
+  "domains": [
+    "reception of the dead",
+    "the west"
+  ],
+  "iconography": "a woman offering life signs to two human-headed birds on the board of Henettawy",
   "related": [
-    "master index"
+    "anubis",
+    "osiris",
+    "ra-horakhty",
+    "amunet",
+    "Iat"
   ],
   "sections": {
-    "What is claimed": "The census carries this name with the following description, taken verbatim\nfrom the aggregate list it was extracted from:\n\n> An afterlife goddess closely linked with Isis and Hathor\n\nSource grading in that list: **Major deities / Goddesses**.",
-    "Research status": "**Not yet researched.** Nothing above has been checked against a primary text.\nNo claim on this page should be cited. The description is recorded so the\nroster is complete and so the starting point is visible — not because it is\nestablished.\n\nPer `00-README.md` rule 4, an aggregate list is sufficient to show a name is in\ncirculation and never sufficient to show it is attested. This entry becomes a\nreal one when someone finds it in a primary source and fills in the format from\n`ENTRY-FORMAT.md`.\n\n---"
+    "Overview": "In an Old Kingdom address to a dead king, the West comes out to meet him. She recognises him as a child she bore, assures him of her protection and sends him on towards the Marsh of Offerings. In this passage the **Beautiful West** has a voice of her own [mercer-1952] [tobin-2010].\n\nThe name Imentet is particularly easy to overcount. A journey west can have a destination without a goddess appearing. Here the West speaks. On two much later objects from Deir el-Bahri, museum catalogues identify her by name and describe where she stands [met-henettawy] [met-saiah].",
+    "Iconography": "On the inside of Henettawy’s mummy board, about 990–970 BCE, Imentet holds out signs of life to two birds with human heads. Both represent the *ba* of the woman named on the board. Two more emblems of the west appear beyond the cobra-headed figures. The museum associates those emblems with Serqet and Neith. A single object puts the goddess and other uses of her emblem side by side [met-henettawy].\n\nOn the front of Saiah’s stela, about 825–721 BCE, Imentet stands behind the enthroned Re-Harakhty-Atum. On the reverse a goddess pours water from a sycomore. The catalogue names Imentet on the front and leaves the tree goddess unnamed. The two faces preserve different acts of welcome [met-saiah].\n\n---"
   },
+  "retelling": {
+    "eyebrow": "The figure, plainly",
+    "heading": "When the West comes out to meet you",
+    "note_override": "A royal spell and two objects from Deir el-Bahri give three different views of Imentet. The objects belonged to people who lived long after the king in the spell.",
+    "body": "Think of all the things you could say about going west that would make perfectly good sense to another traveller. You could say where you’d set out from, how far you had to go and what you hoped to find when you got there.\n\nNow try telling your companion that the West is coming the other way. You can see her hair. In a moment she’ll be close enough to tell you who you are.\n\n### A mother recognises her child\n\nThis is the situation a dead king finds himself in during a spell from the Old Kingdom. Someone is telling him what to look out for. There she is, the Beautiful West, with her lovely hair, coming to meet him.\n\nThen she speaks for herself. She recognises the arrival as a person she has given birth to.\n\nIt’s an intimate way of receiving a king. Within a few words the child she has recognised has the grandeur of a bull in the sky, complete with a shining horn. He has the benefit of her protection. He can go on in peace.\n\nAnd he still has somewhere to go. The West has a particular stretch of water in mind for him, the Marsh of Offerings. By the time she finishes giving him directions there’s a small, practical matter to attend to. He has an oar to deliver.\n\n### The inside of the board\n\nMany centuries later a woman named Henettawy was buried at Deir el-Bahri on the west bank at Thebes. A painted wooden board went into her burial. The decoration on the outside suffered badly at the hands of people looking for valuables. It’s worth turning the board over.\n\nOn the inner surface the West has company. A bird with a human head approaches her on each side. Both belong to Henettawy. Each is a way of showing the part of her called the *ba*, which could take the form of a bird.\n\nImentet has something for each of them. She holds out a sign shaped like a cross with a loop at the top. It’s an ankh, the sign for life.\n\nKeep looking outwards and you’ll come to a pair of figures with the heads of cobras. Further out again are two emblems of the west. You might expect the artist to be repeating the identity of the generous woman in the middle. The museum associates those outer emblems with two other goddesses, Serqet and Neith.\n\nOn this one piece of wood you can see how much the position of a sign matters when you’re trying to put a name to someone.\n\n### A priest brings a present\n\nA later burial at Deir el-Bahri gives us a second object that rewards turning over. It belonged to Saiah, a priest of Amun. He’s on the front of a small painted monument holding out something in the shape of a heart.\n\nThe recipient sits on a square throne set on a mat. There’s a table heaped with offerings. Above them are a winged sun disk, a pair of eyes and two rings. Look behind the throne of the falcon-headed sun god and you’ll find Imentet.\n\nOn the back, down below the boat of the sun, a seated man stretches out his hand. A woman associated with a sycomore pours water into it. It would make a pleasing story if the West had come round from behind the throne to give the priest a drink. The woman on this side of the wood has no such secure identification.\n\nThe old royal spell gives us a luxury we don’t always have in a picture. The West steps forward and speaks.",
+    "words": 608
+  },
+  "attestations": [
+    {
+      "source": "[mercer-1952]",
+      "locus": "Old Kingdom, Pyramid Texts, utterance 254, §§282b–284c",
+      "attests": "The Beautiful West meets the king, speaks as his mother and offers protection. Evidence for personification, not a count of occurrences of the name."
+    },
+    {
+      "source": "[met-henettawy]",
+      "locus": "Met 25.3.6, inside, tomb MMA 60, Dynasty 21",
+      "attests": "Imentet offering ankhs to the two ba birds."
+    },
+    {
+      "source": "[met-saiah]",
+      "locus": "Met 22.3.31, front, tomb MMA 801, late Dynasty 22–23",
+      "attests": "Imentet behind the seated god. The reverse carries a separate tree scene."
+    }
+  ],
   "sources": [
-    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*, retrieved 2026-07-28. Aggregate list; census use only."
+    "`[tobin-2010]` — V. A. Tobin, [Gender Symbolism in the Pyramid Texts](https://ssea2020.thessea.org/images/SSEA_assets/journals/JSSEA_37.pdf#page=106), *JSSEA* 37 (2010), p. 106, on PT 211 and the personified West.",
+    "`[mercer-1952]` — Samuel A. B. Mercer, *The Pyramid Texts in Translation and Commentary* (1952), p. 79. The archived transcription misnumbers the line between 282b and 283a.",
+    "`[met-henettawy]` — The Metropolitan Museum of Art, [mummy board of Henettawy, 25.3.6](https://www.metmuseum.org/art/collection/search/551138), inner face, Dynasty 21.",
+    "`[met-saiah]` — The Metropolitan Museum of Art, [stela of Saiah, 22.3.31](https://www.metmuseum.org/art/collection/search/550806), both faces, late Dynasty 22–23."
   ],
   "open_threads": [
-    "Search the Amduat and Book of Gates rosters [budge-1905] for this name.",
-    "Search the Book of the Dead spell list [budge-1901].",
-    "Establish the Egyptological transliteration and the earliest attested period.",
-    "Determine whether this is an independent deity or an epithet."
+    "Check the writing of the personified West in individual pyramids. Seek explicit identifications with Hathor or Isis before including either name among the variants."
+  ],
+  "art_notes": [
+    "Use the inner side of 25.3.6. The adjacent western emblems are separate from the central figure."
   ]
 }

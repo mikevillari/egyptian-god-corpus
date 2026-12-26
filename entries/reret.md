@@ -1,6 +1,6 @@
 # Reret (rrt) — the hippopotamus who holds the Great Bear on a chain
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** uncertain
+**Status:** ◐ partial (2026-07-30)
 **Also known as:** the name means "the sow"; Budge treats her as **a form of Isis**
 **Domains:** restraint of Set; the northern sky; clearing the way for the birth of Heru-sma-taui
 **Cult centres:** her temple was called **Het-Khaat**
@@ -64,7 +64,7 @@ Immediately after the above, Budge undercuts the whole entry:
 
 He does not cite the texts, and he does not reconcile the claim with the
 distinctive iconography he has just described. **Both statements are left standing
-here**, because the corpus's job is to report that its best available source says
+here**, because this reference's job is to report that its best available source says
 two things and does not choose between them.
 
 ## The four sons, behind the Thigh

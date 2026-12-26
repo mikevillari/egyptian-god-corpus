@@ -1,6 +1,6 @@
 # Bata (bꜣtꜣ) — the god who kept his soul in a tree
 
-**Status:** ● full (2026-07-30) · **Badge:** First Dynasty
+**Status:** ● full (2026-07-30) · **Badge:** Early Dynastic
 **Also known as:** Bati; the younger brother of **Anpu** ([Anubis](anubis.md)) in the Tale of the Two Brothers
 **Domains:** a bull-god of the seventeenth Upper Egyptian nome; in the tale, herdsman, exile, and the owner of a detachable soul
 **Cult centres:** **Kasa** (Cusae / el-Qusiya), capital of the seventeenth nome of Upper Egypt, with Anubis

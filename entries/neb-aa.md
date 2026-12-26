@@ -24,14 +24,14 @@ flames of their uraei**… and they guide Ra along, and they **smite Apep** for 
 
 **So the Twelfth has both jobs in adjacent registers: fighting, and then applauding.**
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-locating the name and reading the register** (C393).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+locating the name and reading the register**.
 
 > ### Not the Am-Tuat's only *Neb-aa*
 >
 > The census also carries **`neb-aatti`**-adjacent material: the **Ninth Division** has a
 > **Neb-aatti** among the nine gods under *Heru-her-she-tuati*. **The two are not merged**
-> — one letter and three divisions apart (C336).
+> — one letter and three divisions apart.
 
 ---
 

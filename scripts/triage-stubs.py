@@ -356,14 +356,12 @@ def main():
     payload = {
         "tier": TIER,
         "searched": sorted(index),
-        "note": ("Hit counts are the best single variant spelling per name, matched on "
-                 "word boundaries, case-insensitive. 'absent' means no archived source "
-                 "contains the name under any generated variant \\u2014 it does NOT mean the "
-                 "deity is unattested, only that a new source is needed. Always eyeball "
-                 "a 'findable' result before trusting it: a common word will score high "
-                 "for the wrong reason."),
+        "note": ("Hits count the strongest single spelling in one source. "
+                 "Terms with hits aggregate each spelling across sources. "
+                 "Absent means none of the tested spellings matched. "
+                 "Every match needs a human reading in context."),
         "counts": {v: sum(1 for r in results if r["verdict"] == v)
-                   for v in ("findable", "marginal", "common-word", "absent")},
+                   for v in ("findable", "marginal", "common-word", "collision", "absent")},
         "entries": results,
     }
     out = OUT if TIER == "all" else Path(str(OUT_TIER).format(tier=TIER.replace(" ", "-")))
@@ -372,7 +370,7 @@ def main():
     c = payload["counts"]
     print(f"triaged {len(results)} {TIER} stubs against {len(texts)} sources")
     print(f"  findable {c['findable']:>3}   marginal {c['marginal']:>3}   "
-          f"common-word {c['common-word']:>3}   absent {c['absent']:>3}")
+          f"common-word {c['common-word']:>3}   collision {c['collision']:>3}   absent {c['absent']:>3}")
     print(f"  -> {out.relative_to(ROOT)}")
     if VERBOSE:
         for r in results:

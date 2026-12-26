@@ -20,8 +20,7 @@ of Pepi I. He does not translate it, describe it, or return to it.
 **This is the same shape as [hesat](hesat.md)**, closed two batches ago from the same list:
 a god who is certainly attested, in one of the oldest religious corpora in existence, and
 about whom nothing beyond that attestation is recoverable here. ○ name-only is the honest
-grade, and inflating it would be exactly the error the grading rule exists to prevent
-(C348).
+grade, and inflating it would be exactly the error the grading rule exists to prevent.
 
 ## His neighbours in the list
 

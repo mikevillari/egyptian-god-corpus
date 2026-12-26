@@ -1,6 +1,6 @@
 # Hehut (ḥḥwt) — the other half of the uncountable
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Ogdoad · **Chips:** attested-in-pair
+**Status:** ◐ partial (2026-07-29) · **Chips:** attested-in-pair
 **Also known as:** Hauhet, Hehet (modern); Hehut (Budge)
 **Domains:** the female counterpart of boundless number and time; in Lanzone's reading, the female element of fire
 **Cult centres:** Khemennu / Hermopolis, as fourth of the Ogdoad
@@ -76,7 +76,7 @@ None recorded in the sources here.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff. and p. 685, cited by Budge at second hand. Public domain; not archived here.
 - `[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, cited by Budge. Public domain; not archived here.
 - `[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here.
 

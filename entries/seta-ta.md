@@ -1,35 +1,13 @@
-<!-- generated: do not hand-edit; see scripts/generate-entries.py -->
 # Seta-ta — one of the two mummies in the Fourth Division corridor
 
-**Status:** ⧉ roster (2026-07-30) · **Chips:** roster-member
+**Status:** ⧉ roster (2026-12-25) · **Chips:** roster-member
 **Related:** [osiris](osiris.md) · [anubis](anubis.md) · [the Fourth Division](../pages/the-fourth-division.md) · [the Twelve Hours](../pages/the-twelve-hours.md) · [master index](../01-MASTER-INDEX.md)
 
-## What is claimed
+## Overview
 
-The census carries this name with the following description, taken verbatim
-from the aggregate list it was extracted from:
+Two mummiform gods stand at opposite ends of the passage into the fourth division of the *Book of Gates*. Seta-ta stands at the exit. In Budge’s longer account each god wears a cobra at the brow. The text describes a gesture of welcome to Ra. At the two angles of the passage other serpents send fire from their mouths [budge-1905-gates].
 
-> A mummified god in the fourth division of Duat
-
-**The census is exactly right**, which is worth recording because it so often is not. He is a mummied form, he is in the Fourth Division, and the archive says so in one sentence.
-
-## Identified
-
-> **Group:** **the two mummied gods of the Fourth Division corridor** [budge-1904].
-> The pylon of the Fourth Division is called **Nebt-s-tchefau** and the serpent guarding it,
-> standing upon its tail, is **Tchetbi**. Budge: "The gods in mummied forms who stand **one
-> at the beginning and one at the end of the corridor** are called **Nenuerbesta** and
-> **Seta-ta** respectively."
->
-> He is therefore **the far end** of a corridor with a mummy at each end. Also in this
-> division: nine gods guarding the wall, called "the third company of the great god";
-> twelve gods described as "**the bringers of their doubles**"; twelve jackal-headed figures
-> **walking on the Lake of Life**; and ten uraei rising out of the Lake of uraei.
-
-Under the **companies rule** (C246) this is a pointer rather than an entry: the source
-names the member and describes only the set it belongs to. **Found by reading the scene
-whole rather than searching the name** — none of these names is printed outside its list
-(C362).
+Budge’s earlier summary also places Seta-ta at the far end [budge-1904]. The spelling of his companion’s name differs between the transcriptions. The two volumes describe the same arrangement. The winding road with three named doors belongs to another composition, the [fourth division of the Amduat](../pages/the-fourth-division.md).
 
 ---
 
@@ -38,15 +16,16 @@ whole rather than searching the name** — none of these names is printed outsid
 | Source | Locus | Attests |
 |---|---|---|
 | `[budge-1904]` | *Gods of the Egyptians* I, the **Fourth Division / Fourth Hour** | **Seta-ta**, mummied, standing at **the end of the corridor**, paired with **Nenuerbesta** at the beginning; pylon **Nebt-s-tchefau**, serpent **Tchetbi** |
-| `[budge-1905-gates]` | *Book of Gates* II | the name occurs again; the locus is unread |
+| `[budge-1905-gates]` | *Book of Gates* II, ch. V, pp. 119–120, gate of Tchetbi | Seta-ta at the exit, a counterpart at the entrance and a cobra at each brow. |
 
 ## Sources
 
+- `[budge-1905-gates]` — *The Egyptian Heaven and Hell* II (1905), ch. V.
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I. Public domain, archived. A transcribed roster with an accompanying description of the scene, which is Budge at his most dependable.
 
 ## Open threads
 
-- **Read the Book of Gates occurrence.** The name appears there too and this entry has not gone to it. **Same name or a second being?**
+- Compare the two readings of the entrance keeper’s name against the signs.
 - **Nenuerbesta**, his opposite number at the other end, is not in the census. Check.
 - **Why two mummies, one at each end?** The Fourth Division corridor is a passage, and it is bracketed. Whether the pair are guards, markers or something else is not said.
 - The **twelve jackal-headed figures walking on the Lake of Life** are a set worth reading whole (C362).

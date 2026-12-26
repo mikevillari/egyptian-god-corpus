@@ -84,7 +84,7 @@ threads rather than asserted.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, ch. III "The Triad of Elephantine". Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]`, `[brugsch-religion]` — cited by Budge at second hand for the Khnum titles. Public domain; not archived here.
+- `[lanzone-1881]`, `[brugsch-religion]` — cited by Budge at second hand for the Khnum titles. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

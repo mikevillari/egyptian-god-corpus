@@ -1,6 +1,6 @@
 # Hermanubis (Ἑρμάνουβις) — the name that does not mean what it looks like
 
-**Status:** ⚠ audit (2026-07-29) · **Badge:** Graeco-Roman · **Verdict:** the source attribution does not hold
+**Status:** ⚠ audit (2026-07-29) · **Badge:** Greco-Roman · **Verdict:** the source attribution does not hold
 **Also known as:** Budge equates the Egyptian as **Heru-em-Anpu**, "Horus in Anubis" — **not** Hermes-plus-Anubis, which is what the Greek appears to say
 **Domains:** the lower world, as against Anubis for the upper; the "common Reason" pervading both, in Plutarch's reading
 **Cult centres:** none identified in the archived sources
@@ -75,7 +75,7 @@ keeping distinct.
 
 ## What Plutarch actually says about Anubis
 
-The archived text gives this, at § 44 [plutarch-de-iside]:
+The archived text gives this, at § 44 [plutarch-babbitt]:
 
 > When Nephthys gave birth to Anubis, Isis treated the child as if it were her
 > own; for **Nephthys is that which is beneath the earth and invisible, Isis
@@ -85,7 +85,7 @@ The archived text gives this, at § 44 [plutarch-de-iside]:
 > night and by day alike.
 
 And: "**Anubis is a deity of the lower world as well as a god of Olympus**"
-[plutarch-de-iside].
+[plutarch-babbitt].
 
 Compare that with Budge's version. The **structure** is the same — one principle
 touching an upper world and a lower one — and the phrase "lower world as well as
@@ -136,7 +136,7 @@ Budge asserts the equation without arguing it. It is not adopted here.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vols I–II. Public domain, archived. The Plutarch is quoted at second hand and in an old English translation.
-- `[plutarch-de-iside]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb) translation. Public domain, **archived 2026-07-29**. Searched: **no occurrence of "Hermanubis"; no two-cocks sacrifice.** The Anubis-as-horizon passage is at § 44.
+- `[plutarch-babbitt]` — Plutarch, *De Iside et Osiride*, Babbitt (Loeb) translation. Public domain, **archived 2026-07-29**. Searched: **no occurrence of "Hermanubis"; no two-cocks sacrifice.** The Anubis-as-horizon passage is at § 44.
 
 ## Open threads
 

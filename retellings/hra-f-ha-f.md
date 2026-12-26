@@ -1,89 +1,88 @@
 :eyebrow: The figure, plainly
-:heading: He whose face is behind him
+:heading: The question at the water
 
-His name is not a name. It is a description of how he is standing.
+A traveller has come to a crossing with an impressive escort. Isis
+goes in front of him. Nephthys follows behind. He’s wearing the
+finery of Horus and the clothes of Thoth.
 
-**"He whose face is behind him."** A figure facing one way with the head turned
-fully back — looking at where he has come from, or at whoever is behind him, and
-in either case not at where he is going.
+He can tell the ferryman exactly where he wants to go. The ferryman
+has a question about the other end of the journey.
 
-You do not need a picture. The name is the picture.
+**Where did you come from?**
 
-### The ferryman who will not just take you
+### Two on either side
 
-If you have run into this god before, you met him as the boatman.
+We know a little about the road already. This is a royal journey
+in the Pyramid Texts, the Old Kingdom spells for a dead king. The
+traveller begins by saying that he’s come out of Buto, a city in
+the north of Egypt.
 
-The scene is a standing feature of Egyptian funerary literature: the dead person
-arrives at water, needs to cross, and finds a ferryman who is under no obligation
-to help. He is surly. He asks questions. He will not push off until the dead
-person can name things correctly — the parts of the boat, the ropes, the
-mooring-post, himself.
+Wepwawet, the opener of ways, clears a path for him. Shu lifts him.
+The spirits of Heliopolis build him a staircase. When the sky goddess
+Nut offers him her arm, the traveller remembers another arrival.
+She once did as much for Osiris.
 
-It is one of the most human moments in the whole tradition. Not a monster, not a
-judgment, not a devouring. A guy with a boat who wants you to prove you know what
-you are talking about.
+Now he’s ready to call out to the one whose face is behind him.
+That’s what the name Hra-f-ha-f means. The traveller asks him for a
+crossing to the Marsh of Reeds.
 
-I should say plainly that **that dialogue is not in the books read here.** It is
-real, it is well known, and it is somewhere in the Book of the Dead — chapter 99
-is the likely place — but it is not in the material this entry was built from. So
-it sits here as context rather than as evidence, which is a distinction worth
-keeping.
+In answer to the question about where he’s come from, the traveller
+gives another place name, the one Wallis Budge wrote as Uart. He
+adds that his companion is a cobra that comes from the sun god.
+Then he asks once more for the crossing, and we learn that there
+are four more spirits with him.
 
-### What is here is older and plainer
+Their names are Hapy, Duamutef, Imsety and Qebehsenuef. You may have
+met these four as the heads on the lids of jars in a museum. Here they’re travelling
+with a king, two on either side of him. He has a job in the boat
+himself. He says he’ll be the rudder.
 
-He turns up in the Pyramid Texts, which puts him in the Old Kingdom, and the
-passage he appears in is worth quoting because of the company he keeps.
+### Which boat?
 
-The dead king is being taken west. **Wepwawet opens a way for him.** **Shu bears
-him up.** The souls of Heliopolis make him climb the steps so they can present
-him to **Nut**, who stretches out her hands to him, just as they did for Osiris
-when he arrived.
+Another spell begins with a warning for anyone who gets in the
+king’s way. Whatever happens to the king will happen
+to the god Atum too. If someone holds the king up on the road, they’ll
+be holding up Atum.
 
-And then: *O Hra-f-ha-f, Pepi hath journeyed on to Sekhet-Aar, he hath come
-forth from Uart.*
+It’s in this spell that we get a second detail about the face of the
+person who’s to bring the boat. His face is in front of him. His face
+is behind him. Both descriptions come in the same line.
 
-Look at the grammar. Everyone else in that passage is doing something — opening,
-bearing, presenting, reaching. He is the one being **spoken to**.
+Which boat shall he bring? The one that flies up and alights, comes
+the answer. That’s the entire exchange. The words leave plenty of
+room for a reader to imagine how the boatman sounds when he asks his
+question.
 
-That is exactly right for a ferryman. The others are the machinery of the
-journey. He is the person you have to talk to.
+### One ferryman, two greetings
 
-### He is also one of the forty-two
+A third prayer gives the boatman a long and courteous greeting.
+Whoever is speaking wants him to wake in peace. Along with the now
+familiar words about the face behind, there’s a second description.
+He can **see** behind him.
 
-He sits in the hall of judgment as the **twenty-seventh** of the forty-two
-assessors — the row of gods the dead address one at a time, denying a specific
-sin to each.
+You’ll sometimes find those last words on their own as a name,
+Maa-ha-f. In this prayer they go to the same ferryman. All those
+greetings lead to one request for passage in the boat he uses for
+the gods. There’s even a provision for the king to get across on
+the wing of Thoth if the ferry lets him down.
 
-Which means he does two quite different jobs. He is the awkward crossing you have
-to negotiate, and he is one of the faces in the row you have to answer to. If
-those are the same idea, it is a good one: the god named for looking backwards
-sits among the judges who ask you what you have done.
+### A place among the judges
 
-### A posture with a distribution
+By the New Kingdom we can hear the name Hra-f-ha-f in a very
+different conversation. Someone who has died is addressing a company
+of judges, one at a time. For each judge there’s a particular wrong
+the speaker says he hasn’t done.
 
-Here is the thread I cannot close, and it is the most interesting thing on this
-page.
+In the papyrus made for a man called Maiherperi, there are forty-two
+of these declarations. Count along the first row and then six names
+into the second and you’ll meet the one whose face is behind him.
+Here he comes from a hollow, and Maiherperi denies defilement.
 
-The reversed-head position — face turned fully back — turns up all over the
-Egyptian underworld books. Two gods in the third hour of the night grasp a
-sceptre with their heads turned behind them. In the twelfth hour, twenty-four
-figures haul the sun's boat through a serpent, and every one of them is looking
-back at it.
+That makes him judge number twenty-seven. You’d find him in the same
+place in the list copied for Nebseni. But if you tried to locate him
+by counting to twenty-seven in another papyrus of the same dynasty,
+now in Cairo, you’d stop four names too soon. There are only
+thirty-two declarations in that copy and his comes next to last.
 
-And it is *absent* from other hours. Not rare — absent. The second, fourth,
-sixth, seventh and tenth divisions do not use it at all.
-
-So the posture means something specific, and the pattern of where it appears has
-been sitting in the working notes for this reference for a long time with no
-explanation attached.
-
-Then there is a god whose actual name is that posture.
-
-I want to be careful here, because this is precisely the kind of connection that
-feels conclusive and proves nothing. A resemblance is a lead, not an answer. It
-is entirely possible that the ferryman's backward face and the hauling gods'
-backward faces are two unrelated uses of one obvious idea.
-
-But it is the best lead the question has had, and it took a long time to notice —
-which is what happens when you have been tracking a *picture* across a dozen
-scenes without checking whether anyone was carrying that picture as a *name*.
+The old way of calling to him still works. You can find him by his
+face.

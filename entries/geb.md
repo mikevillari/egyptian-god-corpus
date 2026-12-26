@@ -74,7 +74,7 @@ counterpart Nut began their existence" [budge-1904].
 ## What the texts say
 
 **The four houses.** Budge records a scheme that is the tidiest cosmological
-statement in the corpus: the earth "formed his body and was called the *house of
+statement in this reference: the earth "formed his body and was called the *house of
 Seb*, just as the air was called the *house of Shu*, and the heaven the *house
 of Ra*, and the Underworld the *house of Osiris*" [budge-1904].
 

@@ -1,6 +1,6 @@
 # Hat-Mehit (ḥꜣt-mḥyt) — the goddess who wears her own province
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** unplaced
+**Status:** ◐ partial (2026-07-29)
 **Also known as:** Hat-mehit, Hatmehyt. "The dweller in **Atemet**"; "the **Mother** of Mendes"
 **Domains:** the nome of Mendes; later identified with Isis. Titles: "**the Eye of Ra, the lady of heaven, and the mistress of the gods**"
 **Cult centres:** **Mendes** (Tettu), in the Delta. Connected in some way with **Punt**

@@ -1,6 +1,6 @@
 # Mnevis (mr-wr) — the bull of Heliopolis, and Akhenaten's exception
 
-**Status:** ◐ partial (2026-07-30) · **Badge:** Graeco-Roman attestation of an older cult
+**Status:** ◐ partial (2026-07-30) · **Badge:** Greco-Roman
 **Also known as:** **Mnevis** is the Greek form (Μνέυις); Egyptian **Mer-wer**
 **Domains:** a living bull worshipped at Heliopolis as the physical form of a god
 **Cult centres:** **Heliopolis**
@@ -47,7 +47,7 @@ itself a period tell, and is discussed below.
 
 ## The Apis comparison, and what is missing
 
-The corpus has a full entry for [apis](apis.md), including the Serapeum burials
+This reference has a full entry for [apis](apis.md), including the Serapeum burials
 and the lifespan question. **Mnevis has nothing equivalent archived**: no
 description of his markings, no account of how he was selected, no burial
 catalogue, no epitaphs.

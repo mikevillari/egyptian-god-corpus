@@ -31,7 +31,7 @@ Natron is the substance the Egyptians dried bodies in; it is the working materia
 mummification. So the Great Green here is not holding the sea. **He is holding the two
 chemicals of preservation, one in each hand**, in a funerary papyrus.
 
-Whether the text intends that connection it does not say. The corpus records the pair and the
+Whether the text intends that connection it does not say. This reference records the pair and the
 context and draws no line between them.
 
 ## The goddess, in the north
@@ -47,8 +47,8 @@ he says, the counterpart was **Nekhebet**. And:
 **A god in the Papyrus of Ani; "the ancient goddess" in *Gods of the Egyptians*.** Budge does
 not notice, does not reconcile them, and gives no gender argument either way.
 
-**Both are kept, verbatim and unmerged** (C340, C377, C409). It may be one deity whose gender
-was unstable — which happened in Egypt and the corpus has recorded it before — or Budge
+**Both are kept, verbatim and unmerged**. It may be one deity whose gender
+was unstable — which happened in Egypt and this reference has recorded it before — or Budge
 reading two different figures under one transliteration. **Nothing here decides it.**
 
 ## And a lake
@@ -59,9 +59,9 @@ reading two different figures under one transliteration. **Nothing here decides 
 His own index lists both senses on separate pages: "**Uatch-ura, ii. 47; Lake of, ii. 60**."
 
 **So the same string is a god, a goddess and a body of water**, in one author, in one work.
-This is the epithet trap at full extension — the corpus's standing rule is that divine, royal
+This is the epithet trap at full extension — this reference's standing rule is that divine, royal
 and personal names, titles, places, tools and ordinary nouns are **indistinguishable in
-transliteration** (C403), and *wadj-wer* demonstrates three of those categories at once.
+transliteration**, and *wadj-wer* demonstrates three of those categories at once.
 
 It is also, of the three, the least surprising: **"great green" is a description of water
 before it is anybody's name.** A lake called the Great Green and a god called the Great Green

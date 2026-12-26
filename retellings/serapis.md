@@ -1,101 +1,37 @@
 :eyebrow: The figure, plainly
-:heading: The god who was designed
+:heading: The statue that acquired a name on arrival
+> Plutarch tells the story of a statue brought to Alexandria. The excavation of the Apis burials at Saqqara gives us a different way into the history of Serapis.
 
-Every other god in this reference emerged. Somebody watched the sun, or the river, or a
-scarab rolling dung, and over centuries a deity accumulated around the observation.
+The first person in the story to see the statue has a problem. He’s fairly sure he could recognise it again. He has no idea where it is.
 
-Serapis was **made**, on purpose, by a government, for a stated political reason. And we
-know who did it.
+This puts Ptolemy, king of Egypt, in a difficult position. The statue has given him instructions. It wants to be brought to Alexandria as quickly as possible.
 
-### The problem Ptolemy had
+### Someone who had been there
 
-Alexander's general took Egypt and found himself ruling two populations who did not share
-a religion, a language, or a view of who should be in charge.
+The king had seen the statue in a dream. In the version of the story told by Plutarch, the reader has a small advantage over the king. We know from the opening sentence that the statue is enormous, that the god looks like Pluto, lord of the dead, and that the place to start looking is Sinope.
 
-The Greeks were the administrators and the soldiers. The Egyptians were everybody else,
-with a temple system three thousand years old and a well-developed sense that Macedonians
-were not Egyptians.
+Ptolemy has to get there by telling his dream to his friends. Fortunately for him, one of the people they turn up has done a good deal of travelling. His name is Sosibius. He remembers seeing a statue just like that in Sinope.
 
-A shared god would help. But an *obviously invented* shared god would help nobody.
+Two other men, Soteles and Dionysius, get the task of bringing it back. Their mission takes a long time. Plutarch gives them credit for persistence and allows for a little help from the gods. He also makes it perfectly clear how they finally got possession of the statue. They stole it.
 
-### What he did
+### Two animals and a name
 
-Budge's assessment is the most clear-eyed sentence in his two volumes:
+When the statue goes on display in Egypt, the question changes. Where it came from is settled to the satisfaction of the people in the story. Who have they brought home?
 
-> all must admire the **astute action of Ptolemy**, who succeeded in making the Greeks
-> think that in worshipping this god they were adoring **one of their own native
-> deities**, and who persuaded the Egyptians that they were **maintaining the supremacy of
-> Osiris-Apis** in spite of the fact that the Macedonians were the rulers and masters of
-> the country.
+Among the people called on to give an opinion are Timotheus, a specialist in sacred law, and Manetho, an Egyptian from Sebennytus. They have two particularly useful clues to work with. There’s a serpent. And there’s Cerberus, the extraordinary dog who keeps watch at the entrance to the world of the dead.
 
-One god. Two audiences. Each told something different, and each told something true.
+The god looks like Pluto to them too. The name they persuade the king to give him is Serapis. Plutarch takes considerable trouble to explain the order of events. The statue acquired the name by which Alexandrians knew it only after it had arrived in their city.
 
-### The Egyptian half was real
+### What happened when a bull died
 
-This is what keeps Serapis from being a fraud, and it took me a while to see it.
+Leave Alexandria for a moment and go upriver to Memphis. For a long time before Ptolemy, people there had been caring for a living bull called Apis. When a bull died, the people responsible for his burial had to deal with a remarkable change in his condition. The dead Apis had a particularly close relationship with Osiris, ruler of the dead.
 
-**Asar-Hapi** — Osiris joined to the Apis bull — was not invented in Alexandria. The
-priests of Memphis had already fused them by the **Eighteenth Dynasty**, a thousand years
-earlier. The stelae from the Serapeum call Apis "the life of Osiris," and by the New
-Kingdom the composite was a recognised god of the underworld.
+Some of the clearest evidence for the importance of that relationship came out of the ground at Saqqara. Auguste Mariette, who excavated the burial place, had thousands of objects to sort through. He reckoned that about three thousand of them belonged in a study of Serapis. Almost all of those came from the burial place of the bulls.
 
-The logic behind it is clean. Apis is a **living** bull, replaced when he dies. Osiris is
-the god who *is* death. So the bull, at the moment he dies, becomes Osiris — and the
-Egyptians had been saying so for a millennium.
+You could spend a very long time working through that material before you got to anything that looked like the bearded figure in the Greek tradition. Mariette himself warned readers what a thoroughly Egyptian and funerary collection they were going to find.
 
-Ptolemy did not make that up. What he supplied was a **Greek body and a Greek name**:
-Σάραπις, a bearded man on a throne who looks exactly like Zeus, or like Pluto, and nothing
-whatever like a bull.
+### What the king had in mind
 
-The Egyptians were told the truth. The Greeks were told a different truth. Neither was
-lied to.
+It’s easy to imagine why a king ruling over people who spoke different languages might have welcomed a god with so many ways of making himself known. An influential account written in the early twentieth century gives Ptolemy credit for making two communities feel equally at home in the worship of Serapis.
 
-### Two pictures, one god
-
-The best evidence for how the trick worked is that **Serapis has two images that are
-mutually unrecognisable**.
-
-In the Egyptian register, Budge reproduces a figure captioned "Asar-Hapi" — the bull, or a
-bull-headed man, continuous with the Memphite cult that had been running for centuries.
-
-In the Greek register, a seated, bearded, entirely human deity of a completely
-conventional Hellenistic type.
-
-If you were shown both without labels you would not guess they were the same god. That is
-not a failure of the design. **That is the design.**
-
-### The library
-
-The Alexandrian Serapeum was, Budge says, "a very remarkable building" — modelled on the
-Memphite one, "richly painted and gilded," and possessed of "a fine library which was said
-to contain some **300,000 volumes**."
-
-A temple with a research library attached is not an Egyptian institution. It is a Greek
-one, built for a god with an Egyptian theology.
-
-**The building does exactly what the god does.** Both are Greek on the outside and
-Egyptian underneath, and both are serving two constituencies at once.
-
-### Osiris is Pluto
-
-Plutarch, explaining the whole thing to a Greek readership, puts it in four words: "Osiris
-is none other than **Pluto**."
-
-That sentence is the mechanism in miniature. It is not a translation — Osiris and Pluto
-are not the same conception at all, and anyone who knew both would notice. But it is
-*near enough to travel*, and travelling was the point.
-
-Serapis went further than any other Egyptian god. Isis spread widely too, but Serapis was
-built for export from the start: an Egyptian theology in a shape any Mediterranean city
-could recognise, deployable anywhere Greeks and Egyptians had to live in the same streets.
-
-### What I keep coming back to
-
-Almost everything else in this reference is the residue of people trying to explain
-something — the flood, the sunrise, why the dead have to be fed.
-
-Serapis is the residue of somebody trying to **govern**.
-
-And what is unsettling is that it worked, and that it worked partly by being honest. The
-Egyptian content was genuine, the antiquity was genuine, the theology held together. The
-only manufactured thing was the face.
+There’s a considerable distance between that confident explanation of the king’s motives and the story we started with. Plutarch was already looking back across centuries when he told it. And in his account, the person with the clearest idea of what was supposed to happen next, right from the beginning, was the statue.

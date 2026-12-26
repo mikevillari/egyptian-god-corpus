@@ -1,29 +1,39 @@
 {
   "slug": "ba-ra",
   "display_name": "Ba Ra",
-  "epithet": "searched, not found",
-  "grade": "stub",
-  "status_date": "2026-07-30",
+  "epithet": "sixth in a list from the tomb of Seti I",
+  "grade": "name-only",
+  "status_date": "2026-12-25",
   "generated": false,
+  "badge": "New Kingdom",
   "chips": [
-    "searched-not-found"
+    "attested-name-only"
+  ],
+  "also_known_as": [
+    "Ba-Rā (Budge)"
   ],
   "related": [
-    "master index"
+    "Khenti-qerer",
+    "Ra",
+    "the Epithet Trap"
   ],
   "sections": {
-    "What was searched, and what was found": "All **17 archived sources**, on 2026-07-30, with generated Budge-era spelling variants\nand a hyphen-insensitive pass.\n\nOne hit, and it is a fragment of transliterated Egyptian rather than a name.",
-    "Why this took so long": "`ba-ra` sat in the **`common-word` tier** — names where a search score is\nmeaningless because the name is also an ordinary word (C143). Counting could not\ntriage it; only reading could. **Of the 29 names in that tier, 22 turned out never\nto have been research at all** — nine Wikipedia disambiguation pages, six false\npositives, and this set.\n\n> ### ⚠ What this search did NOT cover\n>\n> The sweep generated **vowel-shifted variants of the modern spelling**. It could not\n> produce **Greek forms** (*Arsaphes* for Heryshaf, *Imouthes* for Imhotep) or **Budge's\n> hyphenated compounds** (*Ba-neb-Tettu* for Banebdjedet, *Heru-shefit* for Heryshaf).\n>\n> That gap has produced **demonstrably wrong verdicts**: Heryshaf scored one hit while\n> attested in four sources under six spellings, and Banebdjedet was graded absent while\n> *Ba-neb-Tettu* appears nine times. A hand-kept alternates table now covers the names that\n> could be identified by hand — **but it cannot be complete**, and this entry was not\n> individually checked against a Greek or compound form.\n>\n> **Read this as \"not found under the spellings searched,\" not as \"not in the archive.\"**\n> See C365 and C366.\n\n---"
+    "Overview": "In a list of divine figures from the tomb of Seti I, Budge prints **Ba-Rā** between Senki and Tem. His heading places the figures in the second corridor. The list also includes [Khenti-qerer](khenti-qerer.md) at number two [budge-1904].\n\nHere the numbered caption and the accompanying hieroglyphs make a difference. The words *ba* and *Ra* can come together in an ordinary sentence. In this list they occupy a place of their own. Whether the caption names a form of the sun god or a distinct being remains open.\n\n---"
   },
+  "attestations": [
+    {
+      "source": "[budge-1904]",
+      "locus": "Dynasty 19, Seti I, KV 17, second corridor in Budge’s description, II, p. 317, § XVIII, no. 6",
+      "attests": "Ba-Rā printed with hieroglyphs as one item in a list of names of gods with figures."
+    }
+  ],
   "sources": [
-    "Searched but not matched: all 17 archived sources.",
-    "`[wp-list-egyptian-deities]` — English Wikipedia, *List of Egyptian deities*. Aggregate list; census use only."
+    "`[budge-1904]` — E. A. Wallis Budge, [*The Gods of the Egyptians* II, p. 317](https://archive.org/details/godsofegyptianso02budg/page/317/mode/1up) (1904). Printed roster checked against the page image."
   ],
   "open_threads": [
-    "Obtain a source outside the current archive and search it directly.",
-    "Re-run `scripts/triage-stubs.py` after any new source is archived; this verdict is only as good as the 17 books behind it."
+    "Compare the tomb wall with Lefébure, *Les Hypogées royaux de Thèbes*, part I, pl. 15 ff. The number six locates the item in Budge’s print list only."
   ],
   "art_notes": [
-    "**Hold the slot.** Nothing is known about this figure."
+    "A name in the printed list leaves the corresponding figure to be identified on the wall."
   ]
 }

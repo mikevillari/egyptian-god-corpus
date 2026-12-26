@@ -12,20 +12,23 @@
     "budge-1906-egyptian-heaven-and-hell-vol1-alt-scan.txt",
     "budge-1914-literature-of-the-ancient-egyptians.txt",
     "herodotus-book2-account-of-egypt-macaulay.txt",
+    "herodotus-book3-history-macaulay.txt",
     "mariette-1882-serapeum-de-memphis-fr-ocr.txt",
     "maspero-1894-inscriptions-pyramides-saqqarah-fr.txt",
     "maspero-1912-hymne-au-nil-fr.txt",
+    "mercer-1952-pyramid-texts.txt",
     "naville-1886-todtenbuch-einleitung-de.txt",
     "petrie-1895-egyptian-tales-second-series-griffith.txt",
     "petrie-1895-egyptian-tales-westcar-ocr.txt",
     "plutarch-de-iside-et-osiride-babbitt-loeb.txt"
   ],
-  "note": "Hit counts are the best single variant spelling per name, matched on word boundaries, case-insensitive. 'absent' means no archived source contains the name under any generated variant \\u2014 it does NOT mean the deity is unattested, only that a new source is needed. Always eyeball a 'findable' result before trusting it: a common word will score high for the wrong reason.",
+  "note": "Hits count the strongest single spelling in one source. Terms with hits aggregate each spelling across sources. Absent means none of the tested spellings matched. Every match needs a human reading in context.",
   "counts": {
-    "findable": 13,
-    "marginal": 4,
-    "common-word": 16,
-    "absent": 223
+    "findable": 5,
+    "marginal": 2,
+    "common-word": 12,
+    "collision": 4,
+    "absent": 217
   },
   "entries": [
     {
@@ -38,34 +41,6 @@
       "terms_with_hits": {
         "Natar": 5,
         "Neter": 451
-      },
-      "snippet_alts": null,
-      "verdict": "common-word"
-    },
-    {
-      "slug": "imentet",
-      "name": "Imentet",
-      "tier": "thin",
-      "hits": 78,
-      "best_term": "amentet",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "amentet": 277
-      },
-      "snippet_alts": null,
-      "verdict": "collision"
-    },
-    {
-      "slug": "nebti",
-      "name": "Nebti",
-      "tier": "no article",
-      "hits": 57,
-      "best_term": "Nebt",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "Nabti": 2,
-        "Nebt": 221,
-        "Nebti": 6
       },
       "snippet_alts": null,
       "verdict": "common-word"
@@ -84,34 +59,6 @@
       "verdict": "common-word"
     },
     {
-      "slug": "sebeg",
-      "name": "Sebeg",
-      "tier": "no article",
-      "hits": 41,
-      "best_term": "Sebek",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Sebek": 89
-      },
-      "snippet_alts": null,
-      "verdict": "collision"
-    },
-    {
-      "slug": "ariti",
-      "name": "Ariti",
-      "tier": "no article",
-      "hits": 30,
-      "best_term": "Arit",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "Arit": 44,
-        "Ariti": 3,
-        "ariti": 3
-      },
-      "snippet_alts": null,
-      "verdict": "common-word"
-    },
-    {
       "slug": "neterti",
       "name": "Neterti",
       "tier": "no article",
@@ -122,54 +69,6 @@
         "Netert": 34,
         "Neterta": 2,
         "Neterti": 2
-      },
-      "snippet_alts": null,
-      "verdict": "collision"
-    },
-    {
-      "slug": "meret",
-      "name": "Meret",
-      "tier": "thin",
-      "hits": 13,
-      "best_term": "Mert",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Meret": 1,
-        "Mert": 31
-      },
-      "snippet_alts": [
-        "Mert"
-      ],
-      "verdict": "collision"
-    },
-    {
-      "slug": "shepsy",
-      "name": "Shepsy",
-      "tier": "thin",
-      "hits": 10,
-      "best_term": "Sheps",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Shapsi": 1,
-        "Sheps": 15,
-        "Shepsi": 4,
-        "Shepsu": 1
-      },
-      "snippet_alts": [
-        "Shepsi"
-      ],
-      "verdict": "collision"
-    },
-    {
-      "slug": "qerhet",
-      "name": "Qerhet",
-      "tier": "no article",
-      "hits": 10,
-      "best_term": "kerhet",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
-      "terms_with_hits": {
-        "Qerhet": 4,
-        "kerhet": 11
       },
       "snippet_alts": null,
       "verdict": "collision"
@@ -208,7 +107,7 @@
       "best_term": "Shed",
       "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
       "terms_with_hits": {
-        "Shed": 22
+        "Shed": 24
       },
       "snippet_alts": null,
       "verdict": "common-word"
@@ -225,38 +124,6 @@
       },
       "snippet_alts": null,
       "verdict": "common-word"
-    },
-    {
-      "slug": "sopdu",
-      "name": "Sopdu",
-      "tier": "thin",
-      "hits": 5,
-      "best_term": "Septu",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "Septu": 10,
-        "Sopd": 2,
-        "Sopdu": 1,
-        "Soped": 1
-      },
-      "snippet_alts": [
-        "Septu",
-        "Sopedu"
-      ],
-      "verdict": "findable"
-    },
-    {
-      "slug": "iat",
-      "name": "Iat",
-      "tier": "thin",
-      "hits": 5,
-      "best_term": "Iat",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "Iat": 10
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
     },
     {
       "slug": "sak",
@@ -299,19 +166,6 @@
       "verdict": "findable"
     },
     {
-      "slug": "septu",
-      "name": "Septu",
-      "tier": "no article",
-      "hits": 5,
-      "best_term": "Septu",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "Septu": 10
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
-    },
-    {
       "slug": "urrta",
       "name": "Urrta",
       "tier": "no article",
@@ -338,17 +192,17 @@
       "verdict": "common-word"
     },
     {
-      "slug": "unnit",
-      "name": "Unnit",
-      "tier": "no article",
+      "slug": "wosret",
+      "name": "Wosret",
+      "tier": "thin",
       "hits": 4,
-      "best_term": "ennit",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol1-ocr.txt",
+      "best_term": "Wosret",
+      "best_source": "mercer-1952-pyramid-texts.txt",
       "terms_with_hits": {
-        "ennit": 5
+        "Wosret": 4
       },
       "snippet_alts": null,
-      "verdict": "collision"
+      "verdict": "findable"
     },
     {
       "slug": "ur-a",
@@ -363,19 +217,6 @@
       },
       "snippet_alts": null,
       "verdict": "common-word"
-    },
-    {
-      "slug": "sepa",
-      "name": "Sepa",
-      "tier": "thin",
-      "hits": 3,
-      "best_term": "Sepa",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "Sepa": 14
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
     },
     {
       "slug": "seret",
@@ -405,19 +246,6 @@
       "verdict": "common-word"
     },
     {
-      "slug": "izi",
-      "name": "Izi",
-      "tier": "thin",
-      "hits": 2,
-      "best_term": "Izi",
-      "best_source": "maspero-1912-hymne-au-nil-fr.txt",
-      "terms_with_hits": {
-        "Izi": 5
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
-    },
-    {
       "slug": "temet",
       "name": "Temet",
       "tier": "thin",
@@ -429,89 +257,6 @@
       },
       "snippet_alts": null,
       "verdict": "collision"
-    },
-    {
-      "slug": "am-heh",
-      "name": "Am-heh",
-      "tier": "thin",
-      "hits": 2,
-      "best_term": "Am-heh",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Am-heh": 2,
-        "Amheh": 2
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
-    },
-    {
-      "slug": "ba-ra",
-      "name": "Ba-Ra",
-      "tier": "no article",
-      "hits": 2,
-      "best_term": "Ba-Ra",
-      "best_source": "budge-1905-book-of-gates-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Ba-Ra": 3,
-        "BaRa": 3
-      },
-      "snippet_alts": null,
-      "verdict": "common-word"
-    },
-    {
-      "slug": "djefa",
-      "name": "Djefa",
-      "tier": "no article",
-      "hits": 2,
-      "best_term": "tchefa",
-      "best_source": "budge-1895-book-of-the-dead-ani-ocr.txt",
-      "terms_with_hits": {
-        "tchefa": 5
-      },
-      "snippet_alts": null,
-      "verdict": "collision"
-    },
-    {
-      "slug": "maa-ha-f",
-      "name": "Maa-ha-f",
-      "tier": "no article",
-      "hits": 2,
-      "best_term": "Maa-ha-f",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Maa-ha-f": 2,
-        "Maahaf": 2
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
-    },
-    {
-      "slug": "metu-ta-f",
-      "name": "Metu-ta-f",
-      "tier": "no article",
-      "hits": 2,
-      "best_term": "Metu-ta-f",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Metu-ta-f": 2,
-        "Metutaf": 2
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
-    },
-    {
-      "slug": "ur-at",
-      "name": "Ur-at",
-      "tier": "no article",
-      "hits": 2,
-      "best_term": "Ur-at",
-      "best_source": "budge-1901-book-of-the-dead-vol3-english.txt",
-      "terms_with_hits": {
-        "Ur-at": 4,
-        "Urat": 4
-      },
-      "snippet_alts": null,
-      "verdict": "findable"
     },
     {
       "slug": "duau",
@@ -530,20 +275,6 @@
       "verdict": "marginal"
     },
     {
-      "slug": "khenti-qerer",
-      "name": "Khenti-qerer",
-      "tier": "no article",
-      "hits": 1,
-      "best_term": "Khenti-qerer",
-      "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
-      "terms_with_hits": {
-        "Khenti-qerer": 1,
-        "Khentiqerer": 1
-      },
-      "snippet_alts": null,
-      "verdict": "marginal"
-    },
-    {
       "slug": "metni",
       "name": "Metni",
       "tier": "no article",
@@ -552,19 +283,6 @@
       "best_source": "budge-1904-gods-of-the-egyptians-vol2-ocr.txt",
       "terms_with_hits": {
         "Metn": 1
-      },
-      "snippet_alts": null,
-      "verdict": "marginal"
-    },
-    {
-      "slug": "unnuit",
-      "name": "Unnuit",
-      "tier": "no article",
-      "hits": 1,
-      "best_term": "annuit",
-      "best_source": "budge-1901-book-of-the-dead-vol3-english.txt",
-      "terms_with_hits": {
-        "annuit": 2
       },
       "snippet_alts": null,
       "verdict": "marginal"
@@ -603,42 +321,6 @@
       "verdict": "absent"
     },
     {
-      "slug": "sopdet",
-      "name": "Sopdet",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
-      "slug": "iunmutef",
-      "name": "Iunmutef",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": [
-        "Her-iunmutef",
-        "Horus-Iunmutef"
-      ],
-      "verdict": "absent"
-    },
-    {
-      "slug": "mehet-weret",
-      "name": "Mehet-Weret",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
       "slug": "pataikos",
       "name": "Pataikos",
       "tier": "moderate",
@@ -663,17 +345,6 @@
     {
       "slug": "kek-and-kauket",
       "name": "Kek and Kauket",
-      "tier": "moderate",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
-      "slug": "hedjhotep",
-      "name": "Hedjhotep",
       "tier": "moderate",
       "hits": 0,
       "best_term": null,
@@ -910,17 +581,6 @@
       "verdict": "absent"
     },
     {
-      "slug": "wadj-wer",
-      "name": "Wadj-wer",
-      "tier": "thin",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
       "slug": "raet-tawy",
       "name": "Raet-Tawy",
       "tier": "thin",
@@ -958,17 +618,6 @@
     {
       "slug": "ha",
       "name": "Ha",
-      "tier": "thin",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "absent"
-    },
-    {
-      "slug": "wosret",
-      "name": "Wosret",
       "tier": "thin",
       "hits": 0,
       "best_term": null,
@@ -3052,17 +2701,6 @@
       "terms_with_hits": null,
       "snippet_alts": null,
       "verdict": "absent"
-    },
-    {
-      "slug": "yam",
-      "name": "Yam",
-      "tier": "mislinked",
-      "hits": 0,
-      "best_term": null,
-      "best_source": null,
-      "terms_with_hits": null,
-      "snippet_alts": null,
-      "verdict": "common-word"
     },
     {
       "slug": "baalat-gebal",

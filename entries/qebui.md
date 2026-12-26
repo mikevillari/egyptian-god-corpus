@@ -18,7 +18,7 @@ Source grading in that list: **Minor deities / Gods**.
 > **Group:** **the Gods of the Four Winds** — the **North Wind**. Budge's set: **Qebui**
 > north, **Shehbui** south, **Henkhisesui** east, **Hutchaiui** west [budge-1904].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the source
+> Under the **companies rule** this is a pointer rather than an entry: the source
 > names the member and describes only the set it belongs to. See [shehbui](shehbui.md),
 > where the set is set out, and [henkhisesui](henkhisesui.md).
 

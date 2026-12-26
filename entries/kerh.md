@@ -1,6 +1,6 @@
 # Kerh (krḥ) — night, or repose
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Ogdoad · **Chips:** attested-in-pair · name-unstable
+**Status:** ◐ partial (2026-07-29) · **Chips:** attested-in-pair · name-unstable
 **Also known as:** Gerh, Kek (modern usage varies); Kerh, Kekh (Budge). **The texts substitute other names for him entirely**: Ni, Nenu, Nut, or even Amen
 **Domains:** night; or the inactive powers of the primeval abyss — nature at rest
 **Cult centres:** Khemennu / Hermopolis, as seventh of the Ogdoad
@@ -43,7 +43,7 @@ without a beetle upon it, or the head of a snake" [budge-1904].
 ## What the texts say
 
 **Nature at rest, before or after.** This is the most abstract deity in the
-Ogdoad and possibly in the corpus. Not darkness, not water, not time — the
+Ogdoad and possibly in this reference. Not darkness, not water, not time — the
 *condition of being inactive*, and explicitly either side of activity. Something
 that has not started yet and something that has stopped are the same god.
 
@@ -86,7 +86,7 @@ None recorded in the sources here.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. I, the section on the paut of Hermopolis. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`).
-- `[lanzone]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff., cited by Budge at second hand. Public domain; not archived here.
+- `[lanzone-1881]` — Lanzone, *Dizionario di Mitologia Egizia*, pll. 168 ff., cited by Budge at second hand. Public domain; not archived here.
 - `[brugsch-religion]` — Brugsch, *Religion und Mythologie der alten Aegypter*, p. 142, cited by Budge. Public domain; not archived here.
 - `[maspero-myth]` — Maspero, *La Mythologie Égyptienne*, p. 257, cited by Budge. Public domain; not archived here.
 

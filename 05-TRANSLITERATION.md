@@ -89,17 +89,21 @@ Budge's transliteration conventions. The list is evidence, not a theory:
 | Census (modern) | Budge writes | The mapping |
 |---|---|---|
 | Wepwawet | **Ap-uat** | **`Ap-` = `Wep-`** |
-| Djefa | **tchefa** | **`tch-` = `dj-`** |
 | Sopdu | **Sept / Septu** | final **`-du` = `-tu`** (voiced/unvoiced) |
 | Buchis | **Bakha** | — |
-| Meret | **Mert** | dropped medial vowel |
+| Meret | **Mert** | Check the scene. The jubilee singer and Meretseger have distinct evidence. |
 | Unnit | **ennit** | **`u-` = `e-`** |
 | Temet | **Tamat** | vowel colour |
 | Tatenen | **Ta-Tenen / Tanen** | Budge hyphenates; also contracts |
 
-**Two collisions are NOT equivalences** and must not be added to this table:
-**`imentet` → *amentet*** (the West, an ordinary noun) and **`sebeg` → *Sebek*** (Sobek, a
-different god). The `collision` verdict flags "look at this," not "these are the same."
+**A spelling match is a lead.** Check the subject, the context and the date.
+
+- [Imentet](entries/imentet.md) can be a place or a person. In PT 254 the Beautiful West speaks to the king. Direction alone proves little.
+- [Sebeg](entries/sebeg.md) is *sbg*, Mercury in the astronomical lists. *Sebek* is a spelling for Sobek.
+- [Iat](entries/iat.md) appears as *’iȝ.t* in Mercer, PT 211 §131d. Look for the nurse. The ordinary word for body in Budge is a separate search result.
+- [Sopdet](entries/sopdet.md) appears as *Sothis* in Mercer and as *spdt* in the astronomical catalogues. Compare PT 442 §822 with the spelling *Śȝḥ* for [Sah](entries/sah.md) at §819.
+- Preserve sight of dots, spaces and hyphens in the original. *Khenti - Qerer* and *Ba - Rā* on Budge II p. 317 are numbered labels. The index alone cannot supply their context.
+- The proposed equivalence of Djefa with *tchefa* has been withdrawn. Food terms found in a spell cannot establish a divine name on their own (C382).
 
 ### The `-it` rule for city goddesses
 

@@ -45,7 +45,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Third Division of the Tuat](../pages/the-third-division.md) — the **goddess who holds an eye of Horus in each hand** — figure 22 of the lower register, standing beside Khetra, warder of the Field [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the figure and describe only the register it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the figure and describe only the register it belongs to.
 
 ---
 

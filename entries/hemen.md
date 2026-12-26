@@ -1,6 +1,6 @@
 # Hemen — a name in the Book of the Dead god-list
 
-**Status:** ○ name-only (2026-07-29) · **Badge:** uncertain
+**Status:** ○ name-only (2026-07-29)
 **Also known as:** none recorded
 **Domains:** unknown
 **Cult centres:** none identified in the archived sources

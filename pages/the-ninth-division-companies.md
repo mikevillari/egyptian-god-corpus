@@ -80,7 +80,7 @@ day." No weapons, no gates, no hauling. Compare the
 [hours](the-hours-of-the-day-and-night.md), which are stages: this company's
 contribution to getting the sun through the night is **saying things**.
 
-That fits the corpus's broader finding about Egyptian magic — that it is
+That fits this reference's broader finding about Egyptian magic — that it is
 executive rather than miraculous ([heka](../entries/heka.md), C121, C200). Here
 an entire company exists to supply the utterance.
 
@@ -88,10 +88,10 @@ an entire company exists to supply the utterance.
 register above — so it is a formula of this division rather than a remark about
 these goddesses. Both companies are described as things Horus **made**.
 
-The corpus has one other manufactured divine figure — [bata](../entries/bata.md)'s
+This reference has one other manufactured divine figure — [bata](../entries/bata.md)'s
 wife, framed by Khnum at Ra's order with "the essence of every god" in her — and
 the vocabulary of divine beings being *fabricated* now recurs across two
-unrelated texts (C230).
+unrelated texts.
 
 ## The twelve uraei
 
@@ -177,7 +177,7 @@ first time.
 
 They were found only because the **common-word tier** was finally read rather
 than scored: `perit` sat there as an unresearched name, and reading her context
-produced a complete roster of twelve (C225). **The names were in an archived file
+produced a complete roster of twelve. **The names were in an archived file
 the whole time.**
 
 > ### Why there are no individual entries for these twelve

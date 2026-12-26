@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** **the twelve who slay the enemies of Ra** — one of twelve in three groups of four who accompany Ra eastward and “slay all his enemies” — the javelin-bearers are **Setu, Rau, Khesfu, Nekenu**, beside the arrow-bearers (Tepthera, Shesera, Temau, Utu) and the bowmen (Pesthi, Shemerthi, Thesu, Kha-a) [budge-1904].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
 
 ---
 

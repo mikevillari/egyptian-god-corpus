@@ -31,17 +31,17 @@ in the Heliopolitan account, the world is spoken into being.
 **Here they are items 13 and 14 on a list of one god's attributes.**
 
 So the same names are, depending on the passage, **independent deities of the first rank** and
-**components of Ra**. The corpus does not resolve that — it is the central ambiguity of
+**components of Ra**. This reference does not resolve that — it is the central ambiguity of
 Egyptian theology and not a transcription problem. But it does mean this roster is **not a bin
 of minor names**: it is a list in which two entries are major gods, which is the same lesson
-the First Division's singing goddesses taught (C427).
+the First Division's singing goddesses taught.
 
 **And it is a warning about the rest.** *Nekht* is "strength," *Maa* is "sight," *Setem* is
 "hearing." **These are ordinary nouns.** A census that harvests names from such a list will
 produce gods called Strength and Hearing — see [the epithet trap](../pages/the-epithet-trap.md).
 **Sheps is a real name in a real text, and it is also just the word for wealth.**
 
-Under the **companies rule** (C246) this is a pointer rather than an entry.
+Under the **companies rule** this is a pointer rather than an entry.
 
 ---
 

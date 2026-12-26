@@ -53,7 +53,7 @@ dawn — the same argument the royal titulary makes above ground with
 
 **They have no story.** This is worth stating plainly rather than dressing up: the
 Khnemiu have a name, a count, a crown, a position in a scene, and a duty. There is
-no narrative, no cult, no epithet, no individual member. The corpus records them at
+no narrative, no cult, no epithet, no individual member. This reference records them at
 ◐ partial because that is precisely what the evidence is.
 
 ## Iconography

@@ -14,7 +14,7 @@ a wading bird from the Nile marshes, grey and thin and entirely unspectacular.
 
 Greek writers turned it into the phoenix: a gold-and-scarlet eagle that
 immolates itself and rises from its own ashes. Almost none of that is Egyptian.
-The Bennu is one of the clearest cases in the corpus where **a famous myth can
+The Bennu is one of the clearest cases in this reference where **a famous myth can
 be watched being manufactured** — a plain Egyptian idea, a Greek retelling, and
 Budge standing between them saying flatly that the texts do not support it.
 
@@ -59,7 +59,7 @@ result of misunderstandings of the Egyptian myth."
 > the 1,461-year cycle and the self-producing nest to **Herodotus ii. 73**.
 > Herodotus is now archived and says none of it.
 >
-> **What Herodotus actually reports** [herodotus-bk2]:
+> **What Herodotus actually reports** [herodotus-ii]:
 >
 > - The phoenix "comes to them very rarely, at intervals, as the people of
 >   Heliopolis say, of **five hundred years**… he comes regularly when his father
@@ -76,14 +76,14 @@ result of misunderstandings of the Egyptian myth."
 > carries its dead father's embalmed body to Heliopolis for burial.
 >
 > The burning belongs to later writers — Tacitus, Pliny, Lucian, Philostratus —
-> whom Budge lists in the same breath and does not distinguish. **The corpus
+> whom Budge lists in the same breath and does not distinguish. **This reference
 > repeated that conflation until the primary text was read.**
 
 **Herodotus disbelieves it, in writing.** Two disclaimers sit inside the passage,
 and both were lost in transmission. He says he never saw the bird — "**I did not
 myself see except in painting**" — and of the myrrh-egg story he says flatly:
 "**This bird they say (but I cannot believe the story) contrives as
-follows**" [herodotus-bk2].
+follows**" [herodotus-ii].
 
 The author with a reputation for credulity is, on this subject, the only witness
 in the chain who says out loud that he does not believe it.
@@ -157,14 +157,14 @@ retreating there after Horus wounded him [budge-1904].
 | `[budge-1904]` | *Gods of the Egyptians* II, citing BD xvii. 7–9 | Ra's first rising at Henen-su as the first act of creation — separating earth from sky |
 | `[budge-1904]` | *Gods of the Egyptians* II | the Bennu as the soul of Ra and the living symbol of Osiris |
 | `[budge-1904]` | *Gods of the Egyptians* II, citing BD liv, lvi, lix | "I germinate as it germinateth… [my] breath is [its] breath" |
-| `[herodotus-bk2]` | *Histories* II. 73, direct | 500-year interval; comes when his father dies; gold and red feathers; eagle-like; **from Arabia**; carries the father embalmed in a **myrrh egg** to the temple of the Sun |
-| `[herodotus-bk2]` | *Histories* II. 73, direct | "I did not myself see except in painting"; "**but I cannot believe the story**" |
+| `[herodotus-ii]` | *Histories* II. 73, direct | 500-year interval; comes when his father dies; gold and red feathers; eagle-like; **from Arabia**; carries the father embalmed in a **myrrh egg** to the temple of the Sun |
+| `[herodotus-ii]` | *Histories* II. 73, direct | "I did not myself see except in painting"; "**but I cannot believe the story**" |
 | `[budge-1904]` | *Gods of the Egyptians* II, reporting the classical writers | the burning, the 1,461-year cycle, the nest, the worm, the 7,006 years — **attributed by Budge in a way that implicates Herodotus, wrongly** |
 
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II, the Bennu section. Public domain, archived in `sources-texts/`. Budge caveat applies, but note that on this entry he is doing source criticism and doing it well.
-- `[herodotus-bk2]` — Herodotus, *Histories* Book II (*An Account of Egypt*), Macaulay translation. Public domain, **archived 2026-07-29 in `sources-texts/`**. Fetching this corrected the entry; see the correction box above.
+- `[herodotus-ii]` — Herodotus, *Histories* Book II (*An Account of Egypt*), Macaulay translation. Public domain, **archived 2026-07-29 in `sources-texts/`**. Fetching this corrected the entry; see the correction box above.
 - `[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani* (1895). Archived. Chapter xvii is present and should be read against Budge's 1904 paraphrase.
 
 ## Open threads

@@ -1,6 +1,6 @@
 # Heneb — the god somebody planted two vineyards for
 
-**Status:** ○ name-only (2026-07-30) · **Badge:** Late Period
+**Status:** ○ name-only (2026-07-30) · **Badge:** Late & Ptolemaic
 **Also known as:** **Henbi** (Budge's form in BD ch. clxxx, "he appears to be identical")
 **Domains:** probably **grain and the produce of the land** — Budge's inference, flagged as such
 **Cult centres:** **Henen-su** (Herakleopolis)
@@ -23,7 +23,7 @@ spending money.
 Note what Budge does here, and that the entry keeps the distinction: **"of the attributes of
 this god we know nothing"** is his statement of fact; **"it is probable that he presided over
 grain"** is his guess, made from the vineyards and from the surrounding discussion of
-agricultural festivals. The guess may well be right. **It is not evidence** (C374).
+agricultural festivals. The guess may well be right. **It is not evidence**.
 
 ## The other name
 
@@ -34,11 +34,11 @@ agricultural festivals. The guess may well be right. **It is not evidence** (C37
 
 So there is a second attestation under a second spelling, with **a chapter and a line
 number** — and Budge's identification of the two is hedged ("appears to be"). The entry
-records the pointer and does not merge them (C379).
+records the pointer and does not merge them.
 
 **And note where the association with grain actually comes from**: the neighbouring word
 *heribet*, "corn-lands." That is an argument from a similar-sounding word in the same book,
-which is exactly the reasoning the corpus has had to withdraw three times (C368, C382).
+which is exactly the reasoning this reference has had to withdraw three times.
 **Budge's inference is plausible and is built on a resemblance.**
 
 ## The context

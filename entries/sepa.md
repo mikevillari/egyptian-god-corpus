@@ -10,7 +10,7 @@
 > ### Written off as a false positive, and it was half right
 >
 > `sepa` was recorded as a **search artefact** — a `\bSepa` pattern with no closing
-> boundary matched **"separate"** across every source, roughly ninety times (C169). The
+> boundary matched **"separate"** across every source, roughly ninety times. The
 > lesson taken was to anchor both ends. **The lesson not taken was to re-run it anchored.**
 > With `\bSepa\b` there are **eight real hits**, and one of them is a sentence in the Book
 > of the Dead. *A false positive was allowed to stand in for a negative result.*

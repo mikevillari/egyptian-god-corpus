@@ -41,8 +41,8 @@ And the detail that explains the delay:
 **The interval between making the god and burying him is the length of his gestation.** The
 ritual is timed to a pregnancy.
 
-Under the **companies rule** (C246) this is a pointer rather than an entry. **Found by
-locating the name and reading the ceremony whole** (C393).
+Under the **companies rule** this is a pointer rather than an entry. **Found by
+locating the name and reading the ceremony whole**.
 
 ---
 

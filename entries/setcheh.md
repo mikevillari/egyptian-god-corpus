@@ -43,7 +43,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** **the serpents of the Pyramid Text formulae** — one of the serpents named in the Pyramid Text spells — Ufa, Nai, Heka, Hekret, **Setcheh**, Akeneh, Amen, Hau, Antaf, Tcheser-tep, Thethu, Hemth, Senenahemthet [budge-1904], of which Budge notes Maspero thought they “must have presented serious difficulties to the king’s literati”.
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the source names the member and describes only the set it belongs to.
 
 ---
 

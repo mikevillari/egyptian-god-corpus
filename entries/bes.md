@@ -72,7 +72,7 @@ that exceptions carry meaning. Budge: "He is sometimes drawn in profile, like th
 Egyptian gods, but **usually he appears full face, like the goddess
 [Qetesh](qetesh.md)**" [budge-1904].
 
-Those two are the corpus's only full-face deities, and both are gods you met at close
+Those two are this reference's only full-face deities, and both are gods you met at close
 range — Qetesh on a private stele, Bes on the handle of your mirror. A profile figure is
 *in a scene*. A frontal one is **looking at you**.
 
@@ -97,7 +97,7 @@ recruiting the alarming thing (the hippopotamus of [Taweret](taweret.md), the co
 applied to a face: something ugly enough to turn away what is coming.
 
 But he is also "a god who **studied to find them pleasure and amusement**"
-[budge-1904] — and he plays the harp. Nothing else in the corpus is both a deterrent and
+[budge-1904] — and he plays the harp. Nothing else in this reference is both a deterrent and
 entertainment.
 
 **Where the evidence lives is the finding.** No temple, no festival, no priesthood, no
@@ -145,7 +145,7 @@ Temu.
 ## Sources
 
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived in `sources-texts/`. Budge caveat applies (`04-BIBLIOGRAPHY.md`); note his reading of the feather tiara as marking a "savage" origin is period inference, not evidence.
-- `[muller-asien]`, `[wiedemann]`, `[lanzone]` — cited by Budge at second hand for the origin question, the Kahun figures, and the harp plates. Public domain; not archived here.
+- `[muller-asien]`, `[wiedemann]`, `[lanzone-1881]` — cited by Budge at second hand for the origin question, the Kahun figures, and the harp plates. Public domain; not archived here.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 
 ## Open threads

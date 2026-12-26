@@ -17,6 +17,7 @@ ranking and have to be caught, not inherited.
 
     python3 scripts/rank-research.py
 """
+import argparse
 import json
 import re
 import time
@@ -48,11 +49,27 @@ def batched(seq, n):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cached", action="store_true",
+                        help="Report current stub tiers against the saved census without rewriting it")
+    args = parser.parse_args()
     entries = json.loads((ROOT / "data" / "entries.json").read_text())["entries"]
     census = {d["name"]: d for d in
               json.loads((ROOT / "data" / "master-index.json").read_text())["deities"]}
 
     stubs = [e for e in entries if e.get("grade") == "stub"]
+    if args.cached:
+        saved = json.loads(OUT.read_text())
+        tiers = {r["slug"]: r["tier"] for r in saved["entries"]}
+        counts = {}
+        for e in stubs:
+            tier = tiers.get(e["slug"], "unranked")
+            counts[tier] = counts.get(tier, 0) + 1
+        print(f"{len(stubs)} current stubs against {len(tiers)} saved rankings")
+        for tier, n in sorted(counts.items()):
+            print(f"  {n:4d}  {tier}")
+        return
+
     targets = []
     for e in stubs:
         c = census.get(e["display_name"])
@@ -66,8 +83,7 @@ def main():
             d = api(titles=titles, prop="info|extracts", exintro=1,
                     explaintext=1, exlimit="max", redirects=1)
         except Exception as ex:
-            print("  batch failed:", ex)
-            continue
+            raise SystemExit(f"Batch failed, keeping existing rankings: {ex}") from ex
         for p in d["query"]["pages"]:
             info[p["title"]] = {
                 "missing": bool(p.get("missing")),

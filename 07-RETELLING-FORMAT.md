@@ -28,8 +28,19 @@ It is not a lowering of standards. It is a different job, done in the open.
 invention, and a retelling for a ⚠ audit entry would dress up a name that could
 not be traced. Those pages have nothing to retell, and saying so is the point.
 
+**The one exception, established in practice:** an ⚠ audit entry may carry a
+retelling when the story being told *is the audit* — a name searched and not
+found (Upast), a scholar's claim tested and refuted (Sokar), a source
+attribution that fell apart on fetching the source (Hermanubis). The retelling
+narrates the method and refuses the myth; it never supplies the story the
+record lacks.
+
 As entries are researched and promoted, they become eligible. Coverage is
-derived, never listed: todo = full/partial entries minus `retellings/<slug>.md`.
+derived, never listed: todo = full/partial entries minus `retellings/<slug>.md`,
+**minus entries whose group page already carries the story** — a member of the
+Four Sons, the Ogdoad, the Gate Deities or another roster is covered by its
+group page and does not need a second telling. `scripts/lint-retellings.py`
+computes this and prints what is still to write.
 
 ## File format
 

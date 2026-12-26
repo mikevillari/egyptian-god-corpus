@@ -21,7 +21,7 @@ If Astennu is a name of Thoth, then the list of four judges contains Thoth
 twice, under two names, sitting in different seats.
 
 The entry is graded ⚠ because **the contradiction is the content**. Resolving it
-would take a source this project does not have; stating it precisely is
+would take a source this reference does not have; stating it precisely is
 achievable now and is worth more than picking a side.
 
 ## What the texts say
@@ -68,7 +68,7 @@ catalogued, and nothing about whether it was a distinct being.
 3. **Budge is simply wrong in the glossary.** *Would require:* checking his
    source for the identification, which he does not give.
 
-The corpus cannot currently choose. What it can do is refuse to smooth the
+This reference cannot currently choose. What it can do is refuse to smooth the
 problem over — most accounts of Astennu state reading 2 without mentioning that
 the primary vignette shows four separate figures.
 
@@ -92,7 +92,7 @@ conflict, the discipline is to say so and let the reader see the seam.
 
 - `[budge-1895]` — Budge, *The Book of the Dead: Papyrus of Ani* (1895). Public domain, archived. Both sides of the contradiction are his.
 - `[budge-1904]` — Budge, *The Gods of the Egyptians* (1904), vol. II. Public domain, archived.
-- `[naville-todtenbuch]` — Naville, *Das aegyptische Todtenbuch*, Bd. II Bl. 79 — cited by Budge on the adjacent passage. **Not fetched.** Naville collates multiple papyri, which is exactly what this question needs: **do other witnesses of ch. xviii also list four?**
+- `[naville-1886]` — Naville, *Das aegyptische Todtenbuch*, Bd. II Bl. 79 — cited by Budge on the adjacent passage. **Not fetched.** Naville collates multiple papyri, which is exactly what this question needs: **do other witnesses of ch. xviii also list four?**
 
 ## Open threads
 

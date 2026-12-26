@@ -75,7 +75,7 @@ it; but as soon as the words cease Temu disappears into the serpent"
 ## What the texts say
 
 **"From being one god I became three."** This is the cleanest statement of
-plurality-from-unity in the corpus, and it is arithmetic, not metaphor. One
+plurality-from-unity in this reference, and it is arithmetic, not metaphor. One
 becomes three by emitting two. Everything after — nine gods, twelve gods, the
 whole Ennead — is expansion of that first division.
 

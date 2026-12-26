@@ -1,5 +1,5 @@
 > **A warning before you read this, added after it was written.** The ritual
-> below is quoted from Budge, who attributes it to Plutarch. This project has
+> below is quoted from Budge, who attributes it to Plutarch. This reference has
 > since fetched Plutarch's *On Isis and Osiris* and **the passage is not in it**
 > — no Hermanubis, no cocks. Where Budge got it is now an open question. I have
 > left the page standing rather than quietly deleting it, because the idea in it

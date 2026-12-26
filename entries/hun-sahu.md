@@ -28,7 +28,7 @@ real one when someone finds it in a primary source and fills in the format from
 
 > **Group:** [the Third Division of the Tuat](../pages/the-third-division.md) — **one of four gods** — with Sah-ab, Thema and Thet-em-kerh — in the upper register, among the beings whose souls speak over them and whose work is to make the Nile flow [budge-1905].
 >
-> Under the **companies rule** (C246) this is a pointer rather than an entry: the sources name the figure and describe only the register it belongs to.
+> Under the **companies rule** this is a pointer rather than an entry: the sources name the figure and describe only the register it belongs to.
 
 ---
 

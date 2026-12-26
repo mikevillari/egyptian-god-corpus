@@ -14,7 +14,8 @@ one, because the strata are dated.
 
 | Badge | Meaning | Example |
 |---|---|---|
-| **Old Kingdom** | in the Pyramid Texts — the deepest stratum, c. 2350 BCE | Atum, Ra, Osiris, Nut |
+| **Early Dynastic** | on Predynastic or Early Dynastic objects — palettes, labels, seal impressions, royal names — before any religious text | Neith, Set, Bata, Apis |
+| **Old Kingdom** | in the Pyramid Texts — the deepest textual stratum, c. 2350 BCE | Atum, Ra, Osiris, Nut |
 | **Middle Kingdom** | first appears in the Coffin Texts | many Duat demons |
 | **New Kingdom** | first appears in the Book of the Dead or the underworld books | the gate guardians, the hour-deities |
 | **Late & Ptolemaic** | first attested in the great temple theologies | local Edfu and Dendera gods |

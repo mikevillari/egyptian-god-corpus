@@ -87,13 +87,13 @@ one idea that makes him distinctive — that the opposite of order is not evil b
 | Source | Locus | Attests |
 |---|---|---|
 | `[budge-1905]` | Book of Am-Tuat | the nightly attack on the solar barque |
-| `[budge-1905b]` | Book of Gates | the same conflict, staged by gate |
+| `[budge-1905-gates]` | Book of Gates | the same conflict, staged by gate |
 | `[bremner-rhind]` | Bremner-Rhind Papyrus, BM EA 10188 | the *Book of Overthrowing Apophis* execration rituals |
 
 ## Sources
 
 - `[budge-1905]` — Budge, *The Egyptian Heaven and Hell*, Vol. I (1905). Public domain. Budge caveat applies.
-- `[budge-1905b]` — Budge, *The Egyptian Heaven and Hell*, Vol. II (1905). Public domain.
+- `[budge-1905-gates]` — Budge, *The Egyptian Heaven and Hell*, Vol. II (1905). Public domain.
 - `[bremner-rhind]` — Bremner-Rhind Papyrus, British Museum EA 10188. **Citation incomplete**: no public-domain edition identified for this corpus yet. Faulkner's edition is in copyright.
 - `[wilkinson-2003]` — Wilkinson, *The Complete Gods and Goddesses*. In copyright; cited only.
 

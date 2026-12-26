@@ -1,6 +1,6 @@
 # Heq — fifth hour, and the seventeenth finger
 
-**Status:** ◐ partial (2026-07-29) · **Badge:** Late Period · **Chips:** not-on-census
+**Status:** ◐ partial (2026-07-29) · **Badge:** Late & Ptolemaic · **Chips:** not-on-census
 **Also known as:** Heq (Budge). The name is the root *heqa*, "to rule" — the same word as the royal **crook**
 **Domains:** the fifth hour of the day and of the night; the seventeenth finger-breadth of the royal cubit
 **Cult centres:** none — a calendrical and metrological deity

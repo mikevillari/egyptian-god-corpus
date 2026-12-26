@@ -7298,3 +7298,33 @@ Inmutef — *iwn*, "pillar." The census calls him a deity and aspect of Horus; B
 working as an image of firmness** a millennium earlier — and a simile only lands if the
 audience already knows the referent. Three shelves, three moments of one name, no moment in
 between. **Both census rows now hold their own evidence, cross-linked, unmerged, unruled.**
+
+## 2026-12-25 — Batch 112, what changes when the source is read in context
+
+**C492 — Two different forms of evidence for the Four Sons.** In PT 215 §149 the names follow the king’s limbs. In the Louvre set E 18868–18871 the names accompany protective goddesses. The conventional organ assignments in the [comparison](pages/the-four-sons-of-horus.md) come from a separate catalogue. The jars of Ankhshepenwepet are solid. No claim about a particular jar’s contents follows from a lid.
+
+**C493 — Hapi and Hapy.** The flood hymn places [Hedjhotep](entries/hedjhotep.md) beside flax for clothing. The baboon-headed Hapy belongs to the sons of Horus. The chapters of Hepres place Imsety and Hapy with Horus at Pe, Duamutef and Qebehsenuef at Nekhen. This is one arrangement of the Souls in particular spells. Keep the historical interpretation about former kings separate.
+
+**C494 — One stone, two children.** Dils distinguishes the two episodes on the [Metternich Stele](pages/the-metternich-stele.md). The other woman’s son and Isis’s son are different patients. Serqet advises Isis to call to the sky. Spell 8 gives both Nesatum and his father a priestly title naming Nebwen. The older spelling Neb-Un remains searchable.
+
+**C495 — Meret and Meretseger.** The chant and standard-bearer survive on Met 09.180.18. The running figure is reconstructed and the attribution to Snefru is stylistic. Turin Cat. 1593 gives Neferabu’s address to the Peak. Louvre E 16366 identifies Meretseger beside her image. Keep the singer and the Peak separate.
+
+**C496 — Two dangers in chapter 17.** Budge’s edition of Ani supplies text from Nebseni (pp. 42, 46–48). CT 335, IV 311c–316a describes and then names Am-heh. The passage about shooting unseen and the images assigned to Medjed need separate citations. Tarasenko’s fig. 5 locates the two Greenfield illustrations on sheets 12 and 76 beside different texts. Budge himself gave the second drawing a different name. The attribution remains open.
+
+**C497 — The West speaks.** Place names alone cannot recover [Imentet](entries/imentet.md). The West recognises, protects and directs the king in PT 254. The inner face of Henettawy’s board and the front of Saiah’s stela provide independent images. The tree goddess on the back of Saiah’s stela remains unnamed.
+
+**C498 — A tomb has more than one date.** [Izi](entries/izi.md) served under kings of the late Fifth and early Sixth Dynasties. Alliot separates the older tomb inscriptions from later objects naming him as a god. Use the date of cult evidence for the badge. Likewise, distinguish the royal date in the Astarte narrative from the date of the surviving copy.
+
+**C499 — The goddess who visits and the goddess who negotiates.** EA 23 concerns Shaushka of Nineveh. The request for ten times the honour does not prove neglect. Astarte appears in the story of tribute to the Sea. The damaged Egyptian story leaves its ending uncertain. Cairo JE 64735 independently establishes Hauron in a protective role. The old Set-and-weapons rule fails to describe this range.
+
+**C500 — Read the labels on the sky.** The *sbg* captions beside Mercury in TT 353, the Ramesseum and KV 9 permit different divine associations. In PT 442 §§819–822 Osiris already comes as Sah and Sothis leads the pair. The interval of roughly seventy days belongs to an account of Sirius. It cannot date the absence of Orion. Compare the two translations of PT §§408c–409a before claiming Unas surpassed Sah.
+
+**C501 — Completing C490.** Both ferryman entries now give PT 270 §383a. The double greeting addresses one ferryman there. PT 310 and 505 offer different questions, and §1093a makes the traveller a rudder. Preserve the two headwords. In BD 125B the position of Hra-f-ha-f depends on the manuscript. Compare Maiherperi with Cairo 2512 before stating an ordinal.
+
+**C502 — The page matters.** Budge II p. 317 numbers Khenti-qerer and Ba-Rā separately, at 2 and 6. Metu-ta-f has a list entry on p. 331, with no dated manuscript yet identified. Ur-at is addressed in Kerasher’s short sequence. The Nebseni sequence cannot be substituted for it. The string Neterti in the fifth division has no secure individual referent.
+
+**C503 — A nurse recovered by role.** A search on *nurse* led to Mercer’s *’iȝ.t* at PT 211 §131d. Tobin confirms Iat’s maternal and nursing roles. Another occurrence in §1537b has a different setting. For [Esna](entries/esna.md) the comparable check was geographical. Strabo’s Latopolis passage attests worship of a fish. For [Hermes Trismegistus](entries/hermes-trismegistus.md) distinguish speaker from author and the date of the Coptic witness from the earlier Greek tradition.
+
+**C504 — C251 resolved.** [Metes](entries/metes.md) and Shetau guard the corridor of the eleventh division in Budge I p. 200. The longer door names belong to the fourth division of the *Amduat*. In the fourth division of the *Book of Gates*, ch. V, pp. 119–120, Seta-ta stands at the exit. These are three different settings.
+
+**C505 — A partial archive gave a false count.** The local Plutarch file repeats part 1 and reaches only part 3 of five. §19 describes Harpocrates’ birth, and §68 discusses restraint in speech. Compare the latter with Met 10.130.1317, which treats the gesture as an indication of childhood. §§28–29 are the source for the Sinope narrative and priestly comparison of Apis with Osiris. Mariette’s inventory concerns the Memphite excavation. Budge’s explanation of Ptolemy’s intentions is an interpretation.
